@@ -454,7 +454,6 @@ description: Search engines, web directories, software directories, corporations
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — A collection of DESIGN.md files inspired by popular brand design systems
 - [vsouza/awesome-ios · GitHub](https://github.com/vsouza/awesome-ios)
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts · GitHub](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)
-- [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image) — A curated collection of the best GPT Image 2 prompts and examples. The prompts come from top creators on X.
 - [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) — The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows.
 - [ziadoz/awesome-php · GitHub](https://github.com/ziadoz/awesome-php)
 - [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) — all of the workflows of n8n i could find (also from the site itself)
@@ -3409,6 +3408,7 @@ description: Search engines, web directories, software directories, corporations
 - [ADSR Sounds](https://www.adsrsounds.com/)
 - [Airbit](https://airbit.com/)
 - [AudionautiX](https://audionautix.com/)
+- [Button Sounds](https://buttons.joshwcomeau.com/)
 - [Cymatics.fm](https://cymatics.fm/)
 - [Epidemic Sound](https://www.epidemicsound.com/sound-effects) — Sound Effects
 - [Fesliyan Studios](https://www.fesliyanstudios.com/)

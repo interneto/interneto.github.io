@@ -1267,6 +1267,26 @@
     "createdAt": "2026-03-28T13:32:52.815Z"
   },
   {
+    "id": "1941951257",
+    "title": "apekshik/anymachine: Working mechanical rigs from a generated mesh: hinges, legs, and soft goods, every control a 0-1 parameter",
+    "url": "https://github.com/apekshik/anymachine",
+    "description": "Working mechanical rigs from a generated mesh: hinges, legs, and soft goods, every control a 0-1 parameter",
+    "domain": "github.com",
+    "cover": "https://github.com/apekshik/anymachine/raw/main/stilt/renders/stilt_walk.gif",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-25T02:31:44.597Z"
+  },
+  {
     "id": "1612550973",
     "title": "Apertus LLM - a swiss-ai Collection",
     "url": "https://huggingface.co/collections/swiss-ai/apertus-llm",
@@ -3195,6 +3215,28 @@
     "createdAt": "2026-10-26T00:56:23.269Z"
   },
   {
+    "id": "1940854019",
+    "title": "claude-bughunter",
+    "url": "https://elementalsouls.github.io/Claude-BugHunter/",
+    "description": "A Claude skill bundle for bug hunting and external red-team work.",
+    "domain": "elementalsouls.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Felementalsouls.github.io%2FClaude-BugHunter%2F",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/elementalsouls/Claude-BugHunter"
+    ],
+    "createdAt": "2026-11-24T00:58:11.125Z"
+  },
+  {
     "id": "1906797554",
     "title": "claude-mem — All your context. Everywhere. All at once",
     "url": "https://cmem.ai/",
@@ -3864,6 +3906,23 @@
     "createdAt": "2026-09-27T12:57:30.255Z"
   },
   {
+    "id": "1942968693",
+    "title": "CopilotoSal · Conversaciones en el coche con una IA: Matrix, Atlántida, pirámides y más",
+    "url": "https://copilotosal.com/",
+    "description": "Navega por el mapa mental de Sal y elige a qué teoría o conversación quieres ir.",
+    "domain": "copilotosal.com",
+    "cover": "https://copilotosal.com/assets/img/og-copilotosal.png?v=3",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "AI Chat Platforms"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-26T03:37:39.403Z"
+  },
+  {
     "id": "985429313",
     "title": "cosmobobak/viridithas: A superhuman chess engine.",
     "url": "https://github.com/cosmobobak/viridithas",
@@ -4150,6 +4209,28 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-04T17:13:12.355Z"
+  },
+  {
+    "id": "1938638051",
+    "title": "DBHub — Universal database MCP. Minimal context overhead",
+    "url": "https://dbhub.ai/",
+    "description": "Connect your AI assistant to PostgreSQL, MySQL, SQL Server, MariaDB, Oracle, ClickHouse, and SQLite with a minimal, token-efficient MCP server.",
+    "domain": "dbhub.ai",
+    "cover": "https://dbhub.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=DBHub+%E2%80%94+Universal+database+MCP.+Minimal+context+overhead.&description=Connect+your+AI+assistant+to+PostgreSQL%2C+MySQL%2C+SQL+Server%2C+MariaDB%2C+Oracle%2C+ClickHouse%2C+and+SQLite+with+a+minimal%2C+token-efficient+MCP+server.&theme=d218cefc905ccb4de52d6f3d&signature=328ebcb3c1b03611791598f9a481a91eafa25bbd5c42207ca807a17d59892b79",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/bytebase/dbhub"
+    ],
+    "createdAt": "2026-11-21T23:44:17.076Z"
   },
   {
     "id": "777402805",
@@ -4680,6 +4761,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-04T17:41:34.669Z"
+  },
+  {
+    "id": "1942991672",
+    "title": "DIYgod/pinky · GitHub",
+    "url": "https://github.com/DIYgod/pinky",
+    "description": "Let AI agents use your phone, with you in the loop",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/69ce4e607529a59f680cfb3c8e56ac1febaf6540677960d208a3289e1accd777/DIYgod/pinky",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-26T04:15:20.432Z"
   },
   {
     "id": "986976140",
@@ -7074,6 +7175,26 @@
       "https://github.com/Graphify-Labs/graphify"
     ],
     "createdAt": "2026-10-22T18:22:59.243Z"
+  },
+  {
+    "id": "1942720193",
+    "title": "grayhatdevelopers/vidxp: VidXP (Video eXPlain) - Video Indexing Engine. Search in videos in natural language. 👀 Connect your Hermes / Claude / OpenClaw agents, allow them to understand videos with low token cost.",
+    "url": "https://github.com/grayhatdevelopers/vidxp",
+    "description": "VidXP (Video eXPlain) - Video Indexing Engine. Search in videos in natural language. 👀 Connect your Hermes / Claude / OpenClaw agents, allow them to understand videos with low token cost. - grayhat...",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/947754859/bec2bc2c-7ae9-4ac3-95e3-c2b0e90e8e7f",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Specialized Models",
+      "Recognition & Vision"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-25T19:55:26.707Z"
   },
   {
     "id": "975218032",
@@ -10157,6 +10278,26 @@
     "createdAt": "2026-06-07T02:42:55.232Z"
   },
   {
+    "id": "1946105522",
+    "title": "LORD-ZYTHOZ/chesshacker-sandbox: Meta glasses chess assistant - real-time chess analysis via WhatsApp, vision AI, and Stockfish",
+    "url": "https://github.com/LORD-ZYTHOZ/chesshacker-sandbox",
+    "description": "Meta glasses chess assistant - real-time chess analysis via WhatsApp, vision AI, and Stockfish - LORD-ZYTHOZ/chesshacker-sandbox",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/aa7ec81df5ad5925c8d7ea2f83c58139a1c3e6c29d42f63958998a456a3e2357/LORD-ZYTHOZ/chesshacker-sandbox",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Specialized Models",
+      "AI Chess Engine"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T02:30:55.901Z"
+  },
+  {
     "id": "1653362630",
     "title": "Loudly - AI music for your creative universe",
     "url": "https://www.loudly.com/",
@@ -11564,6 +11705,26 @@
     "createdAt": "2026-11-04T10:36:45.006Z"
   },
   {
+    "id": "1946839719",
+    "title": "mjmirza/app-store-compliance",
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "description": "Enterprise App Store and Google Play rejection compliance playbook: rejection maps, mistake taxonomy, 2026 enforcement and legal layer, a tested pre-submission guard, and an agent audit skill",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/c0247c5beb4554331818931524dcea8d5de108d096099200c15a216f9b228472/mjmirza/app-store-compliance",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T19:07:19.464Z"
+  },
+  {
     "id": "1612467606",
     "title": "MLC LLM | Home",
     "url": "https://llm.mlc.ai/",
@@ -12033,6 +12194,28 @@
       "https://github.com/n8n-io/n8n"
     ],
     "createdAt": "2023-09-06T22:38:11.286Z"
+  },
+  {
+    "id": "1944270858",
+    "title": "nanobot - Ultra-Lightweight Open-Source AI Agent",
+    "url": "https://nanobot.wiki/",
+    "description": "nanobot is an ultra-lightweight, open-source, self-hosted personal AI agent for chat apps, automation, long-running workflows, and developer integrations.",
+    "domain": "nanobot.wiki",
+    "cover": "https://nanobot.wiki/assets/nanobot_social.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Personal AI Assistants"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/HKUDS/nanobot"
+    ],
+    "createdAt": "2026-11-27T02:48:44.556Z"
   },
   {
     "id": "1573891880",
@@ -13030,6 +13213,27 @@
     "createdAt": "2025-07-10T02:30:53.859Z"
   },
   {
+    "id": "1945479180",
+    "title": "OpenDCAI/GameFactory-3A",
+    "url": "https://github.com/OpenDCAI/GameFactory-3A",
+    "description": "A comprehensive open-source 3A game-generation skill and asset framework",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/7b6a2d430edddfcecb21e18577163cc21254462d764f24e6048954e16f0947e9/OpenDCAI/GameFactory-3A",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-27T14:00:34.191Z"
+  },
+  {
     "id": "508719361",
     "title": "opendreamnet/dreampower · GitHub",
     "url": "https://github.com/opendreamnet/dreampower",
@@ -13584,6 +13788,28 @@
     "createdAt": "2024-10-17T16:48:09.389Z"
   },
   {
+    "id": "1945458381",
+    "title": "PERF-GS - 3D Gaussian Splatting in 10 seconds",
+    "url": "https://electronicarts.github.io/perf-gs/",
+    "description": "Run COLMAP on your photos in the PERF-GS hub or open an existing scene, then train and explore a 3D Gaussian Splatting model.",
+    "domain": "electronicarts.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Felectronicarts.github.io%2Fperf-gs%2F",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Image & Design"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/electronicarts/perf-gs"
+    ],
+    "createdAt": "2026-11-27T13:47:45.911Z"
+  },
+  {
     "id": "1690811666",
     "title": "Perplexity - Personal Computer for Mac",
     "url": "https://www.perplexity.ai/personal-computer",
@@ -13801,6 +14027,28 @@
       "https://github.com/sipeed/picoclaw"
     ],
     "createdAt": "2026-04-12T15:50:59.894Z"
+  },
+  {
+    "id": "1940533455",
+    "title": "pierridotite/mobile-agent-testers: 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+    "url": "https://github.com/pierridotite/mobile-agent-testers",
+    "description": "20 AI testers on 20 different phones, in parallel, on GitHub&#39;s free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibi...",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1460452633/46cc0a06-33e1-4a65-a13b-88575b4d0b0f",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: Agentic"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-23T17:11:23.132Z"
   },
   {
     "id": "683086541",
@@ -14878,6 +15126,23 @@
     "createdAt": "2026-11-13T23:25:30.507Z"
   },
   {
+    "id": "1941964960",
+    "title": "Robbyant/lingbot-map: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+    "url": "https://github.com/robbyant/lingbot-map",
+    "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+    "domain": "github.com",
+    "cover": "https://github.com/Robbyant/lingbot-map/raw/main/assets/teaser.webp",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Specialized Models",
+      "Recognition & Vision"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-25T02:46:50.248Z"
+  },
+  {
     "id": "985260834",
     "title": "rooklift/nibbler: Chess analysis GUI for UCI engines, with extra features for Leela (Lc0) in particular.",
     "url": "https://github.com/rooklift/nibbler",
@@ -15316,6 +15581,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-29T12:08:26.943Z"
+  },
+  {
+    "id": "1946842239",
+    "title": "SGLang – Fast, Open-Source LLM & Multimodal Serving Framework",
+    "url": "https://www.sglang.io/",
+    "description": "SGLang powers fast, scalable inference for large language and multimodal models. Open-source serving framework with state-of-the-art performance.",
+    "domain": "www.sglang.io",
+    "cover": "https://www.sglang.io/images/hero-illustrate.png?v=2",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Model Serving",
+      "AI Serving Engines"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/sgl-project/sglang"
+    ],
+    "createdAt": "2026-11-28T19:12:27.686Z"
   },
   {
     "id": "1819255799",
@@ -15882,6 +16169,23 @@
       "https://github.com/official-stockfish/Stockfish"
     ],
     "createdAt": "2023-12-28T19:45:24.645Z"
+  },
+  {
+    "id": "1942936026",
+    "title": "Studley AI Study Tool – Ace Your Exams & Crush Your Homework",
+    "url": "https://www.studley.ai/",
+    "description": "Master any subject with Studley AI. Trusted by more than 1,000,000 top students. Create beautiful and interactive notes, flashcards, quizzes and podcasts from any content. Study smarter, not harder.",
+    "domain": "www.studley.ai",
+    "cover": "https://studley.ai/og-image.png?v=2",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "AI Study & Writing"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-26T02:51:14.672Z"
   },
   {
     "id": "287100641",
@@ -18193,6 +18497,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-08-22T20:59:24.000Z"
+  },
+  {
+    "id": "1939878550",
+    "title": "YuE2 3B Music · AI Music Generator & Full Song Studio",
+    "url": "https://yue2music.com/",
+    "description": "YuE2 3B Music is a frontier open-weights AI music generator combining symbolic CoT score planning with 48kHz audio diffusion. Compose full songs with vocals, chords, lyrics, and arrangements online with the YuE2 3B music AI music generator.",
+    "domain": "yue2music.com",
+    "cover": "https://yue2music.com/images/og/home.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Music & Audio"
+    ],
+    "tags": [
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-23T04:06:43.280Z"
   },
   {
     "id": "1857150827",
@@ -96814,6 +97137,25 @@
     "createdAt": "2020-01-20T12:55:51.000Z"
   },
   {
+    "id": "1936204672",
+    "title": "SID AI",
+    "url": "https://www.sid.ai/",
+    "description": "SID trains retrieval models that are more accurate, cheaper, and faster.",
+    "domain": "www.sid.ai",
+    "cover": "https://www.sid.ai/share.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "AI Lab Company"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-19T17:59:00.016Z"
+  },
+  {
     "id": "464682727",
     "title": "Sidewalk Labs | Urban Innovation",
     "url": "https://www.sidewalklabs.com/",
@@ -117125,7 +117467,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -117551,7 +117893,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -117572,7 +117914,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -118291,7 +118633,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -119406,7 +119748,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -120570,7 +120912,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -120953,7 +121295,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -121317,7 +121659,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -121471,7 +121813,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension"
@@ -121588,7 +121930,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -122619,7 +122961,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -122702,6 +123044,27 @@
       "https://github.com/ccxt/ccxt"
     ],
     "createdAt": "2026-06-06T12:42:34.443Z"
+  },
+  {
+    "id": "1938542253",
+    "title": "CCXT — Connect to any exchange",
+    "url": "https://docs.ccxt.com/",
+    "description": "One unified trading API across 100+ crypto exchanges and prediction markets — JS, Python, PHP, C#, Go, Java and Rust.",
+    "domain": "docs.ccxt.com",
+    "cover": "https://docs.ccxt.com/og/home.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Library (computing)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ccxt/ccxt"
+    ],
+    "createdAt": "2026-11-21T21:03:43.194Z"
   },
   {
     "id": "475056846",
@@ -123188,7 +123551,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -123877,7 +124240,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -124335,7 +124698,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -124424,7 +124787,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -125177,7 +125540,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -125198,7 +125561,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -125569,7 +125932,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -125770,7 +126133,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -127155,7 +127518,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -127564,7 +127927,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Type: Open-Source",
@@ -127824,7 +128187,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -128662,7 +129025,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -128951,7 +129314,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -129626,7 +129989,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -130668,7 +131031,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -130689,7 +131052,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -131733,7 +132096,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -132314,7 +132677,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -132335,7 +132698,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -132436,7 +132799,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -132651,7 +133014,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -132707,9 +133070,12 @@
       "Git Client"
     ],
     "tags": [
-      "Page: GitHub"
+      "Page: GitHub",
+      "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/Murmele/Gittyup"
+    ],
     "createdAt": "2022-06-04T02:04:50.169Z"
   },
   {
@@ -133078,7 +133444,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension"
@@ -133176,7 +133542,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -133377,7 +133743,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -133867,7 +134233,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -134462,7 +134828,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -134540,7 +134906,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -135343,29 +135709,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-04-25T17:33:52.270Z"
-  },
-  {
-    "id": "1607085379",
-    "title": "Hummingbot",
-    "url": "https://hummingbot.org/",
-    "description": "Hummingbot documentation and website",
-    "domain": "hummingbot.org",
-    "cover": "https://hummingbot.org/assets/images/social/index.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Extension",
-      "Bots"
-    ],
-    "tags": [
-      "Software: Framework",
-      "Type: Open-Source",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/hummingbot/hummingbot"
-    ],
-    "createdAt": "2026-02-18T09:11:11.669Z"
   },
   {
     "id": "549282090",
@@ -140463,7 +140806,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -141167,7 +141510,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -141788,7 +142131,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142422,7 +142765,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142566,7 +142909,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -142702,7 +143045,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Type: Open-Source",
@@ -142723,7 +143066,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -142745,7 +143088,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -142767,7 +143110,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142788,7 +143131,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142809,7 +143152,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142830,7 +143173,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142851,7 +143194,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142872,7 +143215,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -142894,7 +143237,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142916,7 +143259,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -142937,7 +143280,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142958,7 +143301,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -142979,7 +143322,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -143000,7 +143343,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -143101,7 +143444,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -143213,7 +143556,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Type: Open-Source",
@@ -143370,7 +143713,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -143530,7 +143873,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -144284,7 +144627,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -145405,7 +145748,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -151474,7 +151817,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -151529,7 +151872,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -151550,7 +151893,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -151838,7 +152181,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -152613,7 +152956,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -153616,7 +153959,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -154524,7 +154867,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -155970,7 +156313,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -156156,7 +156499,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -156760,7 +157103,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -156782,7 +157125,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -157554,7 +157897,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -159564,7 +159907,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -159629,7 +159972,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -160874,6 +161217,24 @@
     "createdAt": "2021-02-01T22:44:36.000Z"
   },
   {
+    "id": "1936509688",
+    "title": "SplaySpace: live collaborative coding in VS Code",
+    "url": "https://splayspace.com/",
+    "description": "SplaySpace is a VS Code extension for editing a shared project together: live edits, teammates' cursors, comments on lines and shared files.",
+    "domain": "splayspace.com",
+    "cover": "https://splayspace.com/og-image.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "IDE Extension",
+      "VS Code Extension"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-19T23:37:20.675Z"
+  },
+  {
     "id": "287101241",
     "title": "Spoiler Protection 2.0",
     "url": "https://spoilerprotection.wecdev.com/",
@@ -161544,6 +161905,26 @@
     "createdAt": "2022-06-15T18:33:55.051Z"
   },
   {
+    "id": "1936549170",
+    "title": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own",
+    "url": "https://github.com/storytold/craft-anything",
+    "description": "Craft Anything: understand how any software works, and craft your own. - storytold/craft-anything",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/89d7de444522cc9761094792db50b036e9bb01ba95339671407f0ce311614002/storytold/craft-anything",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework",
+      "Disassembler Framework"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-19T23:59:19.939Z"
+  },
+  {
     "id": "452039828",
     "title": "Strapi - Open source Node.js Headless CMS 🚀",
     "url": "https://strapi.io/",
@@ -162192,7 +162573,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension",
@@ -162248,7 +162629,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -162750,7 +163131,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -162924,7 +163305,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -163223,7 +163604,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -164041,7 +164422,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -164388,7 +164769,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -165272,6 +165653,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-07-26T02:00:10.288Z"
+  },
+  {
+    "id": "1934713796",
+    "title": "Tributary · Git, beautifully clear",
+    "url": "https://shikoko.github.io/tributary/",
+    "description": "A fast, friendly git client for macOS, Windows and Linux. A commit graph that's a pleasure to read, Undo for almost everything, pull requests in the app, and first-class big files: Git LFS, locks and art you can see in a diff.",
+    "domain": "shikoko.github.io",
+    "cover": "https://shikoko.github.io/tributary/assets/img/overview.webp",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Git Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/shikoko/tributary"
+    ],
+    "createdAt": "2026-11-18T18:12:32.582Z"
   },
   {
     "id": "473675538",
@@ -166468,7 +166870,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -167455,7 +167857,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -167494,7 +167896,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -167512,7 +167914,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Software: Extension"
@@ -167791,7 +168193,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -167809,7 +168211,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -167827,7 +168229,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -167848,7 +168250,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -167869,7 +168271,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -167890,7 +168292,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -168032,7 +168434,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -170233,7 +170635,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [],
     "sourceCodeUrls": [
@@ -171122,7 +171524,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -171405,7 +171807,7 @@
     "subcategory": [
       "Extension",
       "IDE Extension",
-      "VSCode Extension"
+      "VS Code Extension"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -188705,6 +189107,25 @@
     "createdAt": "2023-05-08T00:06:51.060Z"
   },
   {
+    "id": "1940724931",
+    "title": "Papeleta Clara - ¿A quién votar el 29-N? Test electoral 2026",
+    "url": "https://papeletaclara.es/",
+    "description": "Test político gratis y neutral para el 29-N: responde 51 preguntas y descubre qué partido se parece más a ti. Sin registro ni datos personales.",
+    "domain": "papeletaclara.es",
+    "cover": "https://papeletaclara.es/img/og.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Science",
+      "Social Science",
+      "Political Science",
+      "Political Test"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-23T23:41:17.685Z"
+  },
+  {
     "id": "287113477",
     "title": "ParlAI",
     "url": "https://parl.ai/",
@@ -198621,6 +199042,28 @@
     "createdAt": "2022-12-18T19:17:45.783Z"
   },
   {
+    "id": "584113827",
+    "title": "cipherd.arkensys.dedyn.io/DroidFS · GitHub",
+    "url": "https://tangled.org/cipherd.arkensys.dedyn.io/DroidFS",
+    "description": "Encrypted overlay filesystems implementation for Android. Also available on gitea: https://forge.chapril.org/hardcoresushi/DroidFS - hardcore-sushi/DroidFS: Encrypted overlay filesystems implementa...",
+    "domain": "tangled.org",
+    "cover": "https://opengraph.githubassets.com/5d18122cb0f67814bc46e5a30f8b7d9211371cdc9f45b59a7ec92b73d295f447/hardcore-sushi/DroidFS",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "Converter",
+      "Encryptor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/hardcore-sushi/DroidFS"
+    ],
+    "createdAt": "2023-06-03T23:11:43.586Z"
+  },
+  {
     "id": "709595683",
     "title": "Ciphey/Ciphey · GitHub",
     "url": "https://github.com/Ciphey/Ciphey",
@@ -203533,26 +203976,6 @@
     "createdAt": "2020-06-17T14:14:03.000Z"
   },
   {
-    "id": "584113827",
-    "title": "hardcore-sushi/DroidFS · GitHub",
-    "url": "https://github.com/hardcore-sushi/DroidFS",
-    "description": "Encrypted overlay filesystems implementation for Android. Also available on gitea: https://forge.chapril.org/hardcoresushi/DroidFS - hardcore-sushi/DroidFS: Encrypted overlay filesystems implementa...",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/5d18122cb0f67814bc46e5a30f8b7d9211371cdc9f45b59a7ec92b73d295f447/hardcore-sushi/DroidFS",
-    "favorite": false,
-    "category": "file-management",
-    "subcategory": [
-      "Converter",
-      "Encryptor"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-06-03T23:11:43.586Z"
-  },
-  {
     "id": "375197633",
     "title": "Hat.sh - client-side encryption",
     "url": "https://hat.sh/",
@@ -207210,6 +207633,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-10-12T03:44:24.987Z"
+  },
+  {
+    "id": "1938627133",
+    "title": "nozwock/packet: Quick Share client for Linux",
+    "url": "https://github.com/nozwock/packet",
+    "description": "Quick Share client for Linux. Contribute to nozwock/packet development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/dfb66f81c2413584adceccab3b80bb8fd10db861d68b0a1c12a95a212069aa03/nozwock/packet",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "File Hosting Service"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Linux"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-21T23:29:34.043Z"
   },
   {
     "id": "1044037636",
@@ -214829,6 +215272,28 @@
     "createdAt": "2021-03-21T18:01:27.000Z"
   },
   {
+    "id": "1939660563",
+    "title": "Atlantis",
+    "url": "https://noniv.github.io/atlantis/",
+    "description": null,
+    "domain": "noniv.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fnoniv.github.io%2Fatlantis%2F",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Noniv/atlantis"
+    ],
+    "createdAt": "2026-11-23T00:02:42.985Z"
+  },
+  {
     "id": "334160709",
     "title": "Axie Infinity",
     "url": "https://axieinfinity.com/",
@@ -216451,6 +216916,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-02T00:27:17.989Z"
+  },
+  {
+    "id": "1937249741",
+    "title": "CROSSTOWN",
+    "url": "https://nyc.somethingbig.ai/",
+    "description": "An open-world Manhattan around the Flatiron, built with Blender and three.js. Drive, fly a helicopter, walk the streets. Runs in Chrome on a laptop: no install.",
+    "domain": "nyc.somethingbig.ai",
+    "cover": "https://nyc.somethingbig.ai/og.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-20T15:14:18.819Z"
   },
   {
     "id": "334161592",
@@ -220007,6 +220489,26 @@
     "createdAt": "2020-05-27T22:10:18.000Z"
   },
   {
+    "id": "1939706560",
+    "title": "ItsNotRexed/Leonida: Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
+    "url": "https://github.com/ItsNotRexed/Leonida",
+    "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 - ItsNotRexed/Leonida",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/8a0f018873a3b37e13ffadffd5dfe485d07cee5066ef3ea92324e7cede43fb1b/ItsNotRexed/Leonida",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "RPG"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-23T01:11:22.210Z"
+  },
+  {
     "id": "1361564293",
     "title": "JHDev2006/Super-Mario-Bros.-Remastered-Public · GitHub",
     "url": "https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public",
@@ -220927,6 +221429,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-01-19T14:31:05.000Z"
+  },
+  {
+    "id": "1946839840",
+    "title": "Lollop",
+    "url": "https://lollop.io/",
+    "description": "Roll up walls and onto ceilings across 30 floating puzzles in Egypt, Space and Beach. Collect fruit, chase high scores and unlock two bonus worlds.",
+    "domain": "lollop.io",
+    "cover": "https://lollop.io/lollop-social.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Puzzle"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T19:07:40.818Z"
   },
   {
     "id": "619079489",
@@ -223817,6 +224336,22 @@
     "createdAt": "2021-04-05T02:11:02.000Z"
   },
   {
+    "id": "1936153514",
+    "title": "Portals",
+    "url": "https://portals-endless-worlds.netlify.app/",
+    "description": "An endless, hands-off flight through hundreds of generated worlds, each reached through a portal in the last.",
+    "domain": "portals-endless-worlds.netlify.app",
+    "cover": "https://portals-endless-worlds.netlify.app/og.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Minigames"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-19T16:56:42.428Z"
+  },
+  {
     "id": "287108645",
     "title": "Powerball",
     "url": "https://www.powerball.com/",
@@ -225019,6 +225554,23 @@
     "createdAt": "2026-02-01T23:14:53.028Z"
   },
   {
+    "id": "1942622394",
+    "title": "Slow Roads",
+    "url": "https://slowroads.io/",
+    "description": "Endless driving zen",
+    "domain": "slowroads.io",
+    "cover": "https://slowroads.io/meta-autumn-02c.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-25T17:59:08.684Z"
+  },
+  {
     "id": "287108840",
     "title": "Snake game",
     "url": "https://playsnake.org/",
@@ -225172,6 +225724,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2019-02-25T21:41:32.000Z"
+  },
+  {
+    "id": "1937258175",
+    "title": "Spark198rus/black-pc",
+    "url": "https://github.com/Spark198rus/black-pc",
+    "description": "Unofficial native Windows port of BLACK (Xbox, NTSC-U). Runs your own copy of the game's code on the PC; no game data included",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/807dac06ba436422fcf0a50b743d8e16ba10f0366e9d8f33994386503c99b47a/Spark198rus/black-pc",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Action"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-20T15:20:13.336Z"
   },
   {
     "id": "622537812",
@@ -227294,6 +227863,22 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-23T13:00:42.517Z"
+  },
+  {
+    "id": "1933207596",
+    "title": "VICE '86",
+    "url": "https://heat.pplx.app/",
+    "description": "VICE '86: a free-roam drive through a neon 1986, generated entirely by code.",
+    "domain": "heat.pplx.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fheat.pplx.app%2F",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Minigames"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-17T13:48:10.677Z"
   },
   {
     "id": "287108826",
@@ -231236,6 +231821,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-02-19T18:50:09.000Z"
+  },
+  {
+    "id": "1933742421",
+    "title": "Gym visual - Workout animations, GIFs and illustrations",
+    "url": "https://gymvisual.com/",
+    "description": "Royalty-free authorized workout animations, GIFs and illustrations for Apps, Website, YouTube and more… Discover high-quality content!",
+    "domain": "gymvisual.com",
+    "cover": "https://gymvisual.com/42852-home_default/lever-seated-leaning-forward-hip-abduction-female.jpg",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Physical Activity",
+      "Fitness App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-17T22:55:59.778Z"
   },
   {
     "id": "287110275",
@@ -239922,6 +240524,29 @@
     "createdAt": "2024-06-17T01:24:31.004Z"
   },
   {
+    "id": "1607085379",
+    "title": "Hummingbot",
+    "url": "https://hummingbot.org/",
+    "description": "Hummingbot documentation and website",
+    "domain": "hummingbot.org",
+    "cover": "https://hummingbot.org/assets/images/social/index.png",
+    "favorite": false,
+    "category": "money-and-finance",
+    "subcategory": [
+      "Trader"
+    ],
+    "tags": [
+      "Software: Framework",
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: Agentic"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/hummingbot/hummingbot"
+    ],
+    "createdAt": "2026-02-18T09:11:11.669Z"
+  },
+  {
     "id": "813187247",
     "title": "Hyperledger - The Open Global Ecosystem for Enterprise Blockchain",
     "url": "https://www.hyperledger.org/",
@@ -241789,6 +242414,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-08T02:30:43.826Z"
+  },
+  {
+    "id": "1938542742",
+    "title": "OctoBot - Crypto trading bot for automated strategies",
+    "url": "https://www.octobot.cloud/",
+    "description": "OctoBot is a crypto trading bot that runs automated trading strategies on your exchange. Start free and keep custody of your funds.",
+    "domain": "www.octobot.cloud",
+    "cover": "https://www.octobot.cloud/twitter-image.png",
+    "favorite": false,
+    "category": "money-and-finance",
+    "subcategory": [
+      "Trader"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [
+      "https://github.com/Drakkar-Software/OctoBot"
+    ],
+    "createdAt": "2026-11-21T21:04:42.937Z"
   },
   {
     "id": "335351659",
@@ -251152,7 +251795,8 @@
     "category": "multimedia",
     "subcategory": [
       "Video & Movies",
-      "Video Streaming app"
+      "Video Client",
+      "Video Streaming App"
     ],
     "tags": [
       "Type: Open-Source",
@@ -256570,7 +257214,8 @@
     "category": "multimedia",
     "subcategory": [
       "Video & Movies",
-      "Video Client"
+      "Video Client",
+      "Video Streaming App"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -266060,7 +266705,8 @@
     "category": "multimedia",
     "subcategory": [
       "Video & Movies",
-      "Video Streaming app"
+      "Video Client",
+      "Video Streaming App"
     ],
     "tags": [
       "❤️",
@@ -275081,30 +275727,6 @@
     "createdAt": "2026-02-19T19:07:04.351Z"
   },
   {
-    "id": "1418327049",
-    "title": "PlayTorrio — Open-Source by Ayman",
-    "url": "https://playtorrio.xyz/",
-    "description": "Beautiful open-source torrent streaming with a built-in private local scraper and support for Real-Debrid, AllDebrid, TorBox, and Premiumize. Jackett optional for better results. Multiple qualities, subtitles, ultra-fast buffering.",
-    "domain": "playtorrio.xyz",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fplaytorrio.xyz%2F",
-    "favorite": true,
-    "category": "multimedia",
-    "subcategory": [
-      "Video & Movies",
-      "Video Client"
-    ],
-    "tags": [
-      "❤️",
-      "Type: Open-Source",
-      "OS Compatibility: web app",
-      "OS Compatibility: Cross-platform"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/ayman708-UX/PlayTorrioV2"
-    ],
-    "createdAt": "2025-11-02T00:44:02.249Z"
-  },
-  {
     "id": "580372862",
     "title": "Plex Labs | Plex",
     "url": "https://www.plex.tv/plex-labs/",
@@ -278407,6 +279029,27 @@
     "createdAt": "2021-12-24T01:47:49.511Z"
   },
   {
+    "id": "1936427575",
+    "title": "SamG-Coder/SmartImposter: Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores",
+    "url": "https://github.com/SamG-Coder/SmartImposter",
+    "description": "Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores - SamG-Coder/SmartImposter",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/c5b96ac317987d9df047664a6599b28df3286d46cf195d316c64fc7b734a243a/SamG-Coder/SmartImposter",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG",
+      "3D Render"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-19T22:09:50.460Z"
+  },
+  {
     "id": "287103918",
     "title": "Sampulator",
     "url": "http://sampulator.com/",
@@ -281638,6 +282281,24 @@
     "createdAt": "2024-08-08T03:19:16.748Z"
   },
   {
+    "id": "1940607959",
+    "title": "SpriteCook - AI pixel art for game developers",
+    "url": "https://www.spritecook.ai/",
+    "description": "Create characters, items, and animated sprite sheets in a consistent style. Works with Unity, Godot, or any engine.",
+    "domain": "www.spritecook.ai",
+    "cover": "https://www.spritecook.ai/assets/og/og_frontpage.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "2D CG",
+      "Pixel Art"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-23T19:34:14.549Z"
+  },
+  {
     "id": "942124760",
     "title": "Stability-AI/stable-point-aware-3d: SPAR3D · GitHub",
     "url": "https://github.com/Stability-AI/stable-point-aware-3d",
@@ -282271,7 +282932,8 @@
     "category": "multimedia",
     "subcategory": [
       "Video & Movies",
-      "Video Client"
+      "Video Client",
+      "Video Streaming App"
     ],
     "tags": [
       "❤️",
@@ -284357,6 +285019,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-02T03:54:42.534Z"
+  },
+  {
+    "id": "1942720871",
+    "title": "tokudai-vs/nocturne: ⚡ The native Windows 11 Emby desktop client. Built with .NET 8, WPF-UI, and mpv. Ultra-fast direct playback, multi-server library deduplication, TheIntroDB skip, WatchParty, and Trakt scrobbler.",
+    "url": "https://github.com/tokudai-vs/nocturne",
+    "description": "⚡ The native Windows 11 Emby desktop client. Built with .NET 8, WPF-UI, and mpv. Ultra-fast direct playback, multi-server library deduplication, TheIntroDB skip, WatchParty, and Trakt scrobbler. - ...",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/221c8c425ae916ea9c9c3f49250da26c9a0633a78dad0ac4d34f7310bef2efe7/tokudai-vs/nocturne",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Client",
+      "Video Streaming App"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-25T19:57:32.335Z"
   },
   {
     "id": "450146495",
@@ -287627,7 +288310,8 @@
     "category": "multimedia",
     "subcategory": [
       "Video & Movies",
-      "Video Streaming app"
+      "Video Client",
+      "Video Streaming App"
     ],
     "tags": [
       "Type: Open-Source",
@@ -287681,6 +288365,32 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-02T02:42:35.895Z"
+  },
+  {
+    "id": "1418327049",
+    "title": "VyseTV · Everything you watch, one app",
+    "url": "https://vysetv.cc/",
+    "description": "Beautiful open-source torrent streaming with a built-in private local scraper and support for Real-Debrid, AllDebrid, TorBox, and Premiumize. Jackett optional for better results. Multiple qualities, subtitles, ultra-fast buffering.",
+    "domain": "vysetv.cc",
+    "cover": "https://vysetv.cc/assets/share.jpg",
+    "favorite": true,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Client",
+      "Video Streaming App"
+    ],
+    "tags": [
+      "❤️",
+      "Type: Open-Source",
+      "OS Compatibility: web app",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://gitlab.com/ayman707-ux/vysetv",
+      "https://github.com/ayman700-UX/VyseTV"
+    ],
+    "createdAt": "2025-11-02T00:44:02.249Z"
   },
   {
     "id": "428290512",
@@ -290125,7 +290835,8 @@
     "category": "multimedia",
     "subcategory": [
       "Video & Movies",
-      "Video Streaming app"
+      "Video Client",
+      "Video Streaming App"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -346785,6 +347496,23 @@
     "createdAt": "2024-12-15T18:06:21.918Z"
   },
   {
+    "id": "1944262843",
+    "title": "Join Slido: Enter #code to vote and ask questions",
+    "url": "https://app.sli.do/",
+    "description": "Participate in a live poll, quiz or Q&A. No login required.",
+    "domain": "app.sli.do",
+    "cover": "https://assets.sli.do/covers/slido-app--v2.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Survey or Poll"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-27T02:26:05.804Z"
+  },
+  {
     "id": "1562655186",
     "title": "jolars/tomat: A Pomodoro timer for status bars",
     "url": "https://github.com/jolars/tomat",
@@ -353864,6 +354592,31 @@
     "createdAt": "2026-03-16T08:09:00.646Z"
   },
   {
+    "id": "1938633724",
+    "title": "PrivacyNotes: Encrypted Notes, Tasks & Journal",
+    "url": "https://privacynotes.app/",
+    "description": "A private workspace for notes, tasks and your journal. Encrypted on your device. Start free, import your notes, and pay once for Pro.",
+    "domain": "privacynotes.app",
+    "cover": "https://privacynotes.app/og-image.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Notes & Personal Info",
+      "Note Taking Tool"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Android",
+      "OS Compatibility: Linux",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/LifetimeLabsHQ/PrivacyNotes.app"
+    ],
+    "createdAt": "2026-11-21T23:39:11.641Z"
+  },
+  {
     "id": "791726318",
     "title": "Private Notes",
     "url": "https://privatenotes.pro/",
@@ -356302,6 +357055,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-05-27T16:49:28.000Z"
+  },
+  {
+    "id": "354348433",
+    "title": "Slido",
+    "url": "https://www.sli.do/",
+    "description": "Slido is the ultimate Q&A and polling platform for live and virtual meetings and events. It offers interactive Q&A, live polls and insights about your audience.",
+    "domain": "www.sli.do",
+    "cover": "https://www.sli.do/build/img/meta/index-cb29951.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Survey or Poll"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-01-19T19:44:28.743Z"
   },
   {
     "id": "287100521",
@@ -369046,6 +369816,23 @@
     "createdAt": "2022-11-12T05:20:17.793Z"
   },
   {
+    "id": "1939445956",
+    "title": "Astrodatabank data",
+    "url": "https://www.astro.com/astro-databank/Main_Page",
+    "description": "Astro-Databank was created by the American astrologer Lois Rodden, who collected most of the data in a life long effort. In 2008, Astrodatabank was purchased by Astrodienst AG, Switzerland, and transformed into wiki format with public free access. Astro-Databank wiki contains about 80000 horoscope data for public persons, and over 10000 research data sets.",
+    "domain": "www.astro.com",
+    "cover": "https://www.astro.com/im/wiki/adblogo_1.5x.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Encyclopedia",
+      "Wikis"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-22T19:19:16.685Z"
+  },
+  {
     "id": "576760203",
     "title": "Asura Scans",
     "url": "https://asuratoon.com/",
@@ -374273,7 +375060,7 @@
   },
   {
     "id": "387617164",
-    "title": "BrowserBench.org",
+    "title": "BrowserBench.org — Browser Benchmarks",
     "url": "https://browserbench.org/",
     "description": null,
     "domain": "browserbench.org",
@@ -374776,6 +375563,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-06T22:07:02.000Z"
+  },
+  {
+    "id": "1946850474",
+    "title": "Button Sounds",
+    "url": "https://buttons.joshwcomeau.com/",
+    "description": "A free collection of 50+ professionally-recorded multi-sampled clicks and toggles. Distributed via NPM.",
+    "domain": "buttons.joshwcomeau.com",
+    "cover": "https://buttons.joshwcomeau.com/og-button-sounds.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Audio Platform",
+      "Music Platform",
+      "SFX Music"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T19:16:57.869Z"
   },
   {
     "id": "287107833",
@@ -379156,6 +379962,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-26T23:45:05.767Z"
+  },
+  {
+    "id": "1941873761",
+    "title": "Comic Vine",
+    "url": "https://comicvine.gamespot.com/",
+    "description": "The largest comic database online, Comic Vine features Comic Reviews, News, Videos, and Forums for the latest in and more!",
+    "domain": "comicvine.gamespot.com",
+    "cover": "https://comicvine.gamespot.com/a/bundles/comicvinesite/images/logo.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "Multimedia Db",
+      "Books Db"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-25T01:11:22.034Z"
   },
   {
     "id": "287108520",
@@ -411266,6 +412090,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-31T19:56:19.439Z"
+  },
+  {
+    "id": "1944271119",
+    "title": "kairichard/awesome-nocode-lowcode: A curated list of awesome nocode / lowcode applications to build other applications",
+    "url": "https://github.com/kairichard/awesome-nocode-lowcode",
+    "description": "A curated list of awesome nocode / lowcode applications to build other applications - kairichard/awesome-nocode-lowcode",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/232300014/c4507980-7e3b-11ea-9c99-bd64e22452e3",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "List Db",
+      "Awesome List"
+    ],
+    "tags": [
+      "Content: List",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-27T02:49:47.460Z"
   },
   {
     "id": "643762468",
@@ -449929,8 +450774,14 @@
       "Ranking List",
       "Ranking Repos"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Web: Database"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/star-history/star-history"
+    ],
     "createdAt": "2022-10-29T14:00:35.321Z"
   },
   {
@@ -470087,27 +470938,6 @@
     "createdAt": "2023-11-11T14:42:39.899Z"
   },
   {
-    "id": "1735255725",
-    "title": "ZeroLu/awesome-gpt-image: A curated collection of the best GPT Image 2 prompts and examples. The prompts come from top creators on X.",
-    "url": "https://github.com/ZeroLu/awesome-gpt-image",
-    "description": "A curated collection of the best GPT Image 2 prompts and examples. The prompts come from top creators on X. - ZeroLu/awesome-gpt-image",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/7bef4a6da5141541660b100ad6afa52c743ca97bb32ad0b408f5c7160cd4f02d/ZeroLu/awesome-gpt-image",
-    "favorite": false,
-    "category": "online-services",
-    "subcategory": [
-      "Database",
-      "List Db",
-      "Awesome List"
-    ],
-    "tags": [
-      "Content: List",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-05-28T01:08:18.079Z"
-  },
-  {
     "id": "1735259985",
     "title": "ZeroLu/awesome-seedance: The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows.",
     "url": "https://github.com/ZeroLu/awesome-seedance",
@@ -471615,6 +472445,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-11T21:57:23.454Z"
+  },
+  {
+    "id": "1936427409",
+    "title": "andrisgauracs/bevel-os: A small Windows-95-style desktop OS for a single ESP32-S3 on a VGA monitor, written by Claude Fable 5.2",
+    "url": "https://github.com/andrisgauracs/bevel-os",
+    "description": "A small Windows-95-style desktop OS for a single ESP32-S3 on a VGA monitor, written by Claude Fable 5.2 - andrisgauracs/bevel-os",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/a50df2ccb9b2d23438137b6aa2fe2a6993ec32e6f30a2706d73e097c3ff7e0e0/andrisgauracs/bevel-os",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "Windows NT"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-19T22:09:20.857Z"
   },
   {
     "id": "287102922",
@@ -494336,6 +495187,29 @@
     "createdAt": "2022-05-26T13:14:07.529Z"
   },
   {
+    "id": "1938385391",
+    "title": "UmbraOS — Reproducible Cybersecurity Labs",
+    "url": "https://taptsec.dev/umbra.html",
+    "description": "A Nix-based OS for reproducible cybersecurity education and hands-on labs.",
+    "domain": "taptsec.dev",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Ftaptsec.dev%2Fumbra.html",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "Unix-Like",
+      "Linux-Based",
+      "NixOS-Based"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [
+      "https://github.com/UmbralCouncil/UmbraOS"
+    ],
+    "createdAt": "2026-11-21T17:29:25.725Z"
+  },
+  {
     "id": "656222736",
     "title": "Umbrel — The ultimate home server and OS for self-hosting",
     "url": "https://umbrel.com/",
@@ -494423,6 +495297,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-05T19:09:43.786Z"
+  },
+  {
+    "id": "1946838472",
+    "title": "unkernel",
+    "url": "https://unkernel.dev/",
+    "description": null,
+    "domain": "unkernel.dev",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Funkernel.dev%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Kernel",
+      "Linux Kernel"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T19:04:46.387Z"
   },
   {
     "id": "401824698",
@@ -497814,7 +498710,7 @@
   },
   {
     "id": "941445247",
-    "title": "AliasVault",
+    "title": "AliasVault - Privacy-First Password & Email Alias Manager",
     "url": "https://www.aliasvault.com/",
     "description": "AliasVault is an open-source end-to-end encrypted password and alias manager.",
     "domain": "www.aliasvault.com",
@@ -503688,8 +504584,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -503908,7 +504804,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -503962,7 +504858,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -504032,8 +504928,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "❤️"
@@ -504086,7 +504982,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -504122,8 +505018,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "❤️",
@@ -504190,7 +505086,9 @@
       "Download Manager"
     ],
     "tags": [
-      "❤️"
+      "❤️",
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/amir1376/ab-download-manager"
@@ -504526,7 +505424,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -504618,8 +505516,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "OS Compatibility: web app"
@@ -504811,7 +505709,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -506491,7 +507389,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -506615,8 +507513,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -506651,7 +507549,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -507056,8 +507954,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Twitch dl"
+      "Video DL",
+      "Twitch DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507075,8 +507973,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507094,7 +507992,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507112,8 +508010,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507131,8 +508029,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Twitch dl"
+      "Video DL",
+      "Twitch DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507150,8 +508048,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Twitch dl"
+      "Video DL",
+      "Twitch DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507318,8 +508216,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -507953,7 +508851,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -508088,8 +508986,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -508926,7 +509824,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -509003,7 +509901,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -509132,7 +510030,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -510045,7 +510943,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -510102,7 +511000,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -510120,7 +511018,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -510551,6 +511449,28 @@
     "createdAt": "2021-11-11T23:33:03.290Z"
   },
   {
+    "id": "1945790674",
+    "title": "Fluxer is a free, open source Discord alternative",
+    "url": "https://fluxer.com/",
+    "description": "Free and open source chat for friends, groups and communities, with text chat, voice and video calls, screen sharing and self-hosting.",
+    "domain": "fluxer.com",
+    "cover": "https://fluxer.com/static/img/web-og-image-default.18cd7be79f6daae8.jpg",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Social Network",
+      "Voice Chat"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/fluxerapp"
+    ],
+    "createdAt": "2026-11-27T17:18:33.658Z"
+  },
+  {
     "id": "1609636766",
     "title": "Fluxer: A chat app that puts you first",
     "url": "https://fluxer.app/",
@@ -510977,7 +511897,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -511015,7 +511935,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -511141,7 +512061,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -511780,7 +512700,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -511815,8 +512735,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -511969,7 +512889,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -512288,8 +513208,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -512861,7 +513781,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -513272,8 +514192,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -513291,8 +514211,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -513310,7 +514230,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -513560,7 +514480,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -513578,8 +514498,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -513622,8 +514542,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -513678,7 +514598,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -513974,7 +514894,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -514111,7 +515031,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "❤️"
@@ -514245,7 +515165,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -514643,8 +515563,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "Web: Discontinued"
@@ -514664,7 +515584,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -514682,8 +515602,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -516025,8 +516945,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -516786,7 +517706,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -516804,8 +517724,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -516823,7 +517743,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -517166,7 +518086,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -517812,7 +518732,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -517833,7 +518753,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -519457,7 +520377,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -519576,7 +520496,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Page: GitHub"
@@ -519964,7 +520884,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Community: KDE"
@@ -521138,7 +522058,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521156,7 +522076,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521248,7 +522168,8 @@
     "tags": [
       "Source Code: GitHub",
       "Type: Open-Source",
-      "❤️"
+      "❤️",
+      "OS Compatibility: Android"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-09T00:52:50.430Z"
@@ -521322,7 +522243,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521358,7 +522279,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521851,7 +522772,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521890,7 +522811,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521908,7 +522829,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521943,8 +522864,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "Web: Discontinued"
@@ -521964,8 +522885,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -521983,7 +522904,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -522019,8 +522940,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -522147,7 +523068,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Web: Discontinued"
@@ -522435,8 +523356,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -522849,23 +523770,6 @@
     "createdAt": "2021-11-22T20:08:07.553Z"
   },
   {
-    "id": "354348433",
-    "title": "Slido",
-    "url": "https://www.sli.do/",
-    "description": "Slido is the ultimate Q&A and polling platform for live and virtual meetings and events. It offers interactive Q&A, live polls and insights about your audience.",
-    "domain": "www.sli.do",
-    "cover": "https://www.sli.do/build/img/meta/index-cb29951.jpg",
-    "favorite": false,
-    "category": "social-and-communications",
-    "subcategory": [
-      "Social Network",
-      "Video Chat"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-01-19T19:44:28.743Z"
-  },
-  {
     "id": "1359472372",
     "title": "SMAIL PRO | Temp Mail - Temp Gmail - Disposable Fake Email",
     "url": "https://smailpro.com/",
@@ -522931,7 +523835,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -522949,8 +523853,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -522968,7 +523872,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -522986,7 +523890,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -523061,7 +523965,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -523390,8 +524294,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Instagram dl"
+      "Video DL",
+      "Instagram DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -523409,7 +524313,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -523427,7 +524331,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -524217,8 +525121,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Twitch dl"
+      "Video DL",
+      "Twitch DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -524759,7 +525663,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -524866,8 +525770,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Thumbnail dl"
+      "Video DL",
+      "Thumbnail DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -524885,8 +525789,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Thumbnail dl"
+      "Video DL",
+      "Thumbnail DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -524982,7 +525886,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525022,7 +525926,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525040,7 +525944,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525058,7 +525962,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525076,7 +525980,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525094,7 +525998,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525112,7 +526016,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525658,7 +526562,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525818,8 +526722,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Twitch dl"
+      "Video DL",
+      "Twitch DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525856,7 +526760,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -525894,7 +526798,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -525912,7 +526816,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526006,7 +526910,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -526102,7 +527006,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -526123,7 +527027,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Type: Open-Source"
@@ -526257,8 +527161,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Twitch dl"
+      "Video DL",
+      "Twitch DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526368,7 +527272,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526404,7 +527308,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526525,7 +527429,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526543,7 +527447,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526561,7 +527465,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Software: Extension"
@@ -526583,7 +527487,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -526659,7 +527563,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -526695,8 +527599,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -527882,6 +528786,26 @@
     "createdAt": "2023-01-05T17:41:48.920Z"
   },
   {
+    "id": "1940756729",
+    "title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "description": "The only downloader you need. 下载器的集大成者。. Contribute to XiaoYouChR/Ghost-Downloader-3 development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/679086250/850fce55-365a-4e38-9a48-b1060bfb17c7",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager",
+      "Client Downloader"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-24T00:24:22.338Z"
+  },
+  {
     "id": "287108575",
     "title": "xkcd: Scientific Briefing",
     "url": "https://xkcd.com/",
@@ -527985,8 +528909,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528151,7 +529075,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528280,7 +529204,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Web: Discontinued"
@@ -528300,7 +529224,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528325,6 +529249,24 @@
     "createdAt": "2022-09-12T20:24:28.701Z"
   },
   {
+    "id": "1937770449",
+    "title": "YouTube Live Stream Transcript",
+    "url": "https://transcript-yt.com/youtube-live-stream-transcript?utm_source=chatgpt.com",
+    "description": "Get the transcript of a finished YouTube livestream, webinar, or premiere free. Search hours of video in seconds and jump to any moment. No sign-up.",
+    "domain": "transcript-yt.com",
+    "cover": "https://transcript-yt.com/og/youtube-live-stream-transcript",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager",
+      "Media Downloader",
+      "Captions dl"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-21T04:12:40.516Z"
+  },
+  {
     "id": "395345835",
     "title": "Youtube Multi Downloader",
     "url": "https://youtubemultidownloader.net/playlists.html",
@@ -528336,8 +529278,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528355,8 +529297,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528374,8 +529316,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Thumbnail dl"
+      "Video DL",
+      "Thumbnail DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528393,8 +529335,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528412,8 +529354,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528431,7 +529373,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528449,7 +529391,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "❤️",
@@ -528472,8 +529414,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528491,7 +529433,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -528512,8 +529454,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528531,8 +529473,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528550,7 +529492,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -528571,8 +529513,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528590,7 +529532,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -528611,8 +529553,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "Web: Discontinued"
@@ -528632,8 +529574,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "YouTube dl"
+      "Video DL",
+      "YouTube DL"
     ],
     "tags": [
       "Web: Discontinued"
@@ -528669,7 +529611,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -528687,7 +529629,7 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl"
+      "Video DL"
     ],
     "tags": [
       "Type: Open-Source"
@@ -528724,8 +529666,8 @@
     "subcategory": [
       "Download Manager",
       "Media Downloader",
-      "Video dl",
-      "Thumbnail dl"
+      "Video DL",
+      "Thumbnail DL"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -529579,6 +530521,27 @@
     "createdAt": "2023-11-03T13:48:06.973Z"
   },
   {
+    "id": "1946080074",
+    "title": "3cvil/M1LK: M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance.",
+    "url": "https://github.com/3cvil/M1LK",
+    "description": "M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1473506628/ee559a3b-a5e0-407c-85f7-b914b4d24515",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.675Z"
+  },
+  {
     "id": "760914653",
     "title": "3CX - Business Communication Solutions & Software",
     "url": "https://www.3cx.com/",
@@ -529593,6 +530556,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-03-28T19:16:42.254Z"
+  },
+  {
+    "id": "1944270602",
+    "title": "3x-ui — Advanced web panel for managing Xray-core servers",
+    "url": "https://docs.sanaei.dev/",
+    "description": "Advanced web panel for managing Xray-core servers",
+    "domain": "docs.sanaei.dev",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fdocs.sanaei.dev%2F",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Online Networking Tools",
+      "Proxy"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/MHSanaei/3x-ui"
+    ],
+    "createdAt": "2026-11-27T02:48:06.328Z"
   },
   {
     "id": "1683185381",
@@ -533151,6 +534137,27 @@
     "createdAt": "2021-12-03T22:11:31.887Z"
   },
   {
+    "id": "1946080092",
+    "title": "brcly/TuxBox: TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows.",
+    "url": "https://github.com/brcly/TuxBox",
+    "description": "TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/9e451255175751e966253add7b93fb194a557f7740f675024c1dfcb815de4930/brcly/TuxBox",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.676Z"
+  },
+  {
     "id": "565437708",
     "title": "BrinkerVII / Grapejuice · GitLab",
     "url": "https://gitlab.com/brinkervii/grapejuice",
@@ -533499,6 +534506,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-03T17:32:11.346Z"
+  },
+  {
+    "id": "1946080091",
+    "title": "californiaAlmonds/OpenScarlett: Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
+    "url": "https://github.com/californiaAlmonds/OpenScarlett",
+    "description": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/bdd515365032fac5da2fdec6db35641fc0a2064c0cb24d469726b8c8cac94897/californiaAlmonds/OpenScarlett",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.676Z"
   },
   {
     "id": "1435117209",
@@ -535546,6 +536574,27 @@
     "createdAt": "2021-10-04T17:25:25.264Z"
   },
   {
+    "id": "1946080079",
+    "title": "DexNom/VIctory: DexNom RayTime is a source-only Windows compatibility layer for Xbox Series games. It translates graphics and ray tracing to Direct3D 12 and is tested on AMD Radeon with FSR 4.1.2.",
+    "url": "https://github.com/DexNom/VIctory",
+    "description": "DexNom RayTime is a source-only Windows compatibility layer for Xbox Series games. It translates graphics and ray tracing to Direct3D 12 and is tested on AMD Radeon with FSR 4.1.2",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/85d9029f68598fe7d3fa0dabf3306159fa4037e19034989cb9591ae4ef818d7b/DexNom/VIctory",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.675Z"
+  },
+  {
     "id": "640365254",
     "title": "dgtlmoon/changedetection.io · GitHub",
     "url": "https://github.com/dgtlmoon/changedetection.io",
@@ -536658,6 +537707,27 @@
       "https://git.eden-emu.dev/Takoroka/eden-nx2"
     ],
     "createdAt": "2026-11-02T00:43:27.448Z"
+  },
+  {
+    "id": "1946080056",
+    "title": "edsuuu/VI-BR-PORT: Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.",
+    "url": "https://github.com/edsuuu/VI-BR-PORT",
+    "description": "Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/504df468357eb21989e59f18ddbd33ea95601c08c386ca9dc2af8e7f77886741/edsuuu/VI-BR-PORT",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.674Z"
   },
   {
     "id": "1045093808",
@@ -537916,6 +538986,27 @@
     "createdAt": "2021-05-15T20:46:34.000Z"
   },
   {
+    "id": "1946080107",
+    "title": "fxceless/victory-fork: Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+    "url": "https://github.com/fxceless/victory-fork",
+    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/cc1c979d603a0cf8eec256a4d775f2dbe293edf224fe5556f37671509fe35e84/fxceless/victory-fork",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
+  },
+  {
     "id": "456690916",
     "title": "G Suite.Tools",
     "url": "https://gsuite.tools/",
@@ -538449,7 +539540,8 @@
       "Desktop Monitoring"
     ],
     "tags": [
-      "Page: GitHub"
+      "Page: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [
       "https://github.com/nicolargo/glances"
@@ -538818,6 +539910,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-06-10T14:32:12.691Z"
+  },
+  {
+    "id": "1946080094",
+    "title": "gookie-dev/g6shim: Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation.",
+    "url": "https://github.com/gookie-dev/g6shim",
+    "description": "Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/48dabf6c79275a880b6fd99bf7a78c66fda598d84114bf807a776f464aa618af/gookie-dev/g6shim",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.676Z"
   },
   {
     "id": "287100910",
@@ -539211,6 +540324,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-09-08T18:13:21.844Z"
+  },
+  {
+    "id": "1946083429",
+    "title": "HansKristian-Work/vkd3d-proton: Fork of VKD3D. Development branches for Proton's Direct3D 12 implementation.",
+    "url": "https://github.com/HansKristian-Work/vkd3d-proton",
+    "description": "Fork of VKD3D. Development branches for Proton's Direct3D 12 implementation. - HansKristian-Work/vkd3d-proton",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/7cd0e8605e6120af261ac3d4dbc1308d571074644169ed78b69430f6281cd286/HansKristian-Work/vkd3d-proton",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Windows Translation Layer",
+      "WINE Prefixer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:41:00.023Z"
   },
   {
     "id": "444663459",
@@ -543106,6 +544241,27 @@
     "createdAt": "2021-05-29T18:47:21.000Z"
   },
   {
+    "id": "1946080111",
+    "title": "LooperSalty/AnyXboxX: AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)",
+    "url": "https://github.com/LooperSalty/AnyXboxX",
+    "description": "AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/4ff10440592b824f855048954e3285da27faa34c3503b074451abb2513ed2f2f/LooperSalty/AnyXboxX",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.678Z"
+  },
+  {
     "id": "682464716",
     "title": "louislam/dockge · GitHub",
     "url": "https://github.com/louislam/dockge",
@@ -544049,6 +545205,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-19T13:12:07.327Z"
+  },
+  {
+    "id": "1946080095",
+    "title": "mewiof/Holy-Interoperability: Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation.",
+    "url": "https://github.com/mewiof/Holy-Interoperability",
+    "description": "Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/9925a29aeb36a42e6549cc11a2f0e6d2f6624ccabf905e8086fdf3aa3604e926/mewiof/Holy-Interoperability",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
   },
   {
     "id": "817507732",
@@ -546388,6 +547565,27 @@
     "createdAt": "2026-05-21T23:29:47.331Z"
   },
   {
+    "id": "1946080097",
+    "title": "omonkeyz/xbox-emulator: Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
+    "url": "https://github.com/omonkeyz/xbox-emulator",
+    "description": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0b9c42c4de660c86311f077ab4e2de6308de867d766ec0e80ff2e316949f1d7b/omonkeyz/xbox-emulator",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
+  },
+  {
     "id": "287106407",
     "title": "OnceHub",
     "url": "https://www.oncehub.com/",
@@ -547143,6 +548341,27 @@
     "createdAt": "2023-11-24T23:08:18.495Z"
   },
   {
+    "id": "1946080100",
+    "title": "pablogonz12/Scarlight: Xbox Series compatibility layer for Linux, built and tuned for Mesa (through Proton)",
+    "url": "https://github.com/pablogonz12/Scarlight",
+    "description": "Xbox Series compatibility layer for Linux, built and tuned for Mesa (through Proton)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/a5b9d4ad3039510db4cd425133874bfe634d643697b61ee7afb6a25fa88059c8/pablogonz12/Scarlight",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
+  },
+  {
     "id": "287100547",
     "title": "Package Control - Sublime Text package manager",
     "url": "https://packagecontrol.io/",
@@ -547518,6 +548737,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-13T14:16:40.133Z"
+  },
+  {
+    "id": "1946080048",
+    "title": "PastiiJay/klbf-lab: Xbox Series X|S (Scarlett) GDK compatibility layer for Windows: runs the Xbox Series build of the game natively on PC from your own files. AMD Radeon fixes, water physics, optional AMD FSR frame generation. No game files.",
+    "url": "https://github.com/PastiiJay/klbf-lab",
+    "description": "Xbox Series X|S (Scarlett) GDK compatibility layer for Windows: runs the Xbox Series build of the game natively on PC from your own files. AMD Radeon fixes, water physics, optional AMD FSR frame generation. No game files",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/1d01f7861fe0d4b4fcd2d8eeba342f7b17d9e687b209eca9247505b11618f53e/PastiiJay/klbf-lab",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.673Z"
   },
   {
     "id": "907899686",
@@ -548433,6 +549673,27 @@
       "https://github.com/hrydgard/ppsspp"
     ],
     "createdAt": "2021-01-04T17:15:36.000Z"
+  },
+  {
+    "id": "1946080102",
+    "title": "pragyaangaur/VIctory-macOS: Attempting to run GTA VI on macOS.",
+    "url": "https://github.com/pragyaangaur/VIctory-macOS",
+    "description": "Running VIctory, the GTA VI compatibility layer, on Apple Silicon Macs with Wine and Metal",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0eae1b68c93e0d993d224bf3fefdefba18a5205967098279146d99290d9ab555/pragyaangaur/VIctory-macOS",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
   },
   {
     "id": "475539996",
@@ -549357,6 +550618,27 @@
     "createdAt": "2026-03-27T08:20:03.632Z"
   },
   {
+    "id": "1946080089",
+    "title": "R0Y00/Xbox2Windows: Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
+    "url": "https://github.com/R0Y00/Xbox2Windows",
+    "description": "Static recompilation research for Xbox Series X|S (Scarlett) on x64 Windows, including shader translation, BC7 textures, script-state replay and D3D12/PE checks",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/03667fb78d5d56113a6e26bdaeec7d5d9b144ed48b9e8dc7e7e3cf5df133046f/R0Y00/Xbox2Windows",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.676Z"
+  },
+  {
     "id": "1705947157",
     "title": "raboof/nethogs: Linux 'net top' tool",
     "url": "https://github.com/raboof/nethogs",
@@ -549528,6 +550810,27 @@
       "https://github.com/rbenv/rbenv"
     ],
     "createdAt": "2026-04-24T09:07:59.712Z"
+  },
+  {
+    "id": "1946080070",
+    "title": "realblastex/flamingo: VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA",
+    "url": "https://github.com/realblastex/flamingo",
+    "description": "VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/7f24cc9c156a9e2b1b5e004f1ecb54c90de7fc1d2695f8d06b1d7c1be6e020ff/realblastex/flamingo",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.675Z"
   },
   {
     "id": "1444061121",
@@ -550365,6 +551668,27 @@
     "createdAt": "2023-06-10T14:29:08.241Z"
   },
   {
+    "id": "1946080099",
+    "title": "rpatty-dev/PercyScarlett: Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett",
+    "url": "https://github.com/rpatty-dev/PercyScarlett",
+    "description": "Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/8a7e4e0bd2e83dad2048923e55c293a4322c34b045f33860405f681efb5374e9/rpatty-dev/PercyScarlett",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
+  },
+  {
     "id": "412420848",
     "title": "RPCS3 - The PlayStation 3 Emulator",
     "url": "https://rpcs3.net/",
@@ -550814,6 +552138,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-03-17T09:32:59.984Z"
+  },
+  {
+    "id": "1946083531",
+    "title": "sammwyy/xvalkyrie: Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows",
+    "url": "https://github.com/sammwyy/xvalkyrie",
+    "description": "Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows - sammwyy/xvalkyrie",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/09a8961a642e3290d2b4e9a030c8b3f9832cbbf82920f9d9873660d9fbd68474/sammwyy/xvalkyrie",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:41:18.349Z"
   },
   {
     "id": "1443290003",
@@ -552725,6 +554070,27 @@
     "createdAt": "2026-04-14T07:57:47.558Z"
   },
   {
+    "id": "1946080112",
+    "title": "stellarr-studio/kelvaroq: Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+    "url": "https://github.com/stellarr-studio/kelvaroq",
+    "description": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/328c24d360b69017ed59098f8c8e8c44726cc720e36d7647dddc1437d4503984/stellarr-studio/kelvaroq",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.678Z"
+  },
+  {
     "id": "373153874",
     "title": "stenzek/duckstation (PS1 emulator) · GitHub",
     "url": "https://github.com/stenzek/duckstation",
@@ -554411,6 +555777,27 @@
     "createdAt": "2025-07-08T19:39:42.434Z"
   },
   {
+    "id": "1946080068",
+    "title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/a2bbf532fbc63d359990dbc5d68e2179219315596705a83a568332d5c66a44a9/trustno1-coder/VIctory-NVIDIA",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.675Z"
+  },
+  {
     "id": "1419033410",
     "title": "Tshark",
     "url": "https://tshark.dev/",
@@ -554760,6 +556147,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-04-06T16:05:19.000Z"
+  },
+  {
+    "id": "1946080063",
+    "title": "uiliannn/VItoriaBr: VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)",
+    "url": "https://github.com/uiliannn/VItoriaBr",
+    "description": "VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/e34c52cf233fe8f2b1febecf20b74e3ba5543ff6d3b5a4422e67eec8b65b558e/uiliannn/VItoriaBr",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.674Z"
   },
   {
     "id": "287100732",
@@ -557022,6 +558430,27 @@
     "createdAt": "2022-03-08T19:21:46.609Z"
   },
   {
+    "id": "1937261308",
+    "title": "WinDurango/WinDurango",
+    "url": "https://github.com/WinDurango/WinDurango",
+    "description": "The world's first Xbox One compatibility layer for Windows",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/80e57ace783750deb66faaee365a029c69be288fbc2420206a1b2f6faac4b32d/WinDurango/WinDurango",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Page: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-20T15:27:58.720Z"
+  },
+  {
     "id": "717176117",
     "title": "WINE - source",
     "url": "https://source.winehq.org/",
@@ -557562,6 +558991,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-10-06T21:01:46.198Z"
+  },
+  {
+    "id": "1946080101",
+    "title": "xcl-dev/xcl: Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+    "url": "https://github.com/xcl-dev/xcl",
+    "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/60531f4ff845454a1445466ed575d3c3ae41c8f9b52f1e63b830f55a6fc1409a/xcl-dev/xcl",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T01:30:08.677Z"
   },
   {
     "id": "424100531",
@@ -574213,7 +575663,10 @@
     "subcategory": [
       "Chromium-Based"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [
       "https://github.com/imputnet/helium"
     ],
@@ -575910,5 +577363,24 @@
       "https://github.com/zen-browser/desktop"
     ],
     "createdAt": "2024-08-07T22:18:11.086Z"
+  },
+  {
+    "id": "1933282205",
+    "title": "Zigzag: A Lightweight Web Browser for Mac",
+    "url": "https://zigzagbrowser.com/",
+    "description": "Zigzag is a fast, free web browser for Mac with spaces, a sidebar, split view and peek. Coming from Arc? Bring your spaces and pinned tabs over in one click.",
+    "domain": "zigzagbrowser.com",
+    "cover": "https://zigzagbrowser.com/assets/og.png",
+    "favorite": false,
+    "category": "web-browsers",
+    "subcategory": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ZigaoWang/zigzag"
+    ],
+    "createdAt": "2026-11-17T15:00:37.901Z"
   }
 ]

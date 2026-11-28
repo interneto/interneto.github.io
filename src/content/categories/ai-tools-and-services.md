@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 925
+**Total Bookmarks:** 927
 
 
 ## Agents & Automation
@@ -295,6 +295,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
 - [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .claude directory.
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills)
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
 - [mvanhorn/last30days-skill · GitHub](https://github.com/mvanhorn/last30days-skill)
 - [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A)
 - [oso95/scroll-world](https://github.com/oso95/scroll-world) — Claude Code skill/plugin
@@ -907,6 +908,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [OmniRoute](https://omniroute.online/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/diegosouzapw/OmniRoute) — Free AI Gateway for Multi-Provider LLMs
 - [Portkey](https://portkey.ai/) — Production Stack for Gen AI Builders
 - [sgl-project/sglang](https://github.com/sgl-project/sglang) — SGLang is a fast serving framework for large language models and vision language models.
+- [SGLang](https://www.sglang.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sgl-project/sglang) — Fast, Open-Source LLM & Multimodal Serving Framework
 - [Together AI](https://www.together.ai/) — Fast Inference, Fine-Tuning & Training
 - [Tokenomy](https://tokenomy.ai/) — Predict. Optimize. Ship AI with confidence.
 - [Transformers.js · Hugging Face](https://huggingface.co/docs/transformers.js/index)

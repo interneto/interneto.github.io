@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 811
+**Total Bookmarks:** 812
 
 
 ## Games
@@ -358,6 +358,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Games / Kubrick · GitLab](https://invent.kde.org/games/kubrick)
 - [Hextris](https://hextris.io/)
 - [Jigsawplanet](https://www.jigsawplanet.com/)
+- [Lollop](https://lollop.io/)
 - [Meditations.games](https://meditations.games/)
 - [Miegakure \[Hide and Reveal\]](https://miegakure.com/) — A 4D puzzle-platforming game.
 - [NandGame](https://nandgame.com/) — Build a computer from scratch.

@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1262
+**Total Bookmarks:** 1263
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -1358,6 +1358,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Rust-for-Linux/linux · GitHub](https://github.com/Rust-for-Linux/linux)
 - [The Linux Kernel documentation](https://docs.kernel.org/)
 - [torvalds/linux • GitHub](https://github.com/torvalds/linux)
+- [unkernel](https://unkernel.dev/)
 - [XanMod Kernel](https://xanmod.org/)
 
 ## Software-Defined Radio (SDR)
