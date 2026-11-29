@@ -20,9 +20,9 @@ test('first sync embeds every bookmark; a second sync with no changes embeds not
   const store = openStore(':memory:')
   const books = [bm(1, 'One'), bm(2, 'Two'), bm(3, 'Three')]
   const f = fakeEmbed()
-  assert.deepEqual(await syncEmbeddings(store, books, f.embed, { model: 'm' }), { embedded: 3, deleted: 0, kept: 0 })
+  assert.deepEqual(await syncEmbeddings(store, books, f.embed, { model: 'm' }), { embedded: 3, deleted: 0, kept: 0, failed: 0 })
   const again = fakeEmbed()
-  assert.deepEqual(await syncEmbeddings(store, books, again.embed, { model: 'm' }), { embedded: 0, deleted: 0, kept: 3 })
+  assert.deepEqual(await syncEmbeddings(store, books, again.embed, { model: 'm' }), { embedded: 0, deleted: 0, kept: 3, failed: 0 })
   assert.equal(again.calls.length, 0)
 })
 
@@ -31,7 +31,7 @@ test('a changed bookmark is re-embedded alone; a removed one is deleted', async 
   await syncEmbeddings(store, [bm(1, 'One'), bm(2, 'Two'), bm(3, 'Three')], fakeEmbed().embed, { model: 'm' })
   const f = fakeEmbed()
   const res = await syncEmbeddings(store, [bm(1, 'One changed'), bm(2, 'Two')], f.embed, { model: 'm' })
-  assert.deepEqual(res, { embedded: 1, deleted: 1, kept: 1 })
+  assert.deepEqual(res, { embedded: 1, deleted: 1, kept: 1, failed: 0 })
   assert.deepEqual(f.texts(), ['One changed\n1.dev'])
   assert.equal(rowCount(store), 2)
 })
@@ -55,6 +55,17 @@ test('a failing batch keeps the batches already committed', async () => {
   }
   await assert.rejects(syncEmbeddings(store, [bm(1, 'One'), bm(2, 'Two')], flaky, { model: 'm', batchSize: 1 }), /went away/)
   assert.equal(rowCount(store), 1)
+})
+
+test('a text the embedder could not embed (null) is skipped, counted, and retried on the next sync', async () => {
+  const store = openStore(':memory:')
+  const books = [bm(1, 'One'), bm(2, 'Two'), bm(3, 'Three')]
+  const skipTwo = async (texts) => texts.map((t) => (t.startsWith('Two') ? null : [t.length, 1, 0]))
+  assert.deepEqual(await syncEmbeddings(store, books, skipTwo, { model: 'm' }), { embedded: 2, deleted: 0, kept: 0, failed: 1 })
+  assert.equal(rowCount(store), 2)
+  const f = fakeEmbed()
+  assert.deepEqual(await syncEmbeddings(store, books, f.embed, { model: 'm' }), { embedded: 1, deleted: 0, kept: 2, failed: 0 })
+  assert.deepEqual(f.texts(), ['Two\n2.dev'])
 })
 
 test('the embedder never receives an empty string', async () => {

@@ -64,19 +64,24 @@ export async function syncEmbeddings(store, bookmarks, embed, { model, batchSize
   }
   const put = store.prepare('INSERT OR REPLACE INTO embeddings (id, hash, vec) VALUES (?, ?, ?)')
   let embedded = 0
+  let failed = 0
   for (let i = 0; i < todo.length; i += batchSize) {
     const batch = todo.slice(i, i + batchSize)
     const vectors = await embed(batch.map((t) => t.text))
     if (vectors.length !== batch.length) throw new Error(`the embedder returned ${vectors.length} vectors for ${batch.length} texts`)
     transaction(store, () => {
-      batch.forEach((t, j) => put.run(t.id, t.hash, toBlob(normalize(vectors[j]))))
-      if (!getMeta(store, 'dims')) setMeta(store, 'dims', vectors[0].length)
+      batch.forEach((t, j) => {
+        // null: the embedder gave up on this text; leave it out so the next sync retries it.
+        if (vectors[j] == null) return failed++
+        put.run(t.id, t.hash, toBlob(normalize(vectors[j])))
+        embedded++
+        if (!getMeta(store, 'dims')) setMeta(store, 'dims', vectors[j].length)
+      })
       setMeta(store, 'updated_at', new Date().toISOString())
     })
-    embedded += batch.length
-    onProgress?.(embedded, todo.length)
+    onProgress?.(embedded + failed, todo.length)
   }
-  return { embedded, deleted: gone.length, kept: bookmarks.length - todo.length }
+  return { embedded, deleted: gone.length, kept: bookmarks.length - todo.length, failed }
 }
 
 /** The in-memory index (vectors.js) of the stored vectors whose ids are in `bookmarks`. */

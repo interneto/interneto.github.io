@@ -4,8 +4,8 @@
 //   pnpm db:search "web que compara modelos con gráficas" [--since 2026-09] [--folder AI] [--limit 20]
 
 import { readBookmarks } from './lib/scope.js'
-import { openStore, loadIndex, EMBED_MODEL } from './lib/embedding-store.js'
-import { ollamaCheck, ollamaEmbed } from './lib/ollama.js'
+import { openStore, loadIndex } from './lib/embedding-store.js'
+import { pickEmbedder } from './lib/embedder.js'
 import { normalize, topK } from './lib/vectors.js'
 import { ftsQuery, rrf, parseArgs, matchesFilters } from './lib/search.js'
 import { openMirror } from './embed.js'
@@ -37,8 +37,8 @@ async function main() {
     console.warn(`⚠ index is stale: ${index.ids.length} of ${bookmarks.length} bookmarks embedded; run pnpm db:embed`)
   }
   if (index.ids.length) {
-    await ollamaCheck(EMBED_MODEL)
-    const [vec] = await ollamaEmbed([args.query])
+    const [vec] = await (await pickEmbedder()).embed([args.query])
+    if (!vec) throw new Error('the query could not be embedded; is the embedding server healthy?')
     lists.push(topK(index, normalize(vec), PER_LIST, allowed).map((r) => r.id))
   }
 
