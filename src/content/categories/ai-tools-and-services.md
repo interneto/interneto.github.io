@@ -679,6 +679,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 ### AI Datasets & Benchmarks
 - ⭐ **[Arena Leaderboard](https://arena.ai/leaderboard)** — Compare & Benchmark the Best Frontier AI Models
+- ⭐ **[Jev Decision Index](https://huggingface.co/spaces/multimodalart/jev-decision-index)** — a Hugging Face Space by multimodalart
 - ⭐ **[LiveBench](https://livebench.ai/#/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/LiveBench/LiveBench)
 - ⭐ **[Zero GPU Spaces](https://huggingface.co/spaces/enzostvs/zero-gpu-spaces)** — a Hugging Face Space by enzostvs
 - [allenai/olmocr](https://github.com/allenai/olmocr) — Toolkit for linearizing PDFs for LLM datasets/training
@@ -698,7 +699,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Humanity's Last Exam](https://agi.safe.ai/)
 - [HumRights-Bench](https://humrightsbench.com/) — the first benchmark for human rights reasoning in AI
 - [Is Better AI](https://isbetter.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/midudev/isbetter.ai) — Compare AI Models Side by Side
-- [Jev Decision Index](https://huggingface.co/spaces/multimodalart/jev-decision-index) — a Hugging Face Space by multimodalart
 - [JevBench](https://jevbench.dev/) / [🔗](https://jevbench.dev/#open-source) — Decision models for live agents
 - [List of large language models](https://en.wikipedia.org/wiki/List_of_large_language_models) — Wikipedia
 - [LLM API Pricing Comparison 2026](https://benchlm.ai/llm-pricing) — Cost Per Token for GPT, Claude, Gemini & More
