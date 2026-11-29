@@ -57,4 +57,14 @@ test('metrics: exact, top level, recall, buckets, coverage; a null proposal is w
   assert.equal(m.coverage, 0.5)
   assert.equal(m.acceptedExact, 0.5)
   assert.equal(m.secondsPerItem, 1)
+  assert.equal(m.errors, 0)
+})
+
+test('metrics counts rows where the method failed, so a decider table blended with vote answers says so', () => {
+  const P = 'Apps & Services / Gaming / Puzzle'
+  const rows = [
+    { truth: { collection_id: 1, path: P }, proposal: { collection_id: 1, path: P, confidence: 0.9 }, candidates: [1], seconds: 1, error: 'Ollaya /api/decide: 500' },
+    { truth: { collection_id: 1, path: P }, proposal: { collection_id: 1, path: P, confidence: 0.9 }, candidates: [1], seconds: 1 },
+  ]
+  assert.equal(metrics(rows, 0.3).errors, 1)
 })

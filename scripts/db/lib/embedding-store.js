@@ -69,6 +69,14 @@ export async function syncEmbeddings(store, bookmarks, embed, { model, batchSize
     const batch = todo.slice(i, i + batchSize)
     const vectors = await embed(batch.map((t) => t.text))
     if (vectors.length !== batch.length) throw new Error(`the embedder returned ${vectors.length} vectors for ${batch.length} texts`)
+    // Every vector must match the index's dimensions: a different model answering on the
+    // embedding port would otherwise corrupt the index silently.
+    let dims = Number(getMeta(store, 'dims')) || null
+    for (const v of vectors) {
+      if (v == null) continue
+      dims ??= v.length
+      if (v.length !== dims) throw new Error(`the embedder returned ${v.length}-dimension vectors but the index holds ${dims}; is another model serving embeddings? Nothing from this batch was stored.`)
+    }
     transaction(store, () => {
       batch.forEach((t, j) => {
         // null: the embedder gave up on this text; leave it out so the next sync retries it.

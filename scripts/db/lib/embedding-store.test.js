@@ -68,6 +68,16 @@ test('a text the embedder could not embed (null) is skipped, counted, and retrie
   assert.deepEqual(f.texts(), ['Two\n2.dev'])
 })
 
+test('a vector whose length differs from the index refuses the batch (another model on the port)', async () => {
+  const store = openStore(':memory:')
+  await syncEmbeddings(store, [bm(1, 'One')], fakeEmbed().embed, { model: 'm' })
+  const wrongDims = async (texts) => texts.map(() => [1, 2, 3, 4])
+  await assert.rejects(syncEmbeddings(store, [bm(1, 'One'), bm(2, 'Two')], wrongDims, { model: 'm' }), /4-dimension vectors but the index holds 3/)
+  assert.equal(rowCount(store), 1)
+  const mixed = async (texts) => texts.map((t, i) => (i ? [1, 2] : [1, 2, 3]))
+  await assert.rejects(syncEmbeddings(openStore(':memory:'), [bm(1, 'One'), bm(2, 'Two')], mixed, { model: 'm' }), /2-dimension vectors but the index holds 3/)
+})
+
 test('the embedder never receives an empty string', async () => {
   const store = openStore(':memory:')
   const f = fakeEmbed()

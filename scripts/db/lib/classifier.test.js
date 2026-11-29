@@ -81,6 +81,10 @@ test('buildPlan groups confident proposals by folder and leaves the rest', () =>
   assert.deepEqual(plan, [{ bookmark_ids: [1, 2], collection_id: 10 }])
   assert.deepEqual(left.map((p) => p.bookmark_id), [3, 4])
 
+  const odd = buildPlan([{ bookmark_id: 5, collection_id: 10, confidence: undefined }, { bookmark_id: 6, collection_id: 10, confidence: NaN }], 0.3)
+  assert.deepEqual(odd.plan, [], 'a missing or NaN confidence never enters the plan')
+  assert.equal(odd.left.length, 2)
+
   const db = new DatabaseSync(':memory:')
   writeRaindropDb(db, {
     collections: [{ _id: 10, title: 'A' }, { _id: 11, title: 'B' }],

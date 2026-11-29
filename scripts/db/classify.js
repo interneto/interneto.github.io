@@ -3,13 +3,12 @@
 //
 //   pnpm db:classify [--method decider|vote] [--min-confidence 0.3] [--out data/proposals]
 
-import fs from 'node:fs'
 import path from 'node:path'
 import { readBookmarks, reviewCollectionIds, isEligibleNeighbour, UNSORTED_ID } from './lib/scope.js'
 import { openStore, loadIndex } from './lib/embedding-store.js'
 import { buildPlan } from './lib/classifier.js'
 import { decide, ollayaCheck } from './lib/ollaya.js'
-import { classifyAll, renderReport, resolveMethod } from './lib/classify-run.js'
+import { classifyAll, renderReport, resolveMethod, writeProposals } from './lib/classify-run.js'
 import { validatePlan } from './lib/push-plan.js'
 import { openMirror, runEmbed, MIRROR_PATH } from './embed.js'
 
@@ -66,15 +65,12 @@ async function main() {
   mirror.close()
 
   const date = new Date().toISOString().slice(0, 10)
-  fs.mkdirSync(args.outDir, { recursive: true })
-  const reportPath = path.join(args.outDir, `${date}-unsorted.report.md`)
-  fs.writeFileSync(reportPath, renderReport(results, { minConfidence: args.minConfidence, method, date }))
+  const report = renderReport(results, { minConfidence: args.minConfidence, method, date })
+  const { reportPath, planPath } = writeProposals(args.outDir, date, plan, report)
   const proposed = plan.reduce((n, op) => n + op.bookmark_ids.length, 0)
   console.log(`✅ ${proposed} proposed, ${left.length} left in Unsorted`)
   console.log(`📝 Report: ${reportPath}`)
-  if (plan.length) {
-    const planPath = path.join(args.outDir, `${date}-unsorted.plan.json`)
-    fs.writeFileSync(planPath, `${JSON.stringify(plan, null, 2)}\n`)
+  if (planPath) {
     console.log(`📝 Plan:   ${planPath}`)
     console.log(`Next: read the report, edit the plan, then pnpm db:push ${path.relative(process.cwd(), planPath)}`)
   }

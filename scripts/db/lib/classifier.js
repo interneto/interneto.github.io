@@ -72,7 +72,8 @@ export function buildPlan(proposals, minConfidence) {
   const groups = new Map()
   const left = []
   for (const p of proposals) {
-    if (p.collection_id == null || p.confidence < minConfidence) {
+    // `!(x >= min)` also leaves out a missing or NaN confidence, which `x < min` would let in.
+    if (p.collection_id == null || !(p.confidence >= minConfidence)) {
       left.push(p)
       continue
     }

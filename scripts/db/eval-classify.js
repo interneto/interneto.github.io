@@ -34,6 +34,7 @@ function printTable(name, m) {
   console.log(`   exact folder ${p(m.exact)} · top level ${p(m.top)} · candidate recall ${p(m.recall)} · ${m.secondsPerItem.toFixed(2)} s/item`)
   console.log(`   at min-confidence: coverage ${p(m.coverage)}, exact among those ${p(m.acceptedExact)}`)
   console.log(`   by confidence: ${BUCKETS.map((b) => `${b} ${m.buckets[b].n ? p(m.buckets[b].exact / m.buckets[b].n) : '—'} (${m.buckets[b].n})`).join(' · ')}`)
+  if (m.errors) console.log(`   ⚠ ${m.errors} item(s) failed in this method and were answered by the vote instead`)
 }
 
 async function main() {
@@ -84,7 +85,8 @@ async function main() {
     for (const r of results) {
       rows.push({ id: r.b.id, truth: { collection_id: r.b.collection_id, path: r.b.path }, vote: r.vote.proposal, decider: method === 'decider' ? (r.decision ?? r.vote.proposal) : undefined, candidates: r.options.map((o) => o.collection_id), seconds: r.seconds, decideSeconds: r.decideSeconds, error: r.error })
     }
-    const voteMetrics = metrics(rows.map((r) => ({ ...r, proposal: r.vote, seconds: r.seconds - r.decideSeconds })), args.minConfidence)
+    // A decider error is the decider's failure, not the vote's: it only counts in the decider table.
+    const voteMetrics = metrics(rows.map((r) => ({ ...r, proposal: r.vote, seconds: r.seconds - r.decideSeconds, error: undefined })), args.minConfidence)
     printTable(`${name} · vote`, voteMetrics)
     output.samples[name] = { vote: voteMetrics, rows: rows.map(({ id, truth, vote, decider, error }) => ({ id, truth: truth.path, vote: vote && { path: vote.path, confidence: vote.confidence }, decider: decider && { path: decider.path, confidence: decider.confidence }, error })) }
     if (method === 'decider') {

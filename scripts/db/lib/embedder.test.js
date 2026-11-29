@@ -64,6 +64,36 @@ test('pickEmbedder falls back to Ollama, one text per request, a failing text be
   assert.deepEqual(await e.embed(['a', 'bad']), [[1], null])
 })
 
+test('llama-server going away mid-run throws with the fix instead of skipping every text', async () => {
+  let up = true
+  globalThis.fetch = async (url, init) => {
+    if (url.endsWith('/health')) return up ? json(200, { status: 'ok' }) : json(503, { status: 'error' })
+    if (!up) throw new TypeError('fetch failed')
+    const { input } = JSON.parse(init.body)
+    return json(200, { data: input.map((t, index) => ({ index, embedding: [t.length] })) })
+  }
+  const e = await pickEmbedder()
+  assert.deepEqual(await e.embed(['a']), [[1]])
+  up = false
+  await assert.rejects(e.embed(['a', 'b', 'c']), /llama-server stopped answering/)
+})
+
+test('Ollama going away mid-run throws with the fix after a few consecutive failures', async () => {
+  let up = true
+  let calls = 0
+  globalThis.fetch = async (url, init) => {
+    if (url.startsWith('http://127.0.0.1:8090')) throw new TypeError('fetch failed')
+    if (!up) throw new TypeError('fetch failed')
+    if (url.endsWith('/api/tags')) return json(200, { models: [{ name: 'bge-m3:latest' }] })
+    calls++
+    return json(200, { embeddings: [[1]] })
+  }
+  const e = await pickEmbedder({ ollamaOptions: { retryDelayMs: 0 } })
+  up = false
+  await assert.rejects(e.embed(Array.from({ length: 50 }, (_, i) => `t${i}`)), /Ollama is not reachable/)
+  assert.equal(calls, 0)
+})
+
 test('pickEmbedder fails with the fix when neither backend is ready', async () => {
   globalThis.fetch = async () => { throw new TypeError('fetch failed') }
   await assert.rejects(pickEmbedder(), /Ollama is not reachable/)

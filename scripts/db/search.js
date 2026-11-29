@@ -39,6 +39,7 @@ async function main() {
   if (index.ids.length) {
     const [vec] = await (await pickEmbedder()).embed([args.query])
     if (!vec) throw new Error('the query could not be embedded; is the embedding server healthy?')
+    if (vec.length !== index.dims) throw new Error(`the query vector has ${vec.length} dimensions but the index holds ${index.dims}; is another model serving embeddings?`)
     lists.push(topK(index, normalize(vec), PER_LIST, allowed).map((r) => r.id))
   }
 

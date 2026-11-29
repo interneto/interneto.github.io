@@ -68,5 +68,6 @@ export function metrics(rows, minConfidence) {
     coverage: share(accepted.length),
     acceptedExact: share(accepted.filter(exactOf).length, accepted.length),
     secondsPerItem: share(rows.reduce((s, r) => s + r.seconds, 0)),
+    errors: rows.filter((r) => r.error).length,
   }
 }

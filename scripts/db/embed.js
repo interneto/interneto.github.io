@@ -50,7 +50,9 @@ export async function runEmbed({ quiet = false } = {}) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  runEmbed().catch((error) => {
+  runEmbed().then((counts) => {
+    if (counts.failed) process.exitCode = 1
+  }).catch((error) => {
     console.error(`❌ ${error.message}`)
     process.exit(1)
   })

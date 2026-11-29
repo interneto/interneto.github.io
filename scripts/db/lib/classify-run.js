@@ -1,7 +1,27 @@
 // Runs the classifier over a set of targets (Unsorted for db:classify, a sample for db:eval) and
 // renders the review report. The decider is injected so tests and eval can stub or skip it.
 
+import fs from 'node:fs'
+import path from 'node:path'
 import { K, neighbours, vote, candidateOptions, decisionState, findDuplicates, githubRepoHint } from './classifier.js'
+
+/**
+ * Writes `<date>-unsorted.report.md` and, when the plan is non-empty, `<date>-unsorted.plan.json`.
+ * An empty plan removes a plan file left by an earlier run the same day, so the report and the
+ * plan on disk always belong together. Returns both paths (planPath null when there is no plan).
+ */
+export function writeProposals(outDir, date, plan, report) {
+  fs.mkdirSync(outDir, { recursive: true })
+  const reportPath = path.join(outDir, `${date}-unsorted.report.md`)
+  const planFile = path.join(outDir, `${date}-unsorted.plan.json`)
+  fs.writeFileSync(reportPath, report)
+  if (!plan.length) {
+    fs.rmSync(planFile, { force: true })
+    return { reportPath, planPath: null }
+  }
+  fs.writeFileSync(planFile, `${JSON.stringify(plan, null, 2)}\n`)
+  return { reportPath, planPath: planFile }
+}
 
 /**
  * @returns {Promise<{ b, nbrs, vote, options, decision, chosen, duplicates, repoHint, seconds, error? }[]>}

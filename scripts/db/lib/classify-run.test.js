@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { buildIndex, normalize } from './vectors.js'
-import { classifyAll, renderReport, resolveMethod } from './classify-run.js'
+import { classifyAll, renderReport, resolveMethod, writeProposals } from './classify-run.js'
 
 const bm = (id, collection_id, path, extra = {}) => ({ id, title: `T${id}`, link: `https://${id}.dev`, domain: `${id}.dev`, excerpt: '', note: '', created: '', collection_id, path, ...extra })
 const PUZZLE = 'Apps & Services / Gaming / Puzzle'
@@ -89,6 +89,20 @@ test('the report flags disagreement, low confidence and duplicates, and never sh
   assert.match(md, /Left in Unsorted \(confidence < 0\.3\)/)
   assert.match(md, /duplicate of 7/i)
   assert.doesNotMatch(md, /!nfo|Hidden thing/)
+})
+
+test('writeProposals writes report and plan, and removes a same-day plan when the new one is empty', async () => {
+  const fs = await import('node:fs')
+  const os = await import('node:os')
+  const path = await import('node:path')
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'proposals-'))
+  const first = writeProposals(dir, '2026-11-29', [{ bookmark_ids: [1], collection_id: 10 }], '# report 1')
+  assert.equal(fs.readFileSync(first.planPath, 'utf8').trim(), JSON.stringify([{ bookmark_ids: [1], collection_id: 10 }], null, 2))
+  const second = writeProposals(dir, '2026-11-29', [], '# report 2')
+  assert.equal(second.planPath, null)
+  assert.equal(fs.existsSync(first.planPath), false, 'the stale plan is gone')
+  assert.equal(fs.readFileSync(second.reportPath, 'utf8'), '# report 2')
+  fs.rmSync(dir, { recursive: true })
 })
 
 test('resolveMethod falls back to vote with a warning when Ollaya is not ready', async () => {
