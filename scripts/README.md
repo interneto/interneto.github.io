@@ -284,6 +284,20 @@ Local only: GitHub runners have no Ollama or GPU. Design:
 **Prerequisites**
 
 - [Ollama](https://ollama.com) running, with `ollama pull bge-m3` (multilingual embeddings).
+- Recommended for `db:embed`: llama.cpp's `llama-server` on port 8090, serving the same
+  `bge-m3` GGUF. When it answers on `http://127.0.0.1:8090/health`, `db:embed` and `db:search`
+  use it with batches (~60 texts/s); otherwise they fall back to Ollama one text per request
+  (~3 texts/s on long texts: Ollama 0.40.19 drops multi-input and some single requests on
+  Windows, with any model). Both give the same vectors. Start it in a spare terminal
+  (`winget install ggml.llamacpp` if missing; the GGUF is the `FROM` line of
+  `ollama show bge-m3 --modelfile`):
+
+  ```powershell
+  llama-server -m <bge-m3 GGUF path> --embedding --pooling cls -ngl 99 -c 16384 -np 4 -b 4096 -ub 4096 --host 127.0.0.1 --port 8090
+  ```
+
+  Stop it before a long `db:eval` with the decider: pplx-decider does not fit in 8 GB of VRAM
+  on its own.
 - For the decider: [Ollaya](https://ollaya.dev) (`irm https://ollaya.dev/install.ps1 | iex`),
   `ollaya pull pplx-decider`, and the server up (`ollaya serve`, or any `ollaya run` starts it).
   Without it, `db:classify` and `db:eval` fall back to the neighbour vote.
@@ -295,9 +309,10 @@ pnpm db:classify [--method decider|vote] [--min-confidence 0.3]   # proposals fo
 pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accuracy on filed bookmarks
 ```
 
-- `db:embed` embeds title, domain, excerpt and note (never the folder path) with `bge-m3`,
-  one request per text (Ollama 0.40.19 drops multi-input batches). The first run takes about
-  35 minutes; later runs only embed what `db:mirror` changed.
+- `db:embed` embeds title, domain, excerpt and note (never the folder path) with `bge-m3`.
+  A full run is ~47k texts (about 13 minutes with llama-server); later runs only embed what
+  `db:mirror` changed. A text that fails every attempt is skipped with a warning and retried
+  on the next run.
 - `db:search` fuses FTS5 keyword ranks with vector similarity (reciprocal rank fusion).
 - Nothing here ever reads, lists or embeds the off-limits root `!nfo`, and there is no flag to
   include it. `data/embeddings.db` and `data/proposals/` are gitignored.
