@@ -4,24 +4,29 @@ import { EMBED_MODEL } from './embedding-store.js'
 
 const HOST = 'http://localhost:11434'
 
-const ATTEMPTS = 3
+/**
+ * Per-attempt timeouts. Measured on 2026-11-29 over pending mirror texts: median 58 ms, p90 97 ms,
+ * but ~1 in 80 requests stalls until cut (Ollama itself errors only after ~150 s). Short early
+ * cuts make a stall cost 5 s; the long last attempt still covers a slow model load.
+ */
+const TIMEOUTS_MS = [5000, 5000, 60000]
 
 /**
  * Vectors for `texts`, in order. One text per request, one request at a time: on Ollama 0.40.19,
  * bge-m3 drops multi-input batches ("wsarecv: connection forcibly closed", 2 of 10 batches of 8
  * succeed) and, more rarely, concurrent requests; single sequential requests did 40/40 at ~46 ms.
- * Each request is retried up to ATTEMPTS times in all. A dropped request can also stall about
- * 150 s before Ollama reports it (normal ones take < 6 s), so each attempt is cut at timeoutMs.
+ * The same happens with qwen3-embedding and with OLLAMA_NUM_PARALLEL=1: it is Ollama, not the
+ * model. Each request gets one attempt per entry of `timeoutsMs`.
  */
-export async function ollamaEmbed(texts, { model = EMBED_MODEL, host = HOST, retryDelayMs = 500, timeoutMs = 30000 } = {}) {
+export async function ollamaEmbed(texts, { model = EMBED_MODEL, host = HOST, retryDelayMs = 500, timeoutsMs = TIMEOUTS_MS } = {}) {
   const out = []
-  for (const text of texts) out.push(await embedOne(text, { model, host, retryDelayMs, timeoutMs }))
+  for (const text of texts) out.push(await embedOne(text, { model, host, retryDelayMs, timeoutsMs }))
   return out
 }
 
-async function embedOne(text, { model, host, retryDelayMs, timeoutMs }) {
+async function embedOne(text, { model, host, retryDelayMs, timeoutsMs }) {
   let lastError
-  for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
+  for (const [attempt, timeoutMs] of timeoutsMs.entries()) {
     if (attempt) await new Promise((r) => setTimeout(r, retryDelayMs))
     try {
       const res = await fetch(`${host}/api/embed`, {

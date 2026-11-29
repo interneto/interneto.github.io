@@ -37,9 +37,22 @@ test('ollamaEmbed aborts a request that hangs past timeoutMs and retries it (Oll
     }
     return json(200, { embeddings: [[7]] })
   }
-  assert.deepEqual(await ollamaEmbed(['a'], { retryDelayMs: 0, timeoutMs: 50 }), [[7]])
+  assert.deepEqual(await ollamaEmbed(['a'], { retryDelayMs: 0, timeoutsMs: [50, 50, 50] }), [[7]])
   assert.equal(aborted, true)
   assert.equal(n, 2)
+})
+
+test('ollamaEmbed cuts early attempts short but gives the last one a long timeout (stalls cost 5 s, slow loads still pass)', async () => {
+  let n = 0
+  globalThis.fetch = async (url, init) => {
+    n++
+    return new Promise((resolve, reject) => {
+      const done = setTimeout(() => resolve(json(200, { embeddings: [[n]] })), 120)
+      init?.signal?.addEventListener('abort', () => { clearTimeout(done); reject(init.signal.reason) })
+    })
+  }
+  assert.deepEqual(await ollamaEmbed(['a'], { retryDelayMs: 0, timeoutsMs: [30, 30, 1000] }), [[3]])
+  assert.equal(n, 3)
 })
 
 test('ollamaEmbed gives up after the third attempt', async () => {
