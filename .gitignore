@@ -12,6 +12,8 @@ links/interneto-links.html
 links/interneto-links-nsfw.html
 data/raindrop.db
 data/raindrop.db.tmp
+data/embeddings.db*
+data/proposals/
 nsfw-content.md
 
 # Temp files from ClaudePluginHub API queries

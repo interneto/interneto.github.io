@@ -16,6 +16,10 @@
     "db:mirror": "node --env-file-if-exists=.env scripts/db/build-raindrop-db.js",
     "db:full": "node --env-file-if-exists=.env scripts/db/build-raindrop-db.js --full",
     "db:push": "node --env-file-if-exists=.env scripts/db/push-raindrop.js",
+    "db:embed": "node --env-file-if-exists=.env scripts/db/embed.js",
+    "db:search": "node --env-file-if-exists=.env scripts/db/search.js",
+    "db:classify": "node --env-file-if-exists=.env scripts/db/classify.js",
+    "db:eval": "node --env-file-if-exists=.env scripts/db/eval-classify.js",
     "db:test": "node --test \"scripts/db/**/*.test.js\"",
     "sync": "node scripts/db/export-site.js"
   },
