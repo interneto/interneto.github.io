@@ -276,6 +276,51 @@ The mirror holds the fields Raindrop stores, not the content of the bookmarked p
 API fields without a column of their own (`creatorRef`, `user`, `lastAction`, ...) are
 still in `raw`; read them with `json_extract(raw, '$.field')`.
 
+## Semantic search and Unsorted classifier (db:embed, db:search, db:classify, db:eval)
+
+Local only: GitHub runners have no Ollama or GPU. Design:
+[`docs/superpowers/specs/2026-11-29-semantic-search-classifier-design.md`](../docs/superpowers/specs/2026-11-29-semantic-search-classifier-design.md).
+
+**Prerequisites**
+
+- [Ollama](https://ollama.com) running, with `ollama pull bge-m3` (multilingual embeddings).
+- For the decider: [Ollaya](https://ollaya.dev) (`irm https://ollaya.dev/install.ps1 | iex`),
+  `ollaya pull pplx-decider`, and the server up (`ollaya serve`, or any `ollaya run` starts it).
+  Without it, `db:classify` and `db:eval` fall back to the neighbour vote.
+
+```bash
+pnpm db:embed                                   # data/embeddings.db: embed new/changed bookmarks, drop removed ones
+pnpm db:search "web que compara modelos con gráficas" [--since 2026-09] [--folder AI] [--limit 20]
+pnpm db:classify [--method decider|vote] [--min-confidence 0.3]   # proposals for Unsorted
+pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accuracy on filed bookmarks
+```
+
+- `db:embed` embeds title, domain, excerpt and note (never the folder path) with `bge-m3`,
+  one request per text (Ollama 0.40.19 drops multi-input batches). The first run takes about
+  35 minutes; later runs only embed what `db:mirror` changed.
+- `db:search` fuses FTS5 keyword ranks with vector similarity (reciprocal rank fusion).
+- Nothing here ever reads, lists or embeds the off-limits root `!nfo`, and there is no flag to
+  include it. `data/embeddings.db` and `data/proposals/` are gitignored.
+
+**Classifying Unsorted (proposals only)**
+
+1. `pnpm db:mirror`, then `pnpm db:classify`. For each Unsorted bookmark it finds the 20 most
+   similar filed bookmarks (outside `Unsorted` and `REVIEW`), votes on their folders, and asks
+   pplx-decider to choose among the top 5. It writes to `data/proposals/`:
+   - `YYYY-MM-DD-unsorted.report.md`: lowest confidence first, with both methods' proposals,
+     the other candidates, the nearest neighbours, and warnings for duplicates and for GitHub
+     repos whose app page seems bookmarked (the `Source-code:` rule in
+     `docs/RAINDROP-CLEANUP.md` is applied by hand).
+   - `YYYY-MM-DD-unsorted.plan.json`: a `db:push` plan with one move per folder. Bookmarks
+     below `--min-confidence` are left out and stay in `Unsorted`.
+2. Read the report, edit the plan (drop or change lines).
+3. `pnpm db:push data/proposals/YYYY-MM-DD-unsorted.plan.json`, then again with `--apply`.
+
+`db:eval` classifies already-filed bookmarks as if they were new (leaving out themselves and
+same-link duplicates) and prints exact-folder and top-level accuracy, candidate recall,
+accuracy by confidence bucket and coverage at `--min-confidence`, for the vote and for the
+decider. Use it to set `--min-confidence`. Per-item rows go to `data/proposals/eval-DATE.json`.
+
 ## Refresh the LLM Pricing chart data
 
 ```bash
