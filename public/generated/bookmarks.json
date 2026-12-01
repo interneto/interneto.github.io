@@ -161378,6 +161378,27 @@
     "createdAt": "2023-11-24T14:41:43.478Z"
   },
   {
+    "id": "1952127720",
+    "title": "Sprig",
+    "url": "https://sprig.hackclub.com/",
+    "description": "The best way to learn is by making things that you care about and sharing them with other people. Check out games created by Hack Clubbers.",
+    "domain": "sprig.hackclub.com",
+    "cover": "https://sprig.hackclub.com/stories-tiny/sprig-front.jpeg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Game Engine"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/hackclub/sprig/"
+    ],
+    "createdAt": "2026-12-01T21:16:19.241Z"
+  },
+  {
     "id": "950857441",
     "title": "Spring Initializr",
     "url": "https://start.spring.io/",
@@ -202588,9 +202609,12 @@
     ],
     "tags": [
       "❤️",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/FilenCloudDienste"
+    ],
     "createdAt": "2022-03-15T00:58:47.174Z"
   },
   {
@@ -272483,6 +272507,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-06T03:30:40.609Z"
+  },
+  {
+    "id": "1952170135",
+    "title": "OpenTune: a free, open-source music player",
+    "url": "https://justshivv.github.io/Opentune/",
+    "description": "Every song. No ads. No account. Synced lyrics, live radio, podcasts and listening together.",
+    "domain": "justshivv.github.io",
+    "cover": "https://justshivv.github.io/Opentune/img/share-card-v3.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Music Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/justshivv/Opentune"
+    ],
+    "createdAt": "2026-12-01T22:30:41.423Z"
   },
   {
     "id": "378825473",

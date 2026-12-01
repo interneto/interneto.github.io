@@ -66,7 +66,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - ⭐ **[Deta Surf](https://deta.surf/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/deta/surf)
 - ⭐ **[Dropbox](https://www.dropbox.com/)**
 - ⭐ **[ente](https://ente.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/ente-io/ente) — Secure backups for photos and videos
-- ⭐ **[Filen](https://filen.io/)** — Next Generation End-To-End Encrypted Cloud Storage
+- ⭐ **[Filen](https://filen.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/FilenCloudDienste) — Next Generation End-To-End Encrypted Cloud Storage
 - ⭐ **[MEGA](https://mega.io/)**
 - ⭐ **[Nextcloud](https://nextcloud.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/nextcloud/server) — Online collaboration platform
 - ⭐ **[Tarsnap](https://www.tarsnap.com/)** — Online backups

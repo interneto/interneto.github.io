@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2852
+**Total Bookmarks:** 2853
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2156,6 +2156,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Redot Engine](https://www.redotengine.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Redot-Engine/redot-engine)
 - [Ren'Py](https://www.renpy.org/) — Visual Novel Engine
 - [Solar2D](https://solar2d.com/)
+- [Sprig](https://sprig.hackclub.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hackclub/sprig/)
 - [Spring RTS Engine](https://springrts.com/)
 - [Stencyl](http://www.stencyl.com/)
 - [Stride Game Engine](https://www.stride3d.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/stride3d/stride)

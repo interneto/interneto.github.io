@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2334
+**Total Bookmarks:** 2335
 
 
 ## Audio & Music
@@ -462,6 +462,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Nokse22/high-tide](https://github.com/Nokse22/high-tide) — Libadwaita TIDAL client for Linux
 - [nukeop/nuclear · GitHub](https://github.com/nukeop/nuclear)
 - [nullobsi/cantata](https://github.com/nullobsi/cantata) — Qt Graphical MPD Client
+- [OpenTune](https://justshivv.github.io/Opentune/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/justshivv/Opentune) — a free, open-source music player
 - [Power Ampache 2](https://power.ampache.dev/)
 - [Rigellute/spotify-tui · GitHub](https://github.com/Rigellute/spotify-tui)
 - [Spicetify CLI](https://spicetify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spicetify/cli)
