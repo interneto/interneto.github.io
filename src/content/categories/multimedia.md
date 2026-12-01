@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2333
+**Total Bookmarks:** 2334
 
 
 ## Audio & Music
@@ -1887,6 +1887,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [KDE Gwenview](https://apps.kde.org/gwenview/) / [🔗](https://invent.kde.org/graphics/gwenview)
 - [Kl4rry/simp · GItHub](https://github.com/Kl4rry/simp)
 - [Lively Wallpaper](https://rocksdanister.github.io/lively)
+- [LumaView · Lightweight Mac image viewer for GIF, WebP & more](https://ixiehao.github.io/LumaView/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ixiehao/LumaView)
 - [LX-Image-Qt · GitHub](https://github.com/lxqt/lximage-qt)
 - [mihnea-radulescu/imagefanreloaded · GitHub](https://github.com/mihnea-radulescu/imagefanreloaded)
 - [Mirage Image Viewer](https://mirageiv.sourceforge.net/)

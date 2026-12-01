@@ -265637,6 +265637,28 @@
     "createdAt": "2026-03-14T12:07:27.086Z"
   },
   {
+    "id": "1951284267",
+    "title": "LumaView · Lightweight Mac image viewer for GIF, WebP & more",
+    "url": "https://ixiehao.github.io/LumaView/",
+    "description": "A lightweight Mac image viewer for JPEG, PNG, GIF, WebP and more. Browse folders, play animations, compare windows and read PDFs.",
+    "domain": "ixiehao.github.io",
+    "cover": "https://ixiehao.github.io/LumaView/assets/social-preview.jpg?v=20261017-canvas-fill",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "Image Viewer"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ixiehao/LumaView"
+    ],
+    "createdAt": "2026-12-01T03:38:02.277Z"
+  },
+  {
     "id": "1950740465",
     "title": "Lumen: the private smart gallery for Android",
     "url": "https://lumen-photos.app/",
@@ -402346,6 +402368,26 @@
     "createdAt": "2023-10-04T17:12:16.723Z"
   },
   {
+    "id": "1951284407",
+    "title": "Gocdkey.nl - Gameprijzen vergelijken: goedkoopste Steam keys",
+    "url": "https://gocdkey.nl/",
+    "description": "Vergelijk gameprijzen bij officiële winkels en keyshops en vind de goedkoopste Steam key. 15237 games bij 63 winkels, laatste prijscheck 1 dec 04:30.",
+    "domain": "gocdkey.nl",
+    "cover": "https://gocdkey.nl/og-image.png?v=2",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "Software Db",
+      "Software Distribution",
+      "Games Distribution",
+      "Digital Keys Store"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-01T03:38:34.367Z"
+  },
+  {
     "id": "343244496",
     "title": "GoCompare",
     "url": "https://www.gocompare.com/",
@@ -520145,6 +520187,24 @@
     "createdAt": "2022-04-19T14:44:11.174Z"
   },
   {
+    "id": "1951284349",
+    "title": "Ominglo - Random Video Chat with Strangers – No Sign-Up",
+    "url": "https://ominglo.com/",
+    "description": "Random video chat to talk to strangers and meet new people one-on-one. Free to start, no sign-up, with moderation that helps keep chats safe.",
+    "domain": "ominglo.com",
+    "cover": "https://ominglo.com/assets/img/og.png",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Social Network",
+      "Video Chat",
+      "Random Chat"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-01T03:38:22.015Z"
+  },
+  {
     "id": "1893900720",
     "title": "Oneamour — a Platform for Socializing and Expanding Your Network",
     "url": "https://oneamour.com/profile",
@@ -543229,6 +543289,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-05-31T21:21:18.028Z"
+  },
+  {
+    "id": "1951283467",
+    "title": "Kilobat — Mac network monitor, Wi-Fi and hotspot controls",
+    "url": "https://kilobat.app/",
+    "description": "A free Mac menu-bar app and open-source CLI. See which apps use your data, save hotspot data, and find out why the internet is slow.",
+    "domain": "kilobat.app",
+    "cover": "https://kilobat.app/og.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Network Monitoring"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: CLI"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/seifip/kilobat-cli"
+    ],
+    "createdAt": "2026-12-01T03:37:14.588Z"
   },
   {
     "id": "287102973",

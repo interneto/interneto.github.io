@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1562
+**Total Bookmarks:** 1563
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -904,6 +904,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Graphical Network Monitoring and Troubleshooting](https://www.pingplotter.com/) — PingPlotter
 - [infinition/Bjorn](https://github.com/infinition/Bjorn) — Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT
 - [Insecure.org](https://insecure.org/) — Nmap Free Security Scanner, Tools & Hacking resources
+- [Kilobat](https://kilobat.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/seifip/kilobat-cli) — Mac network monitor, Wi-Fi and hotspot controls
 - [Leaf Node](https://www.leafnode.nl/) — Leaf Node Monitoring
 - [Martijn Braam / Wiremapper · GitLab](https://gitlab.com/MartijnBraam/wiremapper)
 - [Net Speed Monitor](https://netspeedmonitor.net/)
