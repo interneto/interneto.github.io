@@ -2145,7 +2145,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Oasis Engine](https://oasisengine.cn/)
 - [oasis-engine/engine · GitHub](https://github.com/oasis-engine/engine)
 - [OGRE](https://www.ogre3d.org/)
-- [Phaser.io](https://phaser.io/)
+- [Phaser.io](https://phaser.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/phaserjs/phaser)
 - [PIFuHD](https://shunsukesaito.github.io/PIFuHD/)
 - [Piston](https://www.piston.rs/) — game engine
 - [PixiJS](https://pixijs.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pixijs/pixijs) — The HTML5 Creation Engine

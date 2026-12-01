@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1559
+**Total Bookmarks:** 1560
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -495,10 +495,11 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [rpatty-dev/PercyScarlett](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
 - [sammwyy/xvalkyrie](https://github.com/sammwyy/xvalkyrie) — Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows
 - [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) — Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.
-- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
+- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) / [🔗](https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 - [uiliannn/VItoriaBr](https://github.com/uiliannn/VItoriaBr) — VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)
 - [WinDurango/WinDurango](https://github.com/WinDurango/WinDurango)
 - [xcl-dev/xcl](https://github.com/xcl-dev/xcl) — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
+- [zortos293/XSEmu](https://github.com/zortos293/XSEmu/) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
 
 ### OS-Emulator
 - [Box86](https://box86.org/) — Linux Userspace x86 Emulator with a Twist
