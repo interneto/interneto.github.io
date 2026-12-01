@@ -1,6 +1,6 @@
 # Semantic search and Unsorted classifier over the Raindrop mirror
 
-Date: 2026-11-29. Status: approved 2026-11-29. Plan: `docs/superpowers/plans/2026-11-29-semantic-search-classifier.md`.
+Date: 2026-11-29. Status: implemented 2026-12-01; after measuring, the defaults became `--method vote` and `--min-confidence 0.4` (see `docs/RAINDROP-LOG.md`). Plan: `docs/superpowers/plans/2026-11-29-semantic-search-classifier.md`.
 
 ## Intent
 
