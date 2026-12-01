@@ -1,6 +1,7 @@
 // Embeddings from a local Ollama (https://github.com/ollama/ollama/blob/main/docs/api.md).
 
 import { EMBED_MODEL } from './embedding-store.js'
+import { readJson } from './http.js'
 
 const HOST = 'http://localhost:11434'
 
@@ -35,7 +36,7 @@ async function embedOne(text, { model, host, retryDelayMs, timeoutsMs }) {
         body: JSON.stringify({ model, input: [text] }),
         signal: AbortSignal.timeout(timeoutMs),
       })
-      const body = await res.json()
+      const body = await readJson(res, 'Ollama /api/embed')
       if (!res.ok || !Array.isArray(body.embeddings) || body.embeddings.length !== 1) throw new Error(`Ollama /api/embed: ${body.error ?? res.status}`)
       return body.embeddings[0]
     } catch (error) {
@@ -46,10 +47,10 @@ async function embedOne(text, { model, host, retryDelayMs, timeoutsMs }) {
 }
 
 /** Throws an Error whose message is the fix, when Ollama is down or `model` is not pulled. */
-export async function ollamaCheck(model = EMBED_MODEL, { host = HOST } = {}) {
+export async function ollamaCheck(model = EMBED_MODEL, { host = HOST, checkTimeoutMs = 10000 } = {}) {
   let body
   try {
-    body = await (await fetch(`${host}/api/tags`)).json()
+    body = await readJson(await fetch(`${host}/api/tags`, { signal: AbortSignal.timeout(checkTimeoutMs) }), 'Ollama /api/tags')
   } catch {
     throw new Error(`Ollama is not reachable at ${host}. Start Ollama.`)
   }

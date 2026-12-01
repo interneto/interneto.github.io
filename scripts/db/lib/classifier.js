@@ -47,12 +47,24 @@ export function findDuplicates(b, all) {
   return all.filter((x) => x.id !== b.id && x.link === b.link)
 }
 
+const plain = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
+const siteName = (domain) => domain.replace(/^www\./i, '').split('.').at(-2) ?? ''
+const citesRepo = (note, ownerRepo) => {
+  const text = note.toLowerCase()
+  const key = `github.com/${ownerRepo}`
+  for (let at = text.indexOf(key); at >= 0; at = text.indexOf(key, at + 1)) {
+    if (!/^(?:[\w-]|\.(?!git\b)\w)/.test(text.slice(at + key.length))) return true
+  }
+  return false
+}
+
 const REPO = /^https?:\/\/(?:www\.)?github\.com\/([^/?#]+)\/([^/?#]+)/i
 
 /**
  * For a github.com/<owner>/<repo> bookmark, the filed bookmark that is probably the app's own
  * page (RAINDROP-CLEANUP.md, "Source-code repositories"): one whose note cites the repo, else a
- * non-GitHub one whose title or domain contains the repo name. null when none or not a repo.
+ * non-GitHub one named exactly like it: the title up to its first separator, or the site's own
+ * name in the domain. null when none or not a repo.
  */
 export function githubRepoHint(b, all) {
   const m = REPO.exec(b.link)
@@ -60,11 +72,12 @@ export function githubRepoHint(b, all) {
   const owner = m[1].toLowerCase()
   const repo = m[2].replace(/\.git$/i, '').toLowerCase()
   const others = all.filter((x) => x.id !== b.id)
-  const cited = others.find((x) => x.note.toLowerCase().includes(`github.com/${owner}/${repo}`))
+  const cited = others.find((x) => citesRepo(x.note, `${owner}/${repo}`))
   if (cited) return cited
   if (repo.length < 4) return null
+  const name = plain(repo)
   return others.find((x) => !REPO.test(x.link) && x.domain.toLowerCase() !== 'github.com'
-    && (x.title.toLowerCase().includes(repo) || x.domain.toLowerCase().includes(repo))) ?? null
+    && (plain(x.title.split(/\s*[:|·–—]\s*|\s-\s|,\s/)[0]) === name || plain(siteName(x.domain)) === name)) ?? null
 }
 
 /** Proposals at or above minConfidence become one move per folder; the rest stay in Unsorted. */

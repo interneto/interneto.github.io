@@ -4,7 +4,7 @@ import { ollamaEmbed, ollamaCheck } from './ollama.js'
 
 const realFetch = globalThis.fetch
 afterEach(() => { globalThis.fetch = realFetch })
-const json = (status, body) => ({ ok: status < 400, status, json: async () => body, text: async () => JSON.stringify(body) })
+const json = (status, body) => ({ ok: status < 400, status, text: async () => JSON.stringify(body) })
 
 test('ollamaEmbed sends one text per request (Ollama 0.40.19 bge-m3 drops multi-input batches) and keeps order', async () => {
   const sent = []
@@ -69,4 +69,14 @@ test('ollamaCheck names the fix when Ollama is down or the model is missing', as
   await assert.rejects(ollamaCheck('bge-m3'), /Model bge-m3 is not pulled\. Run: ollama pull bge-m3/)
   globalThis.fetch = async () => json(200, { models: [{ name: 'bge-m3:latest' }] })
   await ollamaCheck('bge-m3')
+})
+
+test('a hung ollamaCheck and a non-JSON embed answer end in readable errors', async () => {
+  globalThis.fetch = (url, init) => new Promise((resolve, reject) => {
+    const late = setTimeout(() => resolve(json(200, { models: [{ name: 'bge-m3:latest' }] })), 400)
+    init?.signal?.addEventListener('abort', () => { clearTimeout(late); reject(init.signal.reason) })
+  })
+  await assert.rejects(ollamaCheck('bge-m3', { checkTimeoutMs: 20 }), /Ollama is not reachable/)
+  globalThis.fetch = async () => ({ ok: false, status: 502, text: async () => '<html>' })
+  await assert.rejects(ollamaEmbed(['a'], { retryDelayMs: 0 }), /502.*not JSON/)
 })

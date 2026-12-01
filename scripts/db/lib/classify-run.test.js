@@ -56,6 +56,21 @@ test('vote never calls the decider; decider is called once per target with 2+ op
   assert.ok(multi >= 1)
 })
 
+test('repo hints come only from eligible bookmarks', async () => {
+  const repo = bm(101, -1, 'Unsorted', { title: 'New puzzle', link: 'https://github.com/x/puzzler', domain: 'github.com' })
+  const inReview = bm(6, 77312734, REVIEW, { title: 'Puzzler' })
+  const [r] = await classifyAll({ bookmarks: [repo, inReview], index, targets: [repo], method: 'vote', acceptFor })
+  assert.equal(r.repoHint, null)
+})
+
+test('an item that is not in the index is not reported as having no neighbours', async () => {
+  const lost = bm(999, -1, 'Unsorted', { title: 'Lost' })
+  const results = await classifyAll({ bookmarks: [...bookmarks, lost], index, targets: [lost], method: 'vote', acceptFor })
+  const md = renderReport(results, { minConfidence: 0.4, method: 'vote', date: '2026-12-01' })
+  assert.match(md, /Left in Unsorted \(not embedded\)/)
+  assert.doesNotMatch(md, /no neighbours/)
+})
+
 test('each result records the time its own decider call took', async () => {
   const slow = async ({ options }) => { await new Promise((r) => setTimeout(r, 30)); return { label: options[0].label, confidence: 0.9 } }
   const results = await classifyAll({ bookmarks, index, targets, method: 'decider', decide: slow, acceptFor, k: 5 })
@@ -105,10 +120,10 @@ test('writeProposals writes report and plan, and removes a same-day plan when th
   fs.rmSync(dir, { recursive: true })
 })
 
-test('resolveMethod falls back to vote with a warning when Ollaya is not ready', async () => {
+test('resolveMethod falls back to vote with a warning when its check fails', async () => {
   assert.deepEqual(await resolveMethod('vote', async () => { throw new Error('x') }), { method: 'vote' })
   assert.deepEqual(await resolveMethod('decider', async () => {}), { method: 'decider' })
-  const r = await resolveMethod('decider', async () => { throw new Error('Ollaya is not running. Start it: ollaya serve') })
+  const r = await resolveMethod('decider', async () => { throw new Error('Ollama is not reachable. Start Ollama.') })
   assert.equal(r.method, 'vote')
-  assert.match(r.warning, /Ollaya is not running.*using the neighbour vote/)
+  assert.match(r.warning, /Ollama is not reachable.*using the neighbour vote/)
 })

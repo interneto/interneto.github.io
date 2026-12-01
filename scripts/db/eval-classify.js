@@ -8,7 +8,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { readBookmarks, reviewCollectionIds, isEligibleNeighbour } from './lib/scope.js'
 import { openStore, loadIndex } from './lib/embedding-store.js'
-import { decide, ollayaCheck } from './lib/ollaya.js'
+import { decide, deciderCheck } from './lib/decider.js'
 import { classifyAll } from './lib/classify-run.js'
 import { sampleRandom, sampleRecent, leaveOneOutAccept, metrics, BUCKETS } from './lib/eval.js'
 import { parseEvalArgs } from './lib/classify-args.js'
@@ -30,7 +30,7 @@ async function main() {
   let method = args.method === 'both' ? 'decider' : 'vote'
   if (method === 'decider') {
     try {
-      await ollayaCheck()
+      await deciderCheck()
     } catch (error) {
       console.warn(`⚠ ${error.message} — measuring the neighbour vote only.`)
       method = 'vote'

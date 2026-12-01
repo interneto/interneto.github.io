@@ -6,8 +6,7 @@
 import { readBookmarks } from './lib/scope.js'
 import { openStore, loadIndex } from './lib/embedding-store.js'
 import { pickEmbedder } from './lib/embedder.js'
-import { normalize, topK } from './lib/vectors.js'
-import { ftsQuery, rrf, parseArgs, matchesFilters } from './lib/search.js'
+import { ftsQuery, rrf, parseArgs, matchesFilters, vectorSearch } from './lib/search.js'
 import { openMirror } from './embed.js'
 
 const PER_LIST = 200
@@ -37,10 +36,9 @@ async function main() {
     console.warn(`⚠ index is stale: ${index.ids.length} of ${bookmarks.length} bookmarks embedded; run pnpm db:embed`)
   }
   if (index.ids.length) {
-    const [vec] = await (await pickEmbedder()).embed([args.query])
-    if (!vec) throw new Error('the query could not be embedded; is the embedding server healthy?')
-    if (vec.length !== index.dims) throw new Error(`the query vector has ${vec.length} dimensions but the index holds ${index.dims}; is another model serving embeddings?`)
-    lists.push(topK(index, normalize(vec), PER_LIST, allowed).map((r) => r.id))
+    const { ids, warning } = await vectorSearch({ pick: pickEmbedder, index, query: args.query, limit: PER_LIST, accept: allowed })
+    if (warning) console.warn(`⚠ ${warning}`)
+    lists.push(ids)
   }
 
   const results = rrf(lists).slice(0, args.limit)
