@@ -299,11 +299,9 @@ Local only: GitHub runners have no Ollama or GPU. Design:
   Only ever serve `bge-m3` on that port. The index checks the vector length, not the model, so
   another 1024-dimension model (such as `qwen3-embedding:0.6b`) would mix vectors unnoticed. If
   that happens, delete `data/embeddings.db` and run `pnpm db:embed`. Stop the server before a
-  `db:eval` with the decider, which does not fit in 8 GB of VRAM on its own.
-- Optional, only for `--method decider` and `db:eval --method both`: [Ollaya](https://ollaya.dev) (`irm https://ollaya.dev/install.ps1 | iex`),
-  `ollaya pull pplx-decider`, and the server up (`ollaya serve`, or any `ollaya run` starts it).
-  Without it, both fall back to the neighbour vote. The model (9.1 GB) was removed from the
-  maintainer's machine on 2026-12-01, after it measured no better than the vote.
+  `db:eval` with the decider, to leave it the VRAM.
+- Optional, only for `--method decider` and `db:eval --method both`: Ollama 0.40.4 or newer and
+  `ollama pull kev:4b-q8_0` (4.5 GB, Apache-2.0). Without it, both fall back to the neighbour vote.
 
 ```bash
 pnpm db:embed                                   # data/embeddings.db: embed new/changed bookmarks, drop removed ones
@@ -324,8 +322,8 @@ pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accurac
 
 1. `pnpm db:mirror`, then `pnpm db:classify`. For each Unsorted bookmark it finds the 20 most
    similar filed bookmarks (outside `Unsorted` and `REVIEW`) and votes on their folders. With
-   `--method decider`, pplx-decider chooses among the top 5 instead (measured on 2026-12-01: no
-   more accurate, overconfident and ~240x slower). It writes to `data/proposals/`:
+   `--method decider`, `kev` (through Ollama) chooses among the top 5 instead (measured on 2026-12-01: as accurate
+   overall, but its confidence is a worse filter). It writes to `data/proposals/`:
    - `YYYY-MM-DD-unsorted.report.md`: lowest confidence first, with both methods' proposals,
      the other candidates, the nearest neighbours, and warnings for duplicates and for GitHub
      repos whose app page seems bookmarked (the `Source-code:` rule in
@@ -343,14 +341,11 @@ decider. Use it to set `--min-confidence`. Per-item rows go to `data/proposals/e
 
 **Known limitations**
 
-- `db:search` needs an embedding server even for keyword hits, and the query must be quoted.
-- The "GitHub repo: its app page looks bookmarked" hint matches substrings, so it gives false
-  positives (Lumio / Lumion 3D). Check it before applying the `Source-code:` rule.
-- An Unsorted item that could not be embedded is reported as "no neighbours".
-- Ollaya calls and the Ollama check have no timeout of their own; non-JSON errors show badly. A hung
-  `llama-server` can cost 120 s per text.
-- If Ollaya goes down during `db:eval`, its answers are the vote's: check the "failed in this
-  method" line before reading the decider table.
+- `db:search` gives keyword results only, with a warning, when no embedding server is up.
+- The "GitHub repo: its app page looks bookmarked" hint matches the exact name, so it misses pages
+  named differently. Check it before applying the `Source-code:` rule.
+- If Ollama goes down during `db:eval`, the decider's answers are the vote's: check the "failed in
+  this method" line before reading its table.
 
 ## Library Activity dashboard (db:dashboard)
 

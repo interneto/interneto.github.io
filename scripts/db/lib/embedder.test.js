@@ -5,7 +5,7 @@ import { pickEmbedder } from './embedder.js'
 
 const realFetch = globalThis.fetch
 afterEach(() => { globalThis.fetch = realFetch })
-const json = (status, body) => ({ ok: status < 400, status, json: async () => body })
+const json = (status, body) => ({ ok: status < 400, status, json: async () => body, text: async () => JSON.stringify(body) })
 
 test('llamaEmbed posts the whole batch to /v1/embeddings and returns vectors in input order', async () => {
   let sent
@@ -97,4 +97,18 @@ test('Ollama going away mid-run throws with the fix after a few consecutive fail
 test('pickEmbedder fails with the fix when neither backend is ready', async () => {
   globalThis.fetch = async () => { throw new TypeError('fetch failed') }
   await assert.rejects(pickEmbedder(), /Ollama is not reachable/)
+})
+
+test('llama-server: the one-text-at-a-time fallback uses a short timeout', async () => {
+  globalThis.fetch = (url, init) => {
+    if (url.endsWith('/health')) return Promise.resolve(json(200, { status: 'ok' }))
+    const { input } = JSON.parse(init.body)
+    if (input.length > 1) return Promise.resolve(json(500, { error: { message: 'batch broke' } }))
+    return new Promise((resolve, reject) => {
+      const late = setTimeout(() => resolve(json(200, { data: [{ index: 0, embedding: [1] }] })), 400)
+      init.signal.addEventListener('abort', () => { clearTimeout(late); reject(init.signal.reason) })
+    })
+  }
+  const e = await pickEmbedder({ llamaOptions: { singleTimeoutMs: 20 } })
+  assert.deepEqual(await e.embed(['a', 'b']), [null, null])
 })

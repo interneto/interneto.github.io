@@ -1,6 +1,6 @@
 // Command-line defaults of db:classify and db:eval. The vote is the default method: on 2026-12-01
 // it tied with pplx-decider on exact folder, its confidence filtered better, and it took 0.08 s
-// per bookmark against 19 s (docs/RAINDROP-LOG.md).
+// per bookmark against 19 s (docs/RAINDROP-LOG.md). The decider option now runs on Ollama.
 
 import path from 'node:path'
 

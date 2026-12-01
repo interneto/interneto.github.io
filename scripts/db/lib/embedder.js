@@ -8,6 +8,7 @@ import { EMBED_MODEL } from './embedding-store.js'
 import { llamaEmbed, llamaReady, LLAMA_HOST } from './llama-server.js'
 import { ollamaCheck, ollamaEmbed } from './ollama.js'
 
+const SINGLE_TIMEOUT_MS = 15000 // one text at a time, after its batch failed
 const RECHECK_AFTER = 3 // consecutive failed texts
 
 async function eachOrNull(texts, one, healthCheck) {
@@ -43,7 +44,7 @@ export async function pickEmbedder({ llamaOptions = {}, ollamaOptions = {} } = {
           return await llamaEmbed(texts, llamaOptions)
         } catch {
           await llamaCheck()
-          return eachOrNull(texts, async (t) => (await llamaEmbed([t], llamaOptions))[0], llamaCheck)
+          return eachOrNull(texts, async (t) => (await llamaEmbed([t], { ...llamaOptions, timeoutMs: llamaOptions.singleTimeoutMs ?? SINGLE_TIMEOUT_MS }))[0], llamaCheck)
         }
       },
     }

@@ -34,10 +34,11 @@ export async function classifyAll({ bookmarks, index, targets, method, decide, a
   for (const b of targets) {
     const started = Date.now()
     const row = rowOf.get(b.id)
-    const result = { b, nbrs: [], vote: { scores: [], proposal: null }, options: [], decision: null, chosen: null, duplicates: findDuplicates(b, bookmarks), repoHint: githubRepoHint(b, bookmarks), seconds: 0, decideSeconds: 0 }
+    const accept = acceptFor(b)
+    const result = { b, nbrs: [], vote: { scores: [], proposal: null }, options: [], decision: null, chosen: null, duplicates: findDuplicates(b, bookmarks), repoHint: githubRepoHint(b, bookmarks.filter((x) => accept(x.id))), seconds: 0, decideSeconds: 0 }
     if (row !== undefined) {
       const query = index.matrix.subarray(row * index.dims, (row + 1) * index.dims)
-      result.nbrs = neighbours(index, byId, query, { k, accept: acceptFor(b) })
+      result.nbrs = neighbours(index, byId, query, { k, accept })
       result.vote = vote(result.nbrs)
       result.options = candidateOptions(result.vote.scores, result.nbrs)
       if (method === 'decider' && result.vote.proposal) {
@@ -67,7 +68,7 @@ export async function classifyAll({ bookmarks, index, targets, method, decide, a
   return results
 }
 
-/** 'decider' when Ollaya is ready; otherwise 'vote' with the reason. */
+/** 'decider' when its check passes; otherwise 'vote' with the reason. */
 export async function resolveMethod(method, check) {
   if (method !== 'decider') return { method }
   try {
@@ -103,7 +104,7 @@ export function renderReport(results, { minConfidence, method, date }) {
     for (const d of r.duplicates) lines.push(`- ⚠ Duplicate of ${d.id} in ${d.path}`)
     if (r.repoHint) lines.push(`- ⚠ GitHub repo: its app page looks bookmarked as "${r.repoHint.title}" in ${r.repoHint.path}; the rule is to add a \`Source-code:\` note there and send the repo to REVIEW`)
     if (r.error) lines.push(`- ⚠ ${r.error}`)
-    if (!r.chosen) lines.push('- **Left in Unsorted (no neighbours)**')
+    if (!r.chosen) lines.push(`- **Left in Unsorted (${r.nbrs.length || !r.error ? 'no neighbours' : 'not embedded'})**`)
     else if (!inPlan(r)) lines.push(`- **Left in Unsorted (confidence < ${minConfidence})**`)
     else lines.push(`- **In plan** → ${r.chosen.path}`)
     lines.push('')

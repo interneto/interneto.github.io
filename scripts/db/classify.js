@@ -7,7 +7,7 @@ import path from 'node:path'
 import { readBookmarks, reviewCollectionIds, isEligibleNeighbour, UNSORTED_ID } from './lib/scope.js'
 import { openStore, loadIndex } from './lib/embedding-store.js'
 import { buildPlan } from './lib/classifier.js'
-import { decide, ollayaCheck } from './lib/ollaya.js'
+import { decide, deciderCheck } from './lib/decider.js'
 import { classifyAll, renderReport, resolveMethod, writeProposals } from './lib/classify-run.js'
 import { parseClassifyArgs } from './lib/classify-args.js'
 import { validatePlan } from './lib/push-plan.js'
@@ -26,7 +26,7 @@ async function main() {
     return console.log('✅ Unsorted is empty')
   }
 
-  const { method, warning } = await resolveMethod(args.method, () => ollayaCheck())
+  const { method, warning } = await resolveMethod(args.method, () => deciderCheck())
   if (warning) console.warn(`⚠ ${warning}`)
 
   const store = openStore()

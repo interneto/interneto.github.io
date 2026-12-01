@@ -252,12 +252,13 @@ Where the code differs from the design above:
   with 5, 5 and 60 s attempts. Ollama 0.40.19 drops batches on this machine. `lib/embedder.js`
   picks; it stops the run if the backend goes away, and skips single failing texts until next run.
 - **Vector length check** on every batch and query; it cannot tell two 1024-dimension models apart.
-- **Ollaya over HTTP only**, no CLI fallback. Added `lib/scope.js` (`!nfo`, REVIEW, Unsorted),
+- **The decider runs on Ollama** (`/v1/systemone`, `kev:4b-q8_0`, `lib/decider.js`), with timeouts
+  and retries. It replaced Ollaya and pplx-decider on 2026-12-01. Also added `lib/scope.js` (`!nfo`, REVIEW, Unsorted),
   `lib/llama-server.js`, `lib/embedding-store.js`, `lib/search.js`, `lib/classify-run.js`,
   `lib/classify-args.js` and `lib/eval.js`.
 - **An empty plan** removes a same-day plan file, so report and plan always match.
 - **Approach 3** (a reasoning LLM) was dropped because it "measures nothing new". That was wrong:
-  it can be scored on the same sample with the folder hidden. It is still unmeasured.
+  it can be scored on the same sample with the folder hidden. Measured once, see `docs/RAINDROP-LOG.md`.
 
 ## Left to the builder
 

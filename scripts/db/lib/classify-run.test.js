@@ -56,6 +56,21 @@ test('vote never calls the decider; decider is called once per target with 2+ op
   assert.ok(multi >= 1)
 })
 
+test('repo hints come only from eligible bookmarks', async () => {
+  const repo = bm(101, -1, 'Unsorted', { title: 'New puzzle', link: 'https://github.com/x/puzzler', domain: 'github.com' })
+  const inReview = bm(6, 77312734, REVIEW, { title: 'Puzzler' })
+  const [r] = await classifyAll({ bookmarks: [repo, inReview], index, targets: [repo], method: 'vote', acceptFor })
+  assert.equal(r.repoHint, null)
+})
+
+test('an item that is not in the index is not reported as having no neighbours', async () => {
+  const lost = bm(999, -1, 'Unsorted', { title: 'Lost' })
+  const results = await classifyAll({ bookmarks: [...bookmarks, lost], index, targets: [lost], method: 'vote', acceptFor })
+  const md = renderReport(results, { minConfidence: 0.4, method: 'vote', date: '2026-12-01' })
+  assert.match(md, /Left in Unsorted \(not embedded\)/)
+  assert.doesNotMatch(md, /no neighbours/)
+})
+
 test('each result records the time its own decider call took', async () => {
   const slow = async ({ options }) => { await new Promise((r) => setTimeout(r, 30)); return { label: options[0].label, confidence: 0.9 } }
   const results = await classifyAll({ bookmarks, index, targets, method: 'decider', decide: slow, acceptFor, k: 5 })

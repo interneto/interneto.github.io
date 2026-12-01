@@ -1,7 +1,8 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { DatabaseSync } from 'node:sqlite'
-import { ftsQuery, rrf, parseArgs, matchesFilters } from './search.js'
+import { buildIndex } from './vectors.js'
+import { ftsQuery, rrf, parseArgs, matchesFilters, vectorSearch } from './search.js'
 
 test('ftsQuery quotes every word and ORs them, dropping FTS5 syntax', () => {
   assert.equal(ftsQuery('web que "compara" modelos: Jev*, (AND)'), '"web" OR "que" OR "compara" OR "modelos" OR "Jev" OR "AND"')
@@ -40,4 +41,24 @@ test('parseArgs reads the query and flags, and refuses a missing query', () => {
   assert.deepEqual(parseArgs(['x']), { query: 'x', since: undefined, folder: undefined, limit: 20 })
   assert.throws(() => parseArgs([]), /Usage: pnpm db:search "<query>" \[--since YYYY-MM\[-DD\]\] \[--folder <text>\] \[--limit N\]/)
   assert.throws(() => parseArgs(['x', '--since', 'last week']), /--since/)
+})
+
+test('parseArgs joins unquoted words into one query, and refuses unknown flags', () => {
+  assert.equal(parseArgs(['web', 'que', 'compara', '--limit', '3', 'modelos']).query, 'web que compara modelos')
+  assert.throws(() => parseArgs(['x', '--nope']), /Usage/)
+})
+
+test('vectorSearch ranks by similarity, and warns instead of throwing when it cannot embed', async () => {
+  const index = buildIndex([{ id: 1, vec: new Float32Array([1, 0]) }, { id: 2, vec: new Float32Array([0, 1]) }])
+  const run = (pick) => vectorSearch({ pick, index, query: 'q', limit: 5 })
+  assert.deepEqual(await run(async () => ({ embed: async () => [[2, 1]] })), { ids: [1, 2] })
+  for (const [pick, why] of [
+    [async () => { throw new Error('Ollama is not reachable') }, /not reachable.*keyword results only/],
+    [async () => ({ embed: async () => [null] }), /could not be embedded/],
+    [async () => ({ embed: async () => [[1, 2, 3]] }), /3 dimensions but the index holds 2/],
+  ]) {
+    const r = await run(pick)
+    assert.deepEqual(r.ids, [])
+    assert.match(r.warning, why)
+  }
 })

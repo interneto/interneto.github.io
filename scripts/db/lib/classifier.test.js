@@ -1,11 +1,10 @@
-import { test, afterEach } from 'node:test'
+import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { DatabaseSync } from 'node:sqlite'
 import { writeRaindropDb } from './raindrop-db.js'
 import { validatePlan } from './push-plan.js'
 import { buildIndex, normalize } from './vectors.js'
 import { neighbours, vote, candidateOptions, decisionState, findDuplicates, githubRepoHint, buildPlan } from './classifier.js'
-import { decide } from './ollaya.js'
 
 const bm = (id, collection_id, path, extra = {}) => ({ id, title: `T${id}`, link: `https://${id}.dev`, domain: `${id}.dev`, excerpt: '', note: '', created: '', collection_id, path, ...extra })
 const n = (b, sim) => ({ b, sim })
@@ -93,26 +92,11 @@ test('buildPlan groups confident proposals by folder and leaves the rest', () =>
   assert.deepEqual(validatePlan(db, plan).errors, [])
 })
 
-const realFetch = globalThis.fetch
-afterEach(() => { globalThis.fetch = realFetch })
-
-test('decide refuses fewer than 2 options', async () => {
-  await assert.rejects(decide({ state: 's', options: [{ label: 'A', description: 'a' }] }), /at least 2 options/)
-})
-
-test('decide sends the verified /api/decide shape and maps the answer', async () => {
-  let sent
-  globalThis.fetch = async (url, init) => {
-    sent = { url, body: JSON.parse(init.body) }
-    return { ok: true, status: 200, json: async () => ({ answers: { folder: { type: 'choice', choice: 'Gaming > Puzzle', confidence: 0.98, probabilities: { 'Gaming > Puzzle': 0.99, 'Dev': 0.01 } } } }) }
-  }
-  const got = await decide({ state: 'Lollop (lollop.io).', options: [{ label: 'Gaming > Puzzle', description: 'puzzle games' }, { label: 'Dev', description: 'code' }] })
-  assert.equal(sent.url, 'http://localhost:11435/api/decide')
-  assert.equal(sent.body.model, 'pplx-decider')
-  assert.deepEqual(sent.body.state, { bookmark: 'Lollop (lollop.io).' })
-  assert.equal(sent.body.questions.folder.type, 'choice')
-  assert.match(sent.body.questions.folder.instructions, /`bookmark`/)
-  assert.deepEqual(sent.body.questions.folder.criteria, { 'Gaming > Puzzle': 'puzzle games', Dev: 'code' })
-  assert.equal(sent.body.keep_alive, '30m')
-  assert.deepEqual(got, { label: 'Gaming > Puzzle', confidence: 0.98, probabilities: { 'Gaming > Puzzle': 0.99, Dev: 0.01 } })
+test('githubRepoHint wants the whole name: no prefixes, no common words inside a longer title', () => {
+  const repo = (path) => bm(1, -1, 'Unsorted', { link: 'https://github.com/' + path, domain: 'github.com' })
+  assert.equal(githubRepoHint(repo('cavaldos/Lumio'), [bm(2, 10, 'A', { title: 'Lumion 3D Rendering', domain: 'lumion.com' })]), null)
+  assert.equal(githubRepoHint(repo('x/docs'), [bm(2, 10, 'A', { title: 'Google Docs help', domain: 'docs.google.com' })]), null)
+  assert.equal(githubRepoHint(repo('x/free-cad'), [bm(2, 10, 'A', { title: 'FreeCAD: Your own 3D modeler', domain: 'cad.example' })])?.id, 2)
+  assert.equal(githubRepoHint(repo('x/lumen'), [bm(2, 10, 'A', { title: 'Find your photos', domain: 'www.lumen.app' })])?.id, 2)
+  assert.equal(githubRepoHint(repo('a/tool'), [bm(2, 10, 'A', { note: 'Source-code: https://github.com/a/tool-two' })]), null)
 })
