@@ -120,10 +120,10 @@ test('writeProposals writes report and plan, and removes a same-day plan when th
   fs.rmSync(dir, { recursive: true })
 })
 
-test('resolveMethod falls back to vote with a warning when Ollaya is not ready', async () => {
+test('resolveMethod falls back to vote with a warning when its check fails', async () => {
   assert.deepEqual(await resolveMethod('vote', async () => { throw new Error('x') }), { method: 'vote' })
   assert.deepEqual(await resolveMethod('decider', async () => {}), { method: 'decider' })
-  const r = await resolveMethod('decider', async () => { throw new Error('Ollaya is not running. Start it: ollaya serve') })
+  const r = await resolveMethod('decider', async () => { throw new Error('Ollama is not reachable. Start Ollama.') })
   assert.equal(r.method, 'vote')
-  assert.match(r.warning, /Ollaya is not running.*using the neighbour vote/)
+  assert.match(r.warning, /Ollama is not reachable.*using the neighbour vote/)
 })

@@ -23,7 +23,7 @@ pnpm db:eval      # accuracy of the classifier on already-filed bookmarks
 pnpm db:dashboard # local Library Activity dashboard (internal/, gitignored)
 ```
 
-The four `db:embed/search/classify/eval` commands are local only (Ollama, optionally Ollaya); see "Semantic search and Unsorted classifier" in `scripts/README.md`.
+The four `db:embed/search/classify/eval` commands are local only (Ollama, optionally llama.cpp); see "Semantic search and Unsorted classifier" in `scripts/README.md`.
 
 **Run pnpm from native Windows (PowerShell), never from WSL.** `node_modules` records the store path, and WSL sees it as `/mnt/d/.pnpm-store` while Windows sees `D:\.pnpm-store`, so switching makes pnpm demand a full purge, which fails in non-interactive shells (`ERR_PNPM_ABORTED_REMOVE_MODULES_DIR_NO_TTY`). A `preinstall` guard (`scripts/no-wsl.js`) refuses WSL installs. If `node_modules` was already installed from elsewhere, recover with `pnpm install --frozen-lockfile --config.confirmModulesPurge=false`.
 
