@@ -4,11 +4,11 @@ Interneto website built with Astro.
 
 ## Requirements
 
-- Node.js 22.12.0 or newer
+- Node.js 22.23.4 or newer
 - Recommended for local development: Node.js 24 LTS
 - Package manager: pnpm 11, run from native Windows or Linux/macOS, not WSL (see [AGENTS.md](./AGENTS.md))
 
-Astro 6 does not support Node 20, so local development and builds must run on Node 22.12.0 or higher. For longer-lived local development, use Node 24 LTS.
+Astro 7.4 needs Node 22.23.4 or higher for local development and builds. For longer-lived local development, use Node 24 LTS.
 
 ## Project
 
@@ -25,7 +25,7 @@ See [MANIFESTO.md](./MANIFESTO.md) for the editorial and curation principles beh
 
 ## Stack
 
-- Astro 6
+- Astro 7
 - TypeScript
 - Section-based modular CSS
 - D3.js for specific visualizations/interactions

@@ -4,9 +4,9 @@ This file provides guidance to coding agents (Claude Code, Codex, OpenCode) when
 
 ## What this is
 
-Interneto is a static Astro 6 site (resource discovery / curation) deployed to GitHub Pages. Core sections: content categories, a link map, posts/docs, and a "toolbox" — an interactive package installer + cross-OS/library compatibility tables.
+Interneto is a static Astro 7 site (resource discovery / curation) deployed to GitHub Pages. Core sections: content categories, a link map, posts/docs, and a "toolbox" — an interactive package installer + cross-OS/library compatibility tables.
 
-Requires Node >= 22.12 (Astro 6 drops Node 20; `.nvmrc` pins 24 LTS) and pnpm 11 (`packageManager` pins the exact version). Output is fully static (`output: 'static'`, `format: 'directory'`, `trailingSlash: 'always'`).
+Requires Node >= 22.23.4 (Astro 7.4; `.nvmrc` pins 24 LTS) and pnpm 11 (`packageManager` pins the exact version). Output is fully static (`output: 'static'`, `format: 'directory'`, `trailingSlash: 'always'`).
 
 ## Commands
 
