@@ -76,3 +76,7 @@ The package catalogs are also consumed by a separate project — the TUI toolbox
 
 ### Styling
 Global stylesheets live in `public/styles/` (not `src/`) and are linked by URL in layouts (e.g. `vitepress-base.css`, `base-styles.css`, `vp-shell.css`), with per-page styles passed via `extraStyles`. Module/section-based CSS, no CSS framework.
+
+## License
+
+Source-available under PolyForm Strict 1.0.0, deliberately not open source: the maintainer does not want the work copied or monetized, but welcomes issues and pull requests (`CONTRIBUTING.md`). Don't relicense it, and don't add code or content whose license conflicts with that. Copied code goes in `THIRD_PARTY_NOTICES.md`.
