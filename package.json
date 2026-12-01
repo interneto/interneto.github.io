@@ -20,6 +20,7 @@
     "db:search": "node --env-file-if-exists=.env scripts/db/search.js",
     "db:classify": "node --env-file-if-exists=.env scripts/db/classify.js",
     "db:eval": "node --env-file-if-exists=.env scripts/db/eval-classify.js",
+    "db:dashboard": "pnpm run db:mirror && node internal/build-dashboard.mjs",
     "db:test": "node --test \"scripts/db/**/*.test.js\"",
     "sync": "node scripts/db/export-site.js"
   },

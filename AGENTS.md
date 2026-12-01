@@ -20,6 +20,7 @@ pnpm db:embed     # local bge-m3 index of the mirror (needs Ollama), data/embedd
 pnpm db:search    # hybrid keyword + semantic search over the mirror
 pnpm db:classify  # proposals (plan + report) for Raindrop Unsorted; sends nothing
 pnpm db:eval      # accuracy of the classifier on already-filed bookmarks
+pnpm db:dashboard # local Library Activity dashboard (internal/, gitignored)
 ```
 
 The four `db:embed/search/classify/eval` commands are local only (Ollama, optionally Ollaya); see "Semantic search and Unsorted classifier" in `scripts/README.md`.

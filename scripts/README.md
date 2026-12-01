@@ -352,6 +352,17 @@ decider. Use it to set `--min-confidence`. Per-item rows go to `data/proposals/e
 - If Ollaya goes down during `db:eval`, its answers are the vote's: check the "failed in this
   method" line before reading the decider table.
 
+## Library Activity dashboard (db:dashboard)
+
+```bash
+pnpm db:dashboard   # refresh the mirror, then rebuild internal/dashboard.html (open it in a browser)
+```
+
+Maintainer only: `internal/` is gitignored, so the command works only where that folder exists. It
+reads `data/raindrop.db`, leaves `!nfo` out, and keeps the history of removed links in
+`internal/removed-links.json`. That file has no other copy: do not delete it. Run it after each
+Raindrop pass; removals are dated by the build that notices them.
+
 ## Refresh the LLM Pricing chart data
 
 ```bash
