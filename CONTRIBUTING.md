@@ -58,5 +58,6 @@ copyright, and the repository history credits you.
 - On 1 December 2026, for part of the day, commits from `71759a5` until the one that added this file
   carried the MIT license (code) and CC BY-SA 4.0 (content). Those versions stay available under
   those terms to whoever received them. Copies must keep their notices.
-- The [TUI installer](https://github.com/interneto/tui-toolbox-installer) is a separate project with
-  its own MIT license, which covers the copy of the package catalogs that it ships.
+- The [TUI installer](https://github.com/interneto/tui-toolbox-installer) is a separate project: its
+  code is MIT, and the package catalogs it ships are source-available like this repository. Up to
+  its v0.1.0 those copies were MIT, and stay so for whoever received them.
