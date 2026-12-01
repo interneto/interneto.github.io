@@ -241,3 +241,4 @@ Chronological record of every pass. Rules and method live in [`RAINDROP-CLEANUP.
   - Vote against pplx-decider, same 60 random bookmarks, no Ollaya failures: exact 32 vs 29, top level 78% vs 72%, at confidence ≥ 0.9 5/5 vs 14/22, 0.08 s vs 19 s each. With the 47 valid answers of the 2026-11-29 run (some bookmarks may repeat): 53 vs 53. The recent sample was stopped before it finished, so the decider is unmeasured there.
   - The 2026-11-29 `decider` table (`data/proposals/eval-2026-11-29.json`) is **not valid**: Ollaya went down partway and 353 of 400 answers are the vote's.
   - Decision: `--method vote` and `--min-confidence 0.4` are the defaults; proposals stay reviewed before `db:push`.
+  - Models removed the same day, with the maintainer's approval: `pplx-decider` (9.1 GB) and `qwen3-embedding:0.6b` (639 MB, pulled only for a diagnosis). `bge-m3` stays: search and classification need it. To get the decider back: `ollaya pull pplx-decider`.

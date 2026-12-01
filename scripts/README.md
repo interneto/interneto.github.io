@@ -288,7 +288,7 @@ Local only: GitHub runners have no Ollama or GPU. Design:
   `bge-m3` GGUF. When it answers on `http://127.0.0.1:8090/health`, `db:embed` and `db:search`
   use it with batches (~35-75 texts/s depending on length); otherwise they fall back to Ollama one text per request
   (~3 texts/s on long texts: Ollama 0.40.19 drops multi-input and some single requests on
-  Windows, with any model). Both give the same vectors. Start it in a spare terminal
+  Windows, with both models tried, on GPU and CPU). Both give near-identical vectors (cosine ≥ 0.9998 over 50). Start it in a spare terminal
   (`winget install ggml.llamacpp` if missing; the GGUF is the `FROM` line of
   `ollama show bge-m3 --modelfile`):
 
@@ -296,11 +296,14 @@ Local only: GitHub runners have no Ollama or GPU. Design:
   llama-server -m <bge-m3 GGUF path> --embedding --pooling cls -ngl 99 -c 16384 -np 4 -b 4096 -ub 4096 --host 127.0.0.1 --port 8090
   ```
 
-  Stop it before a long `db:eval` with the decider: pplx-decider does not fit in 8 GB of VRAM
-  on its own.
+  Only ever serve `bge-m3` on that port. The index checks the vector length, not the model, so
+  another 1024-dimension model (such as `qwen3-embedding:0.6b`) would mix vectors unnoticed. If
+  that happens, delete `data/embeddings.db` and run `pnpm db:embed`. Stop the server before a
+  `db:eval` with the decider, which does not fit in 8 GB of VRAM on its own.
 - Optional, only for `--method decider` and `db:eval --method both`: [Ollaya](https://ollaya.dev) (`irm https://ollaya.dev/install.ps1 | iex`),
   `ollaya pull pplx-decider`, and the server up (`ollaya serve`, or any `ollaya run` starts it).
-  Without it, `db:classify` and `db:eval` fall back to the neighbour vote.
+  Without it, both fall back to the neighbour vote. The model (9.1 GB) was removed from the
+  maintainer's machine on 2026-12-01, after it measured no better than the vote.
 
 ```bash
 pnpm db:embed                                   # data/embeddings.db: embed new/changed bookmarks, drop removed ones
@@ -314,8 +317,8 @@ pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accurac
   `db:mirror` changed. A text that fails every attempt is skipped with a warning and retried
   on the next run.
 - `db:search` fuses FTS5 keyword ranks with vector similarity (reciprocal rank fusion).
-- Nothing here ever reads, lists or embeds the off-limits root `!nfo`, and there is no flag to
-  include it. `data/embeddings.db` and `data/proposals/` are gitignored.
+- The off-limits root `!nfo` is dropped where mirror rows are read (`lib/scope.js`): it is never
+  embedded, listed or proposed, and there is no flag to include it. `data/embeddings.db` and `data/proposals/` are gitignored.
 
 **Classifying Unsorted (proposals only)**
 
@@ -337,6 +340,17 @@ pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accurac
 same-link duplicates) and prints exact-folder and top-level accuracy, candidate recall,
 accuracy by confidence bucket and coverage at `--min-confidence`, for the vote and for the
 decider. Use it to set `--min-confidence`. Per-item rows go to `data/proposals/eval-DATE.json`.
+
+**Known limitations**
+
+- `db:search` needs an embedding server even for keyword hits, and the query must be quoted.
+- The "GitHub repo: its app page looks bookmarked" hint matches substrings, so it gives false
+  positives (Lumio / Lumion 3D). Check it before applying the `Source-code:` rule.
+- An Unsorted item that could not be embedded is reported as "no neighbours".
+- Ollaya calls and the Ollama check have no timeout of their own; non-JSON errors show badly. A hung
+  `llama-server` can cost 120 s per text.
+- If Ollaya goes down during `db:eval`, its answers are the vote's: check the "failed in this
+  method" line before reading the decider table.
 
 ## Refresh the LLM Pricing chart data
 

@@ -242,6 +242,23 @@ Trash excluded; works with REVIEW absent); `!nfo` never reaching the index, sear
 or report; GitHub-repo detection; the confidence cut-off; leave-one-out exclusion including same-link duplicates; RRF fusion; FTS
 query sanitising; plan building passes `validatePlan` against an in-memory mirror fixture.
 
+## As built (2026-12-01)
+
+Where the code differs from the design above:
+
+- **Defaults:** `--method vote` and `--min-confidence 0.4`. The decider stays as an option; its
+  model was removed from the maintainer's machine. Figures in `docs/RAINDROP-LOG.md`.
+- **Embedding backend:** `llama-server` in batches when it runs, else Ollama one text per request
+  with 5, 5 and 60 s attempts. Ollama 0.40.19 drops batches on this machine. `lib/embedder.js`
+  picks; it stops the run if the backend goes away, and skips single failing texts until next run.
+- **Vector length check** on every batch and query; it cannot tell two 1024-dimension models apart.
+- **Ollaya over HTTP only**, no CLI fallback. Added `lib/scope.js` (`!nfo`, REVIEW, Unsorted),
+  `lib/llama-server.js`, `lib/embedding-store.js`, `lib/search.js`, `lib/classify-run.js`,
+  `lib/classify-args.js` and `lib/eval.js`.
+- **An empty plan** removes a same-day plan file, so report and plan always match.
+- **Approach 3** (a reasoning LLM) was dropped because it "measures nothing new". That was wrong:
+  it can be scored on the same sample with the folder hidden. It is still unmeasured.
+
 ## Left to the builder
 
 - Batch size and concurrency for embeddings; vector loading strategy (one `Float32Array`
