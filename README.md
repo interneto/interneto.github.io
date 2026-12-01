@@ -47,6 +47,18 @@ See [MANIFESTO.md](./MANIFESTO.md) for the editorial and curation principles beh
 - Supporting JSON/CSV sources for directories, compatibility, and listings
 - Internal scripts for data conversion and maintenance
 
+## License
+
+© 2021–2026 David7ce and Interneto contributors.
+
+- **Code**, including scripts, styles and the package catalogs in `public/pkgs/`: [MIT](./LICENSE).
+- **Content**: our own posts and documentation, the category structure, and the selection and
+  arrangement of links: [CC BY-SA 4.0](./LICENSE-CONTENT). Credit "Interneto" with a link to
+  <https://interneto.github.io/>, and share adaptations under the same license.
+- **Not covered**: logos, icons, images, trademarks, quotations, and the titles and descriptions of
+  linked sites. They belong to their owners and are used to identify them. Third-party code keeps
+  its own license, see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+
 ## Site Goal
 
 Centralize useful resources in a navigable, maintainable, and scalable format, prioritizing clarity and quick access.

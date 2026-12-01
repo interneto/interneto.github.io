@@ -10,12 +10,15 @@ const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 export function createSiteFooter(): void {
     if (document.getElementById('siteFooter')) return;
 
+    const startYear = 2021;
     const year = new Date().getFullYear();
     const footer = document.createElement('footer');
     footer.id = 'siteFooter';
     footer.className = 'site-footer';
     footer.innerHTML = `
-        <span>&copy; ${year} <a href="${REPO_URL}" target="_blank" rel="noopener">Interneto</a></span>
+        <span>&copy; ${startYear} &ndash; ${year} <a href="${REPO_URL}" target="_blank" rel="noopener">Interneto</a></span>
+        <span class="site-footer-sep" aria-hidden="true">&bull;</span>
+        <span>Code <a href="${REPO_URL}/blob/main/LICENSE" target="_blank" rel="license noopener">MIT</a>, content <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">CC BY-SA 4.0</a></span>
         <span class="site-footer-sep" aria-hidden="true">&bull;</span>
         <span>Made with &#10084;&#65039; and <a href="https://astro.build" target="_blank" rel="noopener">Astro</a></span>
         <span class="site-footer-sep" aria-hidden="true">&bull;</span>
