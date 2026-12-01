@@ -318,6 +318,18 @@
   box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.18);
 }
 
+/* Room under the footer, so the floating button never covers it at the end of the page. */
+@media (max-width: 63.99rem) {
+  body:has(.vp-toc-fab) .site-footer {
+    padding-bottom: 4.5rem;
+  }
+}
+
+/* Repo names and bare URLs have no break points and would widen the page on phones. */
+.vp-post-content {
+  overflow-wrap: break-word;
+}
+
 .vp-toc-backdrop {
   display: none;
   position: fixed;
