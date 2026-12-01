@@ -286,7 +286,7 @@ Local only: GitHub runners have no Ollama or GPU. Design:
 - [Ollama](https://ollama.com) running, with `ollama pull bge-m3` (multilingual embeddings).
 - Recommended for `db:embed`: llama.cpp's `llama-server` on port 8090, serving the same
   `bge-m3` GGUF. When it answers on `http://127.0.0.1:8090/health`, `db:embed` and `db:search`
-  use it with batches (~60 texts/s); otherwise they fall back to Ollama one text per request
+  use it with batches (~35-75 texts/s depending on length); otherwise they fall back to Ollama one text per request
   (~3 texts/s on long texts: Ollama 0.40.19 drops multi-input and some single requests on
   Windows, with any model). Both give the same vectors. Start it in a spare terminal
   (`winget install ggml.llamacpp` if missing; the GGUF is the `FROM` line of
@@ -298,19 +298,19 @@ Local only: GitHub runners have no Ollama or GPU. Design:
 
   Stop it before a long `db:eval` with the decider: pplx-decider does not fit in 8 GB of VRAM
   on its own.
-- For the decider: [Ollaya](https://ollaya.dev) (`irm https://ollaya.dev/install.ps1 | iex`),
+- Optional, only for `--method decider` and `db:eval --method both`: [Ollaya](https://ollaya.dev) (`irm https://ollaya.dev/install.ps1 | iex`),
   `ollaya pull pplx-decider`, and the server up (`ollaya serve`, or any `ollaya run` starts it).
   Without it, `db:classify` and `db:eval` fall back to the neighbour vote.
 
 ```bash
 pnpm db:embed                                   # data/embeddings.db: embed new/changed bookmarks, drop removed ones
 pnpm db:search "web que compara modelos con gráficas" [--since 2026-09] [--folder AI] [--limit 20]
-pnpm db:classify [--method decider|vote] [--min-confidence 0.3]   # proposals for Unsorted
+pnpm db:classify [--method vote|decider] [--min-confidence 0.4]   # proposals for Unsorted
 pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accuracy on filed bookmarks
 ```
 
 - `db:embed` embeds title, domain, excerpt and note (never the folder path) with `bge-m3`.
-  A full run is ~47k texts (about 13 minutes with llama-server); later runs only embed what
+  A full run is ~47k texts (under 25 minutes with llama-server); later runs only embed what
   `db:mirror` changed. A text that fails every attempt is skipped with a warning and retried
   on the next run.
 - `db:search` fuses FTS5 keyword ranks with vector similarity (reciprocal rank fusion).
@@ -320,15 +320,17 @@ pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote]  # accurac
 **Classifying Unsorted (proposals only)**
 
 1. `pnpm db:mirror`, then `pnpm db:classify`. For each Unsorted bookmark it finds the 20 most
-   similar filed bookmarks (outside `Unsorted` and `REVIEW`), votes on their folders, and asks
-   pplx-decider to choose among the top 5. It writes to `data/proposals/`:
+   similar filed bookmarks (outside `Unsorted` and `REVIEW`) and votes on their folders. With
+   `--method decider`, pplx-decider chooses among the top 5 instead (measured on 2026-12-01: no
+   more accurate, overconfident and ~240x slower). It writes to `data/proposals/`:
    - `YYYY-MM-DD-unsorted.report.md`: lowest confidence first, with both methods' proposals,
      the other candidates, the nearest neighbours, and warnings for duplicates and for GitHub
      repos whose app page seems bookmarked (the `Source-code:` rule in
      `docs/RAINDROP-CLEANUP.md` is applied by hand).
    - `YYYY-MM-DD-unsorted.plan.json`: a `db:push` plan with one move per folder. Bookmarks
      below `--min-confidence` are left out and stay in `Unsorted`.
-2. Read the report, edit the plan (drop or change lines).
+2. Read the report, edit the plan (drop or change lines). Most items fall below the threshold:
+   place those by hand (or with an agent) from the neighbours and candidates in the report.
 3. `pnpm db:push data/proposals/YYYY-MM-DD-unsorted.plan.json`, then again with `--apply`.
 
 `db:eval` classifies already-filed bookmarks as if they were new (leaving out themselves and

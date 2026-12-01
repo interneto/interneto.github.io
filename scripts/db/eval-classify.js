@@ -2,7 +2,7 @@
 // classified as if it were in Unsorted, without itself or same-link duplicates among its
 // neighbours, and the proposal is compared with where it really is.
 //
-//   pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote] [--min-confidence 0.3]
+//   pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote] [--min-confidence 0.4]
 
 import fs from 'node:fs'
 import path from 'node:path'
@@ -11,21 +11,8 @@ import { openStore, loadIndex } from './lib/embedding-store.js'
 import { decide, ollayaCheck } from './lib/ollaya.js'
 import { classifyAll } from './lib/classify-run.js'
 import { sampleRandom, sampleRecent, leaveOneOutAccept, metrics, BUCKETS } from './lib/eval.js'
+import { parseEvalArgs } from './lib/classify-args.js'
 import { openMirror, runEmbed, MIRROR_PATH } from './embed.js'
-
-const USAGE = 'Usage: pnpm db:eval [--n 300] [--recent 100] [--seed 1] [--method both|vote] [--min-confidence 0.3]'
-
-function parseArgs(argv) {
-  const out = { n: 300, recent: 100, seed: 1, method: 'both', minConfidence: 0.3 }
-  const flags = { '--n': 'n', '--recent': 'recent', '--seed': 'seed', '--min-confidence': 'minConfidence' }
-  for (let i = 0; i < argv.length; i++) {
-    if (flags[argv[i]]) out[flags[argv[i]]] = Number(argv[++i])
-    else if (argv[i] === '--method') out.method = argv[++i]
-    else throw new Error(USAGE)
-  }
-  if (!['both', 'vote'].includes(out.method) || [out.n, out.recent, out.seed, out.minConfidence].some(Number.isNaN)) throw new Error(USAGE)
-  return out
-}
 
 const p = (x) => `${(x * 100).toFixed(1)}%`
 
@@ -38,7 +25,7 @@ function printTable(name, m) {
 }
 
 async function main() {
-  const args = parseArgs(process.argv.slice(2))
+  const args = parseEvalArgs(process.argv.slice(2))
   await runEmbed({ quiet: true })
   let method = args.method === 'both' ? 'decider' : 'vote'
   if (method === 'decider') {

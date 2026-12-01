@@ -3,7 +3,7 @@
 //   pnpm db:embed      embed new and changed bookmarks, drop removed ones
 //
 // Uses a running `llama-server --embedding` with bge-m3 on 127.0.0.1:8090 when there is one
-// (batches, ~35 texts/s), else Ollama with the model pulled (`ollama pull bge-m3`, one text per
+// (batches, ~35-75 texts/s depending on length), else Ollama with the model pulled (`ollama pull bge-m3`, one text per
 // request). See scripts/README.md. Texts that fail are skipped and retried on the next run.
 
 import fs from 'node:fs'

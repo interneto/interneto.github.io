@@ -1,7 +1,7 @@
 // Proposes a folder for every bookmark in Unsorted. Writes a db:push plan and a report to
 // data/proposals/ and sends nothing: review the report, edit the plan, then `pnpm db:push`.
 //
-//   pnpm db:classify [--method decider|vote] [--min-confidence 0.3] [--out data/proposals]
+//   pnpm db:classify [--method vote|decider] [--min-confidence 0.4] [--out data/proposals]
 
 import path from 'node:path'
 import { readBookmarks, reviewCollectionIds, isEligibleNeighbour, UNSORTED_ID } from './lib/scope.js'
@@ -9,26 +9,12 @@ import { openStore, loadIndex } from './lib/embedding-store.js'
 import { buildPlan } from './lib/classifier.js'
 import { decide, ollayaCheck } from './lib/ollaya.js'
 import { classifyAll, renderReport, resolveMethod, writeProposals } from './lib/classify-run.js'
+import { parseClassifyArgs } from './lib/classify-args.js'
 import { validatePlan } from './lib/push-plan.js'
 import { openMirror, runEmbed, MIRROR_PATH } from './embed.js'
 
-const USAGE = 'Usage: pnpm db:classify [--method decider|vote] [--min-confidence 0.3] [--out data/proposals]'
-
-function parseArgs(argv) {
-  const out = { method: 'decider', minConfidence: 0.3, outDir: path.resolve(path.dirname(MIRROR_PATH), 'proposals') }
-  for (let i = 0; i < argv.length; i++) {
-    if (argv[i] === '--method') out.method = argv[++i]
-    else if (argv[i] === '--min-confidence') out.minConfidence = Number(argv[++i])
-    else if (argv[i] === '--out') out.outDir = path.resolve(argv[++i])
-    else throw new Error(USAGE)
-  }
-  if (!['decider', 'vote'].includes(out.method)) throw new Error(USAGE)
-  if (!(out.minConfidence >= 0 && out.minConfidence <= 1)) throw new Error(`--min-confidence must be between 0 and 1. ${USAGE}`)
-  return out
-}
-
 async function main() {
-  const args = parseArgs(process.argv.slice(2))
+  const args = parseClassifyArgs(process.argv.slice(2), path.resolve(path.dirname(MIRROR_PATH), 'proposals'))
   await runEmbed({ quiet: true })
 
   const mirror = openMirror()
