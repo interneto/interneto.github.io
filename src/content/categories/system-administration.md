@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1560
+**Total Bookmarks:** 1562
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -418,6 +418,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — Tool for automatic PS5 executables porting to Linux and Windows
 - [ptitSeb/box64 · GitHub](https://github.com/ptitSeb/box64)
 - [Userland](https://userland.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CypherpunkArmory/UserLAnd) — Use Linux Anywhere
+- [Winedroid](https://winedroid.soham.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sohzm/winedroid) — Android apps, anywhere
 
 #### Linux Translation Layer
 - [Cygwin](https://www.cygwin.com/)
@@ -1228,6 +1229,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [MRemoteng](https://mremoteng.org/)
 - [NoMachine](https://www.nomachine.com/)
 - [PulseWay](https://www.pulseway.com/)
+- [RDCManagerX](https://mvanrijnen.github.io/RDCManagerX/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mvanrijnen/RDCManagerX) — Manual / Handleiding
 - [Remmina](https://remmina.org/) — Remote desktop client with RDP, SSH, SPICE, VNC, and X2Go protocol
 - [Remmina / Remmina · GitLab](https://gitlab.com/Remmina/Remmina)
 - [Remote Desktop Manager](https://remotedesktopmanager.com/)

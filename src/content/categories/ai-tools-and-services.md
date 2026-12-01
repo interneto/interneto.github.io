@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 927
+**Total Bookmarks:** 928
 
 
 ## Agents & Automation
@@ -772,6 +772,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) — Visual Instruction Tuning
 - [Holy 💩! Programmable weights taken to an extreme. The reason why is significant. 👇](https://x.com/TeksEdge/status/2118857211992854892)
 - [huggingface/open-r1](https://github.com/huggingface/open-r1) — Fully open reproduction of DeepSeek-R1
+- [Inkling](https://thinkingmachines.ai/inkling/) / [![Hugging Face](/img/source-hosts/huggingface.svg)](https://huggingface.co/thinkingmachines/Inkling)
 - [karpathy/nanochat](https://github.com/karpathy/nanochat) — The best ChatGPT that $100 can buy
 - [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/) — A Dialogue Model for Academic Research
 - [LAION-AI/Open-Assistant · GitHub](https://github.com/LAION-AI/Open-Assistant)

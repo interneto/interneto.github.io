@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1236
+**Total Bookmarks:** 1237
 
 
 ## Academic Research Tools
@@ -1346,4 +1346,5 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Microsoft 365](https://www.microsoft.com/en/microsoft-365/word?market=af) — Microsoft Word
 - [TextMaker](https://www.softmaker.com/en/softmaker-office-textmaker) — Softmaker
 - [Tritium](https://tritium.legal/) — Integrated drafting environment for Lawyers
+- [Typelo, a typewriter for the quiet hours](https://typelo.app/)
 - [Wordgard](https://wordgard.net/) / [🔗](https://code.haverbeke.berlin/wordgard/wordgard)

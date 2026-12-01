@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1263
+**Total Bookmarks:** 1267
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -242,6 +242,8 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 #### SmartTV OS
 - ⭐ **[CleanYourTV](https://cleanyour.tv/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Gathin23/cleanyourtv) — remove ads and bloat from Android TV and Google TV
 - [Android TV](https://www.android.com/tv/)
+- [CanI.RootMy.TV?](https://cani.rootmy.tv/)
+- [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat)
 - [CoreELEC](https://coreelec.org/)
 - [ecklf/lg-luma](https://github.com/ecklf/lg-luma) — A native launcher for rooted LG webOS TVs, inspired by Apple TV.
 - [Fire OS Overview](https://developer.amazon.com/docs/fire-tv/fire-os-overview.html) — Amazon Fire TV
@@ -536,6 +538,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [LMDE 6](https://www.linuxmint.com/download_lmde.php) — Linux Mint
 - [Loc-OS Linux](https://sourceforge.net/projects/loc-os/)
 - [Lomiri](https://lomiri.com/)
+- [LunariaOS](https://lunariaos.com/)
 - [Marinux](https://marinux.tuxfamily.org/)
 - [MAX](https://www.educa2.madrid.org/web/max/inicio) — EducaMadrid
 - [MAX](https://www.educa2.madrid.org/web/max/) — EducaMadrid
@@ -1037,6 +1040,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 #### Desktop Launcher
 - [Albert](https://albertlauncher.github.io/)
 - [Alfred](https://www.alfredapp.com/) — Productivity App for macOS
+- [cavaldos/Lumio](https://github.com/cavaldos/Lumio) — Lumio is an open-source, MacOS launcher designed to help you find, launch, and control everything faster. A lightweight alternative to Spotlight and Raycast.
 - [Cerebro App](https://www.cerebroapp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cerebroapp/cerebro) — productivity booster with a brain
 - [DorianRudolph/sirula · GitHub](https://github.com/DorianRudolph/sirula)
 - [HyperPlay](https://www.hyperplay.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/HyperPlay-Gaming/hyperplay-desktop-client)

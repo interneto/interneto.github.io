@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2331
+**Total Bookmarks:** 2332
 
 
 ## Audio & Music
@@ -1812,6 +1812,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [KPhotoAlbum](https://www.kphotoalbum.org/)
 - [LibrePhotos/librephotos · GitHub](https://github.com/LibrePhotos/librephotos)
 - [Linuxmint/pix](https://github.com/linuxmint/pix)
+- [Lumen](https://lumen-photos.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/subhashhhhhh/Lumen) — the private smart gallery for Android
 - [Lychee](https://lychee.electerious.com/) — Self-hosted photo-management
 - [Microsoft Photos](https://apps.microsoft.com/store/detail/microsoft-photos/9WZDNCRFJBH4) — Microsoft Store
 - [MyAlbum](https://myalbum.com/)

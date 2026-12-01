@@ -7191,7 +7191,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "Software: Agentic"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-25T19:55:26.707Z"
@@ -8292,6 +8293,28 @@
     "createdAt": "2026-10-29T22:55:12.212Z"
   },
   {
+    "id": "1950743406",
+    "title": "Inkling",
+    "url": "https://thinkingmachines.ai/inkling/",
+    "description": "Efficient multimodal models that reason over text, image, and audio. Fine-tune them on Tinker.",
+    "domain": "thinkingmachines.ai",
+    "cover": "https://thinkingmachines.ai/inkling/images/cover-social-inkling-page.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "LLMs (Large Language Models)"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://huggingface.co/thinkingmachines/Inkling"
+    ],
+    "createdAt": "2026-11-30T20:41:19.919Z"
+  },
+  {
     "id": "1680887123",
     "title": "InsForge - Give agents everything they need to ship fullstack apps",
     "url": "https://insforge.dev/",
@@ -8630,13 +8653,18 @@
     "description": "Benchmarks and news on various repros of TypeSafe's Jev",
     "domain": "huggingface.co",
     "cover": "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/og.png",
-    "favorite": false,
+    "favorite": true,
     "category": "ai-tools-and-services",
     "subcategory": [
       "Language Models & Hubs",
       "AI Datasets & Benchmarks"
     ],
-    "tags": [],
+    "tags": [
+      "❤️",
+      "Content: List",
+      "Type: Open-Source",
+      "Source Code: Hugging Face"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-03T21:10:49.203Z"
   },
@@ -104951,6 +104979,24 @@
     "createdAt": "2021-01-03T01:17:48.000Z"
   },
   {
+    "id": "1949850651",
+    "title": "The Tata group. Leadership with Trust.",
+    "url": "https://www.tata.com/",
+    "description": "The official website for the Tata group, India's only value-based corporation. A visionary, a pioneer, a leader, since 1868",
+    "domain": "www.tata.com",
+    "cover": "https://www.tata.com/content/dam/tata/images/home-page/desktop/logo_card_desktop_362x362.jpg",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Conglomerate",
+      "Conglo Group"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T10:08:22.247Z"
+  },
+  {
     "id": "621245618",
     "title": "The TeachMeSeries",
     "url": "https://teachmeseries.com/",
@@ -153593,8 +153639,13 @@
     "subcategory": [
       "Game Engine"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/phaserjs/phaser"
+    ],
     "createdAt": "2021-10-12T03:54:40.254Z"
   },
   {
@@ -231840,6 +231891,29 @@
     "createdAt": "2026-11-17T22:55:59.778Z"
   },
   {
+    "id": "1950738511",
+    "title": "GymMane: diario de gimnasio gratis, sin cuenta y sin conexión",
+    "url": "https://inlitx.github.io/GymMane/",
+    "description": "Gratis, sin cuenta, sin anuncios, sin suscripción y sin permiso de internet. Más de 500 ejercicios animados, progresión automática, nutrición y código abierto (GPL-3.0).",
+    "domain": "inlitx.github.io",
+    "cover": "https://inlitx.github.io/GymMane/assets/og.jpg",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Physical Activity",
+      "Fitness App"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "❤️"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/InlitX/GymMane"
+    ],
+    "createdAt": "2026-11-30T20:39:36.801Z"
+  },
+  {
     "id": "287110275",
     "title": "Haga Calentamiento",
     "url": "http://www.hagacalentamiento.com/",
@@ -265561,6 +265635,28 @@
       "https://github.com/sganeshe/lumaforge"
     ],
     "createdAt": "2026-03-14T12:07:27.086Z"
+  },
+  {
+    "id": "1950740465",
+    "title": "Lumen: the private smart gallery for Android",
+    "url": "https://lumen-photos.app/",
+    "description": "Find photos by describing them, copy the text in any picture, see everyone you know, and lift people out of photos. It all runs on your phone: no account, no Google, no cloud. Free and open source.",
+    "domain": "lumen-photos.app",
+    "cover": "https://lumen-photos.app/og/home.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "Gallery Photo Manager"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/subhashhhhhh/Lumen"
+    ],
+    "createdAt": "2026-11-30T20:40:16.841Z"
   },
   {
     "id": "413694009",
@@ -360161,6 +360257,23 @@
     "createdAt": "2023-05-20T22:01:18.962Z"
   },
   {
+    "id": "1950742306",
+    "title": "Typelo, a typewriter for the quiet hours",
+    "url": "https://typelo.app/",
+    "description": "A sheet under a warm lamp, the sound of each key, nothing else on screen.",
+    "domain": "typelo.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Ftypelo.app%2F",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Writing & Documents",
+      "Word Processor"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T20:40:54.687Z"
+  },
+  {
     "id": "1920508755",
     "title": "Typerelay — Less typing. More doing.",
     "url": "https://typerelay.com/",
@@ -368579,6 +368692,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-13T19:02:06.262Z"
+  },
+  {
+    "id": "1950053779",
+    "title": "Apps Repository | webOS Homebrew Project",
+    "url": "https://repo.webosbrew.org/",
+    "description": null,
+    "domain": "repo.webosbrew.org",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Frepo.webosbrew.org%2F",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "Software Db",
+      "Software Distribution",
+      "App Distribution"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T14:31:45.968Z"
   },
   {
     "id": "817691541",
@@ -475719,6 +475851,24 @@
     "createdAt": "2022-12-27T16:47:32.828Z"
   },
   {
+    "id": "1950046697",
+    "title": "CanI.RootMy.TV?",
+    "url": "https://cani.rootmy.tv/",
+    "description": "Check if your LG webOS TV can be rooted.",
+    "domain": "cani.rootmy.tv",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fcani.rootmy.tv%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Smart Device OS",
+      "SmartTV OS"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T14:27:10.884Z"
+  },
+  {
     "id": "676817177",
     "title": "Canoeboot – Canoeboot project",
     "url": "https://canoeboot.org/",
@@ -475896,6 +476046,27 @@
       "https://github.com/IceWhaleTech/CasaOS"
     ],
     "createdAt": "2022-05-29T17:55:16.511Z"
+  },
+  {
+    "id": "1950742764",
+    "title": "cavaldos/Lumio: Lumio is an open-source, MacOS launcher designed to help you find, launch, and control everything faster. A lightweight alternative to Spotlight and Raycast.",
+    "url": "https://github.com/cavaldos/Lumio",
+    "description": "Lumio is an open-source, MacOS launcher designed to help you find, launch, and control everything faster. A lightweight alternative to Spotlight and Raycast. - cavaldos/Lumio",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1447735994/1572c532-f376-49e0-abe0-c61652076be1",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "Desktop Launcher"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T20:41:04.886Z"
   },
   {
     "id": "371836955",
@@ -476184,6 +476355,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-10-02T15:36:23.118Z"
+  },
+  {
+    "id": "1950048741",
+    "title": "ChrisTitusTech/lg-debloat",
+    "url": "https://github.com/ChrisTitusTech/lg-debloat",
+    "description": "Debloat LG WebOS 2+ TVs",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/201c88403259a34394466e9c9934066483c4583a3ed11d87a8a1ffa70a5a4571/ChrisTitusTech/lg-debloat",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Smart Device OS",
+      "SmartTV OS"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T14:28:24.148Z"
   },
   {
     "id": "563493166",
@@ -484905,6 +485097,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-04T19:02:48.525Z"
+  },
+  {
+    "id": "1950958119",
+    "title": "LunariaOS",
+    "url": "https://lunariaos.com/",
+    "description": "An all-new Linux distribution, based on Debian.",
+    "domain": "lunariaos.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Flunariaos.com%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "Unix-Like",
+      "Linux-Based",
+      "Debian-Based"
+    ],
+    "tags": [
+      "OS: Linux-based"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T21:51:27.678Z"
   },
   {
     "id": "548873160",
@@ -550812,6 +551027,28 @@
     "createdAt": "2026-04-24T09:07:59.712Z"
   },
   {
+    "id": "1950731697",
+    "title": "RDCManagerX - Manual / Handleiding",
+    "url": "https://mvanrijnen.github.io/RDCManagerX/",
+    "description": "RDCManagerX: RDP connection manager for Windows (Delphi), RDCMan-compatible, with dynamic resolution, multi-view, password vault, Active Directory groups, RD Gateway and Tailscale routes.",
+    "domain": "mvanrijnen.github.io",
+    "cover": "https://mvanrijnen.github.io/RDCManagerX/images/work-splitview.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Remote Desktop"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/mvanrijnen/RDCManagerX"
+    ],
+    "createdAt": "2026-11-30T20:37:23.327Z"
+  },
+  {
     "id": "1946080070",
     "title": "realblastex/flamingo: VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA",
     "url": "https://github.com/realblastex/flamingo",
@@ -555794,7 +556031,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA"
+    ],
     "createdAt": "2026-11-28T01:30:08.675Z"
   },
   {
@@ -558508,6 +558747,28 @@
     "createdAt": "2022-03-16T16:18:43.891Z"
   },
   {
+    "id": "1950741434",
+    "title": "Winedroid: Android apps, anywhere",
+    "url": "https://winedroid.soham.sh/",
+    "description": null,
+    "domain": "winedroid.soham.sh",
+    "cover": "https://winedroid.soham.sh/assets/winedroid.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/sohzm/winedroid"
+    ],
+    "createdAt": "2026-11-30T20:40:37.569Z"
+  },
+  {
     "id": "287100326",
     "title": "WineHQ - Run Windows applications on Linux, BSD, Solaris and macOS",
     "url": "https://www.winehq.org/",
@@ -559889,6 +560150,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-22T11:31:56.056Z"
+  },
+  {
+    "id": "1949224060",
+    "title": "zortos293/XSEmu: Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+    "url": "https://github.com/zortos293/XSEmu/",
+    "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL",
+    "domain": "github.com",
+    "cover": "https://github.com/zortos293/XSEmu/raw/main/assets/readme/launcher-library.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-30T03:00:05.102Z"
   },
   {
     "id": "503161241",

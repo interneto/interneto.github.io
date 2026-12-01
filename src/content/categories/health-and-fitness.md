@@ -5,7 +5,7 @@ description: Workouts, wellness, and health tracking
 
 # Health & Fitness
 
-**Total Bookmarks:** 380
+**Total Bookmarks:** 381
 
 - [Alma](https://www.alma.food/) — Your Nutrition Companion | Track, Learn & Discover Food
 - [Barbell Medicine](https://www.barbellmedicine.com/) — Science-Based Coaching & Nutrition
@@ -302,6 +302,7 @@ description: Workouts, wellness, and health tracking
 - [GOWOD](https://www.gowod.app/) — Personalized Mobility & Stretching For Every Sport
 - [Gym Virtual](http://gymvirtual.com/)
 - [Gym visual](https://gymvisual.com/) — Workout animations, GIFs and illustrations
+- [GymMane](https://inlitx.github.io/GymMane/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/InlitX/GymMane) — diario de gimnasio gratis, sin cuenta y sin conexión
 - [Haga Calentamiento](http://www.hagacalentamiento.com/)
 - [Hevy](https://www.hevyapp.com/) — Workout Tracker
 - [Iamlooker/Kenko](https://github.com/Iamlooker/Kenko) — A workout journal
