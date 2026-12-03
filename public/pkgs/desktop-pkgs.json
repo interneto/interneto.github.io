@@ -655,6 +655,7 @@
       "name": "Claude Code",
       "category": "development",
       "subcategory": "AI Assistant",
+      "bin": "claude",
       "package_manager": {
         "linux_arch_aur": "claude-code",
         "linux_arch_pacman": null,
@@ -700,6 +701,7 @@
       "name": "Codex",
       "category": "development",
       "subcategory": "AI Assistant",
+      "bin": "codex",
       "package_manager": {
         "linux_arch_aur": "codex-bin",
         "linux_arch_pacman": null,
@@ -868,6 +870,7 @@
       "name": "Deno",
       "category": "development",
       "subcategory": "Runtime",
+      "bin": "deno",
       "package_manager": {
         "linux_arch_aur": null,
         "linux_arch_pacman": "deno",
@@ -1352,17 +1355,17 @@
       "category": "os-and-utilities",
       "subcategory": "Info System",
       "package_manager": {
-        "linux_arch_aur": "fastfetch",
-        "linux_arch_pacman": null,
-        "linux_debian_apt": null,
-        "linux_fedora_rpm": null,
+        "linux_arch_aur": null,
+        "linux_arch_pacman": "fastfetch",
+        "linux_debian_apt": "fastfetch",
+        "linux_fedora_rpm": "fastfetch",
         "linux_gentoo_emerge": null,
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
         "linux_void_xbps": null,
         "linux_flatpak": null,
         "linux_snap": null,
-        "freebsd_pkg": null,
+        "freebsd_pkg": "fastfetch",
         "macos_brew": "fastfetch",
         "unix_nix_env": null,
         "windows_winget": "Fastfetch-cli.Fastfetch"
@@ -1393,6 +1396,7 @@
       "name": "FFmpeg",
       "category": "video-and-movies",
       "subcategory": "Video Encoder/Decoder",
+      "bin": "ffmpeg",
       "package_manager": {
         "linux_arch_aur": null,
         "linux_arch_pacman": "ffmpeg",
@@ -1876,6 +1880,7 @@
       "name": "Go",
       "category": "development",
       "subcategory": "Programming Language",
+      "bin": "go",
       "package_manager": {
         "linux_arch_aur": null,
         "linux_arch_pacman": "go",
@@ -3640,6 +3645,7 @@
       "name": "Node.js",
       "category": "development",
       "subcategory": "Runtime",
+      "bin": "node",
       "package_manager": {
         "linux_arch_aur": null,
         "linux_arch_pacman": "nodejs",
@@ -3787,6 +3793,7 @@
       "name": "Ollama",
       "category": "development",
       "subcategory": "AI Assistant",
+      "bin": "ollama",
       "package_manager": {
         "linux_arch_aur": "ollama",
         "linux_arch_pacman": null,
@@ -3850,6 +3857,7 @@
       "name": "opencode",
       "category": "development",
       "subcategory": "AI Assistant",
+      "bin": "opencode",
       "package_manager": {
         "linux_arch_aur": "opencode-bin",
         "linux_arch_pacman": null,
@@ -4060,6 +4068,7 @@
       "name": "Pi",
       "category": "development",
       "subcategory": "AI Assistant",
+      "bin": "pi",
       "package_manager": {
         "linux_arch_aur": "pi-coding-agent-bin",
         "linux_arch_pacman": null,
@@ -4694,6 +4703,7 @@
       "name": "Rust",
       "category": "development",
       "subcategory": "Programming Language",
+      "bin": "rustup",
       "package_manager": {
         "linux_arch_aur": "rustup",
         "linux_arch_pacman": "rust",
@@ -5087,24 +5097,6 @@
         "macos_brew": "starship",
         "unix_nix_env": "starship",
         "windows_winget": "Starship.Starship"
-      },
-      "fastfetch": {
-        "name": "FastFetch",
-        "category": "System",
-        "subcategory": "Terminal Prompt",
-        "package_manager": {
-          "linux_arch_aur": null,
-          "linux_arch_pacman": "fastfetch",
-          "linux_debian_apt": null,
-          "linux_fedora_rpm": "fastfetch",
-          "linux_gentoo_emerge": "app-shells/fastfetch",
-          "linux_flatpak": null,
-          "linux_snap": null,
-          "freebsd_pkg": "fastfetch",
-          "macos_brew": "fastfetch",
-          "unix_nix_env": "fastfetch",
-          "windows_winget": "Fastfetch-cli.Fastfetch"
-        }
       }
     },
     "stats": {
@@ -6203,6 +6195,7 @@
       "name": "yt-dlp",
       "category": "video-and-movies",
       "subcategory": "Video Downloader",
+      "bin": "yt-dlp",
       "package_manager": {
         "linux_arch_aur": null,
         "linux_arch_pacman": "yt-dlp",
