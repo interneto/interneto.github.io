@@ -4012,6 +4012,28 @@
     "createdAt": "2022-07-23T14:17:37.889Z"
   },
   {
+    "id": "1952170692",
+    "title": "CrowdGPT",
+    "url": "https://www.crowdgpt.net/#home",
+    "description": null,
+    "domain": "www.crowdgpt.net",
+    "cover": "https://raw.githubusercontent.com/Vxtzq/CrowdGPT/refs/heads/main/docs/app-light.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "LLMs (Large Language Models)"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Vxtzq/CrowdGPT"
+    ],
+    "createdAt": "2026-12-01T22:31:57.007Z"
+  },
+  {
     "id": "703484114",
     "title": "cumulo-autumn/StreamDiffusion · GitHub",
     "url": "https://github.com/cumulo-autumn/StreamDiffusion",
@@ -76430,8 +76452,13 @@
       "Software Company",
       "AI Lab Company"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/modular"
+    ],
     "createdAt": "2023-05-04T23:11:24.776Z"
   },
   {
@@ -144184,6 +144211,23 @@
     "createdAt": "2022-12-06T21:08:51.916Z"
   },
   {
+    "id": "1953071790",
+    "title": "Mojo",
+    "url": "https://mojolang.org/",
+    "description": "The Mojo programming language",
+    "domain": "mojolang.org",
+    "cover": "https://mojolang.org/img/mojo-social-card.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Computing Language",
+      "Programming Language"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-02T15:19:56.267Z"
+  },
+  {
     "id": "423805928",
     "title": "Mojolicious - Perl real-time web framework",
     "url": "https://mojolicious.org/",
@@ -181161,6 +181205,22 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-10-17T03:03:24.271Z"
+  },
+  {
+    "id": "1952315006",
+    "title": "Fretlo - Free Guitar Lessons and Practice Tools",
+    "url": "https://fretlo.app/",
+    "description": "Free online guitar lessons and practice tools. Get live feedback on notes and chords, tune your guitar, open tabs and jam with backing tracks.",
+    "domain": "fretlo.app",
+    "cover": "https://fretlo.app/fretlo-share.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Music Theory"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-02T03:16:00.096Z"
   },
   {
     "id": "419607926",
@@ -330148,6 +330208,26 @@
     "createdAt": "2024-02-11T21:06:08.698Z"
   },
   {
+    "id": "1952169994",
+    "title": "t21dev/turbo-reader: A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2.",
+    "url": "https://github.com/t21dev/turbo-reader",
+    "description": "A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2. - t21dev/turbo-reader",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/810ad590746d3b609e23e2bdcd65466525ddf39737a3f5767dff4b4766c57f7c/t21dev/turbo-reader",
+    "favorite": false,
+    "category": "news-and-books",
+    "subcategory": [
+      "Reading",
+      "RSS Reader"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-01T22:30:16.694Z"
+  },
+  {
     "id": "407113547",
     "title": "Tachiyomi",
     "url": "https://tachiyomi.org/",
@@ -471979,6 +472059,31 @@
     "createdAt": "2023-01-11T17:08:21.835Z"
   },
   {
+    "id": "1953032156",
+    "title": "AeroSpace Guide",
+    "url": "https://nikitabobko.github.io/AeroSpace/guide",
+    "description": null,
+    "domain": "nikitabobko.github.io",
+    "cover": "https://nikitabobko.github.io/AeroSpace/assets/icon.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "Display System",
+      "X11 Window Manager",
+      "Tiling Window Manager"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/nikitabobko/AeroSpace"
+    ],
+    "createdAt": "2026-12-02T14:32:45.228Z"
+  },
+  {
     "id": "1417707629",
     "title": "AerynOS",
     "url": "https://aerynos.com/",
@@ -499345,6 +499450,27 @@
     "createdAt": "2021-01-29T14:46:55.000Z"
   },
   {
+    "id": "1952295484",
+    "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX - AI autonomous penetration testing system (English translation)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/1c74218d447aae486f4341ead77e3b16377ef2d4a05a5695d4f67086008eb5ed/BaaRai/ARTEX",
+    "favorite": false,
+    "category": "security-and-privacy",
+    "subcategory": [
+      "Security & Testing",
+      "PenTesting"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Web server: Self-Host"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-02T02:21:16.637Z"
+  },
+  {
     "id": "367959653",
     "title": "BeEF",
     "url": "http://beefproject.com/",
@@ -513079,6 +513205,28 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-09-27T22:15:13.000Z"
+  },
+  {
+    "id": "1953555219",
+    "title": "Ghost Downloader | The only downloader you need",
+    "url": "https://gd.xychr.com/",
+    "description": "A downloader that sniffs page media, records live streams, and replaces five tools. Fast, free, and open source.",
+    "domain": "gd.xychr.com",
+    "cover": "https://gd.xychr.com/images/banner.png",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager",
+      "Client Downloader"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    ],
+    "createdAt": "2026-12-03T01:02:09.854Z"
   },
   {
     "id": "688727676",
@@ -539788,6 +539936,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-06T12:50:07.538Z"
+  },
+  {
+    "id": "1952197753",
+    "title": "GitHub - readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/780bbb148ea3149cb74181f9a2b96da24657a76f4751d8c7a1c3b12780dfbdfb/readmet3xt-lab/foxhound",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-01T23:30:40.381Z"
   },
   {
     "id": "704256842",

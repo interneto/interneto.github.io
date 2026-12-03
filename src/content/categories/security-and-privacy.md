@@ -5,7 +5,7 @@ description: Password managers, cybersecurity, and web privacy
 
 # Security & Privacy
 
-**Total Bookmarks:** 342
+**Total Bookmarks:** 343
 
 - [Fight Chat Control](https://fightchatcontrol.eu/) — Protect Digital Privacy in the EU
 - [PrivacySpy](https://privacyspy.org/) — We track online privacy
@@ -241,6 +241,7 @@ description: Password managers, cybersecurity, and web privacy
 ### PenTesting
 - [AICPS/Mic-E-Mouse](https://github.com/AICPS/Mic-E-Mouse) — Repository Containing Implementations and experiments related to the Mic-E-Mouse side-channel attack(s).
 - [Aircrack-ng](https://www.aircrack-ng.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aircrack-ng/aircrack-ng)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — ARTEX: AI autonomous penetration testing system
 - [BeEF](http://beefproject.com/)
 - [CIRT.net](https://www.cirt.net/)
 - [evilsocket/legba · GitHub](https://github.com/evilsocket/legba)

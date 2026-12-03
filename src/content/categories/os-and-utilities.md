@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1267
+**Total Bookmarks:** 1268
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -1185,6 +1185,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - ⭐ **[i3](https://i3wm.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/i3/i3) — improved tiling wm
 - ⭐ **[pop-os/shell · GitHub](https://github.com/pop-os/shell)**
 - ⭐ **[zeroxoneafour/polonium](https://github.com/zeroxoneafour/polonium)** — Tiling window manager for KWin 5.27
+- [AeroSpace Guide](https://nikitabobko.github.io/AeroSpace/guide) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nikitabobko/AeroSpace)
 - [afterstep/afterstep · GitHub](https://github.com/afterstep/afterstep/)
 - [anametologin/krohnkite · GitHub](https://github.com/anametologin/krohnkite)
 - [asmvik/yabai](https://github.com/asmvik/yabai) — A tiling window manager for macOS based on binary space partitioning

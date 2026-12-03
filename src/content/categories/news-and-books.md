@@ -5,7 +5,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 # News & Books
 
-**Total Bookmarks:** 2567
+**Total Bookmarks:** 2568
 
 
 ## News
@@ -2822,6 +2822,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Superfeedr](https://superfeedr.com/)
 - [Suzie97/Communique · GitHub](https://github.com/Suzie97/Communique)
 - [SyFeed](https://syfeed.com/)
+- [t21dev/turbo-reader](https://github.com/t21dev/turbo-reader) — A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2.
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 - [TIny RSS](https://git.tt-rss.org/) — Git
 - [TT RSS](https://tt-rss.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tt-rss/tt-rss)

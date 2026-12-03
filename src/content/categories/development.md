@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2853
+**Total Bookmarks:** 2854
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -175,6 +175,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Maplesoft](https://www.maplesoft.com/index.aspx)
 - [Material Design](https://material.io/)
 - [modularml/mojo](https://github.com/modularml/mojo) — The Mojo Programming Language
+- [Mojo](https://mojolang.org/)
 - [NASM](https://www.nasm.us/) — x86 assembler
 - [Nim Programming Language](https://nim-lang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nim-lang/Nim)
 - [OCaml](https://ocaml.org/)

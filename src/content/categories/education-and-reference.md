@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1373
+**Total Bookmarks:** 1374
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -854,6 +854,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 ## Music Theory
 - [Christofmusic](https://christofmusic.com/)
 - [FreePats project](https://freepats.zenvoid.org/) — Sound banks
+- [Fretlo](https://fretlo.app/) — Free Guitar Lessons and Practice Tools
 - [imusic-school](https://www.imusic-school.com/en)
 - [Learn Classical Guitar Online](https://classicalguitarshed.com/) — Free Lessons and Music
 - [Learn Electronic Music Production](https://learnemp.com/)

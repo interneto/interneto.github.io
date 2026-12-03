@@ -4883,7 +4883,7 @@ description: Stores, marketplaces, product research, and resale
 - [MEGVII](https://megvii.com/)
 - [Meta AI](https://ai.meta.com/)
 - [MiniMax](https://www.minimax.io/) — Intelligence with everyone
-- [Modular](https://www.modular.com/) — AI development starts here
+- [Modular](https://www.modular.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/modular) — AI development starts here
 - [NOUS RESEARCH](https://nousresearch.com/)
 - [Numier](https://www.numier.com/) — Software TPV
 - [ONNX Runtime](https://onnxruntime.ai/)

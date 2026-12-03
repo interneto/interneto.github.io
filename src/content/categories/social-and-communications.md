@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1376
+**Total Bookmarks:** 1377
 
 
 ## 2FA
@@ -139,6 +139,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [DC++](https://dcplusplus.sourceforge.io/) — SourceForge
 - [DC++](https://sourceforge.net/projects/dcplusplus/) — SourceForge
 - [FreeTube](https://freetubeapp.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FreeTubeApp/FreeTube) — The private YouTube Client
+- [Ghost Downloader](https://gd.xychr.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/XiaoYouChR/Ghost-Downloader-3) — The only downloader you need
 - [gMTP](https://gmtp.sourceforge.io/) — Media Player Client
 - [JunkFood02/Seal · GitHub](https://github.com/JunkFood02/Seal)
 - [KurtBestor/Hitomi-Downloader](https://github.com/KurtBestor/Hitomi-Downloader) — :cake: Desktop utility to download images/videos/music/text from various websites, and more.

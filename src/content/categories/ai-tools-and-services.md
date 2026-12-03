@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 928
+**Total Bookmarks:** 929
 
 
 ## Agents & Automation
@@ -757,6 +757,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [ByteDance Seed](https://seed.bytedance.com/en/)
 - [Cloudflare/clef · Hugging Face](https://huggingface.co/Cloudflare/clef)
 - [Cohere](https://cohere.com/) — The leading AI platform for enterprise
+- [CrowdGPT](https://www.crowdgpt.net/#home) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Vxtzq/CrowdGPT)
 - [deepseek-ai/Janus](https://github.com/deepseek-ai/Janus/) — Janus-Series: Unified Multimodal Understanding and Generation Models
 - [divagr18/qwenputer](https://github.com/divagr18/qwenputer) — A computer, compiled into the weights of a language model. An exact CPU inside Qwen3.5-4B, with Gated DeltaNet state as RAM.
 - [EleutherAI](https://www.eleuther.ai/)
