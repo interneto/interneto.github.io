@@ -168,6 +168,10 @@
       "name": "Eagle-Mode"
     },
     {
+      "id": "fl-studio",
+      "name": "FL Studio"
+    },
+    {
       "id": "freefilesync",
       "name": "FreeFileSync"
     },
