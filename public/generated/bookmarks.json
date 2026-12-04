@@ -218484,6 +218484,23 @@
     "createdAt": "2022-09-06T13:50:27.561Z"
   },
   {
+    "id": "1954948884",
+    "title": "Falcon BMS",
+    "url": "https://www.falcon-bms.com/",
+    "description": "The best F-16 and dynamic campaign simulation experience.",
+    "domain": "www.falcon-bms.com",
+    "cover": "https://www.falcon-bms.com/images/webapp/web_logo_icon.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T03:56:17.614Z"
+  },
+  {
     "id": "287108861",
     "title": "Fall Guys",
     "url": "https://fallguys.com/",
@@ -224146,7 +224163,8 @@
       "Game Launcher"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/JosefNemec/Playnite"
@@ -312502,6 +312520,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-03T18:49:37.370Z"
+  },
+  {
+    "id": "1954950567",
+    "title": "Is It Safe to Download?",
+    "url": "https://rentry.co/is-it-safe-to-download",
+    "description": "Learn how to check websites, download links, files and installers before opening them.",
+    "domain": "rentry.co",
+    "cover": "https://raw.githubusercontent.com/shaikhjarid-ux/is-it-safe-download-assets/main/is-it-safe-download-brand-kit/discord-cover-1200x630.png",
+    "favorite": false,
+    "category": "news-and-books",
+    "subcategory": [
+      "News",
+      "Blogs Media",
+      "Technology Blog",
+      "Privacy Guide"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T03:59:06.978Z"
   },
   {
     "id": "672132383",
@@ -424359,6 +424396,24 @@
     "createdAt": "2021-03-27T14:51:17.000Z"
   },
   {
+    "id": "1954950206",
+    "title": "MixesDB - The Database for Mixes",
+    "url": "https://www.mixesdb.com/w/",
+    "description": "Welcome to MixesDB, the ultimate archive for electronic music enthusiasts. Discover DJ sets, tracklists, and recordings from iconic events, radio shows, and podcasts. Explore a world of electronic music history, spanning genres like techno, house, drum and bass, and more. Dive in and relive the sounds that define the scene!",
+    "domain": "www.mixesdb.com",
+    "cover": "https://www.mixesdb.com/w/images/thumb/b/bc/2026-11-26_-_Garber_-_Delayed_with....jpg/180px-b0922jkfgnlobkclhbcvvk49b9wnuki.jpg?rv=1",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "Multimedia Db",
+      "Music Db"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T03:57:54.146Z"
+  },
+  {
     "id": "361648761",
     "title": "Mixkit",
     "url": "https://mixkit.co/",
@@ -440977,6 +441032,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-12-26T19:53:28.000Z"
+  },
+  {
+    "id": "1954949164",
+    "title": "Rainy Mood",
+    "url": "https://www.rainymood.com/",
+    "description": "Rain makes everything better. Rain and thunderstorm sounds for sleep, study, and relaxing.",
+    "domain": "www.rainymood.com",
+    "cover": "https://www.rainymood.com/i/share-2026.jpg?v=2",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Audio Platform",
+      "Music Platform",
+      "SFX Music",
+      "Ambience Sound"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T03:56:32.982Z"
   },
   {
     "id": "287102087",
@@ -538215,6 +538290,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-28T01:30:08.674Z"
+  },
+  {
+    "id": "1954954882",
+    "title": "eikkapine/jaxe: jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+    "url": "https://github.com/eikkapine/jaxe",
+    "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0. - eikkapine/jaxe",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/4fb344e0f28f3c2b8e6888fc04ae8c0273f65836f30e3c7bbac794423ccffd2b/eikkapine/jaxe",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T04:04:15.849Z"
   },
   {
     "id": "1045093808",

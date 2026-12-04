@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1564
+**Total Bookmarks:** 1565
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -483,6 +483,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [californiaAlmonds/OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) — Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry
 - [DexNom/VIctory](https://github.com/DexNom/VIctory) — DexNom RayTime is a source-only Windows compatibility layer for Xbox Series games. It translates graphics and ray tracing to Direct3D 12 and is tested on AMD Radeon with FSR 4.1.2.
 - [edsuuu/VI-BR-PORT](https://github.com/edsuuu/VI-BR-PORT) — Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.
+- [eikkapine/jaxe](https://github.com/eikkapine/jaxe) — jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.
 - [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 - [GitHub](https://github.com/readmet3xt-lab/foxhound) — readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub
 - [gookie-dev/g6shim](https://github.com/gookie-dev/g6shim) — Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation.

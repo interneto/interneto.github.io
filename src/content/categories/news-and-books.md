@@ -5,7 +5,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 # News & Books
 
-**Total Bookmarks:** 2568
+**Total Bookmarks:** 2569
 
 
 ## News
@@ -1016,6 +1016,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Censorship Bypass Guide](https://cbg.fmhy.bid/)
 - [Digital Defense](https://digital-defense.io/) — The ultimate personal security checklist to secure your digital life
 - [Hitchhiker’s Guide](https://anonymousplanet.org/guide/)
+- [Is It Safe to Download?](https://rentry.co/is-it-safe-to-download)
 - [kaleedtc/Privacium](https://github.com/kaleedtc/Privacium) — A simple app for discovering tools that respects your privacy
 - [Privacy Guides](https://www.privacyguides.org/en/) — Your Independent Privacy and Security Resource
 - [Self-Defense EFF](https://ssd.eff.org/)
