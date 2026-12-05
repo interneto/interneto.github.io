@@ -1175,7 +1175,7 @@ description: Stores, marketplaces, product research, and resale
 - [Indra](https://www.indracompany.com/)
 - [Intel Corporation](https://www.intc.com/)
 - [Intuit](https://quickbooks.intuit.com/app/apps/) — Apps
-- [Jardines Corp](https://www.jardines.com/en/global/home.html)
+- [Jardines Corp](https://www.jardines.com/)
 - [Kawasaki Heavy Industries, Ltd.](https://global.kawasaki.com/)
 - [Koch Industries](https://www.kochind.com/)
 - [KONAMI](https://www.konami.com/en)

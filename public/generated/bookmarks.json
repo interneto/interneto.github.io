@@ -64230,10 +64230,10 @@
   {
     "id": "287104040",
     "title": "Jardines Corp",
-    "url": "https://www.jardines.com/en/global/home.html",
-    "description": null,
+    "url": "https://www.jardines.com/",
+    "description": "Jardine Matheson is a diversified investment company with a long history in Asia, managing a portfolio of leading businesses and delivering long term value through disciplined investment and sustainable growth",
     "domain": "www.jardines.com",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.jardines.com%2Fen%2Fglobal%2Fhome.html",
+    "cover": "https://www.jardines.com/content/dam/jardines/corporate/images/home/240626-Jardine%20House%20Stocks-5.jpg/_jcr_content/renditions/cq5dam.thumbnail.640.640.png",
     "favorite": false,
     "category": "business-and-commerce",
     "subcategory": [
@@ -537110,6 +537110,27 @@
       "https://github.com/darlinghq/darling"
     ],
     "createdAt": "2022-03-16T16:17:45.272Z"
+  },
+  {
+    "id": "1956230507",
+    "title": "Darner",
+    "url": "https://git.gtahub.st/TrustNo1/Darner",
+    "description": "Darner is an emulator for Xbox Series X|S games on Windows PCs.",
+    "domain": "git.gtahub.st",
+    "cover": "https://git.gtahub.st/TrustNo1/Darner/-/summary-card",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitLab",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T05:01:36.413Z"
   },
   {
     "id": "287100664",

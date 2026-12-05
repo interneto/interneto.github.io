@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1565
+**Total Bookmarks:** 1566
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -481,6 +481,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [3cvil/M1LK](https://github.com/3cvil/M1LK) — M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance.
 - [brcly/TuxBox](https://github.com/brcly/TuxBox) — TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows.
 - [californiaAlmonds/OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) — Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry
+- [Darner](https://git.gtahub.st/TrustNo1/Darner)
 - [DexNom/VIctory](https://github.com/DexNom/VIctory) — DexNom RayTime is a source-only Windows compatibility layer for Xbox Series games. It translates graphics and ray tracing to Direct3D 12 and is tested on AMD Radeon with FSR 4.1.2.
 - [edsuuu/VI-BR-PORT](https://github.com/edsuuu/VI-BR-PORT) — Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.
 - [eikkapine/jaxe](https://github.com/eikkapine/jaxe) — jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.
