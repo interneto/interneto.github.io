@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2335
+**Total Bookmarks:** 2337
 
 
 ## Audio & Music
@@ -377,6 +377,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [GuitarLayers](https://www.guitarlayers.com/)
 - [Harrison Consoles](https://harrisonconsoles.com/)
 - [Hooktheory](https://www.hooktheory.com/)
+- [JamSesh](https://getjamsesh.com/) — music studio, looper and DJ app for PC, Mac, Android
 - [KiraStudio](https://kirastudio.org/)
 - [LANDR](https://www.landr.com/) — Creative Tools for Musicians
 - [Logic Pro](https://www.apple.com/logic-pro/) — Apple
@@ -393,7 +394,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Rosegarden](https://sourceforge.net/projects/rosegarden/) — SourceForge
 - [Studio One](https://www.presonus.com/en-US/studio-one.html) — PreSonus
 - [ToneLib](https://tonelib.net/) — In search of perfect guitar tone
-- [TuxGuitar · SourceForge](https://sourceforge.net/projects/tuxguitar/)
 - [Why Logic Pro Rules](https://whylogicprorules.com/)
 - [XLN Audio](https://www.xlnaudio.com/)
 - [Zrythm / zrythm · GitLab](https://gitlab.zrythm.org/zrythm/zrythm)
@@ -684,10 +684,11 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [The Online Metronome](https://theonlinemetronome.com/)
 
 #### Music Notation
+- ⭐ **[alphaTab](https://www.alphatab.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/CoderLine/alphaTab) — Build modern music notation apps for web, desktop and mobile
 - ⭐ **[Guitar Pro](https://www.guitar-pro.com/)**
 - ⭐ **[MuseScore](https://musescore.org/en)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/musescore/MuseScore) — Free music composition and notation software
 - ⭐ **[Soundslice](https://www.soundslice.com/)** — Create living sheet music
-- [alphaTab](https://www.alphatab.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CoderLine/alphaTab) — Build modern music notation apps for web, desktop and mobile
+- ⭐ **[TuxGuitar](https://www.tuxguitar.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/helge17/tuxguitar)
 - [Aria Maestosa](https://ariamaestosa.github.io/ariamaestosa/docs/index.html)
 - [Avid Sibelius](https://www.avid.com/sibelius)
 - [bragefuglseth/fretboard](https://github.com/bragefuglseth/fretboard) — Look up guitar chords
@@ -707,6 +708,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Perfect Ear](https://www.perfectear.app/)
 - [Perlence/PyGuitarPro](https://github.com/perlence/pyguitarpro) — Read, write and manipulate GP3, GP4 and GP5 files
 - [Piano Companion](https://www.songtive.com/products/piano-companion)
+- [Power Tab Editor](https://powertab.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/powertab/powertabeditor)
 - [Rosegarden music](https://www.rosegardenmusic.com/)
 - [ScoreCloud](https://scorecloud.com/) — Free Music Notation Software - Music Composition & Writing
 - [smartChord](https://smartchord.de/)

@@ -257,7 +257,7 @@ description: Banking, cryptocurrency, and financial tracking
 - [Ayusocoin](https://ayusocoin.com/)
 - [BitClout](https://bitclout.com/)
 - [Bitcoin](https://bitcoin.org/en) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bitcoin/bitcoin)
-- [Bitcoin Core](https://bitcoincore.org/)
+- [Bitcoin Core](https://bitcoincore.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bitcoin/bitcoin)
 - [Bitcoincash](https://bitcoincash.org/)
 - [Block.one](https://block.one/)
 - [Coin Top List](https://cointoplist.net/)

@@ -985,6 +985,26 @@
     "createdAt": "2023-02-20T20:26:13.381Z"
   },
   {
+    "id": "1955013546",
+    "title": "Amazon-FMR/Ergo · Hugging Face",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "description": "Text Generation model with 1.1T parameters. Download, explore files and run it on Hugging Face.",
+    "domain": "huggingface.co",
+    "cover": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "LLMs (Large Language Models)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: Hugging Face"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T05:57:51.882Z"
+  },
+  {
     "id": "987432697",
     "title": "AMD-AIG-AIMA/Instella: Fully Open Language Models with Stellar Performance",
     "url": "https://github.com/AMD-AIG-AIMA/Instella",
@@ -1634,6 +1654,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-09-26T14:41:16.613Z"
+  },
+  {
+    "id": "1955031411",
+    "title": "AutoClip — 开源 AI 视频剪辑工具，一个链接一键出片",
+    "url": "https://autoclip.tv/",
+    "description": "开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频剪成适配抖音、小红书、TikTok、Reels 与 YouTube Shorts 的短视频，生成字幕、封面和发布文案。剪辑与渲染在本机，模型可自选。",
+    "domain": "autoclip.tv",
+    "cover": "https://autoclip.tv/img/og-en.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Video"
+    ],
+    "tags": [
+      "Software: Agentic",
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/zhouxiaoka/autoclip"
+    ],
+    "createdAt": "2026-12-04T06:36:48.755Z"
   },
   {
     "id": "1651486544",
@@ -5307,6 +5350,28 @@
     "createdAt": "2026-07-02T23:52:18.816Z"
   },
   {
+    "id": "1955889257",
+    "title": "erkamyaman/rust-anything",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "description": "Rewrite your whole app in Rust, one piece at a time, proving nothing changed. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/27c6bde1559a72dbadc3fb7d45f7668735060f93878d4d32395386dff5195500/erkamyaman/rust-anything",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/erkamyaman/rust-anything"
+    ],
+    "createdAt": "2026-12-04T19:14:46.964Z"
+  },
+  {
     "id": "1707174852",
     "title": "ESP-Claw — Chat-as-Coding Edge Agent Framework for IoT | by Espressif",
     "url": "https://esp-claw.com/en/",
@@ -6133,6 +6198,28 @@
       "https://github.com/CodebuffAI/freebuff"
     ],
     "createdAt": "2026-08-21T12:44:58.022Z"
+  },
+  {
+    "id": "1955662706",
+    "title": "FreeLLMAPI - Free LLM API — every free model behind one key",
+    "url": "https://freellmapi.co/",
+    "description": "110+ free models, 16 providers, one key. Premium = a live catalog. New models appear the moment they exist.",
+    "domain": "freellmapi.co",
+    "cover": "https://freellmapi.co/assets/og/home.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Model Serving",
+      "AI Serving Engines"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/tashfeenahmed/freellmapi"
+    ],
+    "createdAt": "2026-12-04T15:50:56.560Z"
   },
   {
     "id": "751779614",
@@ -13518,6 +13605,28 @@
     "createdAt": "2026-11-14T23:46:48.246Z"
   },
   {
+    "id": "1955032178",
+    "title": "OpenSRE | Open-Source AI SRE Agent Framework",
+    "url": "https://www.opensre.com/",
+    "description": "OpenSRE is an open-source (Apache 2.0) AI SRE agent framework that automates incident investigation and root cause analysis.",
+    "domain": "www.opensre.com",
+    "cover": "https://opensre.com/images/metadata/opensre-og.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Tracer-Cloud/opensre"
+    ],
+    "createdAt": "2026-12-04T06:39:11.148Z"
+  },
+  {
     "id": "1643574322",
     "title": "OpenViking - Context File System for AI Agents",
     "url": "https://openviking.ai/",
@@ -13572,7 +13681,9 @@
       "Generative Media",
       "AI Video"
     ],
-    "tags": [],
+    "tags": [
+      "Software: Agentic"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-12T22:18:04.156Z"
   },
@@ -17333,6 +17444,26 @@
     "createdAt": "2026-03-21T02:39:59.760Z"
   },
   {
+    "id": "1955814274",
+    "title": "tskovlund/mcp-score: MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.",
+    "url": "https://github.com/tskovlund/mcp-score",
+    "description": "MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration. - tskovlund/mcp-score",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/87648ae9f048f2e1a3f292f3d7e949b94cfc861f9602f47f15ab8d19225ff6a0/tskovlund/mcp-score",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T17:46:52.379Z"
+  },
+  {
     "id": "1694713735",
     "title": "Typed AI - La mejor IA para opositar",
     "url": "https://www.typedai.com/",
@@ -18088,6 +18219,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-04T13:17:18.946Z"
+  },
+  {
+    "id": "1955888751",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "description": null,
+    "domain": "huggingface.co",
+    "cover": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "LLMs (Large Language Models)"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T19:13:52.589Z"
   },
   {
     "id": "287100875",
@@ -135032,7 +135180,7 @@
     "description": "To coding agents what tmux is to terminals. Runs where your agents run: close the laptop, ssh from anywhere, nothing dies.",
     "domain": "herdr.dev",
     "cover": "https://herdr.dev/assets/og-card-v8.png",
-    "favorite": false,
+    "favorite": true,
     "category": "development",
     "subcategory": [
       "Terminal Emulator"
@@ -135040,7 +135188,8 @@
     "tags": [
       "Software: CLI",
       "Type: Open-Source",
-      "Software: Agentic"
+      "Software: Agentic",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/ogulcancelik/herdr"
@@ -237715,8 +237864,13 @@
       "Cryptocurrency Platform",
       "Cryptos"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/bitcoin/bitcoin"
+    ],
     "createdAt": "2021-11-19T22:29:25.181Z"
   },
   {
@@ -247359,7 +247513,7 @@
     "description": null,
     "domain": "www.alphatab.net",
     "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.alphatab.net%2F",
-    "favorite": false,
+    "favorite": true,
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
@@ -247368,7 +247522,9 @@
     ],
     "tags": [
       "OS Compatibility: web app",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/CoderLine/alphaTab"
@@ -262656,6 +262812,24 @@
     "createdAt": "2021-06-16T13:26:01.000Z"
   },
   {
+    "id": "1956124255",
+    "title": "JamSesh: music studio, looper and DJ app for PC, Mac, Android",
+    "url": "https://getjamsesh.com/",
+    "description": "Studio, live jam with loops, voice-to-instrument, pads, DJ decks and online jamming in one app for Windows, Mac and Android. 14 days free, then pay once.",
+    "domain": "getjamsesh.com",
+    "cover": "https://getjamsesh.com/img/og.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T02:03:40.530Z"
+  },
+  {
     "id": "413162198",
     "title": "Jamulus.io",
     "url": "https://jamulus.io/",
@@ -276439,6 +276613,29 @@
     "createdAt": "2025-08-17T01:10:33.832Z"
   },
   {
+    "id": "1955775843",
+    "title": "Power Tab Editor",
+    "url": "https://powertab.github.io/",
+    "description": "View and edit guitar tablature",
+    "domain": "powertab.github.io",
+    "cover": "https://powertab.github.io/images/screenshot_macos.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Music Notation"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/powertab/powertabeditor"
+    ],
+    "createdAt": "2026-12-04T17:18:59.447Z"
+  },
+  {
     "id": "388741137",
     "title": "Poweramp - Music player for Android",
     "url": "https://powerampapp.com/",
@@ -286113,22 +286310,27 @@
   },
   {
     "id": "332621508",
-    "title": "TuxGuitar · SourceForge",
-    "url": "https://sourceforge.net/projects/tuxguitar/",
+    "title": "TuxGuitar",
+    "url": "https://www.tuxguitar.app/",
     "description": "Download TuxGuitar for free. TuxGuitar is a multitrack guitar tablature editor and player written in Java-SWT, It can open GuitarPro, PowerTab and TablEdit files.",
-    "domain": "sourceforge.net",
-    "cover": "https://a.fsdn.com/allura/p/tuxguitar/icon?1526039999",
-    "favorite": false,
+    "domain": "www.tuxguitar.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.tuxguitar.app%2F",
+    "favorite": true,
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
-      "Audio Editor",
-      "DAW (Digital Audio Workstation)"
+      "Music App",
+      "Music Notation"
     ],
     "tags": [
-      "Source Code: SourceForge"
+      "Source Code: SourceForge",
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "❤️"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/helge17/tuxguitar"
+    ],
     "createdAt": "2021-11-15T02:14:25.874Z"
   },
   {
@@ -371945,6 +372147,24 @@
     "createdAt": "2025-07-11T15:04:41.201Z"
   },
   {
+    "id": "1956123958",
+    "title": "Bancontact",
+    "url": "https://www.bancontact.com/en",
+    "description": "Bancontact",
+    "domain": "www.bancontact.com",
+    "cover": "https://assets-us-01.kc-usercontent.com/0d76cd9b-cf9d-007c-62ee-e50e20111691/bce6c731-fa90-40eb-87fa-75fe43305c10/P2Pfix.jpg?fm=webp&w=1600&q=90&auto=format",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Online App",
+      "Payment Gateways"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T02:02:21.553Z"
+  },
+  {
     "id": "376633995",
     "title": "Bandai Namco Store",
     "url": "https://store.bandainamcoent.eu/",
@@ -391175,6 +391395,24 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-02-14T21:07:12.436Z"
+  },
+  {
+    "id": "1956123934",
+    "title": "epsbancs.com",
+    "url": "https://epsbancs.com/",
+    "description": null,
+    "domain": "epsbancs.com",
+    "cover": "https://epsbancs.com/wp-content/uploads/slider/cache/db520f911a02124cb0db62738cbdfa34/banner.webp",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Online App",
+      "Payment Gateways"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T02:02:15.642Z"
   },
   {
     "id": "1607810691",

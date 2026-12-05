@@ -2635,6 +2635,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 ## Terminal Emulator
 - ⭐ **[Alacritty](https://alacritty.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/alacritty/alacritty)
+- ⭐ **[Herdr](https://herdr.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/ogulcancelik/herdr) — one terminal for the whole herd
 - ⭐ **[KDE Konsole](https://konsole.kde.org/)**
 - ⭐ **[kitty terminal](https://sw.kovidgoyal.net/kitty/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/kovidgoyal/kitty)
 - ⭐ **[Tabby](https://tabby.sh/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Eugeny/tabby) — a terminal for a modern age
@@ -2650,7 +2651,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Ghostty](https://ghostty.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ghostty-org/ghostty)
 - [Glow MD · GitHub](https://github.com/charmbracelet/glow)
 - [gnunn1/tilix · GitHub](https://github.com/gnunn1/tilix/)
-- [Herdr](https://herdr.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ogulcancelik/herdr) — one terminal for the whole herd
 - [Hyper.is](https://hyper.is/)
 - [iTerm2](https://iterm2.com/)
 - [KDE / Konsole · GitLab](https://invent.kde.org/utilities/konsole)

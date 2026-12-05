@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 929
+**Total Bookmarks:** 936
 
 
 ## Agents & Automation
@@ -72,6 +72,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [NVIDIA OpenShell](https://www.nvidia.com/en-us/ai/openshell/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIA/OpenShell) — Open, Secure Runtime for AI Agents
 - [Open Source Grok Bot](https://mausbot.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/milind-soni/OpenMausBot) — MausBot, your team of AI bots
 - [OpenBot](https://www.copilotkit.ai/openbot) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CopilotKit/OpenBot)
+- [OpenSRE](https://www.opensre.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tracer-Cloud/opensre) — Open-Source AI SRE Agent Framework
 - [Orkas](https://orkas.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Orkas-AI/Orkas) — Direct your AI team by chat, and scale your business.
 - [Paca](https://paca-ai.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Paca-AI/paca) — Humans and AI agents, one Scrum team
 - [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs
@@ -215,6 +216,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [puran-water/autocad-mcp · GitHub](https://github.com/puran-water/autocad-mcp)
 - [Serena](https://oraios.github.io/serena/01-about/000_intro.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/oraios/serena) — Serena Documentation
 - [shiehn/total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) — Reaper DAW MCP Server with 100% Reascript Coverage
+- [tskovlund/mcp-score](https://github.com/tskovlund/mcp-score) — MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.
 
 ### Memory & RAG
 - [ai-memory](https://aimemory.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/akitaonrails/ai-memory) — long-term memory for AI coding agents
@@ -277,6 +279,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Context Mode](https://context-mode.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mksglu/context-mode) — The Control Plane for Coding Agents
 - [Diagram Design](https://diagramdesign.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cathrynlavery/diagram-design) — editorial diagrams your designer won't hate
 - [Elephant-Goldfish Model](https://egm.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/elephant-goldfish-model) — Draft and review with AI
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) / [![GitHub](/img/software/apps/github.svg)](https://github.com/erkamyaman/rust-anything)
 - [foryourhealth111-pixel/Vibe-Skills · GitHub](https://github.com/foryourhealth111-pixel/Vibe-Skills)
 - [Free Claude Code Plugins & Mods](https://betterclaude.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/midudev/better-claude) — better-claude
 - [garrytan/gstack](https://github.com/garrytan/gstack/tree/main) — Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
@@ -554,6 +557,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [AIVideo.com](https://www.aivideo.com/) — Make viral videos with just a prompt
 - [AnimateDiff](https://animatediff.github.io/)
 - [AtheneGPT](https://athenegpt.ai/) — Create Your Sentient AI For Free
+- [AutoClip](https://autoclip.tv/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zhouxiaoka/autoclip) — 开源 AI 视频剪辑工具，一个链接一键出片
 - [browser-use/video-use](https://github.com/browser-use/video-use) — Edit videos with coding agents
 - [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) — World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.
 - [ChatGPT Sora](https://sora.chatgpt.com/explore) — OpenAI
@@ -748,6 +752,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 ### LLMs (Large Language Models)
 - ⭐ **[deepseek-ai/DeepSeek-R1 · GitHub](https://github.com/deepseek-ai/DeepSeek-R1)**
 - ⭐ **[Heretic](https://heretic-project.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/p-e-w/heretic), [🔗](https://heretic-project.org/) — Fully automatic censorship removal for language models
+- [Amazon-FMR/Ergo · Hugging Face](https://huggingface.co/Amazon-FMR/Ergo)
 - [Apertus LLM](https://huggingface.co/collections/swiss-ai/apertus-llm) — a swiss-ai Collection
 - [apple/ml-ferret · GitHub](https://github.com/apple/ml-ferret)
 - [ariannamethod/molequla](https://github.com/ariannamethod/molequla) — molequla.ai
@@ -805,6 +810,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [spcl/graph-of-thoughts · GitHub](https://github.com/spcl/graph-of-thoughts)
 - [Subquadratic](https://subq.ai/) — Efficiency is Intelligence
 - [THUDM/GLM-4 · GitHub](https://github.com/THUDM/GLM-4)
+- [Welcome Qwen 4](https://huggingface.co/blog/qwen4) — Cutting-edge intelligence on-device
 - [xai-org/grok-1 · GitHub](https://github.com/xai-org/grok-1)
 - [young-geng/EasyLM · GitHub](https://github.com/young-geng/EasyLM)
 - [zai-org/ChatGLM3](https://github.com/zai-org/ChatGLM3) — ChatGLM3 series: Open Bilingual Chat LLMs | 开源双语对话语言模型
@@ -891,6 +897,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Experiential Labs · The open source AI gateway](https://www.experientiallabs.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/experientiallabs/experiential)
 - [Fast Inference](https://fast.inference.net/) — Fast hosted models, one API
 - [FlashInfer](https://flashinfer.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/flashinfer-ai/flashinfer)
+- [FreeLLMAPI](https://freellmapi.co/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tashfeenahmed/freellmapi) — Free LLM API — every free model behind one key
 - [Haystack AI](https://www.haystack.ai/)
 - [Lambda](https://lambda.ai/) — The Superintelligence Cloud
 - [Langfuse](https://langfuse.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/langfuse/langfuse)
