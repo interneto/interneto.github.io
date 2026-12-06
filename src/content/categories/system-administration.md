@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1566
+**Total Bookmarks:** 1567
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -267,6 +267,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Solaar · GitHub](https://github.com/pwr-Solaar/Solaar)
 
 ### GPU Driver
+- [amoghmunikote/cmpunlocker](https://github.com/amoghmunikote/cmpunlocker)
 - [CUDA Toolkit 11.7](https://developer.nvidia.com/cuda-downloads) — NVIDIA
 - [drm / nouveau · GitLab](https://gitlab.freedesktop.org/drm/nouveau)
 - [Fast Light Toolkit (FLTK)](https://www.fltk.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fltk/fltk)

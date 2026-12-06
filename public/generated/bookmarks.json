@@ -15988,6 +15988,23 @@
     "createdAt": "2022-09-27T10:02:29.238Z"
   },
   {
+    "id": "1957022947",
+    "title": "Spawn: Your Place to Make Games with Friends",
+    "url": "https://www.spawn.co/",
+    "description": "Play community games or create your own. Describe anything — Spawn builds it.",
+    "domain": "www.spawn.co",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.spawn.co%2F",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "AI App Builders"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T23:35:27.547Z"
+  },
+  {
     "id": "985276068",
     "title": "SPCC",
     "url": "https://www.sp-cc.de/",
@@ -18473,6 +18490,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-04T16:36:06.739Z"
+  },
+  {
+    "id": "1956946945",
+    "title": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/2b0881fffd587a5b65bd456fcf7533cc51aa3d2afe4e6efd46396237f9e6073a/wrong-nebula/forma",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T20:38:44.179Z"
   },
   {
     "id": "755833589",
@@ -125397,6 +125431,28 @@
     "createdAt": "2019-12-20T12:41:47.000Z"
   },
   {
+    "id": "1957029412",
+    "title": "Craft Anything: Understand how software works, then craft your own",
+    "url": "https://craftanything.lol/",
+    "description": "Study websites, apps, games and files with evidence-backed tools, then work with a coding agent to build and check your own project.",
+    "domain": "craftanything.lol",
+    "cover": "https://craftanything.lol/craftanything/preview.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework",
+      "Disassembler Framework"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/storytold/craft-anything"
+    ],
+    "createdAt": "2026-12-05T23:53:42.101Z"
+  },
+  {
     "id": "344261033",
     "title": "Craft CMS",
     "url": "https://craftcms.com/",
@@ -174866,6 +174922,24 @@
     "createdAt": "2020-08-23T17:59:20.000Z"
   },
   {
+    "id": "1957112446",
+    "title": "Big-O Notation · Algo Lab",
+    "url": "https://byte-sized-algorithms.vercel.app/#/big-o/1",
+    "description": "86 short lessons, each a step-by-step walkthrough with an isometric diagram that moves as you go.",
+    "domain": "byte-sized-algorithms.vercel.app",
+    "cover": "https://byte-sized-algorithms.vercel.app/og.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Science",
+      "Applied Science",
+      "Computing"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T01:18:21.443Z"
+  },
+  {
     "id": "287099892",
     "title": "BigBlueButton Demo",
     "url": "https://demo.bigbluebutton.org/gl",
@@ -190692,6 +190766,26 @@
     "createdAt": "2026-10-12T15:20:06.343Z"
   },
   {
+    "id": "1957108016",
+    "title": "Protocol Explorer · Learn how the internet works",
+    "url": "https://protocol-explorer-alpha.vercel.app/",
+    "description": "Interactive lessons on how internet protocols work, with every packet decoded byte by byte.",
+    "domain": "protocol-explorer-alpha.vercel.app",
+    "cover": "https://protocol-explorer-alpha.vercel.app/og.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Science",
+      "Applied Science",
+      "Computing"
+    ],
+    "tags": [
+      "❤️"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T01:10:59.308Z"
+  },
+  {
     "id": "287108410",
     "title": "Prueba de Nivel de Inglés",
     "url": "https://oxfordhousebcn.com/niveles/prueba-de-nivel/ingles",
@@ -191688,6 +191782,22 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-07-14T14:13:46.564Z"
+  },
+  {
+    "id": "1957489047",
+    "title": "Roy Ziv – Lead Guitar Courses & Lessons",
+    "url": "https://royzivmusic.com/",
+    "description": "Learn Roy Ziv's Lead Guitar Method. Free Online courses built around Roy's techniques, licks and scales.",
+    "domain": "royzivmusic.com",
+    "cover": "https://assets.cdn.filesafe.space/MfltO1nlFyIaBjsGdyF0/media/69f2f4d1590487fe57f4e0a3.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Music Theory"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T13:07:04.558Z"
   },
   {
     "id": "314006568",
@@ -532521,6 +532631,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-11T13:36:46.651Z"
+  },
+  {
+    "id": "1957072160",
+    "title": "amoghmunikote/cmpunlocker",
+    "url": "https://github.com/amoghmunikote/cmpunlocker",
+    "description": "A tool to unlobotomize your NVIDIA card!",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/60b5cc5f50fc8b33a4876ba1fb94c5e4fbfc585755a751cbffe6b5d4390a2150/amoghmunikote/cmpunlocker",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Driver",
+      "GPU Driver"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T00:39:12.765Z"
   },
   {
     "id": "393473699",

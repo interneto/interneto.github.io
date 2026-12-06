@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2854
+**Total Bookmarks:** 2855
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -874,6 +874,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 ### Disassembler Framework
 - ⭐ **[Ghidra](https://ghidra-sre.org/)**
 - [capstone-engine/capstone · GitHub](https://github.com/capstone-engine/capstone)
+- [Craft Anything](https://craftanything.lol/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/storytold/craft-anything) — Understand how software works, then craft your own
 - [Hex Rays](https://hex-rays.com/) — State-of-the-art binary code analysis solutions
 - [horsicq/Detect-It-Easy · GitHub](https://github.com/horsicq/Detect-It-Easy)
 - [korcankaraokcu/PINCE](https://github.com/korcankaraokcu/PINCE) — Reverse engineering tool for linux games

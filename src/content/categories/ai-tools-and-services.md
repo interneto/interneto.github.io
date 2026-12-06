@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 936
+**Total Bookmarks:** 938
 
 
 ## Agents & Automation
@@ -111,6 +111,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [SawyerHood/draw-a-ui](https://github.com/SawyerHood/draw-a-ui)
 - [Sleek](https://sleek.design/)
 - [Solo](https://soloist.ai/) — Free AI Website Creator
+- [Spawn](https://www.spawn.co/) — Your Place to Make Games with Friends
 
 ### Coding Agent
 - ⭐ **[OpenCode](https://opencode.ai/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/anomalyco/opencode) — The open source AI coding agent
@@ -217,6 +218,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Serena](https://oraios.github.io/serena/01-about/000_intro.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/oraios/serena) — Serena Documentation
 - [shiehn/total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) — Reaper DAW MCP Server with 100% Reascript Coverage
 - [tskovlund/mcp-score](https://github.com/tskovlund/mcp-score) — MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
 
 ### Memory & RAG
 - [ai-memory](https://aimemory.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/akitaonrails/ai-memory) — long-term memory for AI coding agents

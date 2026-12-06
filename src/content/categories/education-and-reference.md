@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1374
+**Total Bookmarks:** 1377
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -865,6 +865,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [muted.io](https://muted.io/) — Magical Music Theory Tools to Learn Music Online for Free
 - [National Guitar Academy](https://nationalguitaracademy.com/)
 - [OnlinePianist](https://www.onlinepianist.com/) — Piano Tutorials & Lessons for Popular Songs
+- [Roy Ziv](https://royzivmusic.com/) — Lead Guitar Courses & Lessons
 - [SoundGrail](https://app.soundgrail.com/) — Music Theory App - Learn Music Theory Online Free
 - [Swift Guitar Lessons](https://www.swiftguitar.com/)
 - [TrueFire](https://truefire.com/)
@@ -1007,6 +1008,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
 - [Awesome Cheatsheets](https://lecoupa.github.io/awesome-cheatsheets/)
 - [Baeldung](https://www.baeldung.com/)
+- [Big-O Notation · Algo Lab](https://byte-sized-algorithms.vercel.app/#/big-o/1)
 - [Blocks.org](https://bl.ocks.org/)
 - [Boot.dev](https://www.boot.dev/) — Learn Backend Development the Fun Way
 - [C# Corner](https://www.c-sharpcorner.com/)
@@ -1075,6 +1077,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [php\[architect\]](https://www.phparch.com/)
 - [Programiz](https://www.programiz.com/)
 - [Programming Historian](https://programminghistorian.org/en/)
+- [Protocol Explorer · Learn how the internet works](https://protocol-explorer-alpha.vercel.app/)
 - [Python Tutorials](https://realpython.com/) — Real Python
 - [Quackit Tutorials](https://www.quackit.com/)
 - [QuickRef.ME](https://quickref.me/) — Quick Reference Cheat Sheet
