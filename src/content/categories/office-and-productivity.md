@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1237
+**Total Bookmarks:** 1236
 
 
 ## Academic Research Tools
@@ -920,7 +920,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [MURAL.co](https://www.mural.co/)
 - [NoteBookCast](https://www.notebookcast.com/) — Online Whiteboard
 - [OpenBoard](https://openboard.ch/)
-- [openboard-team/openboard · GitHub](https://github.com/openboard-team/openboard)
 - [OurBoard](https://www.ourboard.io/)
 - [Scribble Together](https://scribbletogether.com/)
 - [Self-hosted Excalidraw with storage and collaboration](https://excalidash.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ZimengXiong/ExcaliDash)

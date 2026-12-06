@@ -353058,26 +353058,6 @@
     "createdAt": "2022-03-02T01:40:02.291Z"
   },
   {
-    "id": "498630488",
-    "title": "openboard-team/openboard · GitHub",
-    "url": "https://github.com/openboard-team/openboard",
-    "description": "Contribute to openboard-team/openboard development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/c87e3fd5809ca646fa7638ae6e7f32dfae97b7f405194081e2176150cd41e5f7/openboard-team/openboard",
-    "favorite": false,
-    "category": "office-and-productivity",
-    "subcategory": [
-      "Team Collaboration",
-      "Whiteboard Editor"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-01-09T00:03:06.760Z"
-  },
-  {
     "id": "1860031938",
     "title": "OpenEMR",
     "url": "https://www.open-emr.org/",
@@ -473414,6 +473394,28 @@
     "createdAt": "2023-01-19T18:04:35.828Z"
   },
   {
+    "id": "1956701292",
+    "title": "AnySoftKeyboard - The Open Source Keyboard for Android",
+    "url": "https://anysoftkeyboard.github.io/",
+    "description": "Free, open source Android keyboard with multi-language support, themes, and privacy features.",
+    "domain": "anysoftkeyboard.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fanysoftkeyboard.github.io%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/AnySoftKeyboard/AnySoftKeyboard"
+    ],
+    "createdAt": "2026-12-05T15:40:16.378Z"
+  },
+  {
     "id": "555266689",
     "title": "AOKP Devices",
     "url": "http://aokp.co/devices",
@@ -480560,6 +480562,28 @@
     "createdAt": "2024-02-26T18:28:39.388Z"
   },
   {
+    "id": "1956699640",
+    "title": "FlorisBoard",
+    "url": "https://florisboard.org/",
+    "description": "An open-source keyboard for Android which respects your privacy. Currently in early-beta.",
+    "domain": "florisboard.org",
+    "cover": "https://florisboard.org/card.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/florisboard/florisboard"
+    ],
+    "createdAt": "2026-12-05T15:34:40.254Z"
+  },
+  {
     "id": "706281668",
     "title": "flowdriveai/flowpilot · GitHub",
     "url": "https://github.com/flowdriveai/flowpilot",
@@ -480695,7 +480719,8 @@
     "favorite": false,
     "category": "os-and-utilities",
     "subcategory": [
-      "Utility"
+      "Utility",
+      "Mobile Keyboard"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -481060,6 +481085,23 @@
     "createdAt": "2022-06-03T23:03:36.460Z"
   },
   {
+    "id": "1956698687",
+    "title": "FUTO Keyboard",
+    "url": "https://keyboard.futo.tech/",
+    "description": "FUTO Keyboard is a modern, privacy-focused keyboard that runs fully offline. Enjoy swipe typing, autocorrect, predictive text, and more—no internet connection required.",
+    "domain": "keyboard.futo.tech",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fkeyboard.futo.tech%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T15:33:23.331Z"
+  },
+  {
     "id": "398456160",
     "title": "Fvwm",
     "url": "https://www.fvwm.org/",
@@ -481275,6 +481317,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-19T17:56:30.852Z"
+  },
+  {
+    "id": "1956701815",
+    "title": "Gboard – the Google Keyboard",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin",
+    "description": "Fast and smart typing with Emojis, GIFs, and more",
+    "domain": "play.google.com",
+    "cover": "https://play-lh.googleusercontent.com/X64En0aW6jkvDnd5kr16u-YuUsoJ1W2cBzJab3CQ5lObLeQ3T61DpB7AwIoZ7uqgCn4",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T15:41:36.121Z"
   },
   {
     "id": "621376977",
@@ -482354,6 +482413,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-29T17:02:52.048Z"
+  },
+  {
+    "id": "1956698047",
+    "title": "HeliBorg/HeliBoard",
+    "url": "https://github.com/HeliBorg/HeliBoard",
+    "description": "Customizable and privacy-conscious open-source keyboard",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/d8fd4a47547d3ebf17a5505a30954bf05d1a66825b856a40e3b1817b413c8b3f/HeliBorg/HeliBoard",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T15:32:24.367Z"
   },
   {
     "id": "736034618",
@@ -483924,6 +484000,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-05T17:14:39.456Z"
+  },
+  {
+    "id": "1956702943",
+    "title": "klausw/hackerskeyboard",
+    "url": "https://github.com/klausw/hackerskeyboard",
+    "description": "Hacker's Keyboard (official)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0e93a62d258dcb203d3640f8823ea36304652bb2b0a416c73c5571f4c0208a04/klausw/hackerskeyboard",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T15:42:42.747Z"
   },
   {
     "id": "497053650",
@@ -488339,6 +488435,26 @@
     "createdAt": "2022-12-29T18:01:09.282Z"
   },
   {
+    "id": "498630488",
+    "title": "openboard-team/openboard · GitHub",
+    "url": "https://github.com/openboard-team/openboard",
+    "description": "Contribute to openboard-team/openboard development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/c87e3fd5809ca646fa7638ae6e7f32dfae97b7f405194081e2176150cd41e5f7/openboard-team/openboard",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2023-01-09T00:03:06.760Z"
+  },
+  {
     "id": "337391941",
     "title": "Openbox",
     "url": "http://openbox.org/wiki/Main_Page",
@@ -492194,6 +492310,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-27T16:21:54.727Z"
+  },
+  {
+    "id": "1956702207",
+    "title": "rkkr/simple-keyboard",
+    "url": "https://github.com/rkkr/simple-keyboard",
+    "description": "Contribute to rkkr/simple-keyboard development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/3ece4f92c0c9e4ce93f7b246d7636b7da7655f08aaaf30c01d71719b08554ff4/rkkr/simple-keyboard",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "Utility",
+      "Mobile Keyboard"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T15:42:08.428Z"
   },
   {
     "id": "570613448",
@@ -555863,8 +555999,13 @@
       "Online Networking Tools",
       "Internet Protocol"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/bluesky-social/atproto"
+    ],
     "createdAt": "2024-02-06T17:50:05.353Z"
   },
   {

@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1268
+**Total Bookmarks:** 1276
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -1380,7 +1380,6 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - ⭐ **[Hotkey Cheatsheet](https://hotkeycheatsheet.com/)** — Improve Your Productivity with Keyboard Shortcuts
 - ⭐ **[Wintoys](https://apps.microsoft.com/detail/9p8ltpgcbzxd?hl=en-US&gl=ES)** — Free download and install on Windows | Microsoft Store
 - [DevToys](https://devtoys.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DevToys-app/DevToys) — A Swiss Army knife for developers
-- [FossifyOrg/Keyboard · GitHub](https://github.com/FossifyOrg/Keyboard)
 - [mgth/LittleBigMouse](https://github.com/mgth/littlebigmouse) — DPI Aware mouse move across screens
 - [Micrsoft/PowerToys · GitHub](https://github.com/microsoft/PowerToys)
 - [Pointer Cue](https://labs.toybird.com/apps/pointer-cue/) — Toybird Labs
@@ -1397,6 +1396,17 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Voxmate](https://voxmate.com/) — an Android App for the Visually Impaired
 - [WCAG Color contrast checker](https://chromewebstore.google.com/detail/wcag-color-contrast-check/plnahcmalebffmaghcpcmpaciebdhgdf) — Chrome Web Store
 - [WebAIM](https://webaim.org/) — Web Accessibility In Mind
+
+### Mobile Keyboard
+- [AnySoftKeyboard](https://anysoftkeyboard.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AnySoftKeyboard/AnySoftKeyboard) — The Open Source Keyboard for Android
+- [FlorisBoard](https://florisboard.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/florisboard/florisboard)
+- [FossifyOrg/Keyboard · GitHub](https://github.com/FossifyOrg/Keyboard)
+- [FUTO Keyboard](https://keyboard.futo.tech/)
+- [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) — the Google Keyboard
+- [HeliBorg/HeliBoard](https://github.com/HeliBorg/HeliBoard)
+- [klausw/hackerskeyboard](https://github.com/klausw/hackerskeyboard)
+- [openboard-team/openboard · GitHub](https://github.com/openboard-team/openboard)
+- [rkkr/simple-keyboard](https://github.com/rkkr/simple-keyboard)
 
 ### Tool Lab App
 - [ElectroSmart](https://electrosmart.app/)
