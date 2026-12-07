@@ -3387,6 +3387,26 @@
     "createdAt": "2026-05-14T22:29:01.779Z"
   },
   {
+    "id": "1957997604",
+    "title": "Clipwing/skills: Claude Skills for video editing",
+    "url": "https://github.com/Clipwing/skills",
+    "description": "Claude Skills for video editing. Contribute to Clipwing/skills development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/4c464bbf15676aeee2c857c6f3b078d43a9fbd3c759a3d499b3329f72d494689/Clipwing/skills",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T21:45:03.172Z"
+  },
+  {
     "id": "1879893281",
     "title": "Cloudflare/clef · Hugging Face",
     "url": "https://huggingface.co/Cloudflare/clef",
@@ -203907,6 +203927,24 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-27T22:56:46.635Z"
+  },
+  {
+    "id": "1957698373",
+    "title": "GIFBloom — Reduce GIF Size Online, Free",
+    "url": "https://gifbloom.com/",
+    "description": "Free GIF compressor and optimizer: reduce GIF file size to a target in KB or MB without uploading. Batch process, compare results, download GIFs or a ZIP.",
+    "domain": "gifbloom.com",
+    "cover": "https://gifbloom.com/opengraph-image",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "Compressor"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T16:06:04.819Z"
   },
   {
     "id": "726291803",

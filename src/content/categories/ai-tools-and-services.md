@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 938
+**Total Bookmarks:** 939
 
 
 ## Agents & Automation
@@ -278,6 +278,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Caveman](https://caveman.so/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/juliusbrussee/caveman) — the token-efficient stack for agent-native development
 - [Claude SEO](https://claude-seo.md/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AgriciDaniel/claude-seo) — Free AI SEO Audit Tool for Claude Code
 - [claude-bughunter](https://elementalsouls.github.io/Claude-BugHunter/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/elementalsouls/Claude-BugHunter)
+- [Clipwing/skills](https://github.com/Clipwing/skills) — Claude Skills for video editing
 - [Context Mode](https://context-mode.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mksglu/context-mode) — The Control Plane for Coding Agents
 - [Diagram Design](https://diagramdesign.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cathrynlavery/diagram-design) — editorial diagrams your designer won't hate
 - [Elephant-Goldfish Model](https://egm.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/elephant-goldfish-model) — Draft and review with AI
