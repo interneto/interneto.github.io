@@ -137753,6 +137753,27 @@
     "createdAt": "2022-11-06T17:19:02.955Z"
   },
   {
+    "id": "1960114558",
+    "title": "jrouwe/JoltPhysics",
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/395341383/40c62306-e799-41a7-be43-6fa1887e4f9a",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Game Engine",
+      "Physics Engine"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: Library"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T16:15:04.057Z"
+  },
+  {
     "id": "404713816",
     "title": "JRuby.org",
     "url": "https://www.jruby.org/",
@@ -157445,6 +157466,26 @@
     "createdAt": "2022-10-12T00:27:14.236Z"
   },
   {
+    "id": "1960115561",
+    "title": "Recast Navigation: Recast Navigation",
+    "url": "https://recastnav.com/",
+    "description": null,
+    "domain": "recastnav.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Frecastnav.com%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Game Engine"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: Library"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T16:17:48.477Z"
+  },
+  {
     "id": "506220872",
     "title": "recent-files-obsidian · GitHub",
     "url": "https://github.com/tgrosinger/recent-files-obsidian",
@@ -165516,6 +165557,25 @@
     "createdAt": "2026-06-25T08:27:41.856Z"
   },
   {
+    "id": "1960114689",
+    "title": "TokisanGames/Terrain3D",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "description": "A high performance, editable terrain system for Godot 4",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/8d5cc08b9c7032099d5d390e08b3440847ea18defb0db9f40b4ae5c3f2405660/TokisanGames/Terrain3D",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Game Engine"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T16:15:29.776Z"
+  },
+  {
     "id": "494089035",
     "title": "tom79/nitterizeme · GitLab",
     "url": "https://framagit.org/tom79/nitterizeme",
@@ -172494,6 +172554,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-27T16:12:44.287Z"
+  },
+  {
+    "id": "1960115844",
+    "title": "Zylann/godot_voxel",
+    "url": "https://github.com/Zylann/godot_voxel",
+    "description": "Voxel module for Godot Engine",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/95eefba3fc14101a72c4f8bdd9d27833d7a503731c4e3b510b62de05126d274a/Zylann/godot_voxel",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Game Engine"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T16:18:33.596Z"
   },
   {
     "id": "466665210",
@@ -187716,6 +187795,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2019-10-01T23:08:31.000Z"
+  },
+  {
+    "id": "1960051867",
+    "title": "Minigen",
+    "url": "https://minigen.io/",
+    "description": null,
+    "domain": "minigen.io",
+    "cover": "https://minigenio.b-cdn.net/course-covers/4e3118b7-fe8d-4ada-80fe-d8e417131acd/64a047773437eaead7a98975bab6058561b688410a57b9b80b16edec6acbdb99__ThumbnailCourse.png?token=5JKYYXRv6HsnxNT5jMiIFw&expires=1796741988",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Learning Platforms",
+      "Academy",
+      "Coding Academy"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T14:54:54.340Z"
   },
   {
     "id": "287108022",
@@ -255627,6 +255724,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-21T19:28:26.959Z"
+  },
+  {
+    "id": "1960115055",
+    "title": "effekseer/Effekseer",
+    "url": "https://github.com/effekseer/Effekseer",
+    "description": "Contribute to effekseer/Effekseer development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/946b3db234272720699898f69bf0c7288122caa82a901f4096087cc4887e741f/effekseer/Effekseer",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "VFX Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T16:16:25.877Z"
   },
   {
     "id": "702107106",
@@ -527497,6 +527614,24 @@
       "https://github.com/iKenndac/Tofu"
     ],
     "createdAt": "2023-09-27T09:26:25.990Z"
+  },
+  {
+    "id": "1960190484",
+    "title": "TokScript - Video Transcript Downloader for TikTok, Reels & Shorts Transcripts Instantly",
+    "url": "https://tokscript.com/",
+    "description": "Generate TikTok transcripts, analyze videos, and unlock viral growth.",
+    "domain": "tokscript.com",
+    "cover": "https://tokscript.com/og-image.png",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager",
+      "Media Downloader",
+      "Captions dl"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T17:33:23.045Z"
   },
   {
     "id": "814201778",

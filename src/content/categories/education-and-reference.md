@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1377
+**Total Bookmarks:** 1378
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -642,6 +642,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [makigas.es](https://www.makigas.es/)
 - [media.ccc.de](https://media.ccc.de/#t=5)
 - [midudev 👨‍💻](https://midu.dev/) — Frontend, JavaScript, React, CSS, Performance
+- [Minigen](https://minigen.io/)
 - [objc.io](https://www.objc.io/)
 - [Programming Hub](https://www.programminghub.io/)
 - [Retos de Programación by MoureDev](https://retosdeprogramacion.com/) — Mejora tu lógica y portfolio

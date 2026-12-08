@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1379
+**Total Bookmarks:** 1380
 
 
 ## 2FA
@@ -233,6 +233,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Reddit Downloader](https://redds.tube/)
 - [Savesubs](https://savesubs.com/)
 - [Subtitle Downloader](https://www.vidpaw.com/subtitle-downloader)
+- [TokScript](https://tokscript.com/) — Video Transcript Downloader for TikTok, Reels & Shorts Transcripts Instantly
 - [Your subtitle](https://www.yousubtitles.com/)
 - [YouTube Live Stream Transcript](https://transcript-yt.com/youtube-live-stream-transcript?utm_source=chatgpt.com)
 - [YouTube Transcript](https://www.youtube-transcript.io/)
