@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1567
+**Total Bookmarks:** 1569
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -282,6 +282,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [NVIDIA Control Panel](https://www.microsoft.com/es-es/p/nvidia-control-panel/9nf8h0h7wmlt?activetab=pivot%3Aoverviewtab)
 - [NVIDIA drivers](https://www.nvidia.com/download/index.aspx)
 - [NVIDIA/open-gpu-kernel-modules · GitHub](https://github.com/NVIDIA/open-gpu-kernel-modules)
+- [Orbmu2k/nvidiaProfileInspector](https://github.com/Orbmu2k/nvidiaProfileInspector)
 - [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) — Unlock FP/BF16 instruction issue rate on Nvidia 3000's cards to their professional equivalents
 
 ### Keyboard Driver
@@ -489,6 +490,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 - [GitHub](https://github.com/readmet3xt-lab/foxhound) — readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub
 - [gookie-dev/g6shim](https://github.com/gookie-dev/g6shim) — Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation.
+- [larpcity/larp](https://github.com/larpcity/larp) — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
 - [LooperSalty/AnyXboxX](https://github.com/LooperSalty/AnyXboxX) — AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)
 - [mewiof/Holy-Interoperability](https://github.com/mewiof/Holy-Interoperability) — Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation.
 - [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) — Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)
@@ -1550,7 +1552,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [paru (AUR helper) · GitHub](https://github.com/morganamilo/paru)
 - [pip](https://pip.pypa.io/en/stable/) — package installer for Python
 - [pkgsrc](https://www.pkgsrc.org/)
-- [pnpm](https://pnpm.io/) — package manager
+- [pnpm](https://pnpm.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pnpm/pnpm) — package manager
 - [Poetry](https://python-poetry.org/) — Python dependency management and packaging made easy
 - [popey/unsnap · GitHub](https://github.com/popey/unsnap)
 - [Private Packagist](https://packagist.com/)

@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1377
+**Total Bookmarks:** 1379
 
 
 ## 2FA
@@ -235,6 +235,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Subtitle Downloader](https://www.vidpaw.com/subtitle-downloader)
 - [Your subtitle](https://www.yousubtitles.com/)
 - [YouTube Live Stream Transcript](https://transcript-yt.com/youtube-live-stream-transcript?utm_source=chatgpt.com)
+- [YouTube Transcript](https://www.youtube-transcript.io/)
 
 #### Image dl
 - ⭐ **[Bulk Image Downloader](https://bulkimagedownloader.com/)**
@@ -1314,6 +1315,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [VK](https://vk.com/)
 - [Weibo](https://weibo.com/index.php)
 - [WT.Social](https://wt.social/)
+- [Yo](https://justyo.co/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/YoAgain/yo) — It's that simple.
 
 #### Dev Social
 - [DEV.to](https://dev.to/)

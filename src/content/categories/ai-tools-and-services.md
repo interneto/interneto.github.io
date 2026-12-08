@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 939
+**Total Bookmarks:** 942
 
 
 ## Agents & Automation
@@ -46,6 +46,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [espressif/esp-claw](https://github.com/espressif/esp-claw) — ESP-Claw, a "Chat Coding" AI agent framework for IoT devices · GitHub
 - [EvoMap](https://evomap.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/EvoMap/evolver) — AI Self-Evolution Infrastructure
 - [Flue](https://flueframework.com/) — The Open Agent Framework
+- [Freehand](https://microsoft.github.io/FreeHand/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/FreeHand) — The Bitter Lesson Comes to Agent Harnesses
 - [geekan/MetaGPT · GitHub](https://github.com/geekan/MetaGPT)
 - [GitHub](https://github.com/router-for-me/CLIProxyAPI) — router-for-me/CLIProxyAPI · GitHub
 - [Graphify · the code knowledge graph for AI coding assistants](https://graphify.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Graphify-Labs/graphify)
@@ -89,6 +90,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [StarNet](https://starnetos.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/androoAGI/starnet) — Give your AI a world to work in
 - [SuperAGI](https://superagi.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TransformerOptimus/SuperAGI) — Build, Manage & Run Autonomous AI Agents
 - [Swarms AI](https://www.swarms.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kyegomez/swarms) — Multi-Agent Framework & Agent Marketplace
+- [Teros · Create and share your company's AI agents](https://teros.ai/en) / [![GitHub](/img/software/apps/github.svg)](https://github.com/teros-hq/teros)
 - [Tobira](https://tobira.ai/) — AI Agent Network
 - [Univer](https://univer.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dream-num/univer)
 - [XERJ.ai](https://xerj.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xerj-org/xerj) — the search engine built for AI agents
@@ -126,6 +128,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [DeepSeek TUI · 深度求索 终端](https://deepseek-tui.com/en) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Hmbown/DeepSeek-TUI)
 - [Delta](https://delta.dev/) — A Multiplayer Environment for Coding with Agents
 - [Devin](https://devin.ai/)
+- [earshot](https://leonxlnx.github.io/earshot-site/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Leonxlnx/earshot) — sound effects for coding agents
 - [ECC Tools](https://ecc.tools/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/affaan-m/everything-claude-code) — Open Agent Harness System for GitHub App Automation and Security
 - [Emdash](https://www.emdash.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/generalaction/emdash)
 - [Freebuff](https://freebuff.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CodebuffAI/freebuff) — the free coding agent (free Claude Code, Codex, Cursor & Lovable alternative)

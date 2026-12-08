@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1276
+**Total Bookmarks:** 1277
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -1330,6 +1330,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [IncludeOS](https://www.includeos.org/) — Run your application with zero overhead
 - [KernelSU](https://kernelsu.org/)
 - [littlekernel/lk](https://github.com/littlekernel/lk) — LK embedded kernel
+- [MisaZhu/ewokos](https://github.com/MisaZhu/ewokos) — A microkernel os for edge computing and AI, well ported on many platforms
 - [openharmony/kernel_liteos_m · GitHub](https://github.com/openharmony/kernel_liteos_m)
 - [Plan 9 Foundation](https://p9f.org/)
 - [Solaris](http://www.osdata.com/oses/solaris.htm)

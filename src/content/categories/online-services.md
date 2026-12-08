@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5770
+**Total Bookmarks:** 5771
 
 
 ## Biography
@@ -5654,6 +5654,7 @@ description: Search engines, web directories, software directories, corporations
 - [GNU Taler](https://www.taler.net/en/) — Taxable Anonymous Libre Electronic Resources
 - [juspay/hyperswitch · GitHub](https://github.com/juspay/hyperswitch)
 - [Lightspark](https://www.lightspark.com/) — Global Payments Platform | Instant Bitcoin & Fiat Transfers
+- [Malum](https://malum.to/)
 - [NOWPayments](https://nowpayments.io/) — Accept Crypto Payments as a Business
 - [OxaPay](https://oxapay.com/) — Crypto Payment Gateway for Businesses & Developers
 - [Razorpay](https://razorpay.com/) — Best Payment Solution for Online Payments India

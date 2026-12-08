@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2855
+**Total Bookmarks:** 2858
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -1530,6 +1530,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [filippov112/obsidian-sortable-tables](https://github.com/filippov112/obsidian-sortable-tables) — A plugin for Obsidian that adds the ability to interactively sort Markdown tables in preview mode.
 - [Fle-tree-alternative · GitHub](https://github.com/ozntel/file-tree-alternative)
 - [friend-tracker · GitHub](https://github.com/buzzguy/friend-tracker)
+- [GD4AI/obsidian-llm-wiki](https://github.com/gd4ai/obsidian-llm-wiki) — Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy.
 - [gemmy · GitHub](https://github.com/ericaxu/Gemmy)
 - [globaloe · GitHub](https://github.com/shlemiel/globaloe)
 - [grappling-hook · GitHub](https://github.com/chrisgrieser/grappling-hook)
@@ -1774,6 +1775,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [RescueTime-Obsidian · GitHub](https://github.com/Tatz884/RescueTime-Obsidian)
 - [reveal-active-file-button-plugin · GitHub](https://github.com/claremacrae/reveal-active-file-button-plugin)
 - [roovo/obsidian-card-board · GitHub](https://github.com/roovo/obsidian-card-board)
+- [sandsaber/Grimoire](https://github.com/sandsaber/Grimoire) — Local-first AI agents for your Obsidian vault
 - [screengarden-obsidian · GitHub](https://github.com/screendotgarden/screengarden-obsidian)
 - [shimmering-obsidian · GitHub](https://github.com/chrisgrieser/shimmering-obsidian)
 - [shun-liang/yt2doc](https://github.com/shun-liang/yt2doc) — YouTube, Apple Podcast (and more) to readable Markdown.
@@ -1895,6 +1897,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [anburocky3/bootstrap5-snippets · GitHub](https://github.com/anburocky3/bootstrap5-snippets)
 - [arciisine/vscode-chronicler · GitHub](https://github.com/arciisine/vscode-chronicler)
 - [bash-lsp/bash-language-server · GitHub](https://github.com/bash-lsp/bash-language-server)
+- [battlecook/vscode-omni-viewer](https://github.com/battlecook/vscode-omni-viewer) — A comprehensive audio, image, video, CSV, and JSONL viewer extension for VSCode and Cursor.
 - [biomejs/biome](https://github.com/biomejs/biome) — Toolchain of the web
 - [bmewburn/vscode-intelephense · GitHub](https://github.com/bmewburn/vscode-intelephense)
 - [Bootstrap extension](https://bootstrap-extension.com/)

@@ -5059,6 +5059,28 @@
     "createdAt": "2026-08-04T17:13:24.076Z"
   },
   {
+    "id": "1957997706",
+    "title": "earshot: sound effects for coding agents",
+    "url": "https://leonxlnx.github.io/earshot-site/",
+    "description": "Your coding agent can now make sound. It asks in plain words and earshot makes the sound effect. All 922 sounds can be played on this page.",
+    "domain": "leonxlnx.github.io",
+    "cover": "https://leonxlnx.github.io/earshot-site/assets/earshot-v1-poster.jpg",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Coding Agent"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Leonxlnx/earshot"
+    ],
+    "createdAt": "2026-12-06T21:45:26.021Z"
+  },
+  {
     "id": "1669577597",
     "title": "ECC Tools - Open Agent Harness System for GitHub App Automation and Security",
     "url": "https://ecc.tools/",
@@ -6218,6 +6240,28 @@
       "https://github.com/CodebuffAI/freebuff"
     ],
     "createdAt": "2026-08-21T12:44:58.022Z"
+  },
+  {
+    "id": "1959982430",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "description": "A shell, its own memory, and a meter. Better, cheaper, and faster on frontier models: the Bitter Lesson comes to agent harnesses.",
+    "domain": "microsoft.github.io",
+    "cover": "https://microsoft.github.io/FreeHand/social-preview.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/microsoft/FreeHand"
+    ],
+    "createdAt": "2026-12-08T14:04:30.798Z"
   },
   {
     "id": "1955662706",
@@ -16929,6 +16973,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-04T15:32:08.232Z"
+  },
+  {
+    "id": "1960022162",
+    "title": "Teros · Create and share your company's AI agents",
+    "url": "https://teros.ai/en",
+    "description": "Teros is the operating system where your entire company creates and shares AI agents. Use it in the cloud or install it for free on your own server.",
+    "domain": "teros.ai",
+    "cover": "https://teros.ai/og/teros-en.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/teros-hq/teros"
+    ],
+    "createdAt": "2026-12-08T14:30:37.866Z"
   },
   {
     "id": "1011196953",
@@ -121218,6 +121284,27 @@
     "createdAt": "2021-12-07T19:39:30.802Z"
   },
   {
+    "id": "1959689751",
+    "title": "battlecook/vscode-omni-viewer: A comprehensive audio, image, video, CSV, and JSONL viewer extension for VSCode and Cursor.",
+    "url": "https://github.com/battlecook/vscode-omni-viewer",
+    "description": "A comprehensive audio, image, video, CSV, and JSONL viewer extension for VSCode and Cursor. - battlecook/vscode-omni-viewer",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/67c407fa98a228f262699e1b0a6c42da8e71b61e4c8837367167d5391255a1e5/battlecook/vscode-omni-viewer",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "IDE Extension",
+      "VS Code Extension"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T05:25:37.615Z"
+  },
+  {
     "id": "1131787419",
     "title": "BBEdit 15 - Bare Bones Software",
     "url": "https://www.barebones.com/products/bbedit/",
@@ -132192,6 +132279,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-22T01:41:26.483Z"
+  },
+  {
+    "id": "1959689262",
+    "title": "GD4AI/obsidian-llm-wiki: Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy.",
+    "url": "https://github.com/gd4ai/obsidian-llm-wiki",
+    "description": "Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy",
+    "domain": "github.com",
+    "cover": "https://raw.githubusercontent.com/GD4AI/obsidian-llm-wiki/main/docs/assets/llm_wiki_banner.webp",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "IDE Extension",
+      "Obsidian Plugin"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T05:23:47.288Z"
   },
   {
     "id": "373910941",
@@ -158958,6 +159066,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-26T20:20:35.346Z"
+  },
+  {
+    "id": "1959690148",
+    "title": "sandsaber/Grimoire: Local-first AI agents for your Obsidian vault",
+    "url": "https://github.com/sandsaber/Grimoire",
+    "description": "Local-first AI agents for your Obsidian vault. Contribute to sandsaber/Grimoire development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/1d50998a7130a03b55d893b57647f9d8b7f0b3a10346632101ec590753ce8f42/sandsaber/Grimoire",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "IDE Extension",
+      "Obsidian Plugin"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T05:27:06.040Z"
   },
   {
     "id": "409911271",
@@ -217077,6 +217206,24 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-25T01:39:11.476Z"
+  },
+  {
+    "id": "1957697565",
+    "title": "Coloring rainbow - Free printable coloring pages for kids",
+    "url": "https://coloringrainbow.com/",
+    "description": "Find original Santa, Christmas tree and dinosaur coloring pages. Preview, download PNG or print-ready A4 and US Letter PDFs, and color at home or in class.",
+    "domain": "coloringrainbow.com",
+    "cover": "https://coloringrainbow.com/og.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Educational",
+      "Drawing Games"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-06T16:05:01.551Z"
   },
   {
     "id": "287108660",
@@ -291712,6 +291859,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-01-28T13:48:52.885Z"
+  },
+  {
+    "id": "1959367550",
+    "title": "ÆSBOE · Subwhere AR subway app and music apps",
+    "url": "https://aesboe.com/",
+    "description": "ÆSBOE makes apps in Stockholm: Subwhere shows the subway trains beneath your feet in AR. Plus VISCERA, PNEUMA and Kaleidophone, music instruments for iPhone.",
+    "domain": "aesboe.com",
+    "cover": "https://aesboe.com/img/og-aesboe.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Music Tool App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-07T23:43:58.653Z"
   },
   {
     "id": "1870371846",
@@ -421480,6 +421645,24 @@
     "createdAt": "2019-06-22T13:02:08.000Z"
   },
   {
+    "id": "1959465153",
+    "title": "Malum",
+    "url": "https://malum.to/",
+    "description": "Malum is a payments platform for everyone. Accept card payments risk free, no chargebacks, no questions asked, get paid in crypto instantly.",
+    "domain": "malum.to",
+    "cover": "https://cdn.malum.to/assets/img/malum-header.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Online App",
+      "Payment Gateways"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T01:55:38.498Z"
+  },
+  {
     "id": "1010462406",
     "title": "MalwareDB",
     "url": "https://malwaredb.net/",
@@ -487181,6 +487364,26 @@
     "createdAt": "2021-01-08T21:32:36.000Z"
   },
   {
+    "id": "1960048725",
+    "title": "MisaZhu/ewokos: A microkernel os for edge computing and AI, well ported on many platforms",
+    "url": "https://github.com/MisaZhu/ewokos",
+    "description": "A microkernel os for edge computing and AI, well ported on many platforms - MisaZhu/ewokos",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/cc19a28c2ab08990a33ee2ae08fe70e6bc30cc4bc224084c91c99c2c7a144a31/MisaZhu/ewokos",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Kernel"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T14:50:24.624Z"
+  },
+  {
     "id": "287102936",
     "title": "MIUI 12",
     "url": "https://en.miui.com/",
@@ -530113,6 +530316,31 @@
     "createdAt": "2021-04-05T03:32:14.000Z"
   },
   {
+    "id": "1959243077",
+    "title": "Yo – It's that simple.",
+    "url": "https://justyo.co/",
+    "description": null,
+    "domain": "justyo.co",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fjustyo.co%2F",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Social Network",
+      "Social Media"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Device: Mobile",
+      "OS Compatibility: Android",
+      "OS Compatibility: iOS"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/YoAgain/yo"
+    ],
+    "createdAt": "2026-12-07T21:15:32.961Z"
+  },
+  {
     "id": "287099959",
     "title": "YOPmail",
     "url": "https://yopmail.com/en/",
@@ -530444,6 +530672,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-12-13T18:23:05.814Z"
+  },
+  {
+    "id": "1959937293",
+    "title": "YouTube Transcript",
+    "url": "https://www.youtube-transcript.io/",
+    "description": "Generate YouTube transcripts instantly with our free tool. Extract and download video transcripts effortlessly. Perfect for accessibility, SEO, and content creation.",
+    "domain": "www.youtube-transcript.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.youtube-transcript.io%2F",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager",
+      "Media Downloader",
+      "Captions dl"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T13:05:24.687Z"
   },
   {
     "id": "287101902",
@@ -544674,6 +544920,27 @@
     "createdAt": "2026-10-30T22:09:58.955Z"
   },
   {
+    "id": "1959462637",
+    "title": "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "url": "https://github.com/larpcity/larp",
+    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. - larpcity/larp",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0b1a7732ad33ab165fa36d887d7d03e2b82f616f6c1e3500c8d41f58bf9e67f8/larpcity/larp",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T01:47:56.314Z"
+  },
+  {
     "id": "287102926",
     "title": "LDPlayer",
     "url": "https://www.ldplayer.net/",
@@ -549345,6 +549612,26 @@
     "createdAt": "2021-05-30T18:27:54.000Z"
   },
   {
+    "id": "1960052692",
+    "title": "Orbmu2k/nvidiaProfileInspector",
+    "url": "https://github.com/Orbmu2k/nvidiaProfileInspector",
+    "description": "Contribute to Orbmu2k/nvidiaProfileInspector development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/1f799d19dd4423c693573e7415011f090fa8c55d2e0b6337188e2e69202220e0/Orbmu2k/nvidiaProfileInspector",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Driver",
+      "GPU Driver"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T14:57:00.714Z"
+  },
+  {
     "id": "664721040",
     "title": "OrbStack · Fast, light, simple Docker & Linux on macOS",
     "url": "https://orbstack.dev/",
@@ -550538,8 +550825,13 @@
       "Software Manager",
       "Package Manager"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/pnpm/pnpm"
+    ],
     "createdAt": "2022-06-15T18:11:43.113Z"
   },
   {
@@ -565477,6 +565769,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-03-22T01:33:39.773Z"
+  },
+  {
+    "id": "1958916617",
+    "title": "GEOamongus · Mapa interactivo de ciudades de España",
+    "url": "https://geoamongus.lovable.app/",
+    "description": "Geografía entre nosotros: datos urbanos de las ciudades españolas en un mapa oscuro e interactivo.",
+    "domain": "geoamongus.lovable.app",
+    "cover": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_30mbyx30q2898rffc9647hef9v/81e6830d9cff2b25d7227cd441de116f_1796551354351.png",
+    "favorite": false,
+    "category": "travel-and-location",
+    "subcategory": [
+      "Maps",
+      "Geographic Maps"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-07T17:27:22.227Z"
   },
   {
     "id": "287101466",

@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 813
+**Total Bookmarks:** 814
 
 
 ## Games
@@ -301,6 +301,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Vim Royale](https://www.vimroyale.com/)
 
 #### Drawing Games
+- [Coloring rainbow](https://coloringrainbow.com/) — Free printable coloring pages for kids
 - [Drawasaurus](https://www.drawasaurus.org/)
 - [Drawing Game](https://www.drawandguess.com/)
 - [Gartic.io](https://gartic.io/)
