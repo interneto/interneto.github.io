@@ -232694,6 +232694,23 @@
     "createdAt": "2022-03-26T17:37:58.581Z"
   },
   {
+    "id": "1961276555",
+    "title": "Health Connect – Apps on Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata",
+    "description": "A simple way to share data between health, fitness, and wellbeing apps",
+    "domain": "play.google.com",
+    "cover": "https://play-lh.googleusercontent.com/i-Hg2OdvwgRlkY5eBHERgSpEgUS8HCBxYIVtkG_wXKApMr9UvyhHnQgwF4yqtK8fFXlhH3jRxyM-CPzSKszN9g=w240-h480",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Physical Activity",
+      "Fitness Tracker"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T15:46:15.371Z"
+  },
+  {
     "id": "287110241",
     "title": "Healthfully",
     "url": "https://healthfully.com/",

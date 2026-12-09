@@ -5,7 +5,7 @@ description: Workouts, wellness, and health tracking
 
 # Health & Fitness
 
-**Total Bookmarks:** 382
+**Total Bookmarks:** 383
 
 - [Alma](https://www.alma.food/) — Your Nutrition Companion | Track, Learn & Discover Food
 - [Barbell Medicine](https://www.barbellmedicine.com/) — Science-Based Coaching & Nutrition
@@ -354,6 +354,7 @@ description: Workouts, wellness, and health tracking
 - [Enjoying FOSS / Feeel · GitLab](https://gitlab.com/enjoyingfoss/feeel)
 - [Garmin Connect](https://connect.garmin.com/)
 - [Geovelo](https://geovelo.app/en/) — Ride serenely and impact the decisions of new bike paths in your city
+- [Health Connect](https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata) — Apps on Google Play
 - [INTVL](https://www.intvl.com.au/)
 - [Nike Run Club App](https://www.nike.com/nrc-app)
 - [OneRep](https://www.onerep.life/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/an2tha/onerep) — Workout, Food and Progress Tracker in One App
