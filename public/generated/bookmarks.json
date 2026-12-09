@@ -13406,6 +13406,25 @@
     "createdAt": "2026-01-24T19:55:35.556Z"
   },
   {
+    "id": "1961062804",
+    "title": "OpenCLI — Turn Any Website into a CLI & Automate Chrome for AI Agents",
+    "url": "https://opencli.info/",
+    "description": "Open-source browser automation CLI (32k+ GitHub stars). Reuse your logged-in Chrome across 170+ built-in site adapters or any webpage — zero cookie setup, built for Claude Code, Cursor, and AI agents.",
+    "domain": "opencli.info",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fopencli.info%2F",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [
+      "https://github.com/jackwener/OpenCLI"
+    ],
+    "createdAt": "2026-12-09T13:52:58.395Z"
+  },
+  {
     "id": "1237483049",
     "title": "OpenCode | The open source AI coding agent",
     "url": "https://opencode.ai/",
@@ -501165,6 +501184,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-10-01T20:20:44.588Z"
+  },
+  {
+    "id": "1961062526",
+    "title": "Decepticon — The agent harness for security research",
+    "url": "https://decepticon.red/",
+    "description": "Coordinate specialist agents, tools, infrastructure, and evidence inside the scope you approve. Decepticon is a Bitter Security product.",
+    "domain": "decepticon.red",
+    "cover": "https://decepticon.red/opengraph-image?a0841362c7713651",
+    "favorite": false,
+    "category": "security-and-privacy",
+    "subcategory": [
+      "Security & Testing",
+      "PenTesting"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/BitterSecurity/Decepticon"
+    ],
+    "createdAt": "2026-12-09T13:52:33.520Z"
   },
   {
     "id": "287105160",

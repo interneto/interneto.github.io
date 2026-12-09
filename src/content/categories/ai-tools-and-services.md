@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 944
+**Total Bookmarks:** 945
 
 
 ## Agents & Automation
@@ -73,6 +73,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [NVIDIA OpenShell](https://www.nvidia.com/en-us/ai/openshell/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIA/OpenShell) — Open, Secure Runtime for AI Agents
 - [Open Source Grok Bot](https://mausbot.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/milind-soni/OpenMausBot) — MausBot, your team of AI bots
 - [OpenBot](https://www.copilotkit.ai/openbot) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CopilotKit/OpenBot)
+- [OpenCLI](https://opencli.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jackwener/OpenCLI) — Turn Any Website into a CLI & Automate Chrome for AI Agents
 - [OpenSRE](https://www.opensre.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tracer-Cloud/opensre) — Open-Source AI SRE Agent Framework
 - [Orkas](https://orkas.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Orkas-AI/Orkas) — Direct your AI team by chat, and scale your business.
 - [Paca](https://paca-ai.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Paca-AI/paca) — Humans and AI agents, one Scrum team
