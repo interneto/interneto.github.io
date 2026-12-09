@@ -136219,6 +136219,27 @@
     "createdAt": "2023-04-02T16:19:37.868Z"
   },
   {
+    "id": "1961486522",
+    "title": "Husky",
+    "url": "https://typicode.github.io/husky/",
+    "description": "Git hooks made easy",
+    "domain": "typicode.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Ftypicode.github.io%2Fhusky%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Version Control System"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/typicode/husky"
+    ],
+    "createdAt": "2026-12-09T20:19:14.032Z"
+  },
+  {
     "id": "664935677",
     "title": "HxD - mh-nexus",
     "url": "https://mh-nexus.de/en/hxd/",
@@ -146936,6 +146957,23 @@
       "https://github.com/nuejs/nue"
     ],
     "createdAt": "2023-09-18T17:31:18.217Z"
+  },
+  {
+    "id": "1961483917",
+    "title": "Nukesor/pueue: :stars: Manage your shell commands.",
+    "url": "https://github.com/Nukesor/pueue",
+    "description": ":stars: Manage your shell commands. Contribute to Nukesor/pueue development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/ebb300d127aa421c8776310a9ac45600736748a0db4d178a72d00f996499640d/Nukesor/pueue",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Terminal Emulator",
+      "Command-Line Shell"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T20:13:45.839Z"
   },
   {
     "id": "648411471",
@@ -166816,25 +166854,6 @@
     "createdAt": "2020-12-16T15:15:06.000Z"
   },
   {
-    "id": "850651964",
-    "title": "typicode/husky: Git hooks made easy 🐶 woof!",
-    "url": "https://github.com/typicode/husky",
-    "description": "Git hooks made easy 🐶 woof! Contribute to typicode/husky development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/fac21bce053bcbf2200ee39de576a294c1f5d08abd9e509eea24ee88d6fe48d7/typicode/husky",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Git Client"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-09-09T00:32:22.869Z"
-  },
-  {
     "id": "386840969",
     "title": "TYPO3 Project and Governance — Democratic Open Source",
     "url": "https://typo3.org/",
@@ -170850,6 +170869,27 @@
     "createdAt": "2023-11-12T14:11:04.990Z"
   },
   {
+    "id": "1961305754",
+    "title": "Worktrunk",
+    "url": "https://worktrunk.dev/",
+    "description": "CLI for Git worktree management, designed for parallel AI agent workflows.",
+    "domain": "worktrunk.dev",
+    "cover": "https://worktrunk.dev/assets/social/social-card.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Version Control System"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/max-sixty/worktrunk"
+    ],
+    "createdAt": "2026-12-09T16:09:59.441Z"
+  },
+  {
     "id": "1427218964",
     "title": "World of Rocq",
     "url": "https://rocq-prover.org/",
@@ -173460,6 +173500,24 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2019-09-27T19:52:23.000Z"
+  },
+  {
+    "id": "1961338134",
+    "title": "Agentic Engineering Playbook | Steve Kinney",
+    "url": "https://stevekinney.com/courses/agentic-engineering-playbook",
+    "description": "Build and ship Narrowleaf with coding agents. Learn to scope work, review designs, run tasks in parallel, and prove what reached production.",
+    "domain": "stevekinney.com",
+    "cover": "https://stevekinney.com/courses/agentic-engineering-playbook/open-graph.jpg?v=b4d34599aae8f2e8",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Learning Platforms",
+      "Academy",
+      "Coding Academy"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T16:49:08.334Z"
   },
   {
     "id": "287109016",
@@ -222606,6 +222664,28 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-23T00:14:37.509Z"
+  },
+  {
+    "id": "1961423986",
+    "title": "MAKO: Frame Generation, Scaling, and Shaders for SteamOS and Linux",
+    "url": "https://mako-fg.app/",
+    "description": "MAKO brings frame generation, spatial scaling, and per-game shader effects to Steam Deck, SteamOS, and desktop Linux through Decky and Vulkan.",
+    "domain": "mako-fg.app",
+    "cover": "https://mako-fg.app/og.png?v=1f18e7ab",
+    "favorite": true,
+    "category": "gaming",
+    "subcategory": [
+      "Gaming Utilities"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "❤️"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/eugeniosegala/MAKO"
+    ],
+    "createdAt": "2026-12-09T18:51:13.045Z"
   },
   {
     "id": "650039552",
@@ -349863,6 +349943,23 @@
     "createdAt": "2022-03-24T17:35:57.831Z"
   },
   {
+    "id": "1961348295",
+    "title": "Linear – The system for product development",
+    "url": "https://linear.app/homepage",
+    "description": "Purpose-built for planning and building products with AI agents.",
+    "domain": "linear.app",
+    "cover": "https://linear.app/static/og/homepage.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Team Collaboration",
+      "Project Management Tool"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T17:05:09.566Z"
+  },
+  {
     "id": "378818336",
     "title": "LINER",
     "url": "https://getliner.com/en",
@@ -358734,6 +358831,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-19T17:06:34.555Z"
+  },
+  {
+    "id": "1961299394",
+    "title": "stevekinney/narrowleaf",
+    "url": "https://github.com/stevekinney/narrowleaf",
+    "description": "Contribute to stevekinney/narrowleaf development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/87ba26398e7b08cd7289849e9fe14e4f24d17e6db54c39ad26c26e20088d5903/stevekinney/narrowleaf",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Time & Tasks",
+      "GTD App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T16:03:44.460Z"
   },
   {
     "id": "1028132942",
@@ -400966,6 +401080,31 @@
     "createdAt": "2019-05-08T22:37:45.000Z"
   },
   {
+    "id": "1961420073",
+    "title": "GH Archive",
+    "url": "https://www.gharchive.org/",
+    "description": "GH Archive is a project to record the public GitHub timeline, archive it, and make it easily accessible for further analysis.",
+    "domain": "www.gharchive.org",
+    "cover": "https://gems.github.com/octocat.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Text Platform",
+      "Coding Platform",
+      "Source-Code Hosting",
+      "GitHub"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/igrigorik/gharchive.org"
+    ],
+    "createdAt": "2026-12-09T18:40:23.336Z"
+  },
+  {
     "id": "287099838",
     "title": "Ghost.org",
     "url": "https://ghost.org/",
@@ -401967,6 +402106,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-02-24T22:45:14.000Z"
+  },
+  {
+    "id": "1961416994",
+    "title": "GitHub Innovation Graph",
+    "url": "https://innovationgraph.github.com/",
+    "description": "Explore a universe of data about how the world is building software together on GitHub.",
+    "domain": "innovationgraph.github.com",
+    "cover": "https://innovationgraph.github.com/img/innovation_graph.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Text Platform",
+      "Coding Platform",
+      "Source-Code Hosting",
+      "GitHub"
+    ],
+    "tags": [
+      "Web: Database"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T18:35:44.992Z"
   },
   {
     "id": "630971836",

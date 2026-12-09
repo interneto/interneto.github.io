@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2863
+**Total Bookmarks:** 2865
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2227,7 +2227,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [TMate SubGit](https://subgit.com/)
 - [TortoiseGit](https://tortoisegit.org/)
 - [Tributary · Git, beautifully clear](https://shikoko.github.io/tributary/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shikoko/tributary)
-- [typicode/husky](https://github.com/typicode/husky) — Git hooks made easy 🐶 woof!
 - [Vershd Git GUI](https://vershd.io/)
 - [Working Copy](https://workingcopyapp.com/)
 - [Working Copy](https://workingcopy.app/)
@@ -2698,6 +2697,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [fish shell](https://fishshell.com/)
 - [google/zx](https://github.com/google/zx) — A tool for writing better scripts
 - [mvdan/sh](https://github.com/mvdan/sh) — A shell parser, formatter, and interpreter with bash support
+- [Nukesor/pueue](https://github.com/Nukesor/pueue) — :stars: Manage your shell commands.
 - [Nushell](https://www.nushell.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nushell/nushell)
 - [Old Man Programmer / Tree · GitLab](https://gitlab.com/OldManProgrammer/unix-tree)
 - [PowerShell](https://docs.microsoft.com/en-us/powershell) — Microsoft
@@ -3054,6 +3054,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Git](https://git-scm.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/git/git)
 - [Git Large File Storage](https://git-lfs.com/)
 - [gitster/git · GitHub](https://github.com/gitster/git)
+- [Husky](https://typicode.github.io/husky/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/typicode/husky)
 - [Kallithea](https://kallithea-scm.org/)
 - [kata カタ](https://www.katatracker.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kenn-io/kata) — kata カタ
 - [libgit2](https://libgit2.org/)
@@ -3072,3 +3073,4 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Sturdy](https://getsturdy.com/) — Code collaboration
 - [TortoiseSVN](https://tortoisesvn.net/)
 - [Unfuddle STACK](https://unfuddle.com/) — GIT and SVN Hosting
+- [Worktrunk](https://worktrunk.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/max-sixty/worktrunk)

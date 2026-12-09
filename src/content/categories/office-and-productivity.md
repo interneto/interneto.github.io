@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1236
+**Total Bookmarks:** 1238
 
 
 ## Academic Research Tools
@@ -871,6 +871,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Kanban Project Management Software](https://kanboard.org/)
 - [Kantree.io](https://kantree.io/index)
 - [Leantime](https://leantime.io/) — Open Source Project Management
+- [Linear](https://linear.app/homepage) — The system for product development
 - [LogicalDOC](https://www.logicaldoc.us/en-us/)
 - [Magnifi](https://magnifi.space/) — Project Management Your Whole Team Understands
 - [Microsoft Project Management Software](https://www.microsoft.com/en-us/microsoft-365/project/project-management-software?rtc=1)
@@ -1045,6 +1046,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Productivie](https://www.productivie.com/app) — Boost Focus & Customize Your Productivity Workspace
 - [ransome1/sleek · GitHub](https://github.com/ransome1/sleek)
 - [Remember The Milk](https://www.rememberthemilk.com/)
+- [stevekinney/narrowleaf](https://github.com/stevekinney/narrowleaf)
 - [Super Productivity](https://super-productivity.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/super-productivity/super-productivity)
 - [Superlist](https://www.superlist.com/) — Home to all your lists
 - [Taskable](https://taskablehq.com/)

@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 814
+**Total Bookmarks:** 815
 
 
 ## Games
@@ -617,6 +617,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Wordle.today](https://wordle.today/)
 
 ## Gaming Utilities
+- ⭐ **[MAKO](https://mako-fg.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/eugeniosegala/MAKO) — Frame Generation, Scaling, and Shaders for SteamOS and Linux
 - [PSX-Place](https://www.psx-place.com/)
 - [Wand](https://wand.com/) — Make Gaming Magical
 
