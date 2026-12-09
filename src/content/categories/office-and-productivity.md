@@ -303,7 +303,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - ⭐ **[ArchiveBox](https://archivebox.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/ArchiveBox/ArchiveBox)
 - ⭐ **[elink.io](https://elink.io/)**
 - ⭐ **[Grimoire](https://grimoire.pro/)**
-- ⭐ **[Karakeep](https://karakeep.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/karakeep-app/karakeep)
+- ⭐ **[Karakeep](https://karakeep.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/karakeep-app/karakeep)
 - ⭐ **[LinkAce](https://www.linkace.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Kovah/LinkAce)
 - ⭐ **[Linkwarden](https://linkwarden.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/linkwarden/linkwarden) — Bookmarks, Evolved
 - ⭐ **[minimarks.io](https://get.minimarks.io/)**

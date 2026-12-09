@@ -6514,6 +6514,23 @@
     "createdAt": "2023-02-13T21:59:16.347Z"
   },
   {
+    "id": "1960370827",
+    "title": "Gen.new: AI Image Generator, AI Video Generator & AI Chat",
+    "url": "https://gen.new/",
+    "description": "Create and edit with AI in one workspace. Chat with agents, generate images, video, audio and 3D assets, and organize your ideas on an infinite canvas.",
+    "domain": "gen.new",
+    "cover": "https://gen.new/social-preview-orb-v2.jpg",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "AI Chat Platforms"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T21:16:11.372Z"
+  },
+  {
     "id": "683922648",
     "title": "Genmo - Create videos and images with AI.",
     "url": "https://www.genmo.ai/",
@@ -13731,6 +13748,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-07T03:54:19.863Z"
+  },
+  {
+    "id": "1960536493",
+    "title": "OpenWorker — Put AI to work.",
+    "url": "https://openworker.com/",
+    "description": "OpenWorker is an AI agent that runs on your own computer, works in your everyday tools, and turns what you ask into finished deliverables — checking in before anything important. Free, open source, bring your own model.",
+    "domain": "openworker.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fopenworker.com%2F",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Personal AI Assistants"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/andrewyng/openworker"
+    ],
+    "createdAt": "2026-12-09T00:49:39.943Z"
   },
   {
     "id": "1887058819",
@@ -58909,6 +58948,31 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-11-28T15:13:11.000Z"
+  },
+  {
+    "id": "1960536748",
+    "title": "Helm",
+    "url": "https://helm.sh/",
+    "description": "The package manager for Kubernetes",
+    "domain": "helm.sh",
+    "cover": "https://helm.sh/img/helm-social-card.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "Software Development Company",
+      "DevOps"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/helm/helm"
+    ],
+    "createdAt": "2026-12-09T00:50:38.941Z"
   },
   {
     "id": "1360771621",
@@ -162187,6 +162251,27 @@
     "createdAt": "2021-09-12T01:54:47.492Z"
   },
   {
+    "id": "1960519101",
+    "title": "StarRocks | A High-Performance Analytical Database",
+    "url": "https://www.starrocks.io/",
+    "description": "StarRocks offers the next generation of real-time SQL engines for enterprise-scale analytics. Learn how we make it easy to deliver real-time analytics.",
+    "domain": "www.starrocks.io",
+    "cover": "https://www.starrocks.io/21782839.fs1.hubspotusercontent-na1.net/hubfs/21782839/banner-img.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Database Management"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/StarRocks/starrocks"
+    ],
+    "createdAt": "2026-12-09T00:03:58.640Z"
+  },
+  {
     "id": "405830697",
     "title": "Starship: Cross-Shell Prompt",
     "url": "https://starship.rs/",
@@ -235627,6 +235712,23 @@
     "createdAt": "2023-02-07T16:07:59.486Z"
   },
   {
+    "id": "1960624502",
+    "title": "The Saiyan Kiwi | Saiyan Workout",
+    "url": "https://thesaiyankiwi.com/",
+    "description": null,
+    "domain": "thesaiyankiwi.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fthesaiyankiwi.com%2F",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Physical Activity",
+      "Fitness App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T04:06:04.926Z"
+  },
+  {
     "id": "287110301",
     "title": "The School of Homeopathy",
     "url": "https://www.homeopathyschool.com/",
@@ -252009,6 +252111,24 @@
     "createdAt": "2025-06-12T20:15:31.699Z"
   },
   {
+    "id": "1960578887",
+    "title": "Chord ai – Chords and beats for any song!",
+    "url": "https://chordai.net/",
+    "description": null,
+    "domain": "chordai.net",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fchordai.net%2F",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Computing",
+      "AMT (Automatic Music Transcription)"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T02:13:35.753Z"
+  },
+  {
     "id": "287103959",
     "title": "Chord House",
     "url": "http://www.chordhouse.com.mx/",
@@ -252045,6 +252165,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-04-21T11:44:03.096Z"
+  },
+  {
+    "id": "1960577872",
+    "title": "ChordieApp – Musical Tools For Everyone",
+    "url": "https://chordieapp.com/",
+    "description": "Musical Tools For Everyone",
+    "domain": "chordieapp.com",
+    "cover": "https://www.bfx.qsx.mybluehost.me/chordieapp/wp-content/uploads/2020/07/Screen-Shot-2020-07-10-at-3.22.35-AM.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Music Tool App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T02:10:02.148Z"
   },
   {
     "id": "287103958",
@@ -260786,7 +260924,7 @@
     "description": "Handy is a cross platform, open-source, speech-to-text application for your computer",
     "domain": "handy.computer",
     "cover": "https://handy.computer/og-banner.png",
-    "favorite": false,
+    "favorite": true,
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
@@ -260796,7 +260934,8 @@
     "tags": [
       "Type: Open-Source",
       "OS Compatibility: web app",
-      "OS Compatibility: Cross-platform"
+      "OS Compatibility: Cross-platform",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/cjpais/Handy"
@@ -268261,6 +268400,24 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-10T20:47:07.319Z"
+  },
+  {
+    "id": "1960577713",
+    "title": "MidiStickers: Music Teaching and Learning Software",
+    "url": "https://midistickers.com/",
+    "description": "MidiStickers is an Educational Music Software for teaching and learning music theory at the keyboard with interactive exercises.",
+    "domain": "midistickers.com",
+    "cover": "https://midistickers.com/_astro/splash.iQLBuITC_1ppLxi.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Music Theory"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T02:09:42.230Z"
   },
   {
     "id": "404541681",
@@ -348805,9 +348962,9 @@
   {
     "id": "1087987018",
     "title": "Karakeep",
-    "url": "https://karakeep.app/",
+    "url": "https://karakeep.com/",
     "description": "The Bookmark Everything app. Hoard links, notes, and images and they will get automatically tagged AI.",
-    "domain": "karakeep.app",
+    "domain": "karakeep.com",
     "cover": "https://karakeep.app/opengraph-image.png?3e605cd6ec3a4475",
     "favorite": true,
     "category": "office-and-productivity",
@@ -348817,7 +348974,8 @@
     ],
     "tags": [
       "❤️",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/karakeep-app/karakeep"
@@ -434719,6 +434877,24 @@
     "createdAt": "2020-10-17T13:32:11.000Z"
   },
   {
+    "id": "1960590320",
+    "title": "Paddle - Subscriptions, Payments & Tax Compliance for SaaS & Mobile Apps",
+    "url": "https://www.paddle.com/",
+    "description": "Increase revenue, reduce risk and reduce cost with Paddle, the payment solution powering global revenue for n8n, Letterboxd & AdGuard. One platform that handles billing, tax and compliance.",
+    "domain": "www.paddle.com",
+    "cover": "https://images.prismic.io/paddle/Z9gwpziBA97GijeQ_paddle-merchant-of-record-og.png?auto=format,compress&rect=0,20,1200,591&w=1280&h=630",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Online App",
+      "Payment Gateways"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T02:51:00.975Z"
+  },
+  {
     "id": "1357449190",
     "title": "PAe CTT - Cliente de firma electrónica de @firma",
     "url": "https://administracionelectronica.gob.es/ctt/verPestanaGeneral.htm?idIniciativa=clienteafirma",
@@ -438458,6 +438634,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-12T21:48:56.000Z"
+  },
+  {
+    "id": "1960370589",
+    "title": "Polar — A billing platform for the intelligence era",
+    "url": "https://polar.sh/",
+    "description": "Polar is the Merchant of Record for developers building AI-era software: payments, subscriptions, and usage-based billing, with global tax handled for you.",
+    "domain": "polar.sh",
+    "cover": "https://polar.sh/assets/brand/polar_og.jpg",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Online App",
+      "Payment Gateways"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T21:15:31.065Z"
   },
   {
     "id": "411715040",
@@ -538042,6 +538236,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-06-17T16:54:38.479Z"
+  },
+  {
+    "id": "1960640608",
+    "title": "DevCheck — device info & benchmark apps, hardware database",
+    "url": "https://devcheck.app/",
+    "description": null,
+    "domain": "devcheck.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fdevcheck.app%2F",
+    "favorite": true,
+    "category": "system-administration",
+    "subcategory": [
+      "System Tool",
+      "Android & iOS Tools"
+    ],
+    "tags": [
+      "Content: List",
+      "OS Compatibility: web app",
+      "Device: Mobile",
+      "OS Compatibility: Android"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T04:57:43.968Z"
   },
   {
     "id": "662793506",

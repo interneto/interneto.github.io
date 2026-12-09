@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 942
+**Total Bookmarks:** 944
 
 
 ## Agents & Automation
@@ -260,6 +260,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [NanoClaw](https://nanoclaw.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gavrielc/nanoclaw) — Secure AI Agent for WhatsApp, Telegram & More
 - [NVIDIA NemoClaw](https://www.nvidia.com/en-us/ai/nemoclaw/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIA/NemoClaw) — Deploy Safer AI Assistants with OpenClaw Safety Guardrails
 - [OpenHuman](https://tinyhumans.ai/openhuman) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tinyhumansai) — open source personal AI, local-first
+- [OpenWorker](https://openworker.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/andrewyng/openworker) — Put AI to work.
 - [Perplexity](https://www.perplexity.ai/personal-computer) — Personal Computer for Mac
 - [PicoClaw](https://picoclaw.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sipeed/picoclaw) — Ultra-Lightweight AI Assistant in Go for Raspberry Pi, Linux & RISC-V
 - [Sana AI](https://sana.ai/) — Meet your AI assistant for work
@@ -658,6 +659,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [ExpressAI](https://app.expressai.com/) — Confidential AI Assistant
 - [Forefront](https://www.forefront.ai/) — Powerful Language Models A Click Away
 - [G0DM0DƎ](https://godmod3.ai/)
+- [Gen.new](https://gen.new/) — AI Image Generator, AI Video Generator & AI Chat
 - [Google AI Studio](https://aistudio.google.com/)
 - [Grok](https://grok.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xai-org/grok-build)
 - [Haloon](https://haloon.ai/) — All your AI in one place

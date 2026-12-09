@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2862
+**Total Bookmarks:** 2863
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -257,6 +257,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [etcd](https://etcd.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/etcd-io/etcd)
 - [RESP.app](https://resp.app/)
 - [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec) — A vector index built on TurboQuant, written in Rust with Python bindings
+- [StarRocks](https://www.starrocks.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/StarRocks/starrocks) — A High-Performance Analytical Database
 
 ### Backend as a Service (BaaS)
 - [Amazon Web Services](https://aws.amazon.com/)

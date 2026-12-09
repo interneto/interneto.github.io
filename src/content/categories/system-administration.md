@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1569
+**Total Bookmarks:** 1570
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -1274,6 +1274,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Winhance](https://winhance.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/memstechtips/Winhance) — Windows Enhancement Utility
 
 ### Android & iOS Tools
+- ⭐ **[DevCheck](https://devcheck.app/)** — device info & benchmark apps, hardware database
 - ⭐ **[Gadgetbridge](https://gadgetbridge.org/)** / [![Codeberg](/img/source-hosts/codeberg.svg)](https://codeberg.org/Freeyourgadget/Gadgetbridge)
 - [sameerasw/essentials](https://github.com/sameerasw/essentials) — Essential tools and mods for Android nerds
 

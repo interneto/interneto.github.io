@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2339
+**Total Bookmarks:** 2342
 
 
 ## Audio & Music
@@ -25,6 +25,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 #### AMT (Automatic Music Transcription)
 - [AnthemScore](https://www.lunaverus.com/) — Automatic Music Transcription Software
+- [Chord ai](https://chordai.net/) — Chords and beats for any song!
 - [Melodyne](https://www.celemony.com/en/melodyne/what-is-melodyne)
 
 #### Screen Reader
@@ -42,6 +43,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 #### Speech Recognition
 - ⭐ **[abus-aikorea/voice-pro · GitHub](https://github.com/abus-aikorea/voice-pro)**
+- ⭐ **[Handy](https://handy.computer/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/cjpais/Handy)
 - ⭐ **[Moonshine AI](https://www.moonshine.ai/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/moonshine-ai/moonshine)
 - [AI Subtitle Generation, Transcription, Translation powered by OpenSubtitles](https://ai.opensubtitles.com/)
 - [alphacep/vosk-api](https://github.com/alphacep/vosk-api) — Offline speech recognition API
@@ -63,7 +65,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) — Port of OpenAI's Whisper model in C/C++
 - [GitHub](https://github.com/canonical/myna) — canonical/myna: Myna is a lightweight speech-to-text application for Ubuntu Desktop.
 - [Gladia I Audio Transcription API](https://www.gladia.io/)
-- [Handy](https://handy.computer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cjpais/Handy)
 - [Hermes](https://hermesvoice.com/) — Magical Voice-to-Text for Mac
 - [Hex](https://anoma.ly/hex/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anomalyco/hex) — local voice dictation
 - [Hey Ito](https://www.ito.ai/) — AI-Powered Voice to Text for Mac
@@ -772,6 +773,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Zeroflux](https://zeroflux.org/tabs.html) — Guitar Tabs
 
 #### Music Theory
+- [MidiStickers](https://midistickers.com/) — Music Teaching and Learning Software
 - [Music Composition](https://composer.rowy.net/)
 - [Music Notation and Terminology, by Karl W. Gehrkens](https://www.gutenberg.org/files/19499/19499-h/19499-h.htm)
 - [Musipedia](https://www.musipedia.org/)
@@ -786,6 +788,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [BandLab](https://www.bandlab.com/) — Make Music Online
 - [Brain.fm](https://www.brain.fm/) — Music to Focus Better
 - [Cakewalk Next](https://www.cakewalk.com/next) — Accessible Next-Gen Music Creation Tool
+- [ChordieApp](https://chordieapp.com/) — Musical Tools For Everyone
 - [Cymascope,Cymatics, Apps, Music, Art](https://www.cymascope.com/cyma_research/cyma_app.html)
 - [Daniel Garcia Moreno / loop · GitLab](https://gitlab.gnome.org/danigm/loop)
 - [eSound Music](https://esound.app/)

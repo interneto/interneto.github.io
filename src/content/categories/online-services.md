@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5771
+**Total Bookmarks:** 5773
 
 
 ## Biography
@@ -5657,6 +5657,8 @@ description: Search engines, web directories, software directories, corporations
 - [Malum](https://malum.to/)
 - [NOWPayments](https://nowpayments.io/) — Accept Crypto Payments as a Business
 - [OxaPay](https://oxapay.com/) — Crypto Payment Gateway for Businesses & Developers
+- [Paddle](https://www.paddle.com/) — Subscriptions, Payments & Tax Compliance for SaaS & Mobile Apps
+- [Polar](https://polar.sh/) — A billing platform for the intelligence era
 - [Razorpay](https://razorpay.com/) — Best Payment Solution for Online Payments India
 - [Shift4](https://www.shift4.com/) — Integrate Payments and Commerce Technology
 - [Stripe](https://stripe.com/en-es)
