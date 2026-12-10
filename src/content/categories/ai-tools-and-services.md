@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 945
+**Total Bookmarks:** 947
 
 
 ## Agents & Automation
@@ -288,6 +288,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Diagram Design](https://diagramdesign.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cathrynlavery/diagram-design) — editorial diagrams your designer won't hate
 - [Elephant-Goldfish Model](https://egm.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/elephant-goldfish-model) — Draft and review with AI
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) / [![GitHub](/img/software/apps/github.svg)](https://github.com/erkamyaman/rust-anything)
+- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
 - [foryourhealth111-pixel/Vibe-Skills · GitHub](https://github.com/foryourhealth111-pixel/Vibe-Skills)
 - [Free Claude Code Plugins & Mods](https://betterclaude.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/midudev/better-claude) — better-claude
 - [garrytan/gstack](https://github.com/garrytan/gstack/tree/main) — Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
@@ -314,6 +315,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [ponytail](https://ponytail.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DietrichGebert/ponytail)
 - [REA](https://morluto.github.io/rea/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineer Anything
 - [REA](https://rea.tools/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineering for Your Coding Agent
+- [stevekinney/agent-plugins](https://github.com/stevekinney/agent-plugins) — The Lost Gradient plugin marketplace for Claude Code and Codex
 - [teamchong/pxpipe](https://github.com/teamchong/pxpipe) — cut Fable 5 token usage by rendering text context as images
 - [text-to-cad](https://www.texttocad.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/earthtojake/text-to-cad) — Give your agent CAD superpowers
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — LIST OF ALL MY JAILBREAKS

@@ -763,6 +763,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 ### Online Collaboration
 - ⭐ **[CryptPad](https://cryptpad.fr/)**
 - ⭐ **[Files.com](https://www.files.com/)**
+- ⭐ **[Linear](https://linear.app/)** — A better way to build products
 - ⭐ **[Nuclino](https://www.nuclino.com/)**
 - [Additor](https://additor.io/)
 - [Airtable](https://airtable.com/)
@@ -797,7 +798,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Kludd](https://kludd.co/)
 - [Kolide](https://www.kolide.com/home)
 - [kSuite](https://www.infomaniak.com/en/ksuite) — The ethical and secure collaborative solution
-- [Linear](https://linear.app/) — A better way to build products
 - [Lucid](https://lucid.co/)
 - [LucidLink](https://www.lucidlink.com/) — The Storage Collaboration Platform for Creatives
 - [Lumi.com](https://www.lumi.com/)

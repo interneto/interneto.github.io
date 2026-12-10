@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5775
+**Total Bookmarks:** 5776
 
 
 ## Biography
@@ -1425,6 +1425,7 @@ description: Search engines, web directories, software directories, corporations
 - [CSDN download](https://download.csdn.net/)
 - [Cyanogenmods](https://www.cyanogenmods.org/)
 - [DlAndroid](https://dlandroid.com/)
+- [Droid-ify](https://droidify.eu.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Droid-ify/client)
 - [F-Droid](https://f-droid.org/) — FOSS Android App Repository
 - [FAPKFab](https://apkfab.com/)
 - [Fossdroid](https://fossdroid.com/)

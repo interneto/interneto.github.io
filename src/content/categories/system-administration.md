@@ -1520,7 +1520,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [conda-forge](https://conda-forge.org/) — community driven packaging for conda
 - [crates.io](https://crates.io/) — Rust Package Registry
 - [DNF (package manager)](https://dnf.readthedocs.io/en/latest/index.html#)
-- [Droid-ify](https://droidify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Droid-ify/client) — Clutterfree F-Droid Client
+- [Droid-ify](https://droidify.app/) / [![Codeberg](/img/source-hosts/codeberg.svg)](https://codeberg.org/droidify/client) — Clutterfree F-Droid Client
 - [Flatpak](https://www.flatpak.org/)
 - [Fleek](https://getfleek.dev/) — Own Your $HOME
 - [freshrpms.net](https://freshrpms.net/)

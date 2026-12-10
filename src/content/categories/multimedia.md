@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2342
+**Total Bookmarks:** 2344
 
 
 ## Audio & Music
@@ -1946,6 +1946,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Nanoshot](http://nanoshot.sourceforge.net/)
 - [OpenScreenShot](https://openscreenshot.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pghqdev/OpenScreenShot) — Full-page screenshot & annotation tool for Chrome
 - [PixelSnap 2](https://getpixelsnap.com/)
+- [PwrSnap](https://pwrsnap.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pwrdrvr/PwrSnap) — Free Open-Source Screenshot & Screen Recorder for Mac & Windows
 - [Screen Rec](https://screenrec.com/) — Instant Video Messages & Screenshots
 - [Screengrab · GitHub](https://github.com/lxqt/screengrab)
 - [Screenotate](https://screenotate.com/)
@@ -2369,6 +2370,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [YTVanced/VancedManager · GitHub](https://web.archive.org/web/20220314023807/https://github.com/YTVanced/VancedManager)
 
 ### Video Editor
+- ⭐ **[Concat](https://concatenate.pages.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/jub0t/Concat) — the free, open-source video editor
 - ⭐ **[DaVinci Resolve 16](https://www.blackmagicdesign.com/products/davinciresolve)** — BlackMagicDesign
 - ⭐ **[Kdenlive](https://kdenlive.org/)** — Video editing freedom
 - ⭐ **[Olive Video Editor](https://www.olivevideoeditor.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/olive-editor/olive)

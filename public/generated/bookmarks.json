@@ -5414,6 +5414,26 @@
     "createdAt": "2026-12-04T19:14:46.964Z"
   },
   {
+    "id": "1961651856",
+    "title": "erkamyaman/unslop-anything",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/c6112427125af69bfa44aa58cab7f1c8088ad70f1ad6f6b80554974f1cfd9635/erkamyaman/unslop-anything",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-10T01:13:40.181Z"
+  },
+  {
     "id": "1707174852",
     "title": "ESP-Claw — Chat-as-Coding Edge Agent Framework for IoT | by Espressif",
     "url": "https://esp-claw.com/en/",
@@ -16425,6 +16445,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-10-24T21:07:06.799Z"
+  },
+  {
+    "id": "1961523252",
+    "title": "stevekinney/agent-plugins: The Lost Gradient plugin marketplace for Claude Code and Codex",
+    "url": "https://github.com/stevekinney/agent-plugins",
+    "description": "The Lost Gradient plugin marketplace for Claude Code and Codex - stevekinney/agent-plugins",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/f085838b545e2c7e8dcd97b58b5dbc70e5d0566b96fce2358b417872136fcc40/stevekinney/agent-plugins",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-09T21:44:29.588Z"
   },
   {
     "id": "759472416",
@@ -131174,24 +131211,6 @@
     "createdAt": "2020-01-08T22:33:47.000Z"
   },
   {
-    "id": "336382729",
-    "title": "Fly.io - Deploy app servers close to your users",
-    "url": "https://fly.io/",
-    "description": "Deploy App Servers close to Your Users. Make your applications 80% faster by running on physical servers in cities where your users are.",
-    "domain": "fly.io",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Ffly.io%2F",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Development Framework",
-      "Build Webs",
-      "SSG Hosting"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-11-25T02:07:52.133Z"
-  },
-  {
     "id": "815775842",
     "title": "fmalina/page: Static website generator",
     "url": "https://github.com/fmalina/page",
@@ -154153,14 +154172,15 @@
     "description": "Desktop and Mobile HTML5 game framework. A fast, free and fun open source framework for Canvas and WebGL powered browser games.",
     "domain": "phaser.io",
     "cover": "http://phaser.test/images/block1280.jpg",
-    "favorite": false,
+    "favorite": true,
     "category": "development",
     "subcategory": [
       "Game Engine"
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/phaserjs/phaser"
@@ -253297,6 +253317,29 @@
     "createdAt": "2026-02-24T21:35:36.232Z"
   },
   {
+    "id": "1961498562",
+    "title": "Concat: the free, open-source video editor",
+    "url": "https://concatenate.pages.dev/",
+    "description": "A free video editor with auto-captions, text-to-speech, background removal, effects and 4K export that runs entirely on your machine. No watermark, no account, no subscription.",
+    "domain": "concatenate.pages.dev",
+    "cover": "https://concat.standalones.org/og.png",
+    "favorite": true,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "❤️"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/jub0t/Concat"
+    ],
+    "createdAt": "2026-12-09T20:41:59.267Z"
+  },
+  {
     "id": "312216528",
     "title": "ConceptDraw",
     "url": "https://www.conceptdraw.com/",
@@ -274529,7 +274572,8 @@
       "❤️",
       "Web server: Self-Host",
       "OS Compatibility: web app",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Software: Agentic"
     ],
     "sourceCodeUrls": [
       "https://github.com/penpot/penpot"
@@ -277983,6 +278027,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-09-03T20:23:54.873Z"
+  },
+  {
+    "id": "1961497690",
+    "title": "PwrSnap — Free Open-Source Screenshot & Screen Recorder for Mac & Windows",
+    "url": "https://pwrsnap.com/",
+    "description": "Free, open-source screenshot tool and screen recorder for Mac and Windows. Annotate, remove filler words on-device (macOS 26+), and connect coding agents via MCP.",
+    "domain": "pwrsnap.com",
+    "cover": "https://pwrsnap.com/assets/social/og-card.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "Screenshot App"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: Agentic"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/pwrdrvr/PwrSnap"
+    ],
+    "createdAt": "2026-12-09T20:40:36.193Z"
   },
   {
     "id": "450146500",
@@ -349929,7 +349996,7 @@
     "description": "Linear helps streamline software projects, sprints, tasks, and bug tracking. It’s built for high-performance teams.",
     "domain": "linear.app",
     "cover": "https://linear.app/static/metaImage4.jpg",
-    "favorite": false,
+    "favorite": true,
     "category": "office-and-productivity",
     "subcategory": [
       "Team Collaboration",
@@ -349937,7 +350004,8 @@
     ],
     "tags": [
       "OS Compatibility: web app",
-      "Software: Project Management System"
+      "Software: Project Management System",
+      "❤️"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-24T17:35:57.831Z"
@@ -389181,6 +389249,32 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-02-08T15:05:04.000Z"
+  },
+  {
+    "id": "1961495954",
+    "title": "Droid-ify",
+    "url": "https://droidify.eu.org/",
+    "description": "Droid-ify is a F-Droid client focused on design, user experience, and performance, with a touch of privacy.",
+    "domain": "droidify.eu.org",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fdroidify.eu.org%2F",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "Software Db",
+      "Software Distribution",
+      "App Distribution",
+      "Android Software Distribution",
+      "APK Repo"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Droid-ify/client"
+    ],
+    "createdAt": "2026-12-09T20:35:28.413Z"
   },
   {
     "id": "374681082",
@@ -539324,7 +539418,7 @@
       "Device: Mobile"
     ],
     "sourceCodeUrls": [
-      "https://github.com/Droid-ify/client"
+      "https://codeberg.org/droidify/client"
     ],
     "createdAt": "2026-07-18T10:26:30.122Z"
   },

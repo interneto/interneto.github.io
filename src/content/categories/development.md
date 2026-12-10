@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2865
+**Total Bookmarks:** 2864
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -782,7 +782,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Cloudflare Workers©](https://workers.cloudflare.com/)
 - [Codeberg Pages](https://codeberg.page/)
 - [DeployHQ](https://www.deployhq.com/)
-- [Fly.io](https://fly.io/) — Deploy app servers close to your users
 - [GitHub Pages](https://pages.github.com/)
 - [GitLab Pages](https://docs.gitlab.com/ee/user/project/pages/) — GitLab
 - [GitLab Pages examples · GitLab](https://gitlab.com/pages)
@@ -2104,6 +2103,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - ⭐ **[Godot Engine](https://godotengine.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/godotengine/godot)
 - ⭐ **[Harfang 3D](https://www.harfang3d.com/en_US/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/harfang3d/harfang3d) — 3D Visualization for the Industry
 - ⭐ **[Open 3D Engine](https://o3de.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/o3de/o3de)
+- ⭐ **[Phaser.io](https://phaser.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/phaserjs/phaser)
 - ⭐ **[UNIGINE](https://unigine.com/)** — real time 3D engine
 - ⭐ **[Unity](https://unity.com/)** — 3D, 2D, VR & AR Engine
 - ⭐ **[Unreal Engine](https://www.unrealengine.com/)** — The most powerful real-time 3D creation tool
@@ -2151,7 +2151,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Oasis Engine](https://oasisengine.cn/)
 - [oasis-engine/engine · GitHub](https://github.com/oasis-engine/engine)
 - [OGRE](https://www.ogre3d.org/)
-- [Phaser.io](https://phaser.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/phaserjs/phaser)
 - [PIFuHD](https://shunsukesaito.github.io/PIFuHD/)
 - [Piston](https://www.piston.rs/) — game engine
 - [PixiJS](https://pixijs.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pixijs/pixijs) — The HTML5 Creation Engine
