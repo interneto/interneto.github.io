@@ -1430,6 +1430,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [aquienvoto](https://aquienvoto.org/)
 - [IFES Election Guide](https://www.electionguide.org/)
 - [Isidewith](https://espana.isidewith.com/)
+- [Political Ideology Atlas](https://ideologyatlas.fyi/) — Open-source political ideology test with data-driven axes
 - [Papeleta Clara](https://papeletaclara.es/) — ¿A quién votar el 29-N? Test electoral 2026
 - [test politico](http://www.testpolitico.com/)
 
