@@ -166,6 +166,53 @@
     "createdAt": "2024-05-06T11:01:49.900Z"
   },
   {
+    "id": "1962584991",
+    "title": "AbletonMCP | Connect AI to Ableton Live with MCP",
+    "url": "https://abletonmcp.com/",
+    "description": "Connect Claude, Cursor, Codex or Gemini CLI to Ableton Live with AbletonMCP 2.0. Open-source MCP tools for MIDI, plugins, AI audio analysis and offline .als inspection.",
+    "domain": "abletonmcp.com",
+    "cover": "https://abletonmcp.com/social-card.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: Agentic"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/wstierhout/ableton-live-mcp"
+    ],
+    "createdAt": "2026-12-11T01:45:13.735Z"
+  },
+  {
+    "id": "1962555422",
+    "title": "ACE Music — AI Songs from Your Ideas and Melodies",
+    "url": "https://acemusic.ai/",
+    "description": "Create complete AI songs from text, lyrics, played notes or a hummed melody with ACE Music. Explore song covers and mashups, or start creating for free.",
+    "domain": "acemusic.ai",
+    "cover": "https://acemusic.ai/public/assets/share-brand-2.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Music & Audio"
+    ],
+    "tags": [
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ACE-Music/ACE-Step-1.5"
+    ],
+    "createdAt": "2026-12-11T01:03:22.510Z"
+  },
+  {
     "id": "1819252599",
     "title": "AceDataCloud/SunoMCP: MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud",
     "url": "https://github.com/AceDataCloud/SunoMCP",
@@ -1871,6 +1918,23 @@
     "createdAt": "2026-06-22T11:11:14.471Z"
   },
   {
+    "id": "1962575818",
+    "title": "BANANASJIM/bitwig-agent: Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification",
+    "url": "https://github.com/BANANASJIM/bitwig-agent?utm_source=chatgpt.com",
+    "description": "Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/040503549ed3f57feadfb805ec405cb10cd88de31369f9795079f28bddc1a821/BANANASJIM/bitwig-agent",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T01:22:57.281Z"
+  },
+  {
     "id": "1652060234",
     "title": "Bardeen: Find and reach leads no one else can",
     "url": "https://www.bardeen.ai/",
@@ -2550,6 +2614,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-18T00:12:06.630Z"
+  },
+  {
+    "id": "1962531039",
+    "title": "calesthio/Resonant: Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP.",
+    "url": "https://github.com/calesthio/Resonant",
+    "description": "Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP",
+    "domain": "github.com",
+    "cover": "https://github.com/calesthio/Resonant/raw/main/docs/assets/screenshots/flow-audio.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Music & Audio"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T01:01:01.989Z"
   },
   {
     "id": "1654905217",
@@ -5127,6 +5211,26 @@
     "createdAt": "2026-01-16T19:07:12.576Z"
   },
   {
+    "id": "1963358849",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0ca896f6add0b115ea9e53edfa902abd1929216aeef998b2566b6eda11008af0/EL4CTEO/rust-blender-mcp",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T18:47:58.344Z"
+  },
+  {
     "id": "1928122283",
     "title": "Elephant-Goldfish Model | Draft and review with AI",
     "url": "https://egm.dev/",
@@ -6749,6 +6853,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-14T19:46:24.077Z"
+  },
+  {
+    "id": "1962572321",
+    "title": "gmoddev/MusicMCP: Local-first structured music engine and MCP server for agent-controlled composition, rendering, analysis, and interchange",
+    "url": "https://github.com/gmoddev/MusicMCP",
+    "description": "Local-first structured music engine and MCP server for agent-controlled composition, rendering, analysis, and interchange",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/20ecac6b3b918fbc79d573ed1dfe0884b4214f07a4d49c759e1f706026a54f19/gmoddev/MusicMCP",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T01:11:05.645Z"
   },
   {
     "id": "1911594263",
@@ -92336,6 +92457,25 @@
     "createdAt": "2025-03-11T14:24:04.167Z"
   },
   {
+    "id": "1962434730",
+    "title": "Relearning – Tratamiento, recursos y formación en dificultades de aprendizaje",
+    "url": "https://re-learning.online/",
+    "description": null,
+    "domain": "re-learning.online",
+    "cover": "https://re-learning.online/wp-content/uploads/2023/04/M7_13-2.jpeg",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Service Sector",
+      "Healthcare Company",
+      "Clinic Copmany"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-10T21:53:32.921Z"
+  },
+  {
     "id": "287104442",
     "title": "ReliableRxPharmacy",
     "url": "https://www.reliablerxpharmacy.com/",
@@ -114936,6 +115076,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-02-22T02:51:11.000Z"
+  },
+  {
+    "id": "1962511628",
+    "title": "World Outsourcing",
+    "url": "https://worldoutsourcing.es/",
+    "description": "World Outsourcing offers ERP, CRM, digital transformation services, blog content, and contact options across 17 pages for modern businesses online.",
+    "domain": "worldoutsourcing.es",
+    "cover": "https://media.base44.com/images/public/6a421dc084990ebbdcfb678c/8c0fec0ef_Mesadetrabajo3.png/v1/fill/w_1200,h_630/8c0fec0ef_Mesadetrabajo3.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Service Sector",
+      "Professional Service"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T00:16:00.029Z"
   },
   {
     "id": "287105553",
@@ -166701,6 +166859,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-01-24T17:09:13.254Z"
+  },
+  {
+    "id": "1963258981",
+    "title": "twimg: pbs.twimg.com URLs Explained (2026)",
+    "url": "https://twitterapi.io/blog/twimg",
+    "description": "twimg explained: what pbs.twimg.com, video.twimg.com and abs.twimg.com serve, the ?format=&name= URL anatomy, the full-size original, why hotlinks 404.",
+    "domain": "twitterapi.io",
+    "cover": "https://twitterapi.io/blog/twimg/hero.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework",
+      "Build Webs",
+      "CDN (Content Delivery Network)"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T16:25:54.996Z"
   },
   {
     "id": "287101182",
@@ -234388,6 +234564,22 @@
     "createdAt": "2026-10-07T07:57:38.337Z"
   },
   {
+    "id": "1962361118",
+    "title": "openNutrition: Free Food Tracker, No Ads, No Subscription",
+    "url": "https://opennutrition.ch/",
+    "description": "Track food, supplements and body weight with targets that follow what you really burn. Free and open source, on your phone or your own server. The sister app of openGym.",
+    "domain": "opennutrition.ch",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fopennutrition.ch%2F",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Nutrition Tracker"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-10T20:27:04.980Z"
+  },
+  {
     "id": "1016288308",
     "title": "OpenTracksApp",
     "url": "https://opentracksapp.com/",
@@ -254145,6 +254337,29 @@
     "createdAt": "2023-12-30T12:00:33.452Z"
   },
   {
+    "id": "1962571105",
+    "title": "daw-ai",
+    "url": "https://hrubiian.github.io/daw-ai/",
+    "description": "The LLM-native DAW — an experimental test bench for AI music-making",
+    "domain": "hrubiian.github.io",
+    "cover": "https://hrubiian.github.io/daw-ai/img/desktop-workspace.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/hrubiian/daw-ai"
+    ],
+    "createdAt": "2026-12-11T01:09:20.481Z"
+  },
+  {
     "id": "287100431",
     "title": "DAZ 3D",
     "url": "https://www.daz3d.com/home",
@@ -265362,6 +265577,28 @@
     "createdAt": "2022-10-08T17:14:22.314Z"
   },
   {
+    "id": "1962534866",
+    "title": "kryptccgit/KryStudio: DAW Program for easily creating and editing music with ai",
+    "url": "https://github.com/kryptccgit/KryStudio",
+    "description": "DAW Program for easily creating and editing music with ai",
+    "domain": "github.com",
+    "cover": "https://github.com/kryptccgit/KryStudio/raw/main/resources/krypt.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T01:01:45.060Z"
+  },
+  {
     "id": "367439376",
     "title": "ksnip/ksnip · GitHub",
     "url": "https://github.com/ksnip/ksnip",
@@ -273305,7 +273542,7 @@
     "description": "openDAW is a free, open-source digital audio workstation built for music education. Record, sequence, mix and master in your browser. No installation, no cost.",
     "domain": "opendaw.studio",
     "cover": "https://opendaw.studio/images/studio-meta.jpg",
-    "favorite": false,
+    "favorite": true,
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
@@ -273314,7 +273551,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/andremichelle/openDAW"
@@ -275654,6 +275892,29 @@
       "https://github.com/Ruben2776/PicView"
     ],
     "createdAt": "2023-06-06T19:09:33.903Z"
+  },
+  {
+    "id": "1962528130",
+    "title": "pierrecinema/ai-music-studio: Free, open-source AI music studio and DAW for Windows. Make songs, seamless loops and stems with AI on your own PC (ACE-Step, MusicGen, Demucs), then arrange them in a full studio with mixer, piano roll and automation",
+    "url": "https://github.com/pierrecinema/ai-music-studio",
+    "description": "Free, open-source AI music studio and DAW for Windows. Make songs, seamless loops and stems with AI on your own PC (ACE-Step, MusicGen, Demucs), then arrange them in a full studio with mixer, piano roll and automation. Runs on CPU, NVIDIA, AMD and Intel. No account, no subscription",
+    "domain": "github.com",
+    "cover": "https://camo.githubusercontent.com/0bc19d3ac7df406fc85f3c87deb9294afc9c6f557a15efffc1aaf623001030e9/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f46544e6d735278577579342f687164656661756c742e6a7067",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Windows",
+      "OS Compatibility: Linux"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T00:59:53.285Z"
   },
   {
     "id": "315479202",
@@ -278975,7 +279236,10 @@
     ],
     "tags": [
       "❤️",
-      "Device: Desktop"
+      "Device: Desktop",
+      "OS Compatibility: Windows",
+      "OS Compatibility: macOS",
+      "OS Compatibility: Linux"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-05-08T03:02:11.000Z"
@@ -283893,9 +284157,9 @@
   {
     "id": "1107270710",
     "title": "Stitch - Design with AI",
-    "url": "https://stitch.withgoogle.com/",
+    "url": "https://stitch.google.com/",
     "description": "Stitch generates UIs for mobile and web applications, making design ideation fast and easy.",
-    "domain": "stitch.withgoogle.com",
+    "domain": "stitch.google.com",
     "cover": "https://app-companion-430619.appspot.com/static/og.png",
     "favorite": false,
     "category": "multimedia",
@@ -424140,6 +424404,25 @@
     "createdAt": "2026-05-27T08:21:58.466Z"
   },
   {
+    "id": "1961751184",
+    "title": "mesh3d - The three.js & WebGL Website Inspiration",
+    "url": "https://mesh3d.gallery/",
+    "description": "A curated collection of the most impressive 3D visuals and websites. Discover innovative web experiences.",
+    "domain": "mesh3d.gallery",
+    "cover": "https://mesh3d.gallery/images/og-default.jpg",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Image Platform",
+      "Design Resources",
+      "Design Inspiration"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-10T04:17:54.202Z"
+  },
+  {
     "id": "1421830995",
     "title": "Meta Quest Store",
     "url": "https://www.meta.com/en-us/experiences/",
@@ -555356,6 +555639,27 @@
     "createdAt": "2023-07-11T13:10:17.513Z"
   },
   {
+    "id": "1962591331",
+    "title": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+    "url": "https://github.com/skuza-oss/vodka",
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/a3cc2096b69cdb8d65df4bac25a622333e57039077c28ba9f2b0a8bff9922ae8/skuza-oss/vodka",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T02:04:29.065Z"
+  },
+  {
     "id": "817507876",
     "title": "skylersaleh/SkyEmu: Game Boy Advance, Game Boy, Game Boy Color, and DS Emulator",
     "url": "https://github.com/skylersaleh/SkyEmu",
@@ -557841,6 +558145,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-03-13T12:18:18.075Z"
+  },
+  {
+    "id": "1962591992",
+    "title": "Track Progress of Translation Layers",
+    "url": "https://activity.wtf/",
+    "description": "Community GTA VI PC builds, scored and benchmarked.",
+    "domain": "activity.wtf",
+    "cover": "https://activity.wtf/og/og-home.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer"
+    ],
+    "tags": [
+      "Content: List"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-11T02:05:09.517Z"
   },
   {
     "id": "1709148778",

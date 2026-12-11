@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 947
+**Total Bookmarks:** 953
 
 
 ## Agents & Automation
@@ -200,9 +200,11 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [openai/skills](https://github.com/openai/skills) — Skills Catalog for Codex
 
 ### MCP Servers
+- [AbletonMCP](https://abletonmcp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wstierhout/ableton-live-mcp) — Connect AI to Ableton Live with MCP
 - [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) — MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud
 - [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) — 🎵 Control Ableton Live with Claude AI — create tracks, arrange clips & compose music via MCP
 - [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 178 tools, 36 AI skills, 55 installer packs. Local, LAN, VPS, or Comfy Cloud
+- [BANANASJIM/bitwig-agent](https://github.com/BANANASJIM/bitwig-agent?utm_source=chatgpt.com) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
 - [Blender MCP](https://blendermcp.org/) — AI-Powered 3D Modeling Agent for Blender
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
 - [Claude for Creative Work \ Anthropic](https://www.anthropic.com/news/claude-for-creative-work)
@@ -211,8 +213,10 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [codebase-memory-mcp](https://deusdata.github.io/codebase-memory-mcp/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DeusData/codebase-memory-mcp)
 - [codegraph](https://colbymchenry.github.io/codegraph/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/colbymchenry/codegraph/stargazers)
 - [DBHub](https://dbhub.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bytebase/dbhub) — Universal database MCP. Minimal context overhead
+- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)
 - [enuno/unifi-mcp-server](https://github.com/enuno/unifi-mcp-server) — An MCP server that leverages official UniFi API
 - [excalidraw/excalidraw-mcp · GitHub](https://github.com/excalidraw/excalidraw-mcp)
+- [gmoddev/MusicMCP](https://github.com/gmoddev/MusicMCP) — Local-first structured music engine and MCP server for agent-controlled composition, rendering, analysis, and interchange
 - [karl-andres/fl-studio-mcp](https://github.com/karl-andres/fl-studio-mcp) — MCP Server for FL Studio
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) — WhatsApp MCP server
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Playwright MCP server
@@ -494,8 +498,10 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 ### AI Music & Audio
 - ⭐ **[YuE2 · Frontier Music with Symbolic Planning](https://map-yue2.github.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/multimodal-art-projection/YuE)
+- [ACE Music](https://acemusic.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ACE-Music/ACE-Step-1.5) — AI Songs from Your Ideas and Melodies
 - [AIVA, the AI Music Generation Assistant](https://www.aiva.ai/)
 - [Basic Pitch](https://basicpitch.spotify.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spotify/basic-pitch) — An open source MIDI converter from Spotify
+- [calesthio/Resonant](https://github.com/calesthio/Resonant) — Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP.
 - [CallPark](https://trycallpark.com/) — AI-powered phone agent
 - [DIKTATORIAL Suite](https://diktatorial.com/) — Online AI Audio Mastering Tool with Texting
 - [ElevenMusic](https://elevenmusic.io/) — Discover, Remix, Create

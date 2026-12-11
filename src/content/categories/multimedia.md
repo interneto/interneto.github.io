@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2344
+**Total Bookmarks:** 2347
 
 
 ## Audio & Music
@@ -364,6 +364,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[ComposeYogi](https://composeyogi.com/)** — Make real music. Instantly.
 - ⭐ **[FL Studio](https://www.image-line.com/fl-studio/)** — Image-line
 - ⭐ **[LMMS](https://lmms.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/LMMS/lmms)
+- ⭐ **[openDAW Studio](https://opendaw.studio/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/andremichelle/openDAW) — Web-Based DAW for Music Education
 - ⭐ **[REAPER](https://www.reaper.fm/)** — Audio productionw without limit
 - ⭐ **[Waveform Pro DAW digital audio editing software](https://www.tracktion.com/products/waveform-pro)** — Tracktion Software
 - ⭐ **[Zrythm DAW](https://www.zrythm.org/en/index.html)** / [![SourceHut](/img/source-hosts/sourcehut.svg)](https://git.sr.ht/~alextee/zrythm)
@@ -374,20 +375,22 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Cakewalk Sonar](https://www.cakewalk.com/sonar) — The Classic Powerhouse DAW, Reinvented
 - [Carla](https://kx.studio/Applications:Carla) — KXStudio
 - [Cubase](https://www.steinberg.net/cubase/) — Steinberg
+- [daw-ai](https://hrubiian.github.io/daw-ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hrubiian/daw-ai)
 - [Fender Studio Pro](https://www.fender.com/pages/fender-studio-pro)
 - [GuitarLayers](https://www.guitarlayers.com/)
 - [Harrison Consoles](https://harrisonconsoles.com/)
 - [Hooktheory](https://www.hooktheory.com/)
 - [JamSesh](https://getjamsesh.com/) — music studio, looper and DJ app for PC, Mac, Android
 - [KiraStudio](https://kirastudio.org/)
+- [kryptccgit/KryStudio](https://github.com/kryptccgit/KryStudio) — DAW Program for easily creating and editing music with ai
 - [LANDR](https://www.landr.com/) — Creative Tools for Musicians
 - [Logic Pro](https://www.apple.com/logic-pro/) — Apple
 - [LYNX](https://lynx-share.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ka1-S/LYNX) — a lightweight DAW with the FL Studio workflow
 - [Modartt](https://www.modartt.com/)
 - [Mouse Keyboard](https://www.bome.com/products/mousekeyboard)
 - [Music21](http://web.mit.edu/music21/)
-- [openDAW Studio](https://opendaw.studio/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/andremichelle/openDAW) — Web-Based DAW for Music Education
 - [OpenMPT](https://openmpt.org/) — Discover the music inside...
+- [pierrecinema/ai-music-studio](https://github.com/pierrecinema/ai-music-studio) — Free, open-source AI music studio and DAW for Windows. Make songs, seamless loops and stems with AI on your own PC (ACE-Step, MusicGen, Demucs), then arrange them in a full studio with mixer, piano roll and automation
 - [PreSonus](https://www.presonus.com/en-US/start) — Wherever sound takes you.
 - [Pro Tools](https://www.avid.com/pro-tools) — Avid
 - [Reason 11](https://www.reasonstudios.com/en/reason)
@@ -1717,7 +1720,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [CF Studio](https://studio.creativefabrica.com/)
 - [Lottielab](https://www.lottielab.com/) — Create and Edit Lottie Animations
 - [MagicPattern](https://www.magicpattern.design/)
-- [Stitch](https://stitch.withgoogle.com/) — Design with AI
+- [Stitch](https://stitch.google.com/) — Design with AI
 - [Web studio](https://webstudio.is/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/webstudio-is/webstudio) — Open visual development for the open web
 - [美图Designkit](https://www.designkit.com/) — 设计室
 

@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1570
+**Total Bookmarks:** 1572
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -419,6 +419,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 ### OS Translation Layer
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — Tool for automatic PS5 executables porting to Linux and Windows
 - [ptitSeb/box64 · GitHub](https://github.com/ptitSeb/box64)
+- [Track Progress of Translation Layers](https://activity.wtf/)
 - [Userland](https://userland.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CypherpunkArmory/UserLAnd) — Use Linux Anywhere
 - [Winedroid](https://winedroid.soham.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sohzm/winedroid) — Android apps, anywhere
 
@@ -501,6 +502,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [realblastex/flamingo](https://github.com/realblastex/flamingo) — VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA
 - [rpatty-dev/PercyScarlett](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
 - [sammwyy/xvalkyrie](https://github.com/sammwyy/xvalkyrie) — Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows
+- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza
 - [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) — Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.
 - [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) / [🔗](https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 - [uiliannn/VItoriaBr](https://github.com/uiliannn/VItoriaBr) — VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)

@@ -5,7 +5,7 @@ description: Workouts, wellness, and health tracking
 
 # Health & Fitness
 
-**Total Bookmarks:** 383
+**Total Bookmarks:** 384
 
 - [Alma](https://www.alma.food/) — Your Nutrition Companion | Track, Learn & Discover Food
 - [Barbell Medicine](https://www.barbellmedicine.com/) — Science-Based Coaching & Nutrition
@@ -239,6 +239,7 @@ description: Workouts, wellness, and health tracking
 - [Lifesum](https://lifesum.com/) — Healthy eating. Simplified.
 - [MacrosFirst](https://www.macrosfirst.com/)
 - [MyFitnessPal](https://www.myfitnesspal.com/)
+- [openNutrition](https://opennutrition.ch/) — Free Food Tracker, No Ads, No Subscription
 - [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) — 🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.
 - [YAZIO](https://www.yazio.com/en) — Healthy Weight Loss & Eating: Lose Weight Fast
 - [Yuka](https://yuka.io/en)

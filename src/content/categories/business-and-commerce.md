@@ -5,7 +5,7 @@ description: Stores, marketplaces, product research, and resale
 
 # Business & Commerce
 
-**Total Bookmarks:** 5134
+**Total Bookmarks:** 5136
 
 
 ## Corporation
@@ -2703,6 +2703,7 @@ description: Stores, marketplaces, product research, and resale
 - [Oncoshot](https://www.oncoshot.com/)
 - [Prisma Health](https://phuscmg.org/)
 - [Quirónsalud](https://www.quironsalud.es/)
+- [Relearning](https://re-learning.online/) — Tratamiento, recursos y formación en dificultades de aprendizaje
 - [Zorrotzaurre](https://clinicazorrotzaurre.imq.es/sites/Zorrotzaurre)
 
 ###### Hospitals
@@ -2874,6 +2875,7 @@ description: Stores, marketplaces, product research, and resale
 - [Pingan](https://www.pingan.com/)
 - [PwC](https://www.pwc.com/)
 - [Wolters Kluwer](https://www.wolterskluwer.com/en)
+- [World Outsourcing](https://worldoutsourcing.es/)
 - [WSP](https://www.wsp.com/)
 - [X-net Group](https://x-net.group/)
 - [Y Combinator](https://www.ycombinator.com/)
