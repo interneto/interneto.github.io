@@ -2372,6 +2372,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - ⭐ **[Anime.js](https://animejs.com/)** — JavaScritp Animation Engine
 - ⭐ **[antvis/G6](https://github.com/antvis/G6)** — A Graph Visualization Framework in JavaScript
 - ⭐ **[D3.js](https://d3js.org/)**
+- ⭐ **[Three.js](https://threejs.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/mrdoob/three.js) — JavaScript 3D Library
 - [AG Grid](https://www.ag-grid.com/) — High-Performance React Grid, Angular Grid, JavaScript Grid
 - [anvaka/panzoom · GitHub](https://github.com/anvaka/panzoom)
 - [apvarun/toastify-js · GitHub](https://github.com/apvarun/toastify-js)
@@ -2463,7 +2464,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Swiper](https://swiperjs.com/) — The Most Modern Mobile Touch Slider
 - [Tailwind CSS Animated](https://www.tailwindcss-animated.com/)
 - [Terser](https://terser.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/terser/terser)
-- [Three.js](https://threejs.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mrdoob/three.js)
 - [Turf.js](https://turfjs.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/turfjs/turf) — Advanced geospatial toolkit for Typescript
 - [Vanta JS](https://www.vantajs.com/)
 - [vercel/avatar · GitHub](https://github.com/vercel/avatar)

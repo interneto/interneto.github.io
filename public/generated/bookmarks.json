@@ -165220,12 +165220,12 @@
   },
   {
     "id": "287113081",
-    "title": "Three.js",
+    "title": "Three.js – JavaScript 3D Library",
     "url": "https://threejs.org/",
     "description": "Javascript 3D library",
     "domain": "threejs.org",
     "cover": "https://threejs.org/files/share.png",
-    "favorite": false,
+    "favorite": true,
     "category": "development",
     "subcategory": [
       "Library (computing)",
@@ -165234,7 +165234,8 @@
     "tags": [
       "Software: Library",
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/mrdoob/three.js"
@@ -534121,6 +534122,27 @@
     "createdAt": "2024-05-27T19:32:09.717Z"
   },
   {
+    "id": "1964881217",
+    "title": "Androtim/MiniXS: MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows",
+    "url": "https://github.com/Androtim/MiniXS",
+    "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/38e205ed9182574654d96b461e584fb77af40dd13252b77d7861aa8e69b24024/Androtim/MiniXS",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-12T19:07:12.223Z"
+  },
+  {
     "id": "691076664",
     "title": "anfragment/zen: Simple, free and efficient ad-blocker",
     "url": "https://github.com/anfragment/zen",
@@ -545867,12 +545889,12 @@
     "createdAt": "2026-10-30T22:09:58.955Z"
   },
   {
-    "id": "1959462637",
-    "title": "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "url": "https://github.com/larpcity/larp",
-    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. - larpcity/larp",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/0b1a7732ad33ab165fa36d887d7d03e2b82f616f6c1e3500c8d41f58bf9e67f8/larpcity/larp",
+    "id": "1964884279",
+    "title": "LarpCity",
+    "url": "https://larpcity.xyz/",
+    "description": null,
+    "domain": "larpcity.xyz",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Flarpcity.xyz%2F",
     "favorite": false,
     "category": "system-administration",
     "subcategory": [
@@ -545881,11 +545903,14 @@
       "Xbox Translation Layer"
     ],
     "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-08T01:47:56.314Z"
+    "sourceCodeUrls": [
+      "https://github.com/larpcity/larpcity-neo",
+      "https://git.larpcity.xyz/larpcity/larp"
+    ],
+    "createdAt": "2026-12-12T19:16:05.802Z"
   },
   {
     "id": "287102926",
@@ -554970,6 +554995,27 @@
     "createdAt": "2024-06-29T01:05:06.012Z"
   },
   {
+    "id": "1964883839",
+    "title": "sh4rron/vcrr: VCRR (Velocity Core Render Runtime): an Xbox Series title running natively on Windows, from your own copy. Built for speed.",
+    "url": "https://github.com/sh4rron/vcrr",
+    "description": "VCRR (Velocity Core Render Runtime): an Xbox Series title running natively on Windows, from your own copy. Built for speed",
+    "domain": "github.com",
+    "cover": "https://github.com/sh4rron/vcrr/raw/main/docs/assets/vcrr-logo.webp",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-12T19:14:31.312Z"
+  },
+  {
     "id": "1573851552",
     "title": "ShadowBlip/InputPlumbe · GitHub",
     "url": "https://github.com/ShadowBlip/InputPlumber",
@@ -559653,6 +559699,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-11-01T23:55:20.474Z"
+  },
+  {
+    "id": "1964882985",
+    "title": "VictoryX-dev/Revive: An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
+    "url": "https://github.com/VictoryX-dev/Revive",
+    "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance",
+    "domain": "github.com",
+    "cover": "https://github.com/VictoryX-dev/Revive/raw/main/assets/revive-banner.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-12T19:12:23.027Z"
   },
   {
     "id": "746640423",

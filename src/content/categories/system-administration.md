@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1572
+**Total Bookmarks:** 1575
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -482,6 +482,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 #### Xbox Translation Layer
 - [3cvil/M1LK](https://github.com/3cvil/M1LK) — M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance.
+- [Androtim/MiniXS](https://github.com/Androtim/MiniXS) — MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows
 - [brcly/TuxBox](https://github.com/brcly/TuxBox) — TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows.
 - [californiaAlmonds/OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) — Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry
 - [Darner](https://git.gtahub.st/TrustNo1/Darner)
@@ -491,7 +492,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 - [GitHub](https://github.com/readmet3xt-lab/foxhound) — readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub
 - [gookie-dev/g6shim](https://github.com/gookie-dev/g6shim) — Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation.
-- [larpcity/larp](https://github.com/larpcity/larp) — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
+- [LarpCity](https://larpcity.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/larpcity/larpcity-neo), [🔗](https://git.larpcity.xyz/larpcity/larp)
 - [LooperSalty/AnyXboxX](https://github.com/LooperSalty/AnyXboxX) — AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)
 - [mewiof/Holy-Interoperability](https://github.com/mewiof/Holy-Interoperability) — Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation.
 - [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) — Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)
@@ -502,10 +503,12 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [realblastex/flamingo](https://github.com/realblastex/flamingo) — VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA
 - [rpatty-dev/PercyScarlett](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
 - [sammwyy/xvalkyrie](https://github.com/sammwyy/xvalkyrie) — Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows
+- [sh4rron/vcrr](https://github.com/sh4rron/vcrr) — VCRR (Velocity Core Render Runtime): an Xbox Series title running natively on Windows, from your own copy. Built for speed.
 - [skuza-oss/vodka](https://github.com/skuza-oss/vodka) — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza
 - [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) — Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.
 - [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) / [🔗](https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 - [uiliannn/VItoriaBr](https://github.com/uiliannn/VItoriaBr) — VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)
+- [VictoryX-dev/Revive](https://github.com/VictoryX-dev/Revive) — An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.
 - [WinDurango/WinDurango](https://github.com/WinDurango/WinDurango)
 - [xcl-dev/xcl](https://github.com/xcl-dev/xcl) — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
 - [zortos293/XSEmu](https://github.com/zortos293/XSEmu/) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
