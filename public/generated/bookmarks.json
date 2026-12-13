@@ -4012,6 +4012,28 @@
     "createdAt": "2026-10-13T08:53:50.341Z"
   },
   {
+    "id": "1963570859",
+    "title": "Context Mode: The Control Plane for Coding Agents",
+    "url": "https://contextmode.ai/",
+    "description": "The control plane between your coding agents and models. Spend less on context, remember across sessions, and run only what you allow.",
+    "domain": "contextmode.ai",
+    "cover": "https://contextmode.ai/og/pages/home.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/mksglu/context-mode"
+    ],
+    "createdAt": "2026-12-12T01:34:02.392Z"
+  },
+  {
     "id": "954496827",
     "title": "Continue • Quality control for your software factory",
     "url": "https://www.continue.dev/",
@@ -7644,6 +7666,25 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-01-14T18:41:47.961Z"
+  },
+  {
+    "id": "1965067250",
+    "title": "H3Img - MiniMax H3 Online: Video & Image Generator",
+    "url": "https://h3img.com/",
+    "description": "Use MiniMax H3 online without a GPU: make 5 to 15 second videos with sound from a prompt or image, plus image generation and editing. Credit cost shown first.",
+    "domain": "h3img.com",
+    "cover": "https://h3img.com/img/h3-cases/serum-scene.webp",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Video"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T02:07:09.426Z"
   },
   {
     "id": "881054198",
@@ -18437,6 +18478,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-10T17:14:26.104Z"
+  },
+  {
+    "id": "1963571223",
+    "title": "Weave - AI to measure engineers and agents",
+    "url": "https://weaveos.com/",
+    "description": "Weave combines LLMs and domain-specific machine learning to understand engineering work. We understand how much work was done, how good it is, and how AI contributed.",
+    "domain": "weaveos.com",
+    "cover": "https://resources.weaveos.com/marketing/weave-social-preview.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Model Serving",
+      "AI Serving Engines"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/weave-os/router"
+    ],
+    "createdAt": "2026-12-12T01:35:22.328Z"
   },
   {
     "id": "1656535336",
@@ -32599,6 +32662,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-15T13:56:38.000Z"
+  },
+  {
+    "id": "1964947837",
+    "title": "BrickEconomy - LEGO Set Pricing and Market Values",
+    "url": "https://www.brickeconomy.com/",
+    "description": "Guide to LEGO economics, market values, worth and trends.",
+    "domain": "www.brickeconomy.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.brickeconomy.com%2F",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Commerce Company",
+      "Hobbies & Leisure",
+      "Toys, Poster and More"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-12T21:09:49.252Z"
   },
   {
     "id": "371516994",
@@ -162375,6 +162457,23 @@
     "createdAt": "2023-04-13T02:48:00.881Z"
   },
   {
+    "id": "1963815969",
+    "title": "st-tech/ppf-contact-solver: A contact solver for physics-based simulations involving 👚 shells, 🪵 solids, 🪢 rods, 🧱 rigid bodies and ⏳ sand.",
+    "url": "https://github.com/st-tech/ppf-contact-solver",
+    "description": "A contact solver for physics-based simulations involving 👚 shells, 🪵 solids, 🪢 rods, 🧱 rigid bodies and ⏳ sand",
+    "domain": "github.com",
+    "cover": "https://github.com/st-tech/ppf-contact-solver/raw/main/asset/image/teaser-image.jpg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Game Engine",
+      "Physics Engine"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-12T05:24:14.830Z"
+  },
+  {
     "id": "426410526",
     "title": "Stackbit",
     "url": "https://www.stackbit.com/",
@@ -177601,6 +177700,29 @@
     "createdAt": "2020-10-28T15:47:15.000Z"
   },
   {
+    "id": "1965052624",
+    "title": "Compromise",
+    "url": "https://work.spencermountain.dev/compromise/",
+    "description": "Spencer Kelly",
+    "domain": "work.spencermountain.dev",
+    "cover": "https://work.spencermountain.dev/compromise/img/one.jpg",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Language Tools",
+      "Languages",
+      "Languages App"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/spencermountain/compromise"
+    ],
+    "createdAt": "2026-12-13T01:22:27.694Z"
+  },
+  {
     "id": "538622694",
     "title": "Compromise",
     "url": "https://compromise.cool/",
@@ -190930,6 +191052,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-01-16T00:04:00.191Z"
+  },
+  {
+    "id": "1965066669",
+    "title": "Political Ideology Atlas: which ideology are you closest to?",
+    "url": "https://ideologyatlas.fyi/",
+    "description": "Finds the real dividing lines between ideologies, then asks the statements that best place you on them.",
+    "domain": "ideologyatlas.fyi",
+    "cover": "https://ideologyatlas.fyi/og.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Science",
+      "Social Science",
+      "Political Science",
+      "Political Test"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T02:05:16.778Z"
   },
   {
     "id": "287114027",
@@ -204570,6 +204711,22 @@
       "https://github.com/sindresorhus/Gifski"
     ],
     "createdAt": "2023-01-14T22:20:18.080Z"
+  },
+  {
+    "id": "1965067749",
+    "title": "GifSlim - GIF Optimizer: Smaller GIFs Without Uploading Files",
+    "url": "https://gifslim.com/",
+    "description": "Use our GIF optimizer to make GIFs smaller or turn a short video into an animation, right in your browser. No media uploads.",
+    "domain": "gifslim.com",
+    "cover": "https://gifslim.com/social.png",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "Compressor"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T02:08:49.327Z"
   },
   {
     "id": "818073520",
@@ -225846,6 +226003,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-17T16:07:27.241Z"
+  },
+  {
+    "id": "1965066869",
+    "title": "Retro Games Lib - Play 8,651 Retro Games Online for Free",
+    "url": "https://retrogameslib.com/",
+    "description": "Play Nintendo, Sega, PlayStation and other games in your browser. Retro Games Lib: The best platform for retro gaming.",
+    "domain": "retrogameslib.com",
+    "cover": "https://retrogameslib.com/s/img/og-logo.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Arcade"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T02:05:53.768Z"
   },
   {
     "id": "287108923",
@@ -250043,6 +250217,23 @@
     "createdAt": "2026-03-11T00:21:19.856Z"
   },
   {
+    "id": "1965054370",
+    "title": "AvatarSDK MetaPerson - Realistic Avatars for the Metaverse World",
+    "url": "https://metaperson.avatarsdk.com/",
+    "description": "Bringing Realism to the Metaverse: The Avatar SDK's AI-Driven 3D Avatar Creation",
+    "domain": "metaperson.avatarsdk.com",
+    "cover": "https://metaperson.avatarsdk.com/TemplateData/avatar-image.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T01:29:15.929Z"
+  },
+  {
     "id": "373390699",
     "title": "AVATAVI",
     "url": "https://avatavi.com/",
@@ -250077,6 +250268,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-05T14:26:35.936Z"
+  },
+  {
+    "id": "1965060746",
+    "title": "Avaturn | Realistic avatar creator",
+    "url": "https://hub.avaturn.me/login",
+    "description": null,
+    "domain": "hub.avaturn.me",
+    "cover": null,
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T01:48:06.186Z"
   },
   {
     "id": "287100384",
@@ -282282,6 +282490,23 @@
     "createdAt": "2019-10-16T22:44:35.000Z"
   },
   {
+    "id": "1965052243",
+    "title": "Sloyd - Unlimited AI 3D Model Generator: Text and Image to 3D",
+    "url": "https://www.sloyd.ai/",
+    "description": "Create 3D models from text or images with AI. Refine, texture, rig and export for games and 3D printing. Try free; unlimited 3D generations on paid plans.",
+    "domain": "www.sloyd.ai",
+    "cover": "https://www.sloyd.ai/opengraph-image.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T01:21:05.746Z"
+  },
+  {
     "id": "914344104",
     "title": "Sly",
     "url": "https://sly.kramo.page/",
@@ -285784,6 +286009,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-16T12:39:47.438Z"
+  },
+  {
+    "id": "1965050983",
+    "title": "The Character Creator",
+    "url": "https://charactercreator.org/#",
+    "description": "Create realistic characters for fun or for use in creative projects. Choose from a series of options to build your full body avatar in vector graphics.",
+    "domain": "charactercreator.org",
+    "cover": "https://charactercreator.org/character-creator-og-image.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "2D CG",
+      "Vector Graphics Editor"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ubik23/charactercreator"
+    ],
+    "createdAt": "2026-12-13T01:15:57.353Z"
   },
   {
     "id": "1748541539",
@@ -463951,6 +464199,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-23T18:03:20.000Z"
+  },
+  {
+    "id": "1965058031",
+    "title": "Vayce",
+    "url": "https://vayce.app/",
+    "description": "A Browser Based Utilities Toolbox",
+    "domain": "vayce.app",
+    "cover": "https://vayce.app/og/page__home.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Web Tools"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-13T01:41:14.882Z"
   },
   {
     "id": "287102248",

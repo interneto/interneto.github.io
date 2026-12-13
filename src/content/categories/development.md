@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2865
+**Total Bookmarks:** 2866
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2186,6 +2186,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 - [MuJoCo](https://mujoco.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google-deepmind/mujoco)
 - [Newton Physics Engine](https://developer.nvidia.com/newton-physics) / [![GitHub](/img/software/apps/github.svg)](https://github.com/newton-physics/newton)
+- [st-tech/ppf-contact-solver](https://github.com/st-tech/ppf-contact-solver) — A contact solver for physics-based simulations involving 👚 shells, 🪵 solids, 🪢 rods, 🧱 rigid bodies and ⏳ sand.
 
 ## Git Client
 - ⭐ **[Git tower](https://www.git-tower.com/)**

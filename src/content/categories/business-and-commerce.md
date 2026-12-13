@@ -5,7 +5,7 @@ description: Stores, marketplaces, product research, and resale
 
 # Business & Commerce
 
-**Total Bookmarks:** 5136
+**Total Bookmarks:** 5137
 
 
 ## Corporation
@@ -853,6 +853,7 @@ description: Stores, marketplaces, product research, and resale
 ##### Toys, Poster and More
 - [Arbor Scientific](https://www.arborsci.com/)
 - [Art of Play](https://www.artofplay.com/)
+- [BrickEconomy](https://www.brickeconomy.com/) — LEGO Set Pricing and Market Values
 - [BrickLink](https://www.bricklink.com/v2/main.page)
 - [Buwizz](https://buwizz.com/)
 - [Canvasogram](https://canvasogram.com/)

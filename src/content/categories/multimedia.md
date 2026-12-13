@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2347
+**Total Bookmarks:** 2351
 
 
 ## Audio & Music
@@ -1213,6 +1213,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [ProtoSketch](https://protosketch.io/) — Simple yet powerful graphic design for iPad
 - [Scissor](https://scissor.studio/) — vector design in your browser
 - [SmoothDraw](http://www.smoothdraw.com/)
+- [The Character Creator](https://charactercreator.org/#) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ubik23/charactercreator)
 - [Vector Ink](https://vectorink.io/) — Vector Design Tools for Everyone
 - [VectorCraft](https://getartcraft.com/apps/vectorcraft) / [![GitHub](/img/software/apps/github.svg)](https://github.com/storytold/vectorcraft) — Vector illustration, reimagined in pure Rust.
 - [Vectornator.io](https://www.vectornator.io/)
@@ -1221,6 +1222,8 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[3D Force-Directed Graph](https://vasturiano.github.io/3d-force-graph/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/vasturiano/3d-force-graph)
 - ⭐ **[SPAR3D](https://spar3d.github.io/)**
 - [3D Cell Forge](https://3dcellforge.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/huangserva/3DCellForge)
+- [AvatarSDK MetaPerson](https://metaperson.avatarsdk.com/) — Realistic Avatars for the Metaverse World
+- [Avaturn](https://hub.avaturn.me/login) — Realistic avatar creator
 - [Extreme Lighting Reconstruction](https://relight-to-reconstruct.github.io/)
 - [Hew](https://hew3d.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hew3d/hew) — free, open-source, solids-first 3D modeling the SketchUp way
 - [Hyper3D](https://hyper3d.ai/rodin) — Rodin & ChatAvatar
@@ -1230,6 +1233,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Polycam](https://poly.cam/) — LiDAR & 3D Scanner for iPhone & Android
 - [Prusa Slicer 2.9.1](https://theprusaslicer.net/) — Download
 - [Simplify3D Software](https://www.simplify3d.com/)
+- [Sloyd](https://www.sloyd.ai/) — Unlimited AI 3D Model Generator: Text and Image to 3D
 - [Stability-AI/stable-point-aware-3d](https://github.com/Stability-AI/stable-point-aware-3d) — SPAR3D · GitHub
 - [StereoCrafter](https://stereocrafter.github.io/) — Diffusion-based Generation of Long and High-fidelity Stereoscopic 3D from Monocular Videos
 - [Tinkercad](https://www.tinkercad.com/)

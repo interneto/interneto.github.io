@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1379
+**Total Bookmarks:** 1381
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -439,6 +439,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [BoldVoice](https://www.boldvoice.com/?ref=producthunt)
 - [Busuu](https://www.busuu.com/)
 - [Compromise](https://compromise.cool/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spencermountain/compromise)
+- [Compromise](https://work.spencermountain.dev/compromise/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spencermountain/compromise)
 - [cuixueshe/earthworm](https://github.com/cuixueshe/earthworm) — Learning English
 - [Duolingo](https://www.duolingo.com/) — The world's best way to learn a language
 - [ELSASPEAK](https://elsaspeak.com/en/)
@@ -1431,6 +1432,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [IFES Election Guide](https://www.electionguide.org/)
 - [Isidewith](https://espana.isidewith.com/)
 - [Papeleta Clara](https://papeletaclara.es/) — ¿A quién votar el 29-N? Test electoral 2026
+- [Political Ideology Atlas](https://ideologyatlas.fyi/) — which ideology are you closest to?
 - [test politico](http://www.testpolitico.com/)
 
 #### Psychology

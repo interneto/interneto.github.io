@@ -5,7 +5,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 # File Management
 
-**Total Bookmarks:** 938
+**Total Bookmarks:** 939
 
 
 ## Backup
@@ -166,6 +166,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Free PDF Compressor](http://www.freepdfcompressor.com/)
 - [GetCompress ∙ Video, Images, PDF & GIF compressed locally](https://getcompress.com/)
 - [GIFBloom](https://gifbloom.com/) — Reduce GIF Size Online, Free
+- [GifSlim](https://gifslim.com/) — GIF Optimizer: Smaller GIFs Without Uploading Files
 - [google/snappy](https://github.com/google/snappy) — A fast compressor/decompressor
 - [Hamstersoft](https://www.hamstersoft.com/)
 - [Huluti/Curtail](https://github.com/Huluti/Curtail) — Simple & useful image compressor

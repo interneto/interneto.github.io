@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 815
+**Total Bookmarks:** 816
 
 
 ## Games
@@ -95,6 +95,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Paper.io 2](https://paperio.site/)
 - [Paper.io 2](https://games.voodoo.io/paperio2)
 - [Paperio](https://paper-io.com/)
+- [Retro Games Lib](https://retrogameslib.com/) — Play 8,651 Retro Games Online for Free
 - [RetroGames.cz](https://www.retrogames.cz/index.php)
 - [SEGA Online Emulator](https://megadrive-emulator.com/)
 - [Slope Plus by coweggs](https://coweggs.itch.io/slope-plus)

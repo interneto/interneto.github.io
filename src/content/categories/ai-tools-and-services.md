@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 953
+**Total Bookmarks:** 956
 
 
 ## Agents & Automation
@@ -289,6 +289,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [claude-bughunter](https://elementalsouls.github.io/Claude-BugHunter/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/elementalsouls/Claude-BugHunter)
 - [Clipwing/skills](https://github.com/Clipwing/skills) — Claude Skills for video editing
 - [Context Mode](https://context-mode.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mksglu/context-mode) — The Control Plane for Coding Agents
+- [Context Mode](https://contextmode.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mksglu/context-mode) — The Control Plane for Coding Agents
 - [Diagram Design](https://diagramdesign.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cathrynlavery/diagram-design) — editorial diagrams your designer won't hate
 - [Elephant-Goldfish Model](https://egm.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/elephant-goldfish-model) — Draft and review with AI
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) / [![GitHub](/img/software/apps/github.svg)](https://github.com/erkamyaman/rust-anything)
@@ -592,6 +593,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Google Veo](https://deepmind.google/technologies/veo/)
 - [Google Veo](https://deepmind.google/models/veo/)
 - [guoqincode/Open-AnimateAnyone · GitHub](https://github.com/guoqincode/Open-AnimateAnyone)
+- [H3Img](https://h3img.com/) — MiniMax H3 Online: Video & Image Generator
 - [Hailuoia](https://hailuoai.com/) — MiniMax
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [HeyGen](https://www.heygen.com/) — AI Video Generator
@@ -941,6 +943,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Unsloth](https://unsloth.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/unslothai/unsloth) — Train and Run Models Locally
 - [vLLM](https://vllm.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vllm-project/vllm)
 - [vllm-project/vllm](https://github.com/vllm-project/vllm) — A high-throughput and memory-efficient inference and serving engine for LLMs
+- [Weave](https://weaveos.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/weave-os/router) — AI to measure engineers and agents
 - [Weights & Biases](https://wandb.ai/site) — Developer tools for ML
 - [wilpel/caveman-compression](https://github.com/wilpel/caveman-compression) — Caveman Compression is a semantic compression method for LLM contexts
 - [zilliztech/claude-context · GitHub](https://github.com/zilliztech/claude-context)
