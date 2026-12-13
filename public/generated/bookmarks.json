@@ -6511,7 +6511,10 @@
       "Language Models & Hubs",
       "AI Chat Platforms"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-20T01:57:14.178Z"
   },
@@ -226604,6 +226607,23 @@
     "createdAt": "2022-11-25T01:39:06.134Z"
   },
   {
+    "id": "1959710412",
+    "title": "SHIFTSIDE by wolfcrdark",
+    "url": "https://wolfcrdark.itch.io/shiftside",
+    "description": "Two worlds. Two Shift keys. One line. Six zones that keep shifting the rules. Play in your browser",
+    "domain": "wolfcrdark.itch.io",
+    "cover": "https://img.itch.zone/aW1nLzMyNDI4OTk4LnBuZw==/508x254%23b/3b4MkT.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Arcade"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-08T06:12:22.321Z"
+  },
+  {
     "id": "985271716",
     "title": "Shredder Chess - The Computer Chess World Champion",
     "url": "https://www.shredderchess.com/",
@@ -250229,7 +250249,9 @@
       "Photos & Graphics",
       "3D CG"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-13T01:29:15.929Z"
   },
@@ -273745,6 +273767,28 @@
     "createdAt": "2022-06-28T18:11:09.256Z"
   },
   {
+    "id": "1965108500",
+    "title": "OpenCut",
+    "url": "https://opencut.app/",
+    "description": "A simple but powerful video editor that gets the job done. In your browser.",
+    "domain": "opencut.app",
+    "cover": "https://opencut.app/open-graph/default.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Editor"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/OpenCut-app/OpenCut"
+    ],
+    "createdAt": "2026-12-13T03:32:04.155Z"
+  },
+  {
     "id": "1816193740",
     "title": "openDAW Studio | Web-Based DAW for Music Education",
     "url": "https://opendaw.studio/",
@@ -273816,7 +273860,7 @@
     "description": "Open-source Figma alternative. Opens .fig files, built-in AI, fully programmable.",
     "domain": "openpencil.dev",
     "cover": "https://openpencil.dev/screenshot.png",
-    "favorite": false,
+    "favorite": true,
     "category": "multimedia",
     "subcategory": [
       "Photos & Graphics",
@@ -273825,7 +273869,8 @@
     "tags": [
       "Type: Open-Source",
       "Software: AI",
-      "OS Compatibility: Cross-platform"
+      "OS Compatibility: Cross-platform",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/open-pencil/open-pencil"

@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2351
+**Total Bookmarks:** 2352
 
 
 ## Audio & Music
@@ -1964,13 +1964,13 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 ### Wireframe
 - ⭐ **[Napkins.dev](https://www.napkins.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Nutlope/napkins) — Screenshot to code
+- ⭐ **[OpenPencil](https://openpencil.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/open-pencil/open-pencil) — Open-Source Design Editor
 - [Balsamiq](https://balsamiq.com/) — Fast, focused wireframing tools
 - [Canvas](https://canvas.apps.chrome/)
 - [Flow](https://danross.co/flow/) — DanRoss
 - [Justinmind](https://www.justinmind.com/)
 - [mydraft.cc](https://mydraft.cc/)
 - [Onlook](https://www.onlook.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/onlook-dev/onlook) — Cursor for Designers
-- [OpenPencil](https://openpencil.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/open-pencil/open-pencil) — Open-Source Design Editor
 - [Overflow.io](https://overflow.io/)
 - [Sketchize](https://www.sketchize.com/)
 - [Whimsical](https://whimsical.com/) — The iterative workspace for product teams
@@ -2437,6 +2437,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [ntscqt](https://github.com/JargeZ/ntscqt) — VHS video simulator · GItHub
 - [Nugget](https://nugget.framer.website/)
 - [Offeo](https://offeo.com/)
+- [OpenCut](https://opencut.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/OpenCut-app/OpenCut)
 - [OpenShot](https://www.openshot.org/)
 - [PhotoFilmStrip](http://www.photofilmstrip.org/en/)
 - [Pictory](https://pictory.ai/) — Home of AI Video Editing Technology

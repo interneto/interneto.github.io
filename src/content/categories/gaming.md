@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 816
+**Total Bookmarks:** 817
 
 
 ## Games
@@ -98,6 +98,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Retro Games Lib](https://retrogameslib.com/) — Play 8,651 Retro Games Online for Free
 - [RetroGames.cz](https://www.retrogames.cz/index.php)
 - [SEGA Online Emulator](https://megadrive-emulator.com/)
+- [SHIFTSIDE by wolfcrdark](https://wolfcrdark.itch.io/shiftside)
 - [Slope Plus by coweggs](https://coweggs.itch.io/slope-plus)
 - [Snake game](https://playsnake.org/)
 - [Snake in a QR code](https://itsmattkc.com/etc/snakeqr)
