@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2867
+**Total Bookmarks:** 2866
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -110,6 +110,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Nunjucks](https://mozilla.github.io/nunjucks/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mozilla/nunjucks)
 - [Plotly](https://plotly.com/)
 - [Quarto.org](https://quarto.org/)
+- [R Markdown](https://rmarkdown.rstudio.com/)
 - [RecipeMD](https://recipemd.org/index.html)
 - [Textile Markup Language](https://textile-lang.com/)
 - [TOON](https://toonformat.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/toon-format/toon)
@@ -232,6 +233,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [JerryScript](https://jerryscript.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jerryscript-project/jerryscript)
 - [Node.js](https://nodejs.org/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nodejs/node)
 - [NW.js](https://nwjs.io/)
+- [Portable Python](https://sourceforge.net/projects/portable-python/)
 - [Tokio](https://tokio.rs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tokio-rs/tokio) — An asynchronous Rust runtime
 - [V8 JavaScript engine](https://v8.dev/)
 
@@ -379,6 +381,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Angular Material](https://material.angular.io/)
 - [Cappuccino on Node.js](https://www.cappuccino.dev/)
 - [Collective Knowledge framework](https://github.com/mlcommons/ck)
+- [EpicGames/raddebugger · GitHub](https://github.com/EpicGames/raddebugger)
 - [GORM.io](https://gorm.io/)
 - [Jamroom](https://www.jamroom.net/)
 - [json-render](https://json-render.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vercel-labs/json-render) — The Generative UI Framework
@@ -387,12 +390,14 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [MapStruct](https://mapstruct.org/)
 - [Marko JS](https://markojs.com/)
 - [Material Design Lite](https://getmdl.io/)
+- [metacraft-labs/codetracer](https://github.com/metacraft-labs/codetracer) — CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.
 - [Metaflow](https://metaflow.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Netflix/metaflow) — framework for real-life data science and ML
 - [MirageOS](https://mirage.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mirage)
 - [Mono framework](https://www.mono-project.com/)
 - [obra/superpowers · GitHub](https://github.com/obra/superpowers)
 - [Prettier.io](https://prettier.io/)
 - [Valgrind](https://valgrind.org/) / [🔗](https://sourceware.org/git/valgrind.git)
+- [VisualVM](https://visualvm.github.io/)
 - [Vuetify](https://vuetifyjs.com/en/)
 - [WaveMaker](https://www.wavemaker.com/)
 
@@ -995,7 +1000,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Lucky framework](https://luckyframework.org/)
 - [My Sheet Site](https://mysheetsite.com/)
 - [Phoenix Framework](https://www.phoenixframework.org/)
-- [PhpStorm](https://www.jetbrains.com/phpstorm)
 - [Project IDX](https://idx.dev/)
 - [React Native](https://reactnative.dev/)
 - [React Virtuoso](https://virtuoso.dev/)
@@ -2579,6 +2583,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [aws/aws-emulator](https://github.com/aws/aws-emulator)
 - [Bearsampp](https://bearsampp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Bearsampp/Bearsampp)
 - [CleoMenezesJr/Aurea · GitHub](https://github.com/CleoMenezesJr/Aurea)
+- [Development containers](https://containers.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/devcontainers/spec)
 - [FiloSottile/mkcert · GitHub](https://github.com/FiloSottile/mkcert)
 - [FrankenPHP](https://frankenphp.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/php/frankenphp) — the modern PHP app server
 - [gdbgui](https://www.gdbgui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cs01/gdbgui)
@@ -2786,23 +2791,25 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [CodeMirror](https://codemirror.net/) / [🔗](https://code.haverbeke.berlin/codemirror/dev/)
 - [Dev-Environments/VScode · GitHub](https://github.com/Dev-Environments/VScode)
 - [Fresh](https://getfresh.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sinelaw/fresh) — The Terminal IDE
+- [Graviton Editor](https://graviton.netlify.app/)
 - [ICEcoder](https://icecoder.net/) / [![GitHub](/img/software/apps/github.svg)](http://github.com/icecoder/ICEcoder)
 - [Lapce](https://lap.dev/lapce/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lapce/lapce) — Lightning-fast and Powerful Code Editor
 - [Light Table](http://lighttable.com/)
 - [Lite XL](https://lite-xl.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lite-xl/lite-xl)
 - [Monaco Editor](https://microsoft.github.io/monaco-editor/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/monaco-editor)
 - [NoteTab](https://www.notetab.com/) — Text Editor
+- [Phoenix](https://phcode.dev/) — IDE for web
 - [PSPad](https://www.pspad.com/en/) — free unicode developer editor
 
 #### IDE (Integrated Development Environment)
 - ⭐ **[Cursor](https://www.cursor.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/cursor/cursor) — The AI Code Editor
 - ⭐ **[Open Interpreter](https://www.openinterpreter.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/openinterpreter/open-interpreter) — The Desktop Agent
+- ⭐ **[RSCode](https://rscode.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/rokartur/rscode) — Visual Studio Code, rebuilt in Rust
 - ⭐ **[Visual Studio Code](https://code.visualstudio.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/vscode)
 - ⭐ **[VSCodium](https://vscodium.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/VSCodium/vscodium)
 - ⭐ **[Zed](https://zed.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/zed-industries/zed) — Code at the speed of thought
 - [Acode](https://acode.app/) — powerful code editor
 - [Aide](https://aide.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/codestoryai/aide) — Your AI Programming Assistant
-- [Anaconda Distribution](https://www.anaconda.com/products/distribution)
 - [Android Studio](https://developer.android.com/studio/) — Android Developers
 - [Anjuta DevStudio](http://anjuta.org/)
 - [Apache NetBeans](https://netbeans.apache.org/)
@@ -2813,39 +2820,32 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Cevelop](https://www.cevelop.com/)
 - [Code::Blocks](https://www.codeblocks.org/)
 - [Dev-C++](https://bloodshed.net/)
-- [Development containers](https://containers.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/devcontainers/spec)
 - [Eclipse IDE](https://www.eclipse.org/ide/)
-- [EpicGames/raddebugger · GitHub](https://github.com/EpicGames/raddebugger)
 - [Flexpilot IDE](https://flexpilot.ai/) — Open-Source AI Native IDE
 - [Gambas IDE](http://gambas.sourceforge.net/en/main.html)
 - [Google AI Studio](https://aistudio.google.com/welcome)
 - [Google Antigravity](https://antigravity.google/)
 - [GoormIDE](https://ide.goorm.io/)
-- [Graviton Editor](https://graviton.netlify.app/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JetBrains/intellij-community) — JetBrains
 - [JetBrains Rider](https://www.jetbrains.com/rider/) — Cross-Platform .NET IDE
 - [KDevelop.org](https://www.kdevelop.org/)
 - [Komodo IDE](https://www.activestate.com/products/komodo-ide)
 - [Lazarus IDE](https://www.lazarus-ide.org/)
-- [Leporello.js](https://leporello.tech/)
 - [Lithe · A lightweight Java IDE for macOS and Windows](https://lithe.top/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/1lck/Lithe-IDEA)
-- [metacraft-labs/codetracer](https://github.com/metacraft-labs/codetracer) — CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.
 - [MonoDevelop](https://www.monodevelop.com/)
 - [nickvasilescu/hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) — Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts
 - [Nova IDE](https://nova.app/)
 - [One Ware Studio](https://one-ware.com/studio/)
 - [Open WebUI](https://openwebui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/open-webui/open-webui) — Self-Hosted AI Platform
 - [Paradev (formerly Superset)](https://paradev.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ParadevAI/Paradev) — Run an army of coding agents
-- [Phoenix](https://phcode.dev/) — IDE for web
+- [PhpStorm](https://www.jetbrains.com/phpstorm)
 - [Pingendo](https://pingendo.com/)
 - [PlatformIO](https://platformio.org/)
-- [Portable Python](https://sourceforge.net/projects/portable-python/)
 - [PyCharm](https://www.jetbrains.com/pycharm/) — Python IDE by JetBrains
 - [PyDev](http://www.pydev.org/)
-- [R Markdown](https://rmarkdown.rstudio.com/)
 - [React Studio](https://reactstudio.com/)
 - [Revise](https://revise.io/) — AI editor for your documents
-- [RSCode](https://rscode.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rokartur/rscode) — Visual Studio Code, rebuilt in Rust
+- [RStudio](https://www.rstudio.com/)
 - [RunJS](https://runjs.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lukehaas/RunJS)
 - [SharpDevelop](https://github.com/icsharpcode/sharpdevelop)
 - [Spyder IDE](https://www.spyder-ide.org/)
@@ -2855,7 +2855,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Trae](https://www.trae.ai/) — Ship Faster with Trae
 - [UltraEdit Text Editor + Coding Software](https://www.ultraedit.com/)
 - [Visual Studio](https://visualstudio.microsoft.com/) — IDE for software developers
-- [VisualVM](https://visualvm.github.io/)
 - [voideditor/void · GitHub](https://github.com/voideditor/void)
 - [WebStorm](https://www.jetbrains.com/webstorm/) — JetBrains
 - [Windsurf (formerly Codeium)](https://windsurf.com/)

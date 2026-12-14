@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1238
+**Total Bookmarks:** 1237
 
 
 ## Academic Research Tools
@@ -199,7 +199,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [PlanetOS by Intertrust](https://planetos.com/)
 - [Qri Cloud](https://qri.cloud/)
 - [Registry of Open Data on AWS](https://registry.opendata.aws/) — Wikipedia
-- [RStudio](https://www.rstudio.com/)
 - [SNAP](https://snap.stanford.edu/data/twitter7.html) — Network datasets: Twitter
 - [SNAP](https://snap.stanford.edu/) — Stanford Network Analysis Project
 - [Social Networks MPI-SWS](http://socialnetworks.mpi-sws.org/)

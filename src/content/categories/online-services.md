@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5778
+**Total Bookmarks:** 5779
 
 
 ## Biography
@@ -4430,6 +4430,7 @@ description: Search engines, web directories, software directories, corporations
 - [JS Bin](https://jsbin.com/?html,output)
 - [JSFiddle](https://jsfiddle.net/)
 - [JSitor](https://jsitor.com/)
+- [Leporello.js](https://leporello.tech/)
 - [Liveweave](https://liveweave.com/)
 - [MDN](https://developer.mozilla.org/en-US/play) — Playground
 - [Metatags.io](https://metatags.io/)

@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1578
+**Total Bookmarks:** 1579
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -1514,6 +1514,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 #### Package Manager
 - ⭐ **[Package Manager](https://smartpack.github.io/PackageManager/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/SmartPack/PackageManager)
+- [Anaconda Distribution](https://www.anaconda.com/products/distribution)
 - [Anaconda.com](https://www.anaconda.com/)
 - [APT Developers / apt · GitLab](https://salsa.debian.org/apt-team/apt)
 - [archlinux-downgrade/downgrade · GitHub](https://github.com/archlinux-downgrade/downgrade)

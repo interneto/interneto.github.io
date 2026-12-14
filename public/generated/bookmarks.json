@@ -118697,7 +118697,8 @@
       "IDE (Integrated Development Environment)"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Web: Discontinued"
     ],
     "sourceCodeUrls": [
       "https://github.com/codestoryai/aide"
@@ -119290,26 +119291,6 @@
     "createdAt": "2022-07-27T22:43:41.772Z"
   },
   {
-    "id": "403624265",
-    "title": "Anaconda Distribution",
-    "url": "https://www.anaconda.com/products/distribution",
-    "description": "Anaconda's open-source Distribution is the easiest way to perform Python/R data science and machine learning on a single machine.",
-    "domain": "www.anaconda.com",
-    "cover": "https://assets.anaconda.com/production/anaconda-meta.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1632326952&s=2b336a00fa13405f84ce2f5b74e21fee",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-06-09T18:38:04.698Z"
-  },
-  {
     "id": "651004485",
     "title": "Analog JS",
     "url": "https://analogjs.org/",
@@ -119618,7 +119599,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-23T23:09:41.000Z"
   },
@@ -123940,7 +123923,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-04T02:11:09.909Z"
   },
@@ -127437,9 +127422,7 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Local Development"
     ],
     "tags": [
       "Type: Open-Source",
@@ -129688,9 +129671,7 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Development Framework"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -134878,9 +134859,11 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Code Editor"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-17T13:44:36.385Z"
   },
@@ -139540,7 +139523,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-02-24T23:39:41.000Z"
   },
@@ -140481,26 +140466,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-11-10T22:16:11.228Z"
-  },
-  {
-    "id": "655722550",
-    "title": "Leporello.js",
-    "url": "https://leporello.tech/",
-    "description": "Interactive functional programming IDE for JavaScript",
-    "domain": "leporello.tech",
-    "cover": "https://leporello.tech/logo_sharing.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Web server: Self-Host"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-10-04T11:08:36.438Z"
   },
   {
     "id": "505005637",
@@ -143384,9 +143349,7 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Development Framework"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -145091,7 +145054,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-23T23:10:29.000Z"
   },
@@ -154483,7 +154448,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Code Editor"
     ],
     "tags": [
       "Type: Open-Source"
@@ -154599,8 +154564,9 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Development Framework",
-      "Full-Stack Framework"
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: Framework"
@@ -155303,9 +155269,8 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Computing Language",
+      "Runtime"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -157226,9 +157191,8 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Computing Language",
+      "Markup Language"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -157677,7 +157641,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-17T13:44:36.384Z"
   },
@@ -158992,7 +158958,7 @@
     "description": "VS Code rebuilt as a native app in Rust on GPUI. Same look, keyboard, settings and extensions, measured against VS Code and Zed.",
     "domain": "rscode.app",
     "cover": "https://rscode.app/assets/wallpaper-dark-D7_6SWmc.webp",
-    "favorite": false,
+    "favorite": true,
     "category": "development",
     "subcategory": [
       "Text Editing",
@@ -159001,7 +158967,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/rokartur/rscode"
@@ -159043,6 +159010,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-18T20:05:36.473Z"
+  },
+  {
+    "id": "401819062",
+    "title": "RStudio",
+    "url": "https://www.rstudio.com/",
+    "description": "RStudio provides open source and enterprise-ready professional software for data science.",
+    "domain": "www.rstudio.com",
+    "cover": "https://rstudio.com/assets/img/og/rstudio-og-fb-1.jpg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-06-05T00:24:37.680Z"
   },
   {
     "id": "464646662",
@@ -160698,7 +160685,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Web: Discontinued"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-23T23:07:07.000Z"
@@ -168994,9 +168982,7 @@
     "favorite": false,
     "category": "development",
     "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Development Framework"
     ],
     "tags": [
       "Page: GitHub"
@@ -357897,25 +357883,6 @@
     "createdAt": "2021-11-05T18:05:13.608Z"
   },
   {
-    "id": "401819062",
-    "title": "RStudio",
-    "url": "https://www.rstudio.com/",
-    "description": "RStudio provides open source and enterprise-ready professional software for data science.",
-    "domain": "www.rstudio.com",
-    "cover": "https://rstudio.com/assets/img/og/rstudio-og-fb-1.jpg",
-    "favorite": false,
-    "category": "office-and-productivity",
-    "subcategory": [
-      "Data Tools",
-      "Dataset Tools"
-    ],
-    "tags": [
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-06-05T00:24:37.680Z"
-  },
-  {
     "id": "1107263953",
     "title": "Run&Grow - Run Farther, Grow Stronger",
     "url": "https://www.runandgrow.com/",
@@ -416639,6 +416606,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-08T02:12:20.626Z"
+  },
+  {
+    "id": "655722550",
+    "title": "Leporello.js",
+    "url": "https://leporello.tech/",
+    "description": "Interactive functional programming IDE for JavaScript",
+    "domain": "leporello.tech",
+    "cover": "https://leporello.tech/logo_sharing.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Text Platform",
+      "Coding Platform",
+      "Online Compiler"
+    ],
+    "tags": [
+      "Web server: Self-Host"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2023-10-04T11:08:36.438Z"
   },
   {
     "id": "287103726",
@@ -534281,6 +534269,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-05-10T23:10:43.384Z"
+  },
+  {
+    "id": "403624265",
+    "title": "Anaconda Distribution",
+    "url": "https://www.anaconda.com/products/distribution",
+    "description": "Anaconda's open-source Distribution is the easiest way to perform Python/R data science and machine learning on a single machine.",
+    "domain": "www.anaconda.com",
+    "cover": "https://assets.anaconda.com/production/anaconda-meta.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1632326952&s=2b336a00fa13405f84ce2f5b74e21fee",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "System Tool",
+      "Software Manager",
+      "Package Manager"
+    ],
+    "tags": [
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-06-09T18:38:04.698Z"
   },
   {
     "id": "287100899",
