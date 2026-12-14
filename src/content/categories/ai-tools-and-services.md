@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 957
+**Total Bookmarks:** 961
 
 
 ## Agents & Automation
@@ -70,9 +70,11 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [MLflow](https://mlflow.org/#core-concepts) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mlflow/mlflow) — Open Source AI Platform for Agents, LLMs & Models
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 - [Muse AI by Meta](https://muse.ai/)
+- [nickvasilescu/hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) — Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts
 - [NVIDIA NeMo](https://www.nvidia.com/en-us/ai-data-science/products/nemo/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIA-NeMo/NeMo) — Build, monitor, and optimize AI agents
 - [NVIDIA OpenShell](https://www.nvidia.com/en-us/ai/openshell/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIA/OpenShell) — Open, Secure Runtime for AI Agents
 - [Open Source Grok Bot](https://mausbot.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/milind-soni/OpenMausBot) — MausBot, your team of AI bots
+- [Open WebUI](https://openwebui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/open-webui/open-webui) — Self-Hosted AI Platform
 - [OpenBot](https://www.copilotkit.ai/openbot) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CopilotKit/OpenBot)
 - [OpenCLI](https://opencli.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jackwener/OpenCLI) — Turn Any Website into a CLI & Automate Chrome for AI Agents
 - [OpenSRE](https://www.opensre.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tracer-Cloud/opensre) — Open-Source AI SRE Agent Framework
@@ -248,6 +250,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Vectorize](https://vectorize.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vectorize-io/hindsight) — Agents That Learn From Every Conversation
 
 ### Personal AI Assistants
+- ⭐ **[Open Interpreter](https://www.openinterpreter.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/openinterpreter/open-interpreter) — The Desktop Agent
 - ⭐ **[OpenClaw](https://openclaw.ai/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/openclaw/openclaw) — Personal AI Assistant
 - [AnyClaw](https://www.anyclaw.dev/)
 - [Atticus](https://saarthurr.github.io/atticus-mac/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SaarthurR/atticus-mac)
@@ -762,6 +765,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Perchance](https://perchance.org/welcome) — Create a Random Generator
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
 - [QuillBot](https://quillbot.com/) — Your complete writing solution
+- [Revise](https://revise.io/) — AI editor for your documents
 - [Studley AI Study Tool](https://www.studley.ai/) — Ace Your Exams & Crush Your Homework
 - [Testea](https://testea.app/) — aplicación de test para oposiciones
 - [ToolBaz](https://toolbaz.com/) — Free AI Tools

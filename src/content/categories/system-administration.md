@@ -1514,7 +1514,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 #### Package Manager
 - ⭐ **[Package Manager](https://smartpack.github.io/PackageManager/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/SmartPack/PackageManager)
-- [Anaconda Distribution](https://www.anaconda.com/products/distribution)
+- [Anaconda Distribution](https://www.anaconda.com/download)
 - [Anaconda.com](https://www.anaconda.com/)
 - [APT Developers / apt · GitLab](https://salsa.debian.org/apt-team/apt)
 - [archlinux-downgrade/downgrade · GitHub](https://github.com/archlinux-downgrade/downgrade)

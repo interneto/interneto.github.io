@@ -12769,6 +12769,26 @@
     "createdAt": "2025-08-12T20:12:14.057Z"
   },
   {
+    "id": "1712024088",
+    "title": "nickvasilescu/hermes-desktop-os1: Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts",
+    "url": "https://github.com/nickvasilescu/hermes-desktop-os1",
+    "description": "Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts - nickvasilescu/hermes-desktop-os1",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/cf09a2cba5c007c8f28eaed318b2fb33e6336ee93b4e397ef61ac9ecc4c9d4b7/nickvasilescu/hermes-desktop-os1",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "OS Compatibility: macOS"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-05-10T22:45:35.418Z"
+  },
+  {
     "id": "1921685264",
     "title": "niji・journey",
     "url": "https://nijijourney.com/home",
@@ -13380,6 +13400,31 @@
     "createdAt": "2026-06-12T20:26:59.702Z"
   },
   {
+    "id": "1651424848",
+    "title": "Open Interpreter: The Desktop Agent",
+    "url": "https://www.openinterpreter.com/",
+    "description": "Interpreter lets you work alongside agents that can edit your documents, fill PDF forms, and more.",
+    "domain": "www.openinterpreter.com",
+    "cover": "https://openinterpreter.com/hero.jpg",
+    "favorite": true,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Personal AI Assistants"
+    ],
+    "tags": [
+      "OS Compatibility: web app",
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI",
+      "❤️"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/openinterpreter/open-interpreter"
+    ],
+    "createdAt": "2026-03-20T21:32:00.628Z"
+  },
+  {
     "id": "1919101595",
     "title": "Open Source Grok Bot — MausBot, your team of AI bots",
     "url": "https://mausbot.com/",
@@ -13400,6 +13445,30 @@
       "https://github.com/milind-soni/OpenMausBot"
     ],
     "createdAt": "2026-11-09T03:55:01.948Z"
+  },
+  {
+    "id": "1693813296",
+    "title": "Open WebUI: Self-Hosted AI Platform",
+    "url": "https://openwebui.com/",
+    "description": "Run AI on your own terms. Connect any model, extend with code, protect what matters—without compromise.",
+    "domain": "openwebui.com",
+    "cover": "https://openwebui.com/og-image.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Software: AI",
+      "Web server: Self-Host",
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/open-webui/open-webui"
+    ],
+    "createdAt": "2026-04-23T11:05:39.887Z"
   },
   {
     "id": "451445049",
@@ -15513,6 +15582,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-26T01:19:32.803Z"
+  },
+  {
+    "id": "1657159183",
+    "title": "Revise - AI editor for your documents",
+    "url": "https://revise.io/",
+    "description": "Revise is an AI-powered word processor with visual revision history, built-in AI editing, and fast import/export for Word documents.",
+    "domain": "revise.io",
+    "cover": "https://revise.io/twitter.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "AI Study & Writing"
+    ],
+    "tags": [
+      "Software: AI",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-03-25T15:19:29.293Z"
   },
   {
     "id": "1457429158",
@@ -118310,7 +118399,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Code Editor"
     ],
     "tags": [
       "OS Compatibility: Android"
@@ -120032,7 +120121,8 @@
       "IDE (Integrated Development Environment)"
     ],
     "tags": [
-      "Organization: Apache"
+      "Organization: Apache",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-23T23:05:52.000Z"
@@ -120486,7 +120576,7 @@
   },
   {
     "id": "472189606",
-    "title": "arduino/Arduino · GitHub",
+    "title": "Arduino IDE 1.x (legacy)",
     "url": "https://github.com/arduino/Arduino",
     "description": "Arduino IDE 1.x. Contribute to arduino/Arduino development by creating an account on GitHub.",
     "domain": "github.com",
@@ -120504,6 +120594,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-13T23:35:18.356Z"
+  },
+  {
+    "id": "472189616",
+    "title": "Arduino IDE 2.x",
+    "url": "https://github.com/arduino/arduino-ide",
+    "description": "Arduino IDE 2.x. Contribute to arduino/arduino-ide development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/3dccc05e0de464c3829ce82c23ca777238ef3d14717ffc8b08a5ba0f46e4885f/arduino/arduino-ide",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-11-13T23:35:32.234Z"
   },
   {
     "id": "501258645",
@@ -120525,27 +120636,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-15T01:56:52.279Z"
-  },
-  {
-    "id": "472189616",
-    "title": "arduino/arduino-ide · GitHub",
-    "url": "https://github.com/arduino/arduino-ide",
-    "description": "Arduino IDE 2.x. Contribute to arduino/arduino-ide development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/3dccc05e0de464c3829ce82c23ca777238ef3d14717ffc8b08a5ba0f46e4885f/arduino/arduino-ide",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-11-13T23:35:32.234Z"
   },
   {
     "id": "691370784",
@@ -122356,7 +122446,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-10-30T12:48:31.009Z"
   },
@@ -124576,6 +124668,26 @@
     "createdAt": "2022-06-15T18:38:44.523Z"
   },
   {
+    "id": "1967148581",
+    "title": "CLion - JetBrains",
+    "url": "https://www.jetbrains.com/clion/",
+    "description": "Boost your productivity with CLion’s smart code assistance, deep language insight, extensive build system support, advanced debugging, and features for embedded development.",
+    "domain": "www.jetbrains.com",
+    "cover": "https://resources.jetbrains.com/storage/products/clion/img/meta/preview.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T23:31:50.223Z"
+  },
+  {
     "id": "408897869",
     "title": "Clippy — CSS clip-path maker",
     "url": "https://bennettfeely.com/clippy/",
@@ -125038,6 +125150,28 @@
     "createdAt": "2023-12-28T15:37:53.011Z"
   },
   {
+    "id": "1967148590",
+    "title": "code-server - VS Code in the browser",
+    "url": "https://github.com/coder/code-server",
+    "description": "VS Code in the browser",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/78e32cc60bd788fae2e8ce94e1fc92c896f231f9b3a0e8068d0ee6ef9f724b66/coder/code-server",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Web server: Self-Host"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T23:31:50.225Z"
+  },
+  {
     "id": "328707304",
     "title": "Code::Blocks",
     "url": "https://www.codeblocks.org/",
@@ -125051,7 +125185,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-04T02:00:43.000Z"
   },
@@ -125179,6 +125315,30 @@
     "createdAt": "2021-03-03T18:36:51.000Z"
   },
   {
+    "id": "1967148588",
+    "title": "CodeLite IDE",
+    "url": "https://codelite.org/",
+    "description": null,
+    "domain": "codelite.org",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fcodelite.org%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/eranif/codelite"
+    ],
+    "createdAt": "2026-12-14T23:31:50.225Z"
+  },
+  {
     "id": "318910706",
     "title": "CodeMirror",
     "url": "https://codemirror.net/",
@@ -125199,6 +125359,25 @@
       "https://code.haverbeke.berlin/codemirror/dev/"
     ],
     "createdAt": "2021-10-06T17:48:52.877Z"
+  },
+  {
+    "id": "989884552",
+    "title": "CodeTracer - time-traveling debugger",
+    "url": "https://github.com/metacraft-labs/codetracer",
+    "description": "CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages. - metacraft-labs/codetracer",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/b4bb9a9cb1d5d636ec4e0501330e0cd11d5edee737c3fe78ddabd872d74f73e9/metacraft-labs/codetracer",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2025-03-11T12:31:16.161Z"
   },
   {
     "id": "895466785",
@@ -127316,10 +127495,10 @@
   {
     "id": "326790095",
     "title": "Dev-C++",
-    "url": "https://bloodshed.net/",
+    "url": "https://dev-cpp.com/",
     "description": "This is the official website of Dev-C++ Open Source project. This is the official website of Dev-C++ open source C & C++ IDE",
-    "domain": "bloodshed.net",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fbloodshed.net%2F",
+    "domain": "dev-cpp.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fdev-cpp.com%2F",
     "favorite": false,
     "category": "development",
     "subcategory": [
@@ -127449,6 +127628,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-27T23:57:32.209Z"
+  },
+  {
+    "id": "1012489776",
+    "title": "Devin Desktop (formerly Windsurf)",
+    "url": "https://devin.ai/desktop",
+    "description": "The world's most advanced AI coding assistant for developers and enterprises. Windsurf Editor is the first AI-native IDE that keeps developers in the flow.",
+    "domain": "devin.ai",
+    "cover": "https://exafunction.github.io/public/images/landingPage_site_card.jpg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2025-04-11T07:46:28.561Z"
   },
   {
     "id": "656242239",
@@ -128913,9 +129112,9 @@
   {
     "id": "311680802",
     "title": "Eclipse IDE",
-    "url": "https://www.eclipse.org/ide/",
+    "url": "https://eclipseide.org/",
     "description": "The Eclipse Foundation - home to a global community, the Eclipse IDE, Jakarta EE and over 375 open source projects, including runtimes, tools and frameworks.",
-    "domain": "www.eclipse.org",
+    "domain": "eclipseide.org",
     "cover": "https://www.eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-foundation-400x400.png",
     "favorite": false,
     "category": "development",
@@ -128924,9 +129123,35 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-17T13:44:36.386Z"
+  },
+  {
+    "id": "1967148586",
+    "title": "Eclipse Theia IDE",
+    "url": "https://theia-ide.org/",
+    "description": "Theia IDE is an AI-native, modern, open-source development environment that runs on desktop and in the cloud. Not a VS Code fork, Theia offers transparent AI assistance with full control over your data, supports the Language Server Protocol (LSP), and is fully compatible with VS Code extensions.",
+    "domain": "theia-ide.org",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Ftheia-ide.org%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/eclipse-theia/theia-ide"
+    ],
+    "createdAt": "2026-12-14T23:31:50.224Z"
   },
   {
     "id": "579128892",
@@ -129660,25 +129885,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-19T00:14:08.038Z"
-  },
-  {
-    "id": "715708356",
-    "title": "EpicGames/raddebugger · GitHub",
-    "url": "https://github.com/EpicGames/raddebugger",
-    "description": "A native, user-mode, multi-process, graphical debugger. - EpicGames/raddebugger: A native, user-mode, multi-process, graphical debugger.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/6a23760790254761e77510749e50e0bde89e058f9aabf5eb1eb483a84828535f/EpicGames/raddebugger",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Development Framework"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-01-16T23:18:29.558Z"
   },
   {
     "id": "730741127",
@@ -133969,6 +134175,30 @@
     "createdAt": "2024-07-22T00:23:12.474Z"
   },
   {
+    "id": "1967148587",
+    "title": "GNOME Builder",
+    "url": "https://apps.gnome.org/Builder/",
+    "description": "Create applications for GNOME – Builder is an actively developed Integrated Development Environment for GNOME. It combines integrated support for essential GNOME technologies such as GTK+, GLib, and GNOME APIs wit...",
+    "domain": "apps.gnome.org",
+    "cover": "https://static.gnome.org/catalog/app-icon/scalable/org.gnome.Builder.svg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Community: GNOME",
+      "Source Code: GitLab"
+    ],
+    "sourceCodeUrls": [
+      "https://gitlab.gnome.org/GNOME/gnome-builder"
+    ],
+    "createdAt": "2026-12-14T23:31:50.224Z"
+  },
+  {
     "id": "482265018",
     "title": "GNOME terminator",
     "url": "https://gnome-terminator.org/",
@@ -134266,6 +134496,26 @@
     "createdAt": "2021-09-25T03:16:37.868Z"
   },
   {
+    "id": "1967148582",
+    "title": "GoLand - JetBrains",
+    "url": "https://www.jetbrains.com/go/",
+    "description": "The complete Go IDE",
+    "domain": "www.jetbrains.com",
+    "cover": "https://resources.jetbrains.com/storage/products/goland/img/meta/preview.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T23:31:50.223Z"
+  },
+  {
     "id": "935164142",
     "title": "golang/freetype: The Freetype font rasterizer in the Go programming language.",
     "url": "https://github.com/golang/freetype",
@@ -134326,28 +134576,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-27T22:39:30.181Z"
-  },
-  {
-    "id": "1692897118",
-    "title": "Google AI Studio",
-    "url": "https://aistudio.google.com/welcome",
-    "description": "The fastest path from prompt to production with Gemini",
-    "domain": "aistudio.google.com",
-    "cover": "https://www.gstatic.com/aistudio/welcome/v3/offset_spark_icon_outline.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Software: AI",
-      "Company: Alphabet (Google)",
-      "Software: LLM"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-04-22T11:39:52.879Z"
   },
   {
     "id": "1439557289",
@@ -138549,6 +138777,30 @@
     "createdAt": "2022-03-10T12:06:23.830Z"
   },
   {
+    "id": "1967148589",
+    "title": "JupyterLab",
+    "url": "https://jupyter.org/",
+    "description": "The Jupyter Notebook is a web-based interactive computing platform. The notebook combines live code, equations, narrative text, visualizations, interactive dashboards and other media.",
+    "domain": "jupyter.org",
+    "cover": "https://jupyter.org/assets/share.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/jupyterlab/jupyterlab"
+    ],
+    "createdAt": "2026-12-14T23:31:50.225Z"
+  },
+  {
     "id": "1543372412",
     "title": "Just the Browser - Just the Browser",
     "url": "https://justthebrowser.com/",
@@ -138925,7 +139177,7 @@
   },
   {
     "id": "312762942",
-    "title": "KDevelop.org",
+    "title": "KDevelop",
     "url": "https://www.kdevelop.org/",
     "description": null,
     "domain": "www.kdevelop.org",
@@ -140172,7 +140424,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-23T23:07:21.000Z"
   },
@@ -143338,25 +143592,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-16T14:58:24.097Z"
-  },
-  {
-    "id": "989884552",
-    "title": "metacraft-labs/codetracer: CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.",
-    "url": "https://github.com/metacraft-labs/codetracer",
-    "description": "CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages. - metacraft-labs/codetracer",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/b4bb9a9cb1d5d636ec4e0501330e0cd11d5edee737c3fe78ddabd872d74f73e9/metacraft-labs/codetracer",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Development Framework"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-03-11T12:31:16.161Z"
   },
   {
     "id": "758088380",
@@ -146572,27 +146807,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-17T02:37:52.788Z"
-  },
-  {
-    "id": "1712024088",
-    "title": "nickvasilescu/hermes-desktop-os1: Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts",
-    "url": "https://github.com/nickvasilescu/hermes-desktop-os1",
-    "description": "Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts - nickvasilescu/hermes-desktop-os1",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/cf09a2cba5c007c8f28eaed318b2fb33e6336ee93b4e397ef61ac9ecc4c9d4b7/nickvasilescu/hermes-desktop-os1",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Type: Open-Source",
-      "OS Compatibility: macOS"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-05-10T22:45:35.418Z"
   },
   {
     "id": "287101248",
@@ -152851,32 +153065,6 @@
     "createdAt": "2020-01-25T00:44:42.000Z"
   },
   {
-    "id": "1651424848",
-    "title": "Open Interpreter: The Desktop Agent",
-    "url": "https://www.openinterpreter.com/",
-    "description": "Interpreter lets you work alongside agents that can edit your documents, fill PDF forms, and more.",
-    "domain": "www.openinterpreter.com",
-    "cover": "https://openinterpreter.com/hero.jpg",
-    "favorite": true,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "OS Compatibility: web app",
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "Software: AI",
-      "❤️"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/openinterpreter/open-interpreter"
-    ],
-    "createdAt": "2026-03-20T21:32:00.628Z"
-  },
-  {
     "id": "1429500885",
     "title": "Open Source Website Creation Tool | Frappe Builder",
     "url": "https://frappe.io/builder",
@@ -152898,31 +153086,6 @@
       "https://github.com/frappe/builder"
     ],
     "createdAt": "2025-11-11T00:04:19.955Z"
-  },
-  {
-    "id": "1693813296",
-    "title": "Open WebUI: Self-Hosted AI Platform",
-    "url": "https://openwebui.com/",
-    "description": "Run AI on your own terms. Connect any model, extend with code, protect what matters—without compromise.",
-    "domain": "openwebui.com",
-    "cover": "https://openwebui.com/og-image.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Software: AI",
-      "Web server: Self-Host",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/open-webui/open-webui"
-    ],
-    "createdAt": "2026-04-23T11:05:39.887Z"
   },
   {
     "id": "373911502",
@@ -154705,7 +154868,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-09T20:07:07.712Z"
   },
@@ -155292,6 +155457,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-09-25T10:23:11.478Z"
+  },
+  {
+    "id": "1967148585",
+    "title": "Positron - Data Science IDE",
+    "url": "https://positron.posit.co/",
+    "description": "Positron unifies exploration and production work in one free, AI-assisted environment, empowering the full spectrum of data science in Python and R.",
+    "domain": "positron.posit.co",
+    "cover": "https://positron.posit.co/images/positron-social.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "OS Compatibility: Cross-platform",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/posit-dev/positron"
+    ],
+    "createdAt": "2026-12-14T23:31:50.224Z"
   },
   {
     "id": "344292410",
@@ -156884,6 +157072,30 @@
     "createdAt": "2022-11-08T09:56:13.108Z"
   },
   {
+    "id": "1967148580",
+    "title": "Qt Creator",
+    "url": "https://www.qt.io/development/tools/qt-creator-ide",
+    "description": "The Qt Creator IDE for cross-platform development. The best tools for Qt, QML, C++ and embedded development. Full development cycle. AI assistance.",
+    "domain": "www.qt.io",
+    "cover": "https://www.qt.io/hubfs/QtCreatorIDE-FeaturedImage.webp",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/qt-creator/qt-creator"
+    ],
+    "createdAt": "2026-12-14T23:31:50.223Z"
+  },
+  {
     "id": "1684374199",
     "title": "Qt Framework – Build Fast, Scalable Cross-Platform Software",
     "url": "https://www.qt.io/development/qt-framework",
@@ -157268,6 +157480,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-05-26T00:45:59.043Z"
+  },
+  {
+    "id": "715708356",
+    "title": "RAD Debugger",
+    "url": "https://github.com/EpicGames/raddebugger",
+    "description": "A native, user-mode, multi-process, graphical debugger. - EpicGames/raddebugger: A native, user-mode, multi-process, graphical debugger.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/6a23760790254761e77510749e50e0bde89e058f9aabf5eb1eb483a84828535f/EpicGames/raddebugger",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2024-01-16T23:18:29.558Z"
   },
   {
     "id": "412943469",
@@ -158572,27 +158803,6 @@
     "createdAt": "2022-06-26T17:49:33.694Z"
   },
   {
-    "id": "1657159183",
-    "title": "Revise - AI editor for your documents",
-    "url": "https://revise.io/",
-    "description": "Revise is an AI-powered word processor with visual revision history, built-in AI editing, and fast import/export for Word documents.",
-    "domain": "revise.io",
-    "cover": "https://revise.io/twitter.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Software: AI",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-03-25T15:19:29.293Z"
-  },
-  {
     "id": "287104976",
     "title": "Revue",
     "url": "https://www.getrevue.co/",
@@ -159162,6 +159372,26 @@
     "createdAt": "2026-09-18T20:04:18.354Z"
   },
   {
+    "id": "1967148584",
+    "title": "RubyMine - JetBrains",
+    "url": "https://www.jetbrains.com/ruby/",
+    "description": "Cross-platform Ruby on Rails IDE with first-class support for Ruby-related technologies. Download now!",
+    "domain": "www.jetbrains.com",
+    "cover": "https://resources.jetbrains.com/storage/products/rubymine/img/meta/preview.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T23:31:50.224Z"
+  },
+  {
     "id": "287113038",
     "title": "Runiter",
     "url": "https://www.runiter.com/",
@@ -159190,7 +159420,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Code Editor"
     ],
     "tags": [
       "Type: Open-Source",
@@ -159305,6 +159535,26 @@
       "https://github.com/RustPython/RustPython"
     ],
     "createdAt": "2023-03-19T18:29:52.877Z"
+  },
+  {
+    "id": "1967148583",
+    "title": "RustRover - JetBrains",
+    "url": "https://www.jetbrains.com/rust/",
+    "description": "Try the new Rust IDE from JetBrains with a debugger, on-the-fly analysis, and quick-fixes.",
+    "domain": "www.jetbrains.com",
+    "cover": "https://resources.jetbrains.com/storage/products/rust/img/meta/rustrover_preview.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T23:31:50.224Z"
   },
   {
     "id": "997845744",
@@ -162356,7 +162606,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2020-10-06T23:48:19.000Z"
   },
@@ -163329,30 +163581,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-02-13T18:59:40.141Z"
-  },
-  {
-    "id": "1734636606",
-    "title": "Superset - Run 10+ parallel coding agents on your machine",
-    "url": "https://superset.sh/",
-    "description": "Run 10+ parallel coding agents on your machine. Spin up new coding tasks while waiting for your current agent to finish.",
-    "domain": "superset.sh",
-    "cover": "https://superset.sh/og-image.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Software: Agentic",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/superset-sh/superset"
-    ],
-    "createdAt": "2026-05-27T08:12:35.757Z"
   },
   {
     "id": "572278040",
@@ -165297,7 +165525,9 @@
       "Code Editor & IDE",
       "IDE (Integrated Development Environment)"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-01T00:10:45.285Z"
   },
@@ -167420,7 +167650,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
+      "Code Editor"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -169048,7 +169278,7 @@
   },
   {
     "id": "1045388051",
-    "title": "voideditor/void · GitHub",
+    "title": "Void",
     "url": "https://github.com/voideditor/void",
     "description": "Contribute to voideditor/void development by creating an account on GitHub.",
     "domain": "github.com",
@@ -170769,26 +170999,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-07-09T13:26:00.000Z"
-  },
-  {
-    "id": "1012489776",
-    "title": "Windsurf (formerly Codeium)",
-    "url": "https://windsurf.com/",
-    "description": "The world's most advanced AI coding assistant for developers and enterprises. Windsurf Editor is the first AI-native IDE that keeps developers in the flow.",
-    "domain": "windsurf.com",
-    "cover": "https://exafunction.github.io/public/images/landingPage_site_card.jpg",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Software: AI"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-04-11T07:46:28.561Z"
   },
   {
     "id": "593912542",
@@ -172559,7 +172769,7 @@
   },
   {
     "id": "936189040",
-    "title": "Zasper: A Supercharged IDE for Data ScienceE",
+    "title": "Zasper: A Supercharged IDE for Data Science",
     "url": "https://zasper.io/",
     "description": null,
     "domain": "zasper.io",
@@ -534273,7 +534483,7 @@
   {
     "id": "403624265",
     "title": "Anaconda Distribution",
-    "url": "https://www.anaconda.com/products/distribution",
+    "url": "https://www.anaconda.com/download",
     "description": "Anaconda's open-source Distribution is the easiest way to perform Python/R data science and machine learning on a single machine.",
     "domain": "www.anaconda.com",
     "cover": "https://assets.anaconda.com/production/anaconda-meta.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1632326952&s=2b336a00fa13405f84ce2f5b74e21fee",
