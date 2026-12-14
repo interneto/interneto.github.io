@@ -2738,6 +2738,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - ⭐ **[nt1m/livemarks · GitHub](https://github.com/nt1m/livemarks/)**
 - ⭐ **[Panda](https://app.usepanda.com/#/)**
 - ⭐ **[Rssguard](https://rssguard.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/martinrotter/rssguard)
+- ⭐ **[t21dev/turbo-reader](https://github.com/t21dev/turbo-reader)** — A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2.
 - [Aktu.io](https://aktu.io/news/content/dashboard) — RSS
 - [Alligator](https://apps.kde.org/alligator/) — KDE
 - [Ashinch/ReadYou · GitHub](https://github.com/Ashinch/ReadYou)
@@ -2823,7 +2824,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Superfeedr](https://superfeedr.com/)
 - [Suzie97/Communique · GitHub](https://github.com/Suzie97/Communique)
 - [SyFeed](https://syfeed.com/)
-- [t21dev/turbo-reader](https://github.com/t21dev/turbo-reader) — A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2.
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 - [TIny RSS](https://git.tt-rss.org/) — Git
 - [TT RSS](https://tt-rss.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tt-rss/tt-rss)

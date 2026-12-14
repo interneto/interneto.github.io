@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2866
+**Total Bookmarks:** 2867
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2774,29 +2774,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 ### Code Editor & IDE
 
-#### Agentic IDEs
-- ⭐ **[Cursor](https://www.cursor.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/cursor/cursor) — The AI Code Editor
-- ⭐ **[Open Interpreter](https://www.openinterpreter.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/openinterpreter/open-interpreter) — The Desktop Agent
-- ⭐ **[Visual Studio Code](https://code.visualstudio.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/vscode)
-- ⭐ **[VSCodium](https://vscodium.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/VSCodium/vscodium)
-- ⭐ **[Zed](https://zed.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/zed-industries/zed) — Code at the speed of thought
-- [Acode](https://acode.app/) — powerful code editor
-- [Flexpilot IDE](https://flexpilot.ai/) — Open-Source AI Native IDE
-- [Google AI Studio](https://aistudio.google.com/welcome)
-- [Google Antigravity](https://antigravity.google/)
-- [IntelliJ IDEA](https://www.jetbrains.com/idea) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JetBrains/intellij-community) — JetBrains
-- [nickvasilescu/hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) — Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts
-- [Open WebUI](https://openwebui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/open-webui/open-webui) — Self-Hosted AI Platform
-- [Pingendo](https://pingendo.com/)
-- [Revise](https://revise.io/) — AI editor for your documents
-- [RunJS](https://runjs.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lukehaas/RunJS)
-- [Superset](https://superset.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/superset-sh/superset) — Run 10+ parallel coding agents on your machine
-- [ThinkRail](https://thinkrail.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JetBrains/thinkrail) — the agentic IDE that gets better every time you use it
-- [UltraEdit Text Editor + Coding Software](https://www.ultraedit.com/)
-- [voideditor/void · GitHub](https://github.com/voideditor/void)
-- [Windsurf (formerly Codeium)](https://windsurf.com/)
-- [Xcode](https://developer.apple.com/xcode/) — Apple
-
 #### Code Editor
 - ⭐ **[PSeInt](https://pseint.sourceforge.net/)** — SourceForge
 - [Athas Industries](https://athas.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/athasdev/athas) — A lightweight code editor
@@ -2818,6 +2795,12 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [PSPad](https://www.pspad.com/en/) — free unicode developer editor
 
 #### IDE (Integrated Development Environment)
+- ⭐ **[Cursor](https://www.cursor.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/cursor/cursor) — The AI Code Editor
+- ⭐ **[Open Interpreter](https://www.openinterpreter.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/openinterpreter/open-interpreter) — The Desktop Agent
+- ⭐ **[Visual Studio Code](https://code.visualstudio.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/vscode)
+- ⭐ **[VSCodium](https://vscodium.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/VSCodium/vscodium)
+- ⭐ **[Zed](https://zed.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/zed-industries/zed) — Code at the speed of thought
+- [Acode](https://acode.app/) — powerful code editor
 - [Aide](https://aide.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/codestoryai/aide) — Your AI Programming Assistant
 - [Anaconda Distribution](https://www.anaconda.com/products/distribution)
 - [Android Studio](https://developer.android.com/studio/) — Android Developers
@@ -2833,9 +2816,13 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Development containers](https://containers.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/devcontainers/spec)
 - [Eclipse IDE](https://www.eclipse.org/ide/)
 - [EpicGames/raddebugger · GitHub](https://github.com/EpicGames/raddebugger)
+- [Flexpilot IDE](https://flexpilot.ai/) — Open-Source AI Native IDE
 - [Gambas IDE](http://gambas.sourceforge.net/en/main.html)
+- [Google AI Studio](https://aistudio.google.com/welcome)
+- [Google Antigravity](https://antigravity.google/)
 - [GoormIDE](https://ide.goorm.io/)
 - [Graviton Editor](https://graviton.netlify.app/)
+- [IntelliJ IDEA](https://www.jetbrains.com/idea) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JetBrains/intellij-community) — JetBrains
 - [JetBrains Rider](https://www.jetbrains.com/rider/) — Cross-Platform .NET IDE
 - [KDevelop.org](https://www.kdevelop.org/)
 - [Komodo IDE](https://www.activestate.com/products/komodo-ide)
@@ -2844,23 +2831,35 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Lithe · A lightweight Java IDE for macOS and Windows](https://lithe.top/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/1lck/Lithe-IDEA)
 - [metacraft-labs/codetracer](https://github.com/metacraft-labs/codetracer) — CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.
 - [MonoDevelop](https://www.monodevelop.com/)
+- [nickvasilescu/hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) — Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts
 - [Nova IDE](https://nova.app/)
 - [One Ware Studio](https://one-ware.com/studio/)
+- [Open WebUI](https://openwebui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/open-webui/open-webui) — Self-Hosted AI Platform
 - [Paradev (formerly Superset)](https://paradev.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ParadevAI/Paradev) — Run an army of coding agents
 - [Phoenix](https://phcode.dev/) — IDE for web
+- [Pingendo](https://pingendo.com/)
 - [PlatformIO](https://platformio.org/)
 - [Portable Python](https://sourceforge.net/projects/portable-python/)
 - [PyCharm](https://www.jetbrains.com/pycharm/) — Python IDE by JetBrains
 - [PyDev](http://www.pydev.org/)
 - [R Markdown](https://rmarkdown.rstudio.com/)
 - [React Studio](https://reactstudio.com/)
+- [Revise](https://revise.io/) — AI editor for your documents
+- [RSCode](https://rscode.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rokartur/rscode) — Visual Studio Code, rebuilt in Rust
+- [RunJS](https://runjs.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lukehaas/RunJS)
 - [SharpDevelop](https://github.com/icsharpcode/sharpdevelop)
 - [Spyder IDE](https://www.spyder-ide.org/)
+- [Superset](https://superset.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/superset-sh/superset) — Run 10+ parallel coding agents on your machine
+- [ThinkRail](https://thinkrail.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JetBrains/thinkrail) — the agentic IDE that gets better every time you use it
 - [Thonny, Python IDE](https://thonny.org/)
 - [Trae](https://www.trae.ai/) — Ship Faster with Trae
+- [UltraEdit Text Editor + Coding Software](https://www.ultraedit.com/)
 - [Visual Studio](https://visualstudio.microsoft.com/) — IDE for software developers
 - [VisualVM](https://visualvm.github.io/)
+- [voideditor/void · GitHub](https://github.com/voideditor/void)
 - [WebStorm](https://www.jetbrains.com/webstorm/) — JetBrains
+- [Windsurf (formerly Codeium)](https://windsurf.com/)
+- [Xcode](https://developer.apple.com/xcode/) — Apple
 - [Zasper](https://zasper.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zasper-io/zasper) — A Supercharged IDE for Data ScienceE
 
 ### Hex Editor

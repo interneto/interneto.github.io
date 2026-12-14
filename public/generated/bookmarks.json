@@ -10876,6 +10876,29 @@
     "createdAt": "2024-06-13T01:06:17.080Z"
   },
   {
+    "id": "1966246697",
+    "title": "Lumo Code: Private AI coding for your terminal | Proton",
+    "url": "https://proton.me/lumo/code",
+    "description": "Lumo Code works on your project in your terminal. Write code, run tests, and review changes with an open-source coding agent built for privacy.",
+    "domain": "proton.me",
+    "cover": "https://proton.me/images/social/lumo-og.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ProtonLumo/lumo-code"
+    ],
+    "createdAt": "2026-12-14T04:16:45.149Z"
+  },
+  {
     "id": "1268292502",
     "title": "Lumo: Privacy-first AI assistant where chats stay confidential",
     "url": "https://lumo.proton.me/guest",
@@ -118287,7 +118310,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "OS Compatibility: Android"
@@ -126209,7 +126232,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "❤️",
@@ -131367,7 +131390,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: AI",
@@ -134335,7 +134358,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: AI",
@@ -134357,7 +134380,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: AI",
@@ -137301,7 +137324,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Type: Open-Source",
@@ -146597,7 +146620,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Type: Open-Source",
@@ -152874,7 +152897,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "OS Compatibility: web app",
@@ -152923,7 +152946,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: AI",
@@ -154714,7 +154737,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -158594,7 +158617,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: AI",
@@ -158963,6 +158986,29 @@
     "createdAt": "2021-06-02T14:06:47.000Z"
   },
   {
+    "id": "1966917900",
+    "title": "RSCode: Visual Studio Code, rebuilt in Rust",
+    "url": "https://rscode.app/",
+    "description": "VS Code rebuilt as a native app in Rust on GPUI. Same look, keyboard, settings and extensions, measured against VS Code and Zed.",
+    "domain": "rscode.app",
+    "cover": "https://rscode.app/assets/wallpaper-dark-D7_6SWmc.webp",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/rokartur/rscode"
+    ],
+    "createdAt": "2026-12-14T18:52:24.767Z"
+  },
+  {
     "id": "400962296",
     "title": "RSS2TG - Telegram Bot",
     "url": "https://rss2tg.duck.consulting/",
@@ -159157,7 +159203,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Type: Open-Source",
@@ -163308,7 +163354,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: Agentic",
@@ -165238,7 +165284,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Type: Open-Source",
@@ -167386,7 +167432,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [],
     "sourceCodeUrls": [],
@@ -168925,7 +168971,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Company: Microsoft",
@@ -169026,7 +169072,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -169265,7 +169311,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -170750,7 +170796,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Software: AI"
@@ -171588,7 +171634,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "Company: Apple"
@@ -172635,7 +172681,7 @@
     "subcategory": [
       "Text Editing",
       "Code Editor & IDE",
-      "Agentic IDEs"
+      "IDE (Integrated Development Environment)"
     ],
     "tags": [
       "❤️",
@@ -258286,6 +258332,28 @@
     "createdAt": "2022-02-09T00:29:54.080Z"
   },
   {
+    "id": "1966247151",
+    "title": "Flick — a desktop video player",
+    "url": "https://flick.mohtasham.dev/",
+    "description": "Keeps your library in order, plays torrents while they download, and saves videos from links. For macOS, Windows, and Linux.",
+    "domain": "flick.mohtasham.dev",
+    "cover": "https://flick.mohtasham.dev/images/og.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Player"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/MohtashamMurshid/flick"
+    ],
+    "createdAt": "2026-12-14T04:17:29.284Z"
+  },
+  {
     "id": "401983098",
     "title": "FlipaClip",
     "url": "https://flipaclip.com/",
@@ -281429,6 +281497,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-02T18:11:25.464Z"
+  },
+  {
+    "id": "1966248739",
+    "title": "ShadeTube — a native music player for Windows, Linux, macOS and Android",
+    "url": "https://shadesofdeath.github.io/ShadeTube/",
+    "description": "The YouTube Music catalog and your own library in a small native app. Windows, Linux, macOS and Android.",
+    "domain": "shadesofdeath.github.io",
+    "cover": "https://shadesofdeath.github.io/ShadeTube/img/artist.webp",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Music Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/shadesofdeath/ShadeTube"
+    ],
+    "createdAt": "2026-12-14T04:18:44.755Z"
   },
   {
     "id": "371111210",
@@ -331781,7 +331872,7 @@
     "description": "A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2. - t21dev/turbo-reader",
     "domain": "github.com",
     "cover": "https://opengraph.githubassets.com/810ad590746d3b609e23e2bdcd65466525ddf39737a3f5767dff4b4766c57f7c/t21dev/turbo-reader",
-    "favorite": false,
+    "favorite": true,
     "category": "news-and-books",
     "subcategory": [
       "Reading",
@@ -331789,7 +331880,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "❤️"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-01T22:30:16.694Z"
@@ -536677,7 +536769,8 @@
     "category": "system-administration",
     "subcategory": [
       "Emulation & Virtualization",
-      "OS Translation Layer"
+      "OS Translation Layer",
+      "PS5 Translation Layer"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -543855,6 +543948,30 @@
     "createdAt": "2025-12-19T05:30:48.941Z"
   },
   {
+    "id": "1966248980",
+    "title": "iDroid — iOS, running natively on Android",
+    "url": "https://idroid.run/",
+    "description": "No flashing, keep your Android. Open the app and you are in iOS: native speed, up to 120 FPS.",
+    "domain": "idroid.run",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fidroid.run%2F",
+    "favorite": true,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "iOS Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "❤️"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/tiann/iDroid"
+    ],
+    "createdAt": "2026-12-14T04:19:49.760Z"
+  },
+  {
     "id": "408927125",
     "title": "IETF HTTP Working Group",
     "url": "https://httpwg.org/",
@@ -548882,6 +548999,46 @@
     "createdAt": "2023-10-28T14:37:11.568Z"
   },
   {
+    "id": "1966245642",
+    "title": "mxhm11cr/LinuxRunner: Run ARM64 Linux userspace and desktop applications on iPhone and iPad",
+    "url": "https://github.com/mxhm11cr/LinuxRunner",
+    "description": "Run ARM64 Linux applications and desktop environments on iPhone",
+    "domain": "github.com",
+    "cover": "https://github.com/mxhm11cr/LinuxRunner/raw/main/assets/screenshots/desktop/hyprland-metal.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Linux Translation Layer"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T04:12:29.062Z"
+  },
+  {
+    "id": "1966245415",
+    "title": "mxhm11cr/WSM: Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows",
+    "domain": "github.com",
+    "cover": "https://github.com/mxhm11cr/WSM/raw/main/assets/branding/wsm-icon.png",
+    "favorite": true,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "macOS Translation Layer"
+    ],
+    "tags": [
+      "❤️",
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-14T04:11:38.827Z"
+  },
+  {
     "id": "287106408",
     "title": "MyCommerce",
     "url": "https://www.mycommerce.com/",
@@ -552885,7 +553042,8 @@
     "category": "system-administration",
     "subcategory": [
       "Emulation & Virtualization",
-      "OS Translation Layer"
+      "OS Translation Layer",
+      "Linux Translation Layer"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -559615,7 +559773,8 @@
     "category": "system-administration",
     "subcategory": [
       "Emulation & Virtualization",
-      "OS Translation Layer"
+      "OS Translation Layer",
+      "Linux Translation Layer"
     ],
     "tags": [],
     "sourceCodeUrls": [
@@ -561393,7 +561552,8 @@
     "category": "system-administration",
     "subcategory": [
       "Emulation & Virtualization",
-      "OS Translation Layer"
+      "OS Translation Layer",
+      "Android Translation Layer"
     ],
     "tags": [
       "Source Code: GitHub",

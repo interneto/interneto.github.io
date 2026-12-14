@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2352
+**Total Bookmarks:** 2354
 
 
 ## Audio & Music
@@ -469,6 +469,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [OpenTune](https://justshivv.github.io/Opentune/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/justshivv/Opentune) — a free, open-source music player
 - [Power Ampache 2](https://power.ampache.dev/)
 - [Rigellute/spotify-tui · GitHub](https://github.com/Rigellute/spotify-tui)
+- [ShadeTube](https://shadesofdeath.github.io/ShadeTube/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shadesofdeath/ShadeTube) — a native music player for Windows, Linux, macOS and Android
 - [Spicetify CLI](https://spicetify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spicetify/cli)
 - [SpotCompiled](https://spotc.yodaluca.dev/)
 - [Spotifast](https://spotifast.rocks/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/crmne/spotifast)
@@ -2508,6 +2509,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Cinegy Multiviewer](https://www.cinegy.com/products/cinegy-multiviewer/)
 - [DivX files](https://www.divx.com/) — Free video software to play, convert and cast video
 - [FFmpeg](https://qwinff.github.io/) — QWinFF Media Converter
+- [Flick](https://flick.mohtasham.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MohtashamMurshid/flick) — a desktop video player
 - [Fluid Player](https://www.fluidplayer.com/)
 - [GNOME / Incubator / Showtime · GitLab](https://gitlab.gnome.org/GNOME/Incubator/showtime)
 - [GOM Player](https://www.gomlab.com/gomplayer-media-player/)

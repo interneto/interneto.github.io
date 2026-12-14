@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1575
+**Total Bookmarks:** 1578
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -417,23 +417,32 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Xen Project](https://xenproject.org/)
 
 ### OS Translation Layer
-- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — Tool for automatic PS5 executables porting to Linux and Windows
-- [ptitSeb/box64 · GitHub](https://github.com/ptitSeb/box64)
 - [Track Progress of Translation Layers](https://activity.wtf/)
-- [Userland](https://userland.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CypherpunkArmory/UserLAnd) — Use Linux Anywhere
+
+#### Android Translation Layer
 - [Winedroid](https://winedroid.soham.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sohzm/winedroid) — Android apps, anywhere
+
+#### iOS Translation Layer
+- ⭐ **[iDroid](https://idroid.run/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/tiann/iDroid) — iOS, running natively on Android
 
 #### Linux Translation Layer
 - [Cygwin](https://www.cygwin.com/)
 - [DOSBox](https://www.dosbox.com/)
 - [JSLinux](https://bellard.org/jslinux/index.html)
 - [Karton](https://karton.github.io/)
+- [mxhm11cr/LinuxRunner](https://github.com/mxhm11cr/LinuxRunner) — Run ARM64 Linux userspace and desktop applications on iPhone and iPad
+- [ptitSeb/box64 · GitHub](https://github.com/ptitSeb/box64)
+- [Userland](https://userland.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CypherpunkArmory/UserLAnd) — Use Linux Anywhere
 - [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about)
 
 #### macOS Translation Layer
+- ⭐ **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
 - [Darling](https://www.darlinghq.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/darlinghq/darling) — macOS translation layer for Linux
 - [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk) — Mac.apk: Run Android apps natively on Apple Silicon Macs
 - [MaPC](https://mapc.games/index.html) — Your PC games, on your Mac
+
+#### PS5 Translation Layer
+- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — Tool for automatic PS5 executables porting to Linux and Windows
 
 #### Windows Translation Layer
 - ⭐ **[WineHQ](https://www.winehq.org/)** / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.winehq.org/wine/wine) — Run Windows applications on Linux, BSD, Solaris and macOS

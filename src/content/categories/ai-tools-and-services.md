@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 956
+**Total Bookmarks:** 957
 
 
 ## Agents & Automation
@@ -58,6 +58,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Lexfi · The AI Research Operating System for Institutional Investors](https://www.lexfi.ai/)
 - [LobeHub](https://lobehub.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lobehub/lobehub) — Your Chief Agent Operator
 - [lukapiskorec/craftbot](https://github.com/lukapiskorec/craftbot) — CraftBot is an architect AI agent. It interprets design briefs, grounds its thinking in domain knowledge through ingesting documents, images and other references, and outputs Python code that procedurally defines a building design.
+- [Lumo Code](https://proton.me/lumo/code) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ProtonLumo/lumo-code) — Private AI coding for your terminal | Proton
 - [Microsoft UFO](https://microsoft.github.io/UFO/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/UFO) — Weaving the Digital Agent Galaxy
 - [microsoft/autogen · GitHub](https://github.com/microsoft/autogen)
 - [microsoft/JARVIS · GitHub](https://github.com/microsoft/jarvis)
