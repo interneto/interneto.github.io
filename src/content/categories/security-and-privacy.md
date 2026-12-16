@@ -96,6 +96,7 @@ description: Password managers, cybersecurity, and web privacy
 - [ZX2C4](https://www.zx2c4.com/)
 
 ## Firewall
+- ⭐ **[OPNsense](https://opnsense.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/opnsense) — open-source firewall
 - [apernet/OpenGFW · GitHub](https://github.com/apernet/OpenGFW)
 - [deminimis/minimalfirewall](https://github.com/deminimis/minimalfirewall) — Minimal Firewall is a portable Windows firewall frontend that alerts users to internet connections without requiring custom kernel modifications or disabling core isolation, striking a balance between Window Defender's security and Simplewall's functionality.
 - [DynFi Firewall](https://dynfi.com/en/dynfi-firewall/)
@@ -108,7 +109,6 @@ description: Password managers, cybersecurity, and web privacy
 - [netfilter/iptables project](https://netfilter.org/)
 - [NethSecurity](https://nethsecurity.org/) — Linux Firewall Made Easy
 - [OpenGFW](https://gfw.dev/)
-- [OPNsense](https://opnsense.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/opnsense) — open-source firewall
 - [pfSense](https://www.pfsense.org/) — FOSS firewall
 - [Safing Portmaster](https://safing.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/safing/portmaster)
 - [SmoothWall](https://smoothwall.org/)

@@ -48360,6 +48360,26 @@
     "createdAt": "2021-03-03T14:12:39.000Z"
   },
   {
+    "id": "1968191247",
+    "title": "Everybody House Games",
+    "url": "https://everybodyhousegames.com/",
+    "description": null,
+    "domain": "everybodyhousegames.com",
+    "cover": "https://everybodyhousegames.com/Images/logo.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "Software Development Company",
+      "Game Development"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T03:23:49.082Z"
+  },
+  {
     "id": "287106908",
     "title": "Everykey",
     "url": "https://everykey.com/",
@@ -504947,13 +504967,14 @@
     "description": null,
     "domain": "opnsense.org",
     "cover": "https://opnsense.org/wp-content/uploads/2019/11/screenshots_OPNsense-1024x518.png",
-    "favorite": false,
+    "favorite": true,
     "category": "security-and-privacy",
     "subcategory": [
       "Firewall"
     ],
     "tags": [
-      "OS: FreeBSD-based"
+      "OS: FreeBSD-based",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/opnsense"
@@ -578142,12 +578163,14 @@
     "description": "The Brave browser is a fast, private and secure web browser for PC, Mac and mobile. Download now to enjoy a faster ad-free browsing experience that saves data and battery life by blocking tracking software.",
     "domain": "brave.com",
     "cover": "https://brave.com/static-assets/images/brave-og.png",
-    "favorite": false,
+    "favorite": true,
     "category": "web-browsers",
     "subcategory": [
       "Chromium-Based"
     ],
-    "tags": [],
+    "tags": [
+      "❤️"
+    ],
     "sourceCodeUrls": [
       "https://github.com/brave/brave-browser"
     ],
@@ -579200,7 +579223,7 @@
     "description": "We're building Ladybird, a truly independent web browser, backed by a non-profit.",
     "domain": "ladybird.org",
     "cover": "https://ladybird.org/ladybird-purple-on-black.png",
-    "favorite": false,
+    "favorite": true,
     "category": "web-browsers",
     "subcategory": [
       "Independent Browser"
@@ -579208,7 +579231,8 @@
     "tags": [
       "Device: Desktop",
       "Type: Open-Source",
-      "OS Compatibility: Cross-platform"
+      "OS Compatibility: Cross-platform",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/LadybirdBrowser/ladybird"
@@ -580002,7 +580026,9 @@
       "Independent Browser"
     ],
     "tags": [
-      "Type: Open-Source"
+      "❤️",
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/servo/servo"
@@ -580088,6 +580114,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-04-11T22:07:25.000Z"
+  },
+  {
+    "id": "1968227798",
+    "title": "sonalder-darlene/sofa-tv-browser: Sofa is a Free and Open Source private web browser for Android TV and Google TV, built to be used with a remote. No ads, no accounts, no tracking.",
+    "url": "https://github.com/sonalder-darlene/sofa-tv-browser",
+    "description": "Sofa is a Free and Open Source private web browser for Android TV and Google TV, built to be used with a remote. No ads, no accounts, no tracking",
+    "domain": "github.com",
+    "cover": "https://github.com/sonalder-darlene/sofa-tv-browser/raw/main/fastlane/metadata/android/en-US/images/tvScreenshots/1.png",
+    "favorite": false,
+    "category": "web-browsers",
+    "subcategory": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T04:23:16.297Z"
   },
   {
     "id": "621198919",

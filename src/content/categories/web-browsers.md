@@ -5,7 +5,7 @@ description: Browsers and browser-related tools
 
 # Web Browsers
 
-**Total Bookmarks:** 162
+**Total Bookmarks:** 163
 
 - ⭐ **[Lightpanda](https://lightpanda.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/lightpanda-io/browser) — The headless browser
 - [Arc from The Browser Company](https://arc.net/)
@@ -25,6 +25,7 @@ description: Browsers and browser-related tools
 - [Perplexity Comet](https://comet.perplexity.ai/)
 - [PocketJS](https://pocketjs.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pocket-stack/pocketjs) — Bare Metal Modern Web
 - [Polypane, The browser for ambitious developers](https://polypane.app/)
+- [sonalder-darlene/sofa-tv-browser](https://github.com/sonalder-darlene/sofa-tv-browser) — Sofa is a Free and Open Source private web browser for Android TV and Google TV, built to be used with a remote. No ads, no accounts, no tracking.
 - [suprow](https://suprow.app/) — Lightweight browser for web apps
 - [Surfinite](https://surfinite.com/en/)
 - [truefedex/tv-bro](https://github.com/truefedex/tv-bro) — Simple web browser for android optimized to use with TV remote
@@ -33,13 +34,13 @@ description: Browsers and browser-related tools
 - [Zigzag](https://zigzagbrowser.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ZigaoWang/zigzag) — A Lightweight Web Browser for Mac
 
 ## Chromium-Based
+- ⭐ **[Brave Browser](https://brave.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/brave/brave-browser)
 - ⭐ **[Chromium](https://www.chromium.org/Home/)**
 - ⭐ **[Chromium binaries](https://chromium.woolyss.com/)**
 - [360 browser](https://browser.360.cn/)
 - [Basilisk browser](https://basilisk-browser.org/)
 - [Beaker](https://beakerbrowser.com/) — A peer-to-peer browser
 - [Blisk](https://blisk.io/)
-- [Brave Browser](https://brave.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/brave/brave-browser)
 - [Brave Origin Nightly Download](https://brave.com/origin/download-nightly/)
 - [Bromite](https://www.bromite.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bromite/bromite)
 - [CentBrowser](https://www.centbrowser.com/)
@@ -124,11 +125,11 @@ description: Browsers and browser-related tools
 - [WaterfoxCo/Waterfox · GitHub](https://github.com/WaterfoxCo/Waterfox)
 
 ## Independent Browser
+- ⭐ **[Ladybird](https://ladybird.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/LadybirdBrowser/ladybird)
 - [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) — Nyxt the hacker's browser
 - [BriskBard](https://www.briskbard.com/index.php?lang=en)
 - [dillo-browser/dillo](https://github.com/dillo-browser/dillo) — Dillo, a multi-platform graphical web browser
 - [DioxusLabs/blitz](https://github.com/DioxusLabs/blitz) — High performance HTML and CSS renderer powered by WGPU
-- [Ladybird](https://ladybird.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LadybirdBrowser/ladybird)
 - [Links](http://links.twibright.com/) — Twibright Labs
 - [Lunascape](https://www.lunascape.tv/)
 - [LYNX](https://lynx.invisible-island.net/) — The Text Web-Browser
