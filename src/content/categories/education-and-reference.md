@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1381
+**Total Bookmarks:** 1383
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -537,6 +537,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [So Fanyi](https://fanyi.so.com/)
 - [Spanish-English Dictionary](https://spanishdictionary.cc/)
 - [SpanishDict (ingles.com)](https://www.ingles.com/)
+- [SpeakNomad](https://speaknomad.com/) — Fast translation. No awkward pauses. No internet needed.
 - [Systran Translate](https://translate.systran.net/translationTools/text)
 - [Systransoft Translator](https://www.systransoft.com/translate/)
 - [Tradukka](https://tradukka.com/translate)
@@ -996,6 +997,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 #### Computing
 - ⭐ **[DevDocs.io](https://devdocs.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/freeCodeCamp/devdocs)
+- ⭐ **[Developer Roadmaps](https://roadmap.sh/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/nilbuild/developer-roadmap)
 - ⭐ **[Devhints](https://devhints.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/rstacruz/cheatsheets)
 - ⭐ **[Linux Commands Library](https://linuxcommandlibrary.com/)**
 - ⭐ **[The OSI-Model in a simple way](https://osi-model.com/)**
@@ -1023,6 +1025,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [CodeChef](https://www.codechef.com/)
 - [Codédex](https://www.codedex.io/) — Start Your Coding Adventure ⋆˙⟡
 - [CodeEasy.io](https://codeeasy.io/)
+- [Computer Science](https://cs.ossu.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ossu/computer-science)
 - [Crafting Interpreters](https://www.craftinginterpreters.com/)
 - [CS1000](https://cs1000.surge.sh/)
 - [CSS-Tricks](https://css-tricks.com/)
@@ -1031,7 +1034,6 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Curl project](https://everything.curl.dev/)
 - [Desarrollo Web Tutorial](https://desarrollowebtutorial.com/)
 - [Design+Code](https://designcode.io/)
-- [Developer Roadmaps](https://roadmap.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nilbuild/developer-roadmap)
 - [Dot Net Perls](https://www.dotnetperls.com/)
 - [EbookFoundation/free-programming-books · GitHub](https://github.com/EbookFoundation/free-programming-books)
 - [El Pythonista](https://elpythonista.com/)

@@ -5,7 +5,7 @@ description: Banking, cryptocurrency, and financial tracking
 
 # Money & Finance
 
-**Total Bookmarks:** 494
+**Total Bookmarks:** 495
 
 - [brokeronline](https://www.brokeronline.es/)
 - [IPIP](https://whois.ipip.net/)
@@ -420,6 +420,7 @@ description: Banking, cryptocurrency, and financial tracking
 - [Klug Saver](https://www.klugsaver.com/)
 - [KMY Money](https://kmymoney.org/)
 - [maybe-finance/maybe](https://github.com/maybe-finance/maybe) — Personal finance and wealth management app
+- [moai](https://usemoai.com/) — split bills and save together with your people
 - [Monefy](https://monefy.me/)
 - [Monefy](https://www.monefy.com/) — Budget & Track Your Money
 - [Moneydance](https://moneydance.com/)
@@ -441,8 +442,8 @@ description: Banking, cryptocurrency, and financial tracking
 - [Skrooge](https://skrooge.org/)
 - [Splid](https://splid.app/english) — Split expenses the easy way
 - [Spliit · Share Expenses with Friends & Family](https://spliit.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spliit-app/spliit)
-- [Split expenses with friends.](https://www.splitwise.com/)
 - [Splitser.com](https://splitser.com/) — Divide and settle expenses in the app
+- [SplitWise](https://www.splitwise.com/) — Split expenses with friends.
 - [Summit](https://summitfinance.app/) — Open Source Invoicing & Finance App
 - [teelur/budget-board](https://github.com/teelur/budget-board) — A simple app for tracking monthly spending and working towards financial goals
 - [tomfunk/fungible](https://github.com/tomfunk/fungible) — Terminal UI for personal finance — Plaid sync, CSV import, AI assistant, and MCP server

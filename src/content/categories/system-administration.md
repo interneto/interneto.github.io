@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1579
+**Total Bookmarks:** 1580
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -501,6 +501,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 - [GitHub](https://github.com/readmet3xt-lab/foxhound) — readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub
 - [gookie-dev/g6shim](https://github.com/gookie-dev/g6shim) — Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation.
+- [Kelvaroq](https://kelvaroq.eu/) — open-source Xbox Series compatibility runtime for Windows
 - [LarpCity](https://larpcity.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/larpcity/larpcity-neo), [🔗](https://git.larpcity.xyz/larpcity/larp)
 - [LooperSalty/AnyXboxX](https://github.com/LooperSalty/AnyXboxX) — AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)
 - [mewiof/Holy-Interoperability](https://github.com/mewiof/Holy-Interoperability) — Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation.

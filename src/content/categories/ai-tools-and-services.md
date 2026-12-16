@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 961
+**Total Bookmarks:** 962
 
 
 ## Agents & Automation
@@ -276,6 +276,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [TinyHumans](https://tinyhumans.ai/) — open source AI agents that work for you
 
 ### Skills & Plugins
+- ⭐ **[REA](https://rea.tools/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineering for Your Coding Agent
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.
 - [alonw0/web-asset-generator](https://github.com/alonw0/web-asset-generator) — Claude skill to generate favicons, app icons, and social media images from logos, text, or emojis. Supports emoji suggestions, validation, and framework auto-integration
 - [Anatomy · A skill for Claude Code](https://skills.wheresryan.sh/anatomy) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wheresryan22/anatomy)
@@ -321,9 +322,8 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A)
 - [oso95/scroll-world](https://github.com/oso95/scroll-world) — Claude Code skill/plugin
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
-- [ponytail](https://ponytail.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DietrichGebert/ponytail)
+- [ponytail 5](https://ponytail.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DietrichGebert/ponytail) — the lazy senior dev for your AI agent
 - [REA](https://morluto.github.io/rea/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineer Anything
-- [REA](https://rea.tools/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineering for Your Coding Agent
 - [stevekinney/agent-plugins](https://github.com/stevekinney/agent-plugins) — The Lost Gradient plugin marketplace for Claude Code and Codex
 - [teamchong/pxpipe](https://github.com/teamchong/pxpipe) — cut Fable 5 token usage by rendering text context as images
 - [text-to-cad](https://www.texttocad.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/earthtojake/text-to-cad) — Give your agent CAD superpowers
@@ -371,6 +371,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Microsoft 365 Copilot](https://m365.cloud.microsoft/) — Your AI Assistant for Work and Life
 - [Open Generative AI](https://muapi.ai/open-generative-ai) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anil-matcha/open-generative-ai) — Free AI Image & Video Studio | Muapi
 - [OpenArt](https://openart.ai/) — Discover and generate AI Art
+- [OpenHiggsfield AI](https://www.openhiggsfield.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wide-trace/open-higgsfield) — Open source AI studio
 - [Scenario](https://www.scenario.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/scenario-labs) — AI for Creative Production
 - [TakeBoard](https://fourques.github.io/Takeboard/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Fourques/Takeboard) — open-source AI creation canvas, built on ComfyUI
 - [TongFlow](https://tongflow.com/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tong-io/tongflow) — Open-source, multimodal AI workflows

@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2871
+**Total Bookmarks:** 2870
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2781,6 +2781,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 #### Code Editor
 - ⭐ **[PSeInt](https://pseint.sourceforge.net/)** — SourceForge
+- [Acode](https://superset.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/superset-sh/superset) — Code Editor for Android & iOS
 - [Acode](https://acode.app/) — powerful code editor
 - [Athas Industries](https://athas.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/athasdev/athas) — A lightweight code editor
 - [Atom.io](https://atom.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/atom/atom)
@@ -2832,7 +2833,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [GNOME Builder](https://apps.gnome.org/Builder/) / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.gnome.org/GNOME/gnome-builder)
 - [GoLand](https://www.jetbrains.com/go/) — JetBrains
 - [Google Antigravity](https://antigravity.google/)
-- [GoormIDE](https://ide.goorm.io/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JetBrains/intellij-community) — JetBrains
 - [JetBrains Rider](https://www.jetbrains.com/rider/) — Cross-Platform .NET IDE
 - [JupyterLab](https://jupyter.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jupyterlab/jupyterlab)
@@ -2945,7 +2945,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - ⭐ **[Zen](https://zen.unit.ms/)** — Online Text Editor
 - [~pistos/diakonos](https://git.sr.ht/~pistos/diakonos) — sourcehut git
 - [4coder 4.1 by Mr. 4th](https://mr-4th.itch.io/4coder)
-- [Acode](https://acode.foxdebug.com/) — Code editor for Android
 - [billthefarmer/editor](https://github.com/billthefarmer/editor) — Android simple text editor · GitHub
 - [BlueGriffon](http://bluegriffon.org/)
 - [CKEditor](https://ckeditor.com/)

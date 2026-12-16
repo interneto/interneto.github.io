@@ -13813,6 +13813,28 @@
     "createdAt": "2026-03-20T21:36:46.930Z"
   },
   {
+    "id": "1967690164",
+    "title": "OpenHiggsfield AI — Open source AI studio",
+    "url": "https://www.openhiggsfield.ai/",
+    "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+    "domain": "www.openhiggsfield.ai",
+    "cover": "https://www.openhiggsfield.ai/og.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Creative Suite"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/wide-trace/open-higgsfield"
+    ],
+    "createdAt": "2026-12-15T15:15:27.887Z"
+  },
+  {
     "id": "1929459051",
     "title": "OpenHiggsfield — Open-source Story Studio",
     "url": "https://openhiggsfield.com/",
@@ -14808,7 +14830,7 @@
   },
   {
     "id": "1788583349",
-    "title": "ponytail",
+    "title": "ponytail 5: the lazy senior dev for your AI agent",
     "url": "https://ponytail.dev/",
     "description": "He says nothing. He writes one line. It works.",
     "domain": "ponytail.dev",
@@ -15377,7 +15399,7 @@
     "description": "Reverse engineer apps, binaries and browser behavior with your coding agent. Follow clear guides and try interactive examples with REA.",
     "domain": "rea.tools",
     "cover": "https://rea.tools/assets/social-card.png",
-    "favorite": false,
+    "favorite": true,
     "category": "ai-tools-and-services",
     "subcategory": [
       "Agents & Automation",
@@ -15385,7 +15407,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/morluto/rea"
@@ -118371,21 +118394,28 @@
     "createdAt": "2023-09-08T04:31:22.938Z"
   },
   {
-    "id": "287101401",
-    "title": "Acode - Code editor for Android",
-    "url": "https://acode.foxdebug.com/",
-    "description": "Acode is light weight yet powerful code editor and web IDE for android. You can use this editor for editing HTML, JavaScript, text.",
-    "domain": "acode.foxdebug.com",
-    "cover": "https://acode.foxdebug.com/res/logo%20circle.png",
+    "id": "1734636606",
+    "title": "Acode - Code Editor for Android & iOS",
+    "url": "https://superset.sh/",
+    "description": "Run 10+ parallel coding agents on your machine. Spin up new coding tasks while waiting for your current agent to finish.",
+    "domain": "superset.sh",
+    "cover": "https://superset.sh/og-image.png",
     "favorite": false,
     "category": "development",
     "subcategory": [
       "Text Editing",
-      "Text Editor"
+      "Code Editor & IDE",
+      "Code Editor"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-07-14T17:57:51.000Z"
+    "tags": [
+      "Software: Agentic",
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/superset-sh/superset"
+    ],
+    "createdAt": "2026-05-27T08:12:35.757Z"
   },
   {
     "id": "1014433781",
@@ -127498,7 +127528,7 @@
     "url": "https://dev-cpp.com/",
     "description": "This is the official website of Dev-C++ Open Source project. This is the official website of Dev-C++ open source C & C++ IDE",
     "domain": "dev-cpp.com",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fdev-cpp.com%2F",
+    "cover": "https://www.dev-cpp.com/favicon.png",
     "favorite": false,
     "category": "development",
     "subcategory": [
@@ -134734,26 +134764,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-08T09:54:24.896Z"
-  },
-  {
-    "id": "311684496",
-    "title": "GoormIDE",
-    "url": "https://ide.goorm.io/",
-    "description": "goormIDE is a cloud IDE service to maximize productivity for developers and teams. Develop and deploy your service with powerful collaborative features, anytime and anywhere.",
-    "domain": "ide.goorm.io",
-    "cover": "https://statics.goorm.io/images/190513_og_goorm_ide.png?v=1",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "IDE (Integrated Development Environment)"
-    ],
-    "tags": [
-      "Software: Collaborative"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-09-17T14:09:32.306Z"
   },
   {
     "id": "480561760",
@@ -177988,6 +177998,30 @@
     "createdAt": "2023-03-19T16:44:05.381Z"
   },
   {
+    "id": "1968073935",
+    "title": "Computer Science",
+    "url": "https://cs.ossu.dev/",
+    "description": "🎓 Path to a free self-taught education in Computer Science!",
+    "domain": "cs.ossu.dev",
+    "cover": "https://cs.ossu.dev/images/ossu-logo.webp",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Science",
+      "Applied Science",
+      "Computing"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Content: List"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ossu/computer-science"
+    ],
+    "createdAt": "2026-12-15T23:44:48.997Z"
+  },
+  {
     "id": "287112304",
     "title": "ConceptNet - Multilingual graph",
     "url": "https://conceptnet.io/",
@@ -179185,14 +179219,18 @@
     "description": "Community driven roadmaps, articles, guides, quizzes, tips and resources for developers to learn from, identify their career paths, know what they don't know, find out the knowledge gaps, learn and improve.",
     "domain": "roadmap.sh",
     "cover": "https://roadmap.sh/brand-square.png",
-    "favorite": false,
+    "favorite": true,
     "category": "education-and-reference",
     "subcategory": [
       "Science",
       "Applied Science",
       "Computing"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "❤️"
+    ],
     "sourceCodeUrls": [
       "https://github.com/nilbuild/developer-roadmap"
     ],
@@ -194086,6 +194124,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-12-22T16:30:15.086Z"
+  },
+  {
+    "id": "1968025926",
+    "title": "SpeakNomad: Fast translation. No awkward pauses. No internet needed.",
+    "url": "https://speaknomad.com/",
+    "description": "The offline iPhone voice translator for travellers.",
+    "domain": "speaknomad.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fspeaknomad.com%2F",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Language Tools",
+      "Translator"
+    ],
+    "tags": [
+      "OS Compatibility: iOS"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-15T22:41:53.010Z"
   },
   {
     "id": "287108445",
@@ -243218,6 +243275,22 @@
     "createdAt": "2021-05-27T21:07:13.000Z"
   },
   {
+    "id": "1968082757",
+    "title": "moai: split bills and save together with your people",
+    "url": "https://usemoai.com/",
+    "description": "Split the bill with one link (friends don't need the app), save for trips and goals in shared pots, and keep a group streak going. Free.",
+    "domain": "usemoai.com",
+    "cover": "https://usemoai.com/opengraph-image?c2ea5fc5509e27c4",
+    "favorite": false,
+    "category": "money-and-finance",
+    "subcategory": [
+      "Finance Manager"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T00:11:06.657Z"
+  },
+  {
     "id": "287113846",
     "title": "Monedas",
     "url": "https://www.monedas.com/",
@@ -245540,8 +245613,24 @@
     "createdAt": "2024-01-31T18:46:51.765Z"
   },
   {
+    "id": "819464219",
+    "title": "Splitser.com | Divide and settle expenses in the app",
+    "url": "https://splitser.com/",
+    "description": "Splitser is the app for tracking, calculating and settling group expenses. ✓ Payment App ✓ Group Expenses ✓ Spend app",
+    "domain": "splitser.com",
+    "cover": "https://splitser.com/wp-content/uploads/2023/11/Keyvisual.png",
+    "favorite": false,
+    "category": "money-and-finance",
+    "subcategory": [
+      "Finance Manager"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2024-07-20T07:14:42.401Z"
+  },
+  {
     "id": "726947022",
-    "title": "Split expenses with friends.",
+    "title": "SplitWise - Split expenses with friends.",
     "url": "https://www.splitwise.com/",
     "description": "Splitwise is a free tool for friends and roommates to track bills and other shared expenses, so that everyone gets paid back. On the web, iPhone, and Android!",
     "domain": "www.splitwise.com",
@@ -245558,22 +245647,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-01-31T18:44:54.792Z"
-  },
-  {
-    "id": "819464219",
-    "title": "Splitser.com | Divide and settle expenses in the app",
-    "url": "https://splitser.com/",
-    "description": "Splitser is the app for tracking, calculating and settling group expenses. ✓ Payment App ✓ Group Expenses ✓ Spend app",
-    "domain": "splitser.com",
-    "cover": "https://splitser.com/wp-content/uploads/2023/11/Keyvisual.png",
-    "favorite": false,
-    "category": "money-and-finance",
-    "subcategory": [
-      "Finance Manager"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-07-20T07:14:42.401Z"
   },
   {
     "id": "287113920",
@@ -545699,6 +545772,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:37:14.919Z"
+  },
+  {
+    "id": "1967275151",
+    "title": "Kelvaroq: open-source Xbox Series compatibility runtime for Windows",
+    "url": "https://kelvaroq.eu/",
+    "description": "Kelvaroq is an experimental, open-source compatibility runtime for running Xbox Series games you legally own on Windows PCs. Written in Rust on Direct3D 12.",
+    "domain": "kelvaroq.eu",
+    "cover": "https://kelvaroq.eu/og/kelvaroq-en.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-15T03:09:01.797Z"
   },
   {
     "id": "720544481",
