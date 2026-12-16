@@ -103,6 +103,14 @@
 	background: linear-gradient(135deg, var(--vp-c-brand-1), var(--vp-c-brand-2));
 }
 
+.home-btn-brand:hover,
+.home-btn-brand:focus-visible {
+	color: #fff;
+	border-color: transparent;
+	filter: brightness(1.06);
+	box-shadow: 0 14px 30px color-mix(in srgb, var(--vp-c-brand-1) 32%, transparent);
+}
+
 .home-btn-ghost {
 	background: transparent;
 	color: var(--vp-c-text-2);

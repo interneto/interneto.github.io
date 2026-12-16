@@ -48,7 +48,7 @@ const numberFmt = new Intl.NumberFormat("en-US");
 const stats = [
   { value: categories.length, label: "Categories", sublabel: `${formatCount(bookmarks.length)} links` },
   { value: TOOLBOX_SECTIONS.length, label: "Toolbox", sublabel: `${numberFmt.format(packageCount)} pkgs + ${numberFmt.format(webCount)} web apps` },
-  { value: posts.length, label: "Essays & guides" },
+  { value: posts.length, label: "Comparisons" },
 ];
 
 // ── Primary destinations ──────────────────────────────────────────────────────
@@ -80,9 +80,9 @@ const destinations: Destination[] = [
   {
     icon: "posts",
     title: "Blog",
-    meta: `${posts.length} pieces`,
+    meta: `${posts.length} comparisons`,
     details:
-      "Field notes on computing, the open web, and the ideas behind the tools — essays, comparisons, and guides.",
+      "Side-by-side comparisons of tools, platforms, and software to help you choose what fits your needs.",
     link: `${BASE}blog/`,
   },
 ];
@@ -105,8 +105,8 @@ const highlights: { icon: IconName; title: string; text: string }[] = [
         <h1 class="home-title">Interneto</h1>
         <p class="home-tagline">Rediscover the Internet.</p>
         <p class="home-summary">
-          A curated atlas of the web, a multi-platform package installer, and field notes on
-          computing — all open, fast, and free of tracking.
+          A curated atlas of the web, a multi-platform package installer, and side-by-side
+          comparisons of tools and platforms — fast and free of tracking.
         </p>
         <div class="home-actions">
           <a class="home-btn home-btn-brand" href={`${BASE}categories/`}>Explore categories</a>

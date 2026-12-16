@@ -18,7 +18,7 @@ export function createSiteFooter(): void {
     footer.innerHTML = `
         <span>&copy; ${startYear} &ndash; ${year} <a href="${REPO_URL}" target="_blank" rel="noopener">Interneto</a></span>
         <span class="site-footer-sep" aria-hidden="true">&bull;</span>
-        <span><a href="${REPO_URL}/blob/main/LICENSE" target="_blank" rel="license noopener">Source-available</a> · <a href="${REPO_URL}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contribute</a></span>
+        <span><a class="site-footer-contribute" href="${REPO_URL}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contribute</a></span>
         <span class="site-footer-sep" aria-hidden="true">&bull;</span>
         <span>Made with &#10084;&#65039; and <a href="https://astro.build" target="_blank" rel="noopener">Astro</a></span>
         <span class="site-footer-sep" aria-hidden="true">&bull;</span>
