@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2870
+**Total Bookmarks:** 2869
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2781,7 +2781,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 #### Code Editor
 - ⭐ **[PSeInt](https://pseint.sourceforge.net/)** — SourceForge
-- [Acode](https://superset.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/superset-sh/superset) — Code Editor for Android & iOS
 - [Acode](https://acode.app/) — powerful code editor
 - [Athas Industries](https://athas.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/athasdev/athas) — A lightweight code editor
 - [Atom.io](https://atom.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/atom/atom)

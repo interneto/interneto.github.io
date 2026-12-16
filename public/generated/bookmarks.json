@@ -118394,30 +118394,6 @@
     "createdAt": "2023-09-08T04:31:22.938Z"
   },
   {
-    "id": "1734636606",
-    "title": "Acode - Code Editor for Android & iOS",
-    "url": "https://superset.sh/",
-    "description": "Run 10+ parallel coding agents on your machine. Spin up new coding tasks while waiting for your current agent to finish.",
-    "domain": "superset.sh",
-    "cover": "https://superset.sh/og-image.png",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Code Editor & IDE",
-      "Code Editor"
-    ],
-    "tags": [
-      "Software: Agentic",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/superset-sh/superset"
-    ],
-    "createdAt": "2026-05-27T08:12:35.757Z"
-  },
-  {
     "id": "1014433781",
     "title": "Acode - powerful code editor",
     "url": "https://acode.app/",
