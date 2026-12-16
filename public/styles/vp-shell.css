@@ -447,6 +447,10 @@ html.vp-mobile-nav-open body {
   text-decoration: underline;
 }
 
+.site-footer a.site-footer-contribute {
+  text-decoration: underline;
+}
+
 .site-footer-sep {
   color: var(--border-color, var(--vp-c-divider));
 }

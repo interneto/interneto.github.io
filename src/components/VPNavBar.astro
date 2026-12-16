@@ -7,6 +7,8 @@ interface NavLink {
   text: string;
   link: string;
   icon: IconName;
+  /** Show only the icon in the desktop topbar (the text stays in the mobile menu). */
+  iconOnly?: boolean;
 }
 
 export interface Props {
@@ -24,7 +26,7 @@ const defaultLinks: NavLink[] = [
   // from the deployed site, so it is intentionally omitted from the nav.
   { text: 'Toolbox', link: `${BASE}toolbox/`, icon: 'toolbox' },
   { text: 'Blog', link: `${BASE}blog/`, icon: 'posts' },
-  { text: 'About', link: `${BASE}about/`, icon: 'about' },
+  { text: 'About', link: `${BASE}about/`, icon: 'about', iconOnly: true },
 ];
 
 const navLinks = links.length > 0 ? links : defaultLinks;
@@ -57,10 +59,12 @@ const isActive = (link: string) => {
             href={link.link}
             target={link.link.startsWith('http') ? '_blank' : undefined}
             rel={link.link.startsWith('http') ? 'noreferrer' : undefined}
+            aria-label={link.iconOnly ? link.text : undefined}
+            title={link.iconOnly ? link.text : undefined}
           >
             <span class="vp-nav-menu-link-content">
               <Icon name={link.icon} class="vp-nav-link-icon" />
-              <span>{link.text}</span>
+              {!link.iconOnly && <span>{link.text}</span>}
             </span>
           </a>
         ))}

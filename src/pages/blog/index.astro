@@ -19,7 +19,6 @@ for (const section of POST_SECTIONS) {
 
 const sectionIcons: Record<string, string> = {
   'Comparing': '📊',
-  'Articles': '📄',
 };
 
 const posts = (await getCollection('posts'))
@@ -40,7 +39,7 @@ const allTags = Array.from(
   <div class="vp-content-wrapper">
     <header class="vp-content-header">
       <h1>Blog</h1>
-      <p class="vp-content-subtitle">Curated articles, guides, and insights about internet tools and organization.</p>
+      <p class="vp-content-subtitle">Side-by-side comparisons of tools, platforms, and software to help you find what fits your needs.</p>
     </header>
 
     {allTags.length > 0 && (

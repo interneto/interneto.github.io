@@ -17,7 +17,7 @@ export async function GET(context: APIContext) {
 
   return rss({
     title: 'Interneto – Posts',
-    description: 'Articles, comparisons, guides, and essays from Interneto.',
+    description: 'Side-by-side comparisons of tools, platforms, and software from Interneto.',
     site: context.site!,
     items,
     customData: '<language>en</language>',
