@@ -7,7 +7,7 @@ interface NavLink {
   text: string;
   link: string;
   icon: IconName;
-  /** Show only the icon in the desktop topbar (the text stays in the mobile menu). */
+  /** Show only the icon (text stays available as aria-label and title tooltip). */
   iconOnly?: boolean;
 }
 
@@ -108,10 +108,12 @@ const isActive = (link: string) => {
           href={link.link}
           target={link.link.startsWith('http') ? '_blank' : undefined}
           rel={link.link.startsWith('http') ? 'noreferrer' : undefined}
+          aria-label={link.iconOnly ? link.text : undefined}
+          title={link.iconOnly ? link.text : undefined}
         >
           <span class="vp-mobile-nav-link-content">
             <Icon name={link.icon} class="vp-mobile-nav-link-icon" />
-            <span>{link.text}</span>
+            {!link.iconOnly && <span>{link.text}</span>}
           </span>
         </a>
       ))}

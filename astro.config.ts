@@ -13,6 +13,11 @@ export default defineConfig({
     // Routes renamed: posts/post -> blog (listing + articles).
     '/posts': '/blog/',
     '/post/[...slug]': '/blog/[...slug]',
+    // Removed articles: old links land on the blog index.
+    '/blog/what-is-info': '/blog/',
+    '/blog/streaming-platforms': '/blog/',
+    '/post/what-is-info': '/blog/',
+    '/post/streaming-platforms': '/blog/',
     // Compatibility tables merged into their installer page as a view toggle.
     '/toolbox/desktop-os-compatibility': '/toolbox/desktop/#compat',
     '/toolbox-installer/desktop-os-compatibility': '/toolbox/desktop/#compat',
