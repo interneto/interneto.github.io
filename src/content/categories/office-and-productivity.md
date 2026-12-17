@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1237
+**Total Bookmarks:** 1238
 
 
 ## Academic Research Tools
@@ -1038,6 +1038,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [micasa](https://micasa.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cpcloud/micasa) — your house, in a terminal
 - [Microsoft To Do](https://to-do.microsoft.com/tasks/)
 - [mrvladus/Errands](https://github.com/mrvladus/Errands) — Todo application for those who prefer simplicity
+- [MyDay app for Mac](https://trymyday.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ghaith-Ayadi/myday-app) — see where each minute of your day went
 - [mylifeorganized.com](https://www.mylifeorganized.net/)
 - [MyTasks](https://mytasksapp.com/)
 - [Nestful // Manage Yourself.](https://nestful.app/)

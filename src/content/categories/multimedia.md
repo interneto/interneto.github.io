@@ -2222,7 +2222,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [JangaFX](https://jangafx.com/) — Real-Time VFX Software
 - [Media entertainment](https://www.autodesk.com/industry/media-entertainment) — Autodesk
 - [Natron](https://natrongithub.github.io/)
-- [Notch.one](https://www.notch.one/)
 - [Nuke](https://www.foundry.com/products/nuke) — Foundry
 - [Picture Pulse](https://picture-pulse.sellfy.store/)
 - [Rebaslight](https://www.rebaslight.com/)
@@ -2403,6 +2402,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [devhyper/open-video-editor · GitHub](https://github.com/devhyper/open-video-editor)
 - [Director Suite](https://www.cyberlink.com/products/director-suite/features_en_US.html) — Cyberlink
 - [edenaion/EZ-CorridorKey](https://github.com/edenaion/EZ-CorridorKey) — Perfect Green Screen Keys made EZ!
+- [Editroom](https://robbietilton.com/editroom) / [![GitHub](/img/software/apps/github.svg)](https://github.com/robbietilton/Editroom) — Fast and powerful video editing for Mac
 - [EDIUS](https://www.edius.net/)
 - [Event-Horizon-desktop-environment/Nova-Canvas-Studio](https://github.com/Event-Horizon-desktop-environment/Nova-Canvas-Studio) — A new Video Editor with a Pro UX and Demon Speed
 - [FilmCraft](https://getartcraft.com/apps/filmcraft) / [![GitHub](/img/software/apps/github.svg)](https://github.com/storytold/filmcraft) — Professional video editing, rebuilt from scratch.

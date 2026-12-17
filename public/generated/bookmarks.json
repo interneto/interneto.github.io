@@ -165254,7 +165254,7 @@
     "description": "Empowering real-time graphics developers with advanced language features and machine learning capabilities.",
     "domain": "shader-slang.org",
     "cover": "https://shader-slang.org/images/slang-example-code-light.avifs",
-    "favorite": false,
+    "favorite": true,
     "category": "development",
     "subcategory": [
       "Computing Language",
@@ -165262,7 +165262,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/shader-slang/slang"
@@ -170622,8 +170623,13 @@
     "subcategory": [
       "Game Engine"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/turanszkij/WickedEngine"
+    ],
     "createdAt": "2023-08-10T21:55:53.597Z"
   },
   {
@@ -256703,6 +256709,29 @@
     "createdAt": "2022-11-10T00:13:54.422Z"
   },
   {
+    "id": "1969351756",
+    "title": "Editroom – Fast and powerful video editing for Mac",
+    "url": "https://robbietilton.com/editroom",
+    "description": "Free, open source, and always yours.",
+    "domain": "robbietilton.com",
+    "cover": "https://www.robbietilton.com/static/editroom/socials-thumb.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: macOS"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/robbietilton/Editroom"
+    ],
+    "createdAt": "2026-12-17T03:00:04.082Z"
+  },
+  {
     "id": "287100609",
     "title": "EDIUS",
     "url": "https://www.edius.net/",
@@ -272843,23 +272872,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-08-14T13:04:10.188Z"
-  },
-  {
-    "id": "371093918",
-    "title": "Notch.one",
-    "url": "https://www.notch.one/",
-    "description": "A real-time workflow for production of video content, live visual effects, VR and interactive experiences.",
-    "domain": "www.notch.one",
-    "cover": "https://www.notch.one/wp-content/uploads/2015/05/uni-cntr_Notch_Builder_WHITE.png",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Video & Movies",
-      "VFX Editor"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-03-01T22:46:01.922Z"
   },
   {
     "id": "1841629555",
@@ -352921,6 +352933,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-02-12T01:16:07.960Z"
+  },
+  {
+    "id": "1969352589",
+    "title": "MyDay app for Mac: see where each minute of your day went",
+    "url": "https://trymyday.com/",
+    "description": "MyDay is a Mac app that shows where each minute of your day went. Get the Mac app first, then add the iPhone app for sleep, steps and workouts. Local, open source, free.",
+    "domain": "trymyday.com",
+    "cover": "https://trymyday.com/og.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Time & Tasks",
+      "GTD App"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Ghaith-Ayadi/myday-app"
+    ],
+    "createdAt": "2026-12-17T03:01:28.323Z"
   },
   {
     "id": "387031618",
@@ -550362,6 +550396,46 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-08T20:56:18.929Z"
+  },
+  {
+    "id": "1969105144",
+    "title": "nvdriver/nvdriver-windows: The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "url": "https://github.com/nvdriver/nvdriver-windows",
+    "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "domain": "github.com",
+    "cover": "https://github.com/nvdriver/nvdriver-windows/raw/main/assets/hero.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Driver",
+      "GPU Driver"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T21:45:19.698Z"
+  },
+  {
+    "id": "1969105080",
+    "title": "nvdriver/nvdriver: Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "description": "Contribute to nvdriver/nvdriver development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0NTc3NzksIm5iZiI6MTc5NzQ1NzQ3OSwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIxNiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMTZUMjE0NDM5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YTZiZTgyNDU5ZDMwMjgxNjE4ZDQ4MWI3MWIyNzhmYTRjMGY4ZmU2MzgzOTg4ZjkzNmI5OWM5NGRmNDA4ZjM5YSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.upizxTjcpLKw9vcgkQQha1J0KME4CGlikS-quM-0MsI",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Driver",
+      "GPU Driver"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T21:45:09.186Z"
   },
   {
     "id": "1264206466",

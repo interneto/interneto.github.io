@@ -118,6 +118,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 ### Programming Language
 - ⭐ **[Ghostscript](https://www.ghostscript.com/)**
+- ⭐ **[The Slang Shading Language](https://shader-slang.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/shader-slang/slang)
 - [.NET](https://dotnet.microsoft.com/)
 - [Ada Programming Language](https://ada-lang.io/)
 - [Ada Resource Association](https://www.adaic.org/)
@@ -206,7 +207,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Swift](https://www.apple.com/swift/) — Apple
 - [Swift.org](https://www.swift.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/swiftlang/swift)
 - [The Slang Shading Language](https://shader-slang.com/)
-- [The Slang Shading Language](https://shader-slang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shader-slang/slang)
 - [TodePond/DreamBerd](https://github.com/TodePond/DreamBerd) — perfect programming language
 - [TOML](https://toml.io/en)
 - [TypeScript](https://www.typescriptlang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/TypeScript) — JavaScript With Syntax For Types
@@ -2179,7 +2179,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [UPBGE](https://upbge.org/#/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/UPBGE/upbge)
 - [Urho3D](https://urho3d.io/)
 - [Verge3D](https://www.soft8soft.com/verge3d/3dweb/38/)
-- [Wicked Engine](https://wickedengine.net/)
+- [Wicked Engine](https://wickedengine.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/turanszkij/WickedEngine)
 - [YoYo Games](https://www.yoyogames.com/gamemaker)
 - [ZDoom/Raze · GitHub](https://github.com/ZDoom/Raze)
 - [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel)

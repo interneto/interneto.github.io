@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1580
+**Total Bookmarks:** 1582
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -278,6 +278,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Microsft Visual C++](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0)
 - [Nouveau](https://wiki.archlinux.org/title/nouveau) — ArchWiki
 - [NVCleanstall](https://www.techpowerup.com/nvcleanstall/)
+- [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) — Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - [NVIDIA](https://www.nvidia.com/en-us/drivers/unix/) — Unix Drivers
 - [NVIDIA Control Panel](https://www.microsoft.com/es-es/p/nvidia-control-panel/9nf8h0h7wmlt?activetab=pivot%3Aoverviewtab)
 - [NVIDIA drivers](https://www.nvidia.com/download/index.aspx)
