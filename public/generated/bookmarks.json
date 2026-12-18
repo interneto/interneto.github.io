@@ -6731,7 +6731,8 @@
       "AI Video"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Web: Discontinued"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-10-24T13:53:26.211Z"
@@ -404877,7 +404878,9 @@
       "IPTV List",
       "EPG List"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-10-04T21:34:25.854Z"
   },
@@ -423102,7 +423105,8 @@
       "IPTV List"
     ],
     "tags": [
-      "Web: Database"
+      "Web: Database",
+      "Web: Discontinued"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-08-17T22:06:34.427Z"
@@ -547938,7 +547942,9 @@
     "subcategory": [
       "Booteable ISO"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-01-03T00:15:38.664Z"
   },
@@ -555730,7 +555736,9 @@
       "Android & iOS Tools",
       "Root & Modding Android"
     ],
-    "tags": [],
+    "tags": [
+      "Web: Discontinued"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-01-28T13:42:03.841Z"
   },
