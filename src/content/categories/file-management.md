@@ -5,7 +5,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 # File Management
 
-**Total Bookmarks:** 939
+**Total Bookmarks:** 940
 
 
 ## Backup
@@ -181,6 +181,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Opus Codec](https://opus-codec.org/)
 - [PeaZip](https://peazip.github.io/)
 - [RIOT](https://riot-optimizer.com/) — Radical Image Optimization Tool
+- [runestubbe/Crinkler](https://github.com/runestubbe/Crinkler) — Crinkler is an executable file compressor (or rather, a compressing linker) for compressing small 32-bit Windows demoscene executables. As of 2026, it is the most widely used tool for compressing 1k/4k/8k intros.
 - [rust-av/Av1an](https://github.com/rust-av/Av1an) — Cross-platform command-line AV1 / VP9 / HEVC / H264 encoding framework with per scene quality encoding
 - [Shutter Encoder](https://www.shutterencoder.com/en/)
 - [SVGO](https://svgo.dev/)

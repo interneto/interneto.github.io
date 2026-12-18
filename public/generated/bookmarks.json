@@ -13089,6 +13089,23 @@
     "createdAt": "2026-02-26T08:32:49.415Z"
   },
   {
+    "id": "1968943079",
+    "title": "NVIDIA Omniverse Libraries",
+    "url": "https://developer.nvidia.com/omniverse?utm_source=chatgpt.com",
+    "description": "A collection of libraries and microservices for physical AI development.",
+    "domain": "developer.nvidia.com",
+    "cover": "https://developer.download.nvidia.com/images/og/nvidia-omniverse-libraries-og.jpg",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Specialized Models",
+      "Simulation & World Models"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:23:23.023Z"
+  },
+  {
     "id": "1872579017",
     "title": "NVIDIA OpenShell | Open, Secure Runtime for AI Agents",
     "url": "https://www.nvidia.com/en-us/ai/openshell/",
@@ -18896,6 +18913,23 @@
     "createdAt": "2024-02-26T18:27:11.371Z"
   },
   {
+    "id": "1969006339",
+    "title": "World Labs",
+    "url": "https://worldlabs.ai/",
+    "description": "World Labs is a spatial intelligence company, building frontier models that can perceive, generate, and interact with the 3D world.",
+    "domain": "worldlabs.ai",
+    "cover": "https://worldlabs.ai/opengraph-image.png?4b39e0cc40ca8b21",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Specialized Models",
+      "Simulation & World Models"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T19:18:52.316Z"
+  },
+  {
     "id": "1823289429",
     "title": "World of AI Bench | AI Coding Benchmark and Model Rankings",
     "url": "https://www.woaibench.ai/",
@@ -19446,6 +19480,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-23T08:20:19.403Z"
+  },
+  {
+    "id": "1968942160",
+    "title": "zombico/mojulo",
+    "url": "https://github.com/zombico/mojulo",
+    "description": "A 3D compiler for coding agents: a local MCP server for Claude Code and Codex. Objects, walkable worlds and games as small recipes compiled back byte-for-byte; emits Godot, Blender, STL/3MF. No account, no telemetry",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1225207695/2bce80f2-d186-44c9-9680-e8639ab32f19",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:23:10.161Z"
   },
   {
     "id": "1673730729",
@@ -130723,6 +130774,25 @@
     "createdAt": "2023-08-06T12:45:04.234Z"
   },
   {
+    "id": "1968981040",
+    "title": "farbrausch/fr_public: Farbrausch demo tools 2001-2011",
+    "url": "https://github.com/farbrausch/fr_public",
+    "description": "Farbrausch demo tools 2001-2011",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0e55684e69e759d07df37e1ec57dcaa712d7f14aac3d17ab9361ea9bfe122078/farbrausch/fr_public",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:56:39.708Z"
+  },
+  {
     "id": "978620849",
     "title": "Farm Documentation | Farm",
     "url": "https://www.farmfe.org/",
@@ -140338,6 +140408,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-05-19T21:57:20.000Z"
+  },
+  {
+    "id": "1968986253",
+    "title": "laurentlb/shader-minifier: Minify and obfuscate GLSL or HLSL code",
+    "url": "https://github.com/laurentlb/shader-minifier",
+    "description": "Minify and obfuscate GLSL or HLSL code",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/d1ca330d048b7de494e232ead6c1b6d3bd4e44ec79e0bb7e42e23f6bca7c6ffd/laurentlb/shader-minifier",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Computing Language",
+      "Compiler"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T19:00:30.885Z"
   },
   {
     "id": "864335715",
@@ -169698,6 +169788,22 @@
     "createdAt": "2021-12-24T00:22:32.498Z"
   },
   {
+    "id": "1968932316",
+    "title": "w23/bepct4k",
+    "url": "https://github.com/w23/bepct4k",
+    "description": "4k intro framework in pure assembly. No Visual Studio required!",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/6b3c433efc909abc4fc7fca2a0ca2fb784ac2a78fbb42e71ab35cd6815e0e4d6/w23/bepct4k",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:13:36.354Z"
+  },
+  {
     "id": "382528138",
     "title": "WackoWiki",
     "url": "https://wackowiki.org/",
@@ -177633,6 +177739,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-05-29T20:46:31.000Z"
+  },
+  {
+    "id": "1968985530",
+    "title": "Coddy.Tech - Learn to Code Free Online (Python, JS & 15+)",
+    "url": "https://coddy.tech/",
+    "description": "Learn to code for free with Coddy.Tech - Python, JavaScript, SQL, and 15+ languages, plus math from algebra to trigonometry. Join 6.4M+ learners.",
+    "domain": "coddy.tech",
+    "cover": "https://storage.googleapis.com/coddy-15505.appspot.com/public/coddy-logo-trans.png",
+    "favorite": false,
+    "category": "education-and-reference",
+    "subcategory": [
+      "Learning Platforms",
+      "Academy",
+      "Coding Academy"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:59:13.878Z"
   },
   {
     "id": "742775533",
@@ -211546,6 +211670,25 @@
     "createdAt": "2022-03-17T23:31:54.850Z"
   },
   {
+    "id": "1968980641",
+    "title": "runestubbe/Crinkler: Crinkler is an executable file compressor (or rather, a compressing linker) for compressing small 32-bit Windows demoscene executables. As of 2026, it is the most widely used tool for compressing 1k/4k/8k intros.",
+    "url": "https://github.com/runestubbe/Crinkler",
+    "description": "Crinkler is an executable file compressor (or rather, a compressing linker) for compressing small 32-bit Windows demoscene executables. As of 2026, it is the most widely used tool for compressing 1k/4k/8k intros",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/03a9445f67bdbcbcd8b9ff8bfd1cfd7ab3a30856ae284d6f2a1870859ec25ef2/runestubbe/Crinkler",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "Compressor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:56:19.558Z"
+  },
+  {
     "id": "1608129567",
     "title": "rust-av/Av1an: Cross-platform command-line AV1 / VP9 / HEVC / H264 encoding framework with per scene quality encoding",
     "url": "https://github.com/rust-av/Av1an",
@@ -235060,6 +235203,22 @@
     "createdAt": "2026-10-07T07:57:38.337Z"
   },
   {
+    "id": "1970067350",
+    "title": "OpenNutrition",
+    "url": "https://www.opennutrition.app/",
+    "description": "OpenNutrition is a mobile app designed to help you track your macros, receive personalized diet recommendations, and monitor your fitness goals.",
+    "domain": "www.opennutrition.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.opennutrition.app%2F",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Nutrition Tracker"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-17T20:40:45.043Z"
+  },
+  {
     "id": "1962361118",
     "title": "openNutrition: Free Food Tracker, No Ads, No Subscription",
     "url": "https://opennutrition.ch/",
@@ -248670,6 +248829,26 @@
     "createdAt": "2025-03-20T12:51:00.060Z"
   },
   {
+    "id": "1968928481",
+    "title": "alexanderalber/penumbra",
+    "url": "https://github.com/alexanderalber/penumbra",
+    "description": "Open-source TouchDesigner alternative in Rust: node-based live visuals, projection mapping onto real objects, camera and blob tracking, sound/DMX/OSC. Scriptable by AI agents over MCP",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1415614792/36c9ba68-7510-4ce4-98d2-9876aef15fa5",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "VFX Editor"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:11:33.275Z"
+  },
+  {
     "id": "629671547",
     "title": "alexkay/spek: Acoustic spectrum analyser",
     "url": "https://github.com/alexkay/spek",
@@ -254493,6 +254672,24 @@
     "createdAt": "2019-08-31T22:20:58.000Z"
   },
   {
+    "id": "1968941628",
+    "title": "Cuberta",
+    "url": "https://cuberta.com/?utm_source=chatgpt.com",
+    "description": "A free 3D editor for Windows and macOS. Connect Claude, GPT or any MCP agent and it builds whole locations. Export to Unity, Unreal, Blender, Godot.",
+    "domain": "cuberta.com",
+    "cover": "https://cuberta.com/assets/scenes/astronomer-main.webp",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG",
+      "3D Editor"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:22:56.959Z"
+  },
+  {
     "id": "287101511",
     "title": "Current",
     "url": "https://current.us/",
@@ -257661,6 +257858,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-09-11T02:10:31.751Z"
+  },
+  {
+    "id": "1968930496",
+    "title": "Exptoe",
+    "url": "https://exptoe.cc/",
+    "description": "Build audio-reactive generative art in the browser. Wire a node graph (audio analysis, shaders, effects) and render in realtime.",
+    "domain": "exptoe.cc",
+    "cover": "https://exptoe.cc/og/exptoe-audio-reactive.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Audio Visualization"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:12:33.406Z"
   },
   {
     "id": "948902949",
@@ -263737,6 +263952,29 @@
     "createdAt": "2025-10-06T01:39:01.752Z"
   },
   {
+    "id": "1970188258",
+    "title": "iPhone Link v5.1.0 - Your iPhone screen, native on Windows.",
+    "url": "https://kelvindaniyar.github.io/iphone-link/",
+    "description": "Layar iPhone di Windows dengan Native Rust v5.1.0: suara langsung tanpa Bluetooth, LocalSend dua arah bawaan, Universal Clipboard, dan gratis (GPL-3.0).",
+    "domain": "kelvindaniyar.github.io",
+    "cover": "https://kelvindaniyar.github.io/iphone-link/logo.svg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Screen Recorder",
+      "Screen Mirroring"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/kelvindaniyar/iphone-link"
+    ],
+    "createdAt": "2026-12-17T23:57:01.929Z"
+  },
+  {
     "id": "1347301057",
     "title": "IPTV Expert - The Ultimate IPTV Player Experience",
     "url": "https://www.iptv-smarters-expert.app/",
@@ -265432,6 +265670,24 @@
     "createdAt": "2023-03-10T23:54:03.273Z"
   },
   {
+    "id": "1968922075",
+    "title": "kevinraymond/fosfora",
+    "url": "https://github.com/kevinraymond/fosfora",
+    "description": "Free, open-source real-time audio & music visualizer / VJ engine, with audio-reactive GPU shaders, particles, and layer compositing, driven by WGSL and controlled with MIDI, OSC, or your phone. Cross-platform (Vulkan/Metal), with NDI, Spout, Syphon, and virtual-camera output",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1167228362/798c98bf-ffc2-4e0f-9300-fde16f3ac944",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Audio Visualization"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:07:14.121Z"
+  },
+  {
     "id": "848390526",
     "title": "Keyshot - Product Design-to-Market, Visualization, & DAM",
     "url": "https://www.keyshot.com/",
@@ -266511,6 +266767,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-08-07T00:28:01.560Z"
+  },
+  {
+    "id": "1970170630",
+    "title": "libfive",
+    "url": "https://libfive.com/",
+    "description": null,
+    "domain": "libfive.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Flibfive.com%2F",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG",
+      "CAD"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/libfive/libfive"
+    ],
+    "createdAt": "2026-12-17T23:33:07.910Z"
   },
   {
     "id": "371109320",
@@ -272874,6 +273153,23 @@
     "createdAt": "2025-08-14T13:04:10.188Z"
   },
   {
+    "id": "371093918",
+    "title": "Notch.one",
+    "url": "https://www.notch.one/",
+    "description": "A real-time workflow for production of video content, live visual effects, VR and interactive experiences.",
+    "domain": "www.notch.one",
+    "cover": "https://www.notch.one/wp-content/uploads/2015/05/uni-cntr_Notch_Builder_WHITE.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "VFX Editor"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-03-01T22:46:01.922Z"
+  },
+  {
     "id": "1841629555",
     "title": "Note2Tabs | Convert Audio and YouTube to Guitar Tabs",
     "url": "https://www.note2tabs.com/",
@@ -273408,6 +273704,24 @@
     "createdAt": "2026-03-11T18:18:25.793Z"
   },
   {
+    "id": "1968923272",
+    "title": "NVIDIAGameWorks/Falcor",
+    "url": "https://github.com/NVIDIAGameWorks/Falcor",
+    "description": "Real-Time Rendering Framework",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/878a521e03d9546ddd7f7bd21490462893a1c63e51642605b2cebce4d8b2598c/NVIDIAGameWorks/Falcor",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG",
+      "3D Render"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T18:08:42.248Z"
+  },
+  {
     "id": "373391764",
     "title": "NVRMIND",
     "url": "https://nvrmind.io/#features",
@@ -273458,6 +273772,28 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-26T23:49:42.444Z"
+  },
+  {
+    "id": "1970189704",
+    "title": "Obs Lite | The lightweight screen recorder for low-end PCs",
+    "url": "https://25dark25.github.io/ObsLite/",
+    "description": "Records screen, desktop audio and mic to MP4 with your GPU, in a 3.3 MB download. OBS-style interface. Free and open source, for Windows and Linux.",
+    "domain": "25dark25.github.io",
+    "cover": "https://25dark25.github.io/ObsLite/og.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Screen Recorder"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/25Dark25/ObsLite"
+    ],
+    "createdAt": "2026-12-17T23:58:56.667Z"
   },
   {
     "id": "287100042",
@@ -284305,7 +284641,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
     ],
     "sourceCodeUrls": [
       "https://github.com/crmne/spotifast"
@@ -289518,6 +289855,24 @@
     "createdAt": "2022-07-01T21:22:00.797Z"
   },
   {
+    "id": "1969945840",
+    "title": "Virtual Cello Online | Play Digital Acoustic Cello Simulator",
+    "url": "https://virtualinstruments.net/virtual-cello.html",
+    "description": "Virtual Instruments: Play the virtual cello online with our interactive concert cello simulator. Authentic acoustic cello samples, 4-string fingerboard, and zero latency.",
+    "domain": "virtualinstruments.net",
+    "cover": "https://virtualinstruments.net/d/file/efpub/2026/08-29/79138d42ed5f81471c704cc331cdb991.jpg",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Virtual Instruments"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-17T17:49:56.548Z"
+  },
+  {
     "id": "287103924",
     "title": "Virtual Drums Game",
     "url": "https://www.sessiontown.com/en/music-games-apps/virtual-instrument-play-drums-online",
@@ -290342,6 +290697,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-15T18:44:08.172Z"
+  },
+  {
+    "id": "1968986492",
+    "title": "vsariola/sointu: Fork of 4klang that can target 386, amd64 and WebAssembly. Tools run on Windows, Mac & Linux",
+    "url": "https://github.com/vsariola/sointu?utm_source=chatgpt.com",
+    "description": "Fork of 4klang that can target 386, amd64 and WebAssembly. Tools run on Windows, Mac & Linux",
+    "domain": "github.com",
+    "cover": "https://github.com/vsariola/sointu/raw/master/screenshot.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T19:01:01.791Z"
   },
   {
     "id": "287100570",
@@ -377130,6 +377505,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2018-05-13T03:31:12.000Z"
+  },
+  {
+    "id": "1968735660",
+    "title": "brechas.es",
+    "url": "https://brechas.es/",
+    "description": "Consulta 312 brechas de seguridad documentadas en 276 empresas en España. Busca por empresa, año o riesgo y revisa los datos afectados y las fuentes.",
+    "domain": "brechas.es",
+    "cover": "https://brechas.es/registro.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Tools",
+      "Web Tools",
+      "Web Security"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-16T16:12:22.083Z"
   },
   {
     "id": "573652690",
@@ -476883,6 +477276,32 @@
     "createdAt": "2025-04-02T12:33:52.602Z"
   },
   {
+    "id": "1970188778",
+    "title": "Aurora Silicon | Linux and Windows on Apple Silicon",
+    "url": "https://aurorasilicon.org/",
+    "description": "Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.",
+    "domain": "aurorasilicon.org",
+    "cover": "https://aurorasilicon.org/og-image.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "Unix-Like",
+      "Linux-Based",
+      "Indie Linux Distro"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/aurora-silicon"
+    ],
+    "createdAt": "2026-12-17T23:57:51.991Z"
+  },
+  {
     "id": "388732943",
     "title": "Autotiling Sway",
     "url": "https://github.com/nwg-piotr/autotiling",
@@ -496087,6 +496506,28 @@
     "createdAt": "2022-04-20T19:16:18.332Z"
   },
   {
+    "id": "1970201538",
+    "title": "summythq/anathema: Anathema boots Apple's native x86_64 macOS 27.3 kernel on PCs from our own Rust UEFI loader. No OpenCore, no ARM emulation, and no macOS 26 binaries.",
+    "url": "https://github.com/summythq/anathema",
+    "description": "Anathema boots Apple's native x86_64 macOS 27.3 kernel on PCs from our own Rust UEFI loader. No OpenCore, no ARM emulation, and no macOS 26 binaries",
+    "domain": "github.com",
+    "cover": "https://github.com/summythq/anathema/raw/main/.github/assets/anathema-banner.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Bootloader"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/summythq/anathema"
+    ],
+    "createdAt": "2026-12-18T00:05:53.230Z"
+  },
+  {
     "id": "1030881960",
     "title": "Sunny Pilot",
     "url": "https://www.sunnypilot.ai/",
@@ -501159,6 +501600,33 @@
     "createdAt": "2023-12-06T19:42:34.469Z"
   },
   {
+    "id": "1970179542",
+    "title": "Zetrian — Advanced filesystems, made easy",
+    "url": "https://zetrian.org/",
+    "description": "An Arch-based Linux distribution for ZFS and bcachefs on root, with graphical filesystem tools and three curated desktops.",
+    "domain": "zetrian.org",
+    "cover": "https://zetrian.org/brand/zetrian-social.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "Unix-Like",
+      "Linux-Based",
+      "Arch-Based"
+    ],
+    "tags": [
+      "OS: Linux-based",
+      "Type: Open-Source",
+      "Source Code: GitLab"
+    ],
+    "sourceCodeUrls": [
+      "https://gitlab.com/zetrian-project"
+    ],
+    "createdAt": "2026-12-17T23:46:01.075Z"
+  },
+  {
     "id": "536126382",
     "title": "ZFSBootMenu",
     "url": "https://docs.zfsbootmenu.org/en/latest/",
@@ -502008,6 +502476,28 @@
     "createdAt": "2026-01-31T14:46:16.544Z"
   },
   {
+    "id": "1970191086",
+    "title": "Bruce Firmware",
+    "url": "https://bruce.computer/",
+    "description": "Predatory ESP32 Firmware Bruce",
+    "domain": "bruce.computer",
+    "cover": "https://bruce.computer/img/purple-aqua.gif",
+    "favorite": false,
+    "category": "security-and-privacy",
+    "subcategory": [
+      "Security & Testing",
+      "PenTesting"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/BruceDevices/firmware"
+    ],
+    "createdAt": "2026-12-18T00:01:19.909Z"
+  },
+  {
     "id": "831144533",
     "title": "Bulk URL HTTP Status Code, Header & Redirect Checker",
     "url": "https://httpstatus.io/",
@@ -502517,6 +503007,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-03T21:33:26.634Z"
+  },
+  {
+    "id": "1970190231",
+    "title": "derv82/wifit3: Wifite but USB-only & cross-platform",
+    "url": "https://github.com/derv82/wifit3",
+    "description": "Wifite but USB-only & cross-platform",
+    "domain": "github.com",
+    "cover": "https://github.com/derv82/wifit3/raw/master/assets/wifit3-1-splash.png",
+    "favorite": false,
+    "category": "security-and-privacy",
+    "subcategory": [
+      "Security & Testing",
+      "PenTesting"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-17T23:59:57.781Z"
   },
   {
     "id": "287105159",
@@ -562557,6 +563067,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-06-08T19:00:47.428Z"
+  },
+  {
+    "id": "1970186998",
+    "title": "XeniOS — Xbox 360 Emulator for iPhone, iPad & Mac",
+    "url": "https://xenios.jp/",
+    "description": "Play Xbox 360 games on iPhone, iPad, and Mac. Free, open source, and community-driven.",
+    "domain": "xenios.jp",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fxenios.jp%2F",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS-Emulator",
+      "Game Console Emulator"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitLab"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/xenios-jp/XeniOS"
+    ],
+    "createdAt": "2026-12-17T23:55:22.870Z"
   },
   {
     "id": "287103553",

@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5779
+**Total Bookmarks:** 5780
 
 
 ## Biography
@@ -5871,6 +5871,7 @@ description: Search engines, web directories, software directories, corporations
 
 #### Web Security
 - [AmIUnique](https://amiunique.org/)
+- [brechas.es](https://brechas.es/)
 - [Copy Fail](https://copy.fail/) — CVE-2026-31431
 - [Cover Your Tracks](https://coveryourtracks.eff.org/results?aat=1&dnt=1111&fpi_whorls=%7B%22v2%22%3A%7B%22plugins%22%3A%22permission+denied%22%2C%22hardware_concurrency%22%3A12%2C%22audio%22%3A%22124.04347527516074%22%2C%22canvas_hash_v2%22%3A%22f7bd521f8ecaba25dee1f4d4e3175fea%22%2C%22webgl_hash_v2%22%3A%229baad7fde09e8bfac122b54d655bed9f%22%7D%7D)
 - [Device Info](https://www.deviceinfo.me/)

@@ -5,7 +5,7 @@ description: Password managers, cybersecurity, and web privacy
 
 # Security & Privacy
 
-**Total Bookmarks:** 344
+**Total Bookmarks:** 346
 
 - [Fight Chat Control](https://fightchatcontrol.eu/) — Protect Digital Privacy in the EU
 - [PrivacySpy](https://privacyspy.org/) — We track online privacy
@@ -243,8 +243,10 @@ description: Password managers, cybersecurity, and web privacy
 - [Aircrack-ng](https://www.aircrack-ng.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aircrack-ng/aircrack-ng)
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — ARTEX: AI autonomous penetration testing system
 - [BeEF](http://beefproject.com/)
+- [Bruce Firmware](https://bruce.computer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BruceDevices/firmware)
 - [CIRT.net](https://www.cirt.net/)
 - [Decepticon](https://decepticon.red/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BitterSecurity/Decepticon) — The agent harness for security research
+- [derv82/wifit3](https://github.com/derv82/wifit3) — Wifite but USB-only & cross-platform
 - [evilsocket/legba · GitHub](https://github.com/evilsocket/legba)
 - [Fern-wifi-cracker · GitHub](https://github.com/savio-code/fern-wifi-cracker)
 - [gentilkiwi/mimikatz · GitHub](https://github.com/gentilkiwi/mimikatz)

@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1582
+**Total Bookmarks:** 1583
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -633,6 +633,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [x86-based Emulator machine](https://86box.net/)
 - [xemu](https://xemu.app/) — Original Xbox Emulator
 - [xenia](https://xenia.jp/) — Xbox 360 Research Emulator
+- [XeniOS](https://xenios.jp/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xenios-jp/XeniOS) — Xbox 360 Emulator for iPhone, iPad & Mac
 - [Yuzu](https://yuzu-emu.org/) — Nintendo Switch Emulator
 
 #### Windows Emulator

@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2869
+**Total Bookmarks:** 2872
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -86,6 +86,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [GCC](https://gcc.gnu.org/) — GNU Compiler Collection
 - [gcc-mirror/gcc · GitHub](https://github.com/gcc-mirror/gcc)
 - [Haxe](https://haxe.org/) — Cross-platform Toolkit
+- [laurentlb/shader-minifier](https://github.com/laurentlb/shader-minifier) — Minify and obfuscate GLSL or HLSL code
 - [LLVM Compiler Infrastructure](https://llvm.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/llvm/llvm-project)
 - [LuaJIT](https://luajit.org/luajit.html)
 - [Marked.js.org](https://marked.js.org/)
@@ -382,6 +383,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Cappuccino on Node.js](https://www.cappuccino.dev/)
 - [CodeTracer](https://github.com/metacraft-labs/codetracer) — time-traveling debugger
 - [Collective Knowledge framework](https://github.com/mlcommons/ck)
+- [farbrausch/fr_public](https://github.com/farbrausch/fr_public) — Farbrausch demo tools 2001-2011
 - [GORM.io](https://gorm.io/)
 - [Jamroom](https://www.jamroom.net/)
 - [json-render](https://json-render.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vercel-labs/json-render) — The Generative UI Framework
@@ -399,6 +401,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Valgrind](https://valgrind.org/) / [🔗](https://sourceware.org/git/valgrind.git)
 - [VisualVM](https://visualvm.github.io/)
 - [Vuetify](https://vuetifyjs.com/en/)
+- [w23/bepct4k](https://github.com/w23/bepct4k)
 - [WaveMaker](https://www.wavemaker.com/)
 
 ### App Dev Framework

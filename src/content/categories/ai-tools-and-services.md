@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 962
+**Total Bookmarks:** 965
 
 
 ## Agents & Automation
@@ -230,6 +230,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [shiehn/total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) — Reaper DAW MCP Server with 100% Reascript Coverage
 - [tskovlund/mcp-score](https://github.com/tskovlund/mcp-score) — MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
+- [zombico/mojulo](https://github.com/zombico/mojulo)
 
 ### Memory & RAG
 - [ai-memory](https://aimemory.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/akitaonrails/ai-memory) — long-term memory for AI coding agents
@@ -1028,6 +1029,8 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [facebookresearch/habitat-sim · GitHub](https://github.com/facebookresearch/habitat-sim)
 - [google-deepmind/weathernext](https://github.com/google-deepmind/weathernext)
 - [MarkFzp/act-plus-plus · GitHub](https://github.com/MarkFzp/act-plus-plus)
+- [NVIDIA Omniverse Libraries](https://developer.nvidia.com/omniverse?utm_source=chatgpt.com)
 - [PWhiddy/PokemonRedExperiments · GitHub](https://github.com/PWhiddy/PokemonRedExperiments)
 - [TencentARC/GAE-GeometricAutoEncoder](https://github.com/TencentARC/GAE-GeometricAutoEncoder) — \[arxiv'26\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
+- [World Labs](https://worldlabs.ai/)
 - [WorldCrafter](https://drexubery.github.io/WorldCrafter/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TencentARC/WorldCrafter) — Consistent Video World Model with Implicit 3D-aware Memory

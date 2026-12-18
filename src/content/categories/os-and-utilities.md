@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1277
+**Total Bookmarks:** 1280
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -480,6 +480,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Ultimate Editon OS](https://ultimateedition.info/)
 - [w84death/floppinux](https://github.com/w84death/floppinux) — An Embedded 🐧Linux on a Single 💾Floppy
 - [XeroLinux · SourceForge](https://sourceforge.net/projects/xerolinux/)
+- [Zetrian](https://zetrian.org/) / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.com/zetrian-project) — Advanced filesystems, made easy
 
 **Chrome-OS**
 - [ChromeOS](https://chromeos.google/) — The Cloud-First, Secure OS for your Business
@@ -640,6 +641,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [AstraLinux](https://astralinux.ru/)
 - [ASUS NoteBook Linux](https://asus-linux.org/)
 - [ataraxialinux/ataraxia · GitHub](https://github.com/ataraxialinux/ataraxia)
+- [Aurora Silicon](https://aurorasilicon.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aurora-silicon) — Linux and Windows on Apple Silicon
 - [BackBox.org](https://www.backbox.org/)
 - [base alt](https://www.basealt.ru/)
 - [Batocera.linux](https://batocera.org/)
@@ -904,6 +906,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [rEFInd](https://sourceforge.net/projects/refind/)
 - [rEFInd Boot Manager](https://www.rodsbooks.com/refind/)
 - [rhboot/nmbl-poc](https://github.com/rhboot/nmbl-poc) — Proof of concept for the nmbl bootloader-less booting scheme
+- [summythq/anathema](https://github.com/summythq/anathema) / [![GitHub](/img/software/apps/github.svg)](https://github.com/summythq/anathema) — Anathema boots Apple's native x86_64 macOS 27.3 kernel on PCs from our own Rust UEFI loader. No OpenCore, no ARM emulation, and no macOS 26 binaries.
 - [SYSLINUX](https://www.syslinux.org/old/index.php) — The Easy-to-use Linux Bootloader
 - [Syslinux Wiki](https://wiki.syslinux.org/wiki/index.php?title=The_Syslinux_Project)
 - [u-boot/u-boot · GitHub](https://github.com/u-boot/u-boot)

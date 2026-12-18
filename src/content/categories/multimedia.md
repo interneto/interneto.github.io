@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2354
+**Total Bookmarks:** 2365
 
 
 ## Audio & Music
@@ -301,6 +301,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Vocal & Instrumental Isolation](https://mvsep.com/en)
 - [Voice Changer](https://voicechanger.io/)
 - [Voloco](https://resonantcavity.com/) — Auto Voice Tune & Harmony
+- [vsariola/sointu](https://github.com/vsariola/sointu?utm_source=chatgpt.com) — Fork of 4klang that can target 386, amd64 and WebAssembly. Tools run on Windows, Mac & Linux
 - [Wapepad](https://www.nch.com.au/wavepad/index.html) — NCH
 - [Wavacity](https://wavacity.com/) — Drake_Stafford
 - [WaveShop](http://waveshop.sourceforge.net/)
@@ -435,7 +436,9 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 #### Audio Visualization
 - [Astrofox](https://astrofox.io/)
+- [Exptoe](https://exptoe.cc/)
 - [karlstav/cava · GitHub](https://github.com/karlstav/cava)
+- [kevinraymond/fosfora](https://github.com/kevinraymond/fosfora)
 - [Oscilloscope Music](https://oscilloscopemusic.com/watch/n-spheres)
 - [Oscilloscope Music](https://oscilloscopemusic.com/software/oscilloscope/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kritzikratzi/Oscilloscope)
 
@@ -820,6 +823,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [FretMap](https://fretmap.app/) — Interactive Guitar Fretboard
 - [Recursive Arts](https://recursivearts.com/) — App & Game Development Studio.
 - [Session Town](https://www.sessiontown.com/en) — Free Music Games and Apps for Musicians
+- [Virtual Cello Online](https://virtualinstruments.net/virtual-cello.html) — Play Digital Acoustic Cello Simulator
 
 ##### DPM (Drum Pad Machine)
 - ⭐ **[Draw.Audio](https://draw.audio/)** — Draw something, then listen to it
@@ -1260,6 +1264,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Blockbench](https://www.blockbench.net/)
 - [Cinema 4D](https://www.maxon.net/en/cinema-4d)
 - [Clara.io](https://clara.io/) — Online 3D Modeling, 3D Rendering, Free 3D Models
+- [Cuberta](https://cuberta.com/?utm_source=chatgpt.com)
 - [DAZ 3D](https://www.daz3d.com/home)
 - [Doktor3D](https://doktor3d.tumblr.com/)
 - [Dust3D](https://dust3d.org/)
@@ -1323,6 +1328,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Marmoset Toolbag 4](https://marmoset.co/toolbag/) — 3D Rendering, Texturing & Baking Tools
 - [MoonRay Production Renderer](https://openmoonray.org/)
 - [naver/dust3r · GitHub](https://github.com/naver/dust3r)
+- [NVIDIAGameWorks/Falcor](https://github.com/NVIDIAGameWorks/Falcor)
 - [Octane Render](https://home.otoy.com/render/octane-render/) — OTOY
 - [Pifuhd](https://master-pifuhd-psi1104.endpoint.ainize.ai/) — Ainize.ai
 - [Pixar's RenderMan](https://renderman.pixar.com/)
@@ -1425,6 +1431,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [JSCAD.xyz](https://openjscad.xyz/)
 - [Kubotek Kosmos](https://www.kubotekkosmos.com/) — Geometric Software
 - [LeoCAD](https://www.leocad.org/) — Virtual LEGO CAD Software
+- [libfive](https://libfive.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/libfive/libfive)
 - [LibreCAD](https://librecad.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LibreCAD/LibreCAD) — Free Open Source 2D CAD
 - [nanoCAD](https://nanocad.com/) — Affordable and Powerful 2D/3D CAD Software for Professionals
 - [Onshape](https://www.onshape.com/en/) — Product Development Platform
@@ -2119,6 +2126,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Mirillis](https://mirillis.com/)
 - [Motionik](https://motionik.com/)
 - [MythTV, Open Source DVR](https://www.mythtv.org/)
+- [Obs Lite](https://25dark25.github.io/ObsLite/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/25Dark25/ObsLite) — The lightweight screen recorder for low-end PCs
 - [Open Screen](https://openscreen.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/siddharthvaddem/openscreen)
 - [Phia](https://www.phia.app/) — Designed to be seen
 - [phw/peek](https://github.com/phw/peek) — Simple animated GIF screen recorder with an easy to use interface
@@ -2155,6 +2163,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[spacedesk](https://www.spacedesk.net/)** — Multi Monitor App | Virtual Display Screen
 - [AnyMirror](https://anymirror.imobie.com/)
 - [Guiscrcpy · GItHub](https://github.com/srevinsaju/guiscrcpy)
+- [iPhone Link v5.1.0](https://kelvindaniyar.github.io/iphone-link/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kelvindaniyar/iphone-link) — Your iPhone screen, native on Windows.
 - [LetsView](https://letsview.com/) — Free Wireless Screen Mirroring App
 - [Macro Deck](https://macrodeck.org/)
 - [mistweaverco/bananas](https://github.com/mistweaverco/bananas) — Bananas🍌, Cross-Platform screen 🖥️ sharing 📡 made simple ⚡.
@@ -2211,6 +2220,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 ### VFX Editor
 - [After Effects](https://www.adobe.com/products/aftereffects.html) — Adobe
+- [alexanderalber/penumbra](https://github.com/alexanderalber/penumbra)
 - [Boris FX](https://borisfx.com/)
 - [ButtleOFX](https://buttleofx.wordpress.com/)
 - [CorridorKey 2.0](https://corridorkey.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nikopueringer/CorridorKey2.0) — Neural Green & Blue Screen Keyer
@@ -2222,6 +2232,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [JangaFX](https://jangafx.com/) — Real-Time VFX Software
 - [Media entertainment](https://www.autodesk.com/industry/media-entertainment) — Autodesk
 - [Natron](https://natrongithub.github.io/)
+- [Notch.one](https://www.notch.one/)
 - [Nuke](https://www.foundry.com/products/nuke) — Foundry
 - [Picture Pulse](https://picture-pulse.sellfy.store/)
 - [Rebaslight](https://www.rebaslight.com/)

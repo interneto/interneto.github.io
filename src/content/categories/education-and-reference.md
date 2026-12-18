@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1383
+**Total Bookmarks:** 1384
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -610,6 +610,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) — 30 days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than100 days, follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw
 - [Be a Better Dev](https://www.beabetterdev.com/)
 - [campusMVP](https://www.campusmvp.es/)
+- [Coddy.Tech](https://coddy.tech/) — Learn to Code Free Online (Python, JS & 15+)
 - [Code Crafters](https://codecrafters.io/) — The Software Pro's Best Kept Secret
 - [Code.org](https://code.org/) — Learn today, build a brighter tomorrow
 - [Codecademy](https://www.codecademy.com/)
