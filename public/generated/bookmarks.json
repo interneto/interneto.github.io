@@ -449,7 +449,10 @@
       "Agents & Automation",
       "MCP Servers"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-13T13:05:05.648Z"
   },
@@ -1269,7 +1272,9 @@
       "Directories & Marketplaces"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-16T20:07:47.365Z"
@@ -1503,7 +1508,9 @@
       "LLMs (Large Language Models)"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-22T17:54:37.989Z"
@@ -1930,7 +1937,10 @@
       "Agents & Automation",
       "MCP Servers"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-11T01:22:57.281Z"
   },
@@ -1987,7 +1997,10 @@
       "AI Image & Design",
       "Upscalers & Restoration"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-06T17:27:07.426Z"
   },
@@ -2610,7 +2623,8 @@
     ],
     "tags": [
       "Software: AI",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-18T00:12:06.630Z"
@@ -4949,7 +4963,9 @@
       "Language Models & Hubs",
       "LLMs (Large Language Models)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-04T17:41:34.669Z"
   },
@@ -5026,7 +5042,10 @@
       "Agents & Automation",
       "Memory & RAG"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-22T18:32:08.291Z"
   },
@@ -6892,7 +6911,10 @@
       "Agents & Automation",
       "MCP Servers"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-11T01:11:05.645Z"
   },
@@ -7589,7 +7611,8 @@
       "Skills & Plugins"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-29T11:46:15.316Z"
@@ -7665,7 +7688,9 @@
       "AI Local On-Device"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-01-14T18:41:47.961Z"
@@ -7869,7 +7894,8 @@
     "tags": [
       "Software: AI",
       "Type: Open-Source",
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-16T20:12:53.181Z"
@@ -8462,7 +8488,10 @@
       "Agents & Automation",
       "Agent Frameworks & UIs"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-24T19:55:35.724Z"
   },
@@ -8501,7 +8530,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-07T02:44:30.290Z"
@@ -9200,7 +9230,10 @@
       "Agents & Automation",
       "Skills & Plugins"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-06T23:58:51.151Z"
   },
@@ -10029,7 +10062,9 @@
       "AI Chess Engine"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-04T19:55:02.547Z"
@@ -11209,7 +11244,8 @@
       "AI Video"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-10T22:43:02.167Z"
@@ -12126,7 +12162,10 @@
     "subcategory": [
       "Specialized Models"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-04T10:36:45.006Z"
   },
@@ -12248,7 +12287,10 @@
       "AI Image & Design",
       "Upscalers & Restoration"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-06T17:27:07.425Z"
   },
@@ -12360,7 +12402,8 @@
     ],
     "tags": [
       "Software: AI",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-25T00:25:55.132Z"
@@ -12417,7 +12460,10 @@
       "Generative Media",
       "AI Music & Audio"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-20T00:48:11.156Z"
   },
@@ -12534,7 +12580,10 @@
       "Agents & Automation",
       "Skills & Plugins"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-02T18:49:53.948Z"
   },
@@ -12783,7 +12832,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: macOS"
+      "OS Compatibility: macOS",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-10T22:45:35.418Z"
@@ -12821,7 +12871,9 @@
       "AI Chess Engine"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-04T19:55:47.765Z"
@@ -12921,7 +12973,9 @@
       "AI Chess Engine"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-04T19:55:29.113Z"
@@ -13101,7 +13155,10 @@
       "Specialized Models",
       "Simulation & World Models"
     ],
-    "tags": [],
+    "tags": [
+      "Company: NVIDIA",
+      "Software: Library"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:23:23.023Z"
   },
@@ -15116,7 +15173,8 @@
       "MCP Servers"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-14T13:02:59.134Z"
@@ -15360,7 +15418,8 @@
       "LLMs (Large Language Models)"
     ],
     "tags": [
-      "Software: LLM"
+      "Software: LLM",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-12T22:45:21.051Z"
@@ -15758,7 +15817,10 @@
       "Specialized Models",
       "Recognition & Vision"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-25T02:46:50.248Z"
   },
@@ -15862,7 +15924,8 @@
     "tags": [
       "Software: AI",
       "Software: Agentic",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-16T14:54:54.679Z"
@@ -16197,7 +16260,9 @@
       "AI Serving Engines"
     ],
     "tags": [
-      "Software: LLM"
+      "Software: LLM",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-29T12:08:26.943Z"
@@ -16776,7 +16841,10 @@
       "Agents & Automation",
       "Skills & Plugins"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-09T21:44:29.588Z"
   },
@@ -17300,7 +17368,10 @@
       "Agents & Automation",
       "Skills & Plugins"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-05T00:34:20.485Z"
   },
@@ -17421,7 +17492,10 @@
       "Generative Media",
       "AI Video"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-09T14:16:46.358Z"
   },
@@ -17540,7 +17614,8 @@
       "AI Chess Engine"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-04T19:55:20.027Z"
@@ -18406,7 +18481,9 @@
       "AI Serving Engines"
     ],
     "tags": [
-      "Software: LLM"
+      "Software: LLM",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-29T12:08:44.788Z"
@@ -18485,7 +18562,8 @@
       "AI Chat Platforms"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-22T19:26:16.130Z"
@@ -18546,7 +18624,10 @@
       "AI Image & Design",
       "Upscalers & Restoration"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-09-06T17:27:07.425Z"
   },
@@ -18925,7 +19006,9 @@
       "Specialized Models",
       "Simulation & World Models"
     ],
-    "tags": [],
+    "tags": [
+      "Software: AI"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T19:18:52.316Z"
   },
@@ -19041,7 +19124,10 @@
       "Agents & Automation",
       "MCP Servers"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-05T20:38:44.179Z"
   },
@@ -19102,7 +19188,9 @@
     ],
     "tags": [
       "Software: AI",
-      "Software: LLM"
+      "Software: LLM",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-08T13:52:43.054Z"
@@ -19182,7 +19270,8 @@
     ],
     "tags": [
       "Software: AI",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-07T00:15:49.471Z"
@@ -19362,7 +19451,10 @@
       "Language Models & Hubs",
       "LLMs (Large Language Models)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-22T21:55:43.131Z"
   },
@@ -19476,7 +19568,8 @@
     "tags": [
       "Type: Open-Source",
       "Software: LLM",
-      "Software: Extension"
+      "Software: Extension",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-23T08:20:19.403Z"
@@ -19494,7 +19587,12 @@
       "Agents & Automation",
       "MCP Servers"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: AI"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:23:10.161Z"
   },
@@ -19534,7 +19632,8 @@
     "tags": [
       "Software: LLM",
       "Type: Open-Source",
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-24T21:01:45.111Z"
@@ -119020,7 +119119,9 @@
       "Vim-Based Text Editor"
     ],
     "tags": [
-      "Software: CLI"
+      "Software: CLI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-06T21:15:46.334Z"
@@ -119038,7 +119139,10 @@
       "Development Framework",
       "Deep Learning Framework"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-13T09:38:44.007Z"
   },
@@ -121547,7 +121651,9 @@
     "subcategory": [
       "Local Development"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-12T19:12:24.296Z"
   },
@@ -121581,7 +121687,10 @@
       "Extension",
       "Browser Extension"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-27T10:31:57.726Z"
   },
@@ -130295,7 +130404,10 @@
       "Browser Extension",
       "ByPass Extension"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-25T15:02:03.849Z"
   },
@@ -130787,7 +130899,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Windows"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:56:39.708Z"
@@ -133323,7 +133436,9 @@
       "Library (computing)"
     ],
     "tags": [
-      "Software: Library"
+      "Software: Library",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-27T13:45:08.508Z"
@@ -134527,7 +134642,9 @@
       "VS Code Extension"
     ],
     "tags": [
-      "Software: Extension"
+      "Software: Extension",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-09T13:17:38.578Z"
@@ -134784,7 +134901,8 @@
       "Back-End Framework"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-19T12:59:47.395Z"
@@ -134826,7 +134944,8 @@
     "tags": [
       "Software: Extension",
       "Type: Open-Source",
-      "Company: Alphabet (Google)"
+      "Company: Alphabet (Google)",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-08T09:54:24.896Z"
@@ -134881,7 +135000,10 @@
       "Library (computing)",
       "Python Library"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-19T00:25:20.528Z"
   },
@@ -138424,7 +138546,10 @@
       "Extension",
       "IDE Extension"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-06T17:19:02.955Z"
   },
@@ -138991,7 +139116,10 @@
       "Browser Extension",
       "Cookies Manager"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-24T00:42:46.196Z"
   },
@@ -140424,7 +140552,9 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: CLI"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T19:00:30.885Z"
@@ -144062,7 +144192,9 @@
     "tags": [
       "Company: Microsoft",
       "Software: Framework",
-      "OS Compatibility: Windows"
+      "OS Compatibility: Windows",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-14T12:44:29.188Z"
@@ -144080,7 +144212,10 @@
       "Development Framework",
       "Testing Framework"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-05-31T01:20:38.465Z"
   },
@@ -144497,7 +144632,9 @@
     ],
     "tags": [
       "Software: CLI",
-      "OS Compatibility: Windows"
+      "OS Compatibility: Windows",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-24T19:58:35.351Z"
@@ -145493,7 +145630,10 @@
     "subcategory": [
       "Library (computing)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-07T01:58:40.554Z"
   },
@@ -147235,7 +147375,9 @@
     "subcategory": [
       "Benchmark"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2020-01-03T18:26:55.000Z"
   },
@@ -147531,7 +147673,10 @@
       "Terminal Emulator",
       "Command-Line Shell"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-09T20:13:45.839Z"
   },
@@ -149906,7 +150051,10 @@
       "IDE Extension",
       "Obsidian Plugin"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-12T03:03:32.311Z"
   },
@@ -150092,7 +150240,10 @@
       "IDE Extension",
       "Obsidian Plugin"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-03-22T15:14:21.047Z"
   },
@@ -154691,7 +154842,10 @@
       "Browser Extension",
       "Productivity Extension"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-03-30T18:16:40.765Z"
   },
@@ -159201,7 +159355,10 @@
       "IDE Extension",
       "Obsidian Plugin"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-12T05:03:19.195Z"
   },
@@ -159724,7 +159881,8 @@
     ],
     "tags": [
       "Software: Library",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-06T21:46:13.503Z"
@@ -161406,7 +161564,10 @@
       "Terminal Emulator",
       "Terminal Customization"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-03-12T18:08:59.064Z"
   },
@@ -162854,7 +163015,10 @@
       "Game Engine",
       "Physics Engine"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-12T05:24:14.830Z"
   },
@@ -163595,7 +163759,10 @@
     "subcategory": [
       "Benchmark"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-26T23:30:19.069Z"
   },
@@ -163810,7 +163977,9 @@
       "YouTube Extension"
     ],
     "tags": [
-      "Software: Extension"
+      "Software: Extension",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-24T11:03:24.498Z"
@@ -165769,7 +165938,10 @@
       "Computing Language",
       "SDK"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-25T20:46:22.067Z"
   },
@@ -167096,7 +167268,10 @@
     "subcategory": [
       "Library (computing)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-12T00:13:51.111Z"
   },
@@ -169799,7 +169974,10 @@
     "subcategory": [
       "Development Framework"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "OS Compatibility: Windows"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:13:36.354Z"
   },
@@ -172454,7 +172632,10 @@
       "IDE Extension",
       "Vim Extension"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-27T22:18:07.451Z"
   },
@@ -172625,7 +172806,10 @@
       "Library (computing)",
       "CSS Library"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-01-07T16:46:51.237Z"
   },
@@ -173181,7 +173365,10 @@
       "Library (computing)",
       "JS Library"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-02-15T20:39:01.272Z"
   },
@@ -175914,7 +176101,10 @@
       "Religion",
       "Bible"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-21T00:55:34.374Z"
   },
@@ -177388,7 +177578,9 @@
     "subcategory": [
       "Study Resources"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-10-02T11:20:52.728Z"
   },
@@ -177754,7 +177946,9 @@
       "Academy",
       "Coding Academy"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:59:13.878Z"
   },
@@ -183340,7 +183534,9 @@
       "Computing",
       "Programming Documentation"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-06T12:56:02.598Z"
   },
@@ -183359,7 +183555,9 @@
       "Computing",
       "Programming Documentation"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-06T12:51:07.777Z"
   },
@@ -200419,7 +200617,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: macOS"
+      "OS Compatibility: macOS",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-14T08:43:02.720Z"
@@ -204067,7 +204266,10 @@
       "Tag Manager",
       "Metadata Editor"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-17T23:34:34.770Z"
   },
@@ -207425,7 +207627,10 @@
     "subcategory": [
       "File Transfer Tool"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-27T19:04:07.872Z"
   },
@@ -209290,7 +209495,8 @@
       "File Manager TUI"
     ],
     "tags": [
-      "Software: CLI"
+      "Software: CLI",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-27T03:11:49.317Z"
@@ -211683,7 +211889,9 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Windows",
+      "Software: CLI"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:56:19.558Z"
@@ -215435,7 +215643,10 @@
     "subcategory": [
       "Synchronization Software"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-05-15T00:51:00.558Z"
   },
@@ -227451,7 +227662,10 @@
       "Games",
       "Action"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-20T15:20:13.336Z"
   },
@@ -229515,7 +229729,10 @@
       "Cheats",
       "Cheat Software"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-17T02:38:48.344Z"
   },
@@ -230432,7 +230649,10 @@
       "Games",
       "Strategy"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-07-02T16:45:26.385Z"
   },
@@ -235214,7 +235434,9 @@
     "subcategory": [
       "Nutrition Tracker"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: iOS"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-17T20:40:45.043Z"
   },
@@ -242703,7 +242925,10 @@
     "subcategory": [
       "Visual Trading"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-09-21T16:50:10.299Z"
   },
@@ -248823,7 +249048,9 @@
       "Video Client"
     ],
     "tags": [
-      "❤️"
+      "❤️",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-20T12:51:00.060Z"
@@ -248843,7 +249070,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:11:33.275Z"
@@ -249867,7 +250095,9 @@
       "Music Server"
     ],
     "tags": [
-      "Web server: Self-Host"
+      "Web server: Self-Host",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-02-10T19:54:09.881Z"
@@ -254685,7 +254915,11 @@
       "3D CG",
       "3D Editor"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: Windows",
+      "OS Compatibility: macOS",
+      "Monetization: Free"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:22:56.959Z"
   },
@@ -257164,7 +257398,10 @@
       "Audio Computing",
       "TTS Applications"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-05T23:37:02.699Z"
   },
@@ -257873,7 +258110,9 @@
       "Audio Player",
       "Audio Visualization"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:12:33.406Z"
   },
@@ -258074,7 +258313,9 @@
       "Audio Computing",
       "Speech Recognition"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-11T19:18:33.064Z"
   },
@@ -262798,7 +263039,9 @@
       "Music Player"
     ],
     "tags": [
-      "OS Compatibility: Linux"
+      "OS Compatibility: Linux",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-09-08T17:34:38.472Z"
@@ -263038,7 +263281,9 @@
       "Gallery Photo Manager"
     ],
     "tags": [
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-16T16:59:04.926Z"
@@ -263967,7 +264212,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "OS Compatibility: Windows"
     ],
     "sourceCodeUrls": [
       "https://github.com/kelvindaniyar/iphone-link"
@@ -264974,7 +265220,10 @@
       "Video & Movies",
       "Casting & Streaming"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-22T19:16:34.136Z"
   },
@@ -265683,7 +265932,11 @@
       "Audio Player",
       "Audio Visualization"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:07:14.121Z"
   },
@@ -266194,7 +266447,9 @@
       "IPTV Player"
     ],
     "tags": [
-      "Software: Extension"
+      "Software: Extension",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-09-20T13:09:59.111Z"
@@ -266501,7 +266756,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: macOS"
+      "OS Compatibility: macOS",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-07-11T18:14:37.900Z"
@@ -266784,7 +267040,9 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: Library"
     ],
     "sourceCodeUrls": [
       "https://github.com/libfive/libfive"
@@ -267604,7 +267862,10 @@
       "Audio Player",
       "Music Player"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-12-26T18:59:29.426Z"
   },
@@ -269507,7 +269768,8 @@
       "Vector Graphics Editor"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-02-22T19:32:22.388Z"
@@ -271088,7 +271350,8 @@
     "tags": [
       "Device: Desktop",
       "Type: Open-Source",
-      "OS Compatibility: Windows"
+      "OS Compatibility: Windows",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-18T10:28:34.979Z"
@@ -273165,7 +273428,9 @@
       "Video & Movies",
       "VFX Editor"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: Windows"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-01T22:46:01.922Z"
   },
@@ -273717,7 +273982,12 @@
       "3D CG",
       "3D Render"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Windows",
+      "Software: Framework"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T18:08:42.248Z"
   },
@@ -273788,7 +274058,9 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Windows",
+      "OS Compatibility: Linux"
     ],
     "sourceCodeUrls": [
       "https://github.com/25Dark25/ObsLite"
@@ -275088,7 +275360,9 @@
       "IPTV Player"
     ],
     "tags": [
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-09-03T19:36:51.925Z"
@@ -279764,7 +280038,10 @@
       "3D CG",
       "CAD"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-01T23:53:00.542Z"
   },
@@ -287671,7 +287948,8 @@
       "IPTV Player"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-18T15:37:01.574Z"
@@ -289868,7 +290146,9 @@
       "Music App",
       "Virtual Instruments"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-17T17:49:56.548Z"
   },
@@ -290245,7 +290525,10 @@
       "Video & Movies",
       "Screen Recorder"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-04-22T12:30:25.766Z"
   },
@@ -290713,7 +290996,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T19:01:01.791Z"
@@ -302412,7 +302696,9 @@
       "Reading",
       "RSS Reader"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-02-20T18:40:45.587Z"
   },
@@ -309139,7 +309425,9 @@
       "Reading",
       "eBook Reader"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:09:52.917Z"
   },
@@ -328158,7 +328446,10 @@
       "Reading",
       "eBook Reader"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-11-28T23:32:43.998Z"
   },
@@ -328550,7 +328841,9 @@
       "RSS Reader"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-12-10T15:36:45.532Z"
@@ -336212,7 +336505,8 @@
     "tags": [
       "Software: AI",
       "OS Compatibility: web app",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-12T00:57:23.766Z"
@@ -341416,7 +341710,10 @@
       "Scanner",
       "OMR"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-04T23:09:53.190Z"
   },
@@ -341871,7 +342168,10 @@
       "Scanner",
       "Document Scanner"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-05T17:11:46.182Z"
   },
@@ -342339,7 +342639,9 @@
       "Time & Tasks",
       "Time Tracker"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-04-11T22:02:56.000Z"
   },
@@ -342539,7 +342841,8 @@
     ],
     "tags": [
       "❤️",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-04T23:09:17.924Z"
@@ -345873,7 +346176,10 @@
       "Time & Tasks",
       "GTD App"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-09-21T21:04:17.816Z"
   },
@@ -348393,7 +348699,10 @@
       "Time & Tasks",
       "Time Management"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2020-05-13T22:49:50.000Z"
   },
@@ -349948,7 +350257,10 @@
       "Notes & Personal Info",
       "Clipboard"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-04T20:27:06.842Z"
   },
@@ -350281,7 +350593,10 @@
       "Notes & Personal Info",
       "Note Taking Tool"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [
       "https://github.com/jsgrrchg/NeverWrite"
     ],
@@ -354227,7 +354542,8 @@
       "Note Taking Tool"
     ],
     "tags": [
-      "Web server: Self-Host"
+      "Web server: Self-Host",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-05-10T09:25:52.582Z"
@@ -359506,7 +359822,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: Linux"
+      "OS Compatibility: Linux",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-02T19:00:33.071Z"
@@ -360218,7 +360535,10 @@
       "Time & Tasks",
       "GTD App"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-09T16:03:44.460Z"
   },
@@ -362867,7 +363187,10 @@
       "Data Tools",
       "Software Repository Visualization"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-30T12:32:02.111Z"
   },
@@ -364806,7 +365129,9 @@
     "tags": [
       "OS Compatibility: web app",
       "Web server: Self-Host",
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-14T08:20:04.016Z"
@@ -366969,7 +367294,9 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-10-26T20:29:33.644Z"
@@ -373609,7 +373936,9 @@
       "List Db",
       "Awesome List"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-15T15:51:59.308Z"
   },
@@ -373777,7 +374106,9 @@
       "List Db",
       "Awesome List"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-27T20:18:10.603Z"
   },
@@ -375009,7 +375340,8 @@
     "tags": [
       "Software: AI",
       "Type: Open-Source",
-      "Software: Extension"
+      "Software: Extension",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-06T13:47:20.012Z"
@@ -377520,7 +377852,10 @@
       "Web Tools",
       "Web Security"
     ],
-    "tags": [],
+    "tags": [
+      "OS Compatibility: web app",
+      "Web: Database"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-16T16:12:22.083Z"
   },
@@ -379897,7 +380232,9 @@
       "IPTV List",
       "EPG List"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-10-04T21:37:56.110Z"
   },
@@ -387910,7 +388247,10 @@
       "Games Db",
       "Pokemons Db"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-20T14:35:14.833Z"
   },
@@ -399192,7 +399532,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-16T23:44:25.444Z"
@@ -403105,7 +403446,10 @@
       "List Db",
       "IPTV List"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-09-24T15:27:49.884Z"
   },
@@ -425920,7 +426264,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-12-31T01:46:50.412Z"
@@ -427795,7 +428140,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-10-26T20:13:24.653Z"
@@ -430298,7 +430644,10 @@
       "People Db",
       "Names Db"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-02T18:03:19.000Z"
   },
@@ -430354,7 +430703,10 @@
       "People Db",
       "Names Db"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-02T18:02:13.000Z"
   },
@@ -437381,7 +437733,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-01-20T23:50:54.066Z"
@@ -442704,7 +443057,9 @@
       "Software Db",
       "Cybersecurity Vulnerabilities Db (CVE)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-03T17:50:51.196Z"
   },
@@ -442804,7 +443159,9 @@
     ],
     "tags": [
       "❤️",
-      "OS Compatibility: web app"
+      "OS Compatibility: web app",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-02-11T20:01:43.000Z"
@@ -454168,7 +454525,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-08-08T03:17:58.867Z"
@@ -454458,7 +454816,8 @@
       "Pirate Video Indexer"
     ],
     "tags": [
-      "Page: GitHub"
+      "Page: GitHub",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-02-07T00:29:02.143Z"
@@ -456058,7 +456417,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-01-03T02:37:14.725Z"
@@ -460082,7 +460442,8 @@
     "tags": [
       "Software: CLI",
       "Software: PKM",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-06T23:54:54.360Z"
@@ -462747,7 +463108,8 @@
       "Awesome List"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-19T02:31:48.178Z"
@@ -463863,7 +464225,10 @@
       "Website Db",
       "Domains DB"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-02T10:38:57.000Z"
   },
@@ -469202,7 +469567,8 @@
       "Search Engine"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-30T18:12:24.000Z"
@@ -471455,7 +471821,10 @@
       "Coding Platform",
       "Dev Environment"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-03-31T13:24:57.594Z"
   },
@@ -472450,7 +472819,9 @@
       "Multimedia Db",
       "Games Db"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-06-16T19:18:52.807Z"
   },
@@ -472641,7 +473012,9 @@
       "Software Db",
       "Cybersecurity Vulnerabilities Db (CVE)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-03T18:21:38.561Z"
   },
@@ -477294,7 +477667,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS: Linux-based"
     ],
     "sourceCodeUrls": [
       "https://github.com/aurora-silicon"
@@ -480275,7 +480649,9 @@
       "X11 Window Manager",
       "Stacking Window Manager"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-05T19:14:50.398Z"
   },
@@ -480868,7 +481244,10 @@
       "UNIX-Based",
       "macOS"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-07-09T01:17:20.944Z"
   },
@@ -481426,7 +481805,10 @@
       "Smart Device OS",
       "SmartTV OS"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-22T18:17:39.689Z"
   },
@@ -481597,7 +481979,9 @@
       "Unix-Like",
       "Indie Unix-Like"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-09-19T08:59:27.020Z"
   },
@@ -482301,7 +482685,9 @@
       "X11 Window Manager",
       "Tiling Window Manager"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-30T22:29:50.022Z"
   },
@@ -482383,7 +482769,10 @@
     "subcategory": [
       "Software-Defined Radio (SDR)"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-16T14:35:40.159Z"
   },
@@ -484766,7 +485155,10 @@
       "Utility",
       "Mobile Keyboard"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-05T15:32:24.367Z"
   },
@@ -487921,7 +488313,9 @@
       "Firmware"
     ],
     "tags": [
-      "Software: CLI"
+      "Software: CLI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-06T11:57:24.189Z"
@@ -488625,7 +489019,10 @@
       "Embedded OS",
       "RTOS"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-03-12T17:40:19.925Z"
   },
@@ -489284,7 +489681,9 @@
       "Workstation OS (generic)",
       "Independent OS"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-10-30T19:56:42.949Z"
   },
@@ -489637,7 +490036,9 @@
       "Tiling Window Manager"
     ],
     "tags": [
-      "OS Compatibility: macOS"
+      "OS Compatibility: macOS",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-06-20T01:26:59.386Z"
@@ -489970,7 +490371,10 @@
       "X11 Window Manager",
       "Tiling Window Manager"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-16T23:46:12.571Z"
   },
@@ -490510,7 +490914,10 @@
       "Display System",
       "X11 Compositor"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-11-26T17:51:40.857Z"
   },
@@ -493314,7 +493721,8 @@
     ],
     "tags": [
       "OS: Linux-based",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-05T22:14:04.996Z"
@@ -495374,7 +495782,8 @@
       "Indie Linux Distro"
     ],
     "tags": [
-      "OS: Linux-based"
+      "OS: Linux-based",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-03T21:26:34.170Z"
@@ -496854,7 +497263,10 @@
       "Linux-Based",
       "Indie Linux Distro"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-11T10:50:07.081Z"
   },
@@ -497663,7 +498075,10 @@
       "Smart Device OS",
       "SmartTV OS"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-21T21:46:13.685Z"
   },
@@ -502110,7 +502525,10 @@
       "Security & Testing",
       "RockYou"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-31T14:45:27.071Z"
   },
@@ -502471,7 +502889,10 @@
       "Security & Testing",
       "RockYou"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-31T14:46:16.544Z"
   },
@@ -503023,7 +503444,9 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: CLI"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-17T23:59:57.781Z"
@@ -503590,7 +504013,8 @@
     "tags": [
       "Software: Agentic",
       "Software: AI",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-25T01:31:21.034Z"
@@ -504149,7 +504573,10 @@
     "subcategory": [
       "VPN"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-03T13:08:47.378Z"
   },
@@ -505217,7 +505644,10 @@
       "Security & Testing",
       "PenTesting"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-07-08T10:33:57.310Z"
   },
@@ -506050,7 +506480,10 @@
       "Security & Testing",
       "PenTesting"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-07-08T10:33:18.491Z"
   },
@@ -506436,7 +506869,8 @@
       "RockYou"
     ],
     "tags": [
-      "Content: List"
+      "Content: List",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-31T14:46:59.274Z"
@@ -506851,7 +507285,9 @@
       "Security & Testing",
       "PenTesting"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-03T18:39:35.754Z"
   },
@@ -512689,7 +513125,10 @@
     "subcategory": [
       "Chat Client"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-02-20T01:16:20.792Z"
   },
@@ -514001,7 +514440,9 @@
     "subcategory": [
       "Email Client"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-09T14:08:56.729Z"
   },
@@ -518230,7 +518671,10 @@
       "Media Downloader",
       "Music dl"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-20T23:18:19.000Z"
   },
@@ -518365,7 +518809,9 @@
       "Instant Messaging"
     ],
     "tags": [
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-07-08T12:02:36.373Z"
@@ -522747,7 +523193,10 @@
       "Social Network",
       "Instant Messaging"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-08-03T03:20:25.187Z"
   },
@@ -526164,7 +526613,9 @@
       "Social News Aggregation"
     ],
     "tags": [
-      "Software: AI"
+      "Software: AI",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-04T12:18:23.300Z"
@@ -534840,7 +535291,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-20T19:03:41.463Z"
@@ -535430,7 +535882,10 @@
       "Networking",
       "Network Monitoring"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-01-05T13:48:28.262Z"
   },
@@ -536946,7 +537401,10 @@
       "Android & iOS Tools",
       "Flashing & Firmware"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-21T22:25:42.300Z"
   },
@@ -537797,7 +538255,9 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:34:47.920Z"
   },
@@ -538129,7 +538589,8 @@
     ],
     "tags": [
       "Source Code: GitLab",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-04-14T21:19:02.007Z"
@@ -538450,7 +538911,10 @@
       "Driver",
       "Scanner Driver"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-04-16T16:50:01.379Z"
   },
@@ -539687,7 +540151,10 @@
       "Emulation & Virtualization",
       "Hypervisor"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-02-10T14:28:16.927Z"
   },
@@ -540784,7 +541251,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-20T19:03:14.664Z"
@@ -542291,7 +542759,10 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:40:31.227Z"
   },
@@ -543042,7 +543513,9 @@
       "Client-Server App",
       "API Client"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-06T12:50:07.538Z"
   },
@@ -543663,7 +544136,8 @@
       "Software: Agentic",
       "Software: LLM",
       "Type: Open-Source",
-      "OS Compatibility: Cross-platform"
+      "OS Compatibility: Cross-platform",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-10T23:29:58.059Z"
@@ -544171,7 +544645,10 @@
       "Client-Server App",
       "API Client"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-03-25T22:43:43.653Z"
   },
@@ -544453,7 +544930,8 @@
       "Android Emulator"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-10T22:43:30.525Z"
@@ -546310,7 +546788,10 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:37:14.919Z"
   },
@@ -546790,7 +547271,10 @@
       "OS Translation Layer",
       "macOS Translation Layer"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-22T00:39:29.775Z"
   },
@@ -547161,7 +547645,10 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-30T22:09:58.955Z"
   },
@@ -547219,7 +547706,10 @@
     "subcategory": [
       "Hardware Acceleration APIs"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-20T13:47:42.623Z"
   },
@@ -548680,7 +549170,9 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-30T22:07:44.353Z"
   },
@@ -549077,7 +549569,10 @@
       "System Tool",
       "Sys Administrator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-20T15:09:26.725Z"
   },
@@ -549138,7 +549633,10 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-19T14:41:45.472Z"
   },
@@ -549400,7 +549898,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "OS Compatibility: macOS"
+      "OS Compatibility: macOS",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-15T12:25:14.925Z"
@@ -549497,7 +549996,10 @@
       "Software Manager",
       "GUI Package Manager"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-08-04T02:17:48.167Z"
   },
@@ -549862,7 +550364,9 @@
       "OS Translation Layer",
       "Linux Translation Layer"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-14T04:12:29.062Z"
   },
@@ -550789,7 +551293,8 @@
       "Package Manager"
     ],
     "tags": [
-      "Software: CLI"
+      "Software: CLI",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-09-18T19:02:21.023Z"
@@ -551058,7 +551563,8 @@
       "GPU Driver"
     ],
     "tags": [
-      "Company: NVIDIA"
+      "Company: NVIDIA",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-12T20:49:48.412Z"
@@ -551478,7 +551984,10 @@
       "Android & iOS Tools",
       "Jailbreak iOS"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-21T22:18:49.347Z"
   },
@@ -554463,7 +554972,10 @@
       "Networking",
       "Packet Analyzer"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-04T13:44:02.902Z"
   },
@@ -554824,7 +555336,10 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:39:05.386Z"
   },
@@ -556044,7 +556559,10 @@
       "Emulation & Virtualization",
       "Hypervisor"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:20:14.519Z"
   },
@@ -557077,7 +557595,10 @@
       "OS-Emulator",
       "Game Console Emulator"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2024-07-15T19:36:30.289Z"
   },
@@ -558702,7 +559223,9 @@
       "Android & iOS Tools",
       "Flashing & Firmware"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2023-04-11T12:16:15.469Z"
   },
@@ -559005,7 +559528,9 @@
       "Driver",
       "Keyboard Driver"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-05-07T11:30:05.177Z"
   },
@@ -559278,7 +559803,8 @@
     ],
     "tags": [
       "Software: CLI",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-30T13:13:35.056Z"
@@ -562212,7 +562738,9 @@
       "OS Translation Layer",
       "Windows Translation Layer"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-08T15:24:23.241Z"
   },
@@ -562369,7 +562897,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Page: GitHub"
+      "Page: GitHub",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-20T15:27:58.720Z"
@@ -562762,7 +563291,9 @@
       "Web Server Panel",
       "Server Monitoring"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-25T08:14:10.679Z"
   },
@@ -563084,7 +563615,9 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitLab"
+      "Source Code: GitHub",
+      "OS Compatibility: iOS",
+      "OS Compatibility: macOS"
     ],
     "sourceCodeUrls": [
       "https://github.com/xenios-jp/XeniOS"
@@ -571045,7 +571578,10 @@
       "Maps",
       "Mapping"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-20T18:30:11.437Z"
   },
@@ -571481,7 +572017,9 @@
       "Maps",
       "Mapping"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2025-11-20T18:30:19.621Z"
   },
@@ -572873,7 +573411,8 @@
       "Mapping"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-10-12T22:09:53.807Z"
@@ -578644,7 +579183,10 @@
     "subcategory": [
       "Webkit-Based"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-22T19:46:19.000Z"
   },
@@ -580616,7 +581158,10 @@
     "subcategory": [
       "Independent Browser"
     ],
-    "tags": [],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-27T19:06:04.034Z"
   },
