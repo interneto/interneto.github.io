@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 965
+**Total Bookmarks:** 966
 
 
 ## Agents & Automation
@@ -230,6 +230,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [shiehn/total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) — Reaper DAW MCP Server with 100% Reascript Coverage
 - [tskovlund/mcp-score](https://github.com/tskovlund/mcp-score) — MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
+- [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) — MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
 - [zombico/mojulo](https://github.com/zombico/mojulo)
 
 ### Memory & RAG

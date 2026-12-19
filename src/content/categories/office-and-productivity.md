@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1238
+**Total Bookmarks:** 1239
 
 
 ## Academic Research Tools
@@ -1097,6 +1097,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Goodtime](https://github.com/adrcotfas/Goodtime) — pomodoro
 - [Habitica](https://habitica.com/)
 - [LookAway](https://lookaway.app/) — The Best Break Reminder App for the Mac
+- [mconcepcionb/threshold](https://github.com/mconcepcionb/threshold) — A desktop app that interrupts your day with a full-screen typographic card and one impact sound
 - [Plantie](https://plantie.app/)
 - [Run&Grow](https://www.runandgrow.com/) — Run Farther, Grow Stronger
 - [Tide.fm](https://tide.fm/)

@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2365
+**Total Bookmarks:** 2366
 
 
 ## Audio & Music
@@ -283,6 +283,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Qtractor](https://qtractor.org/) — Audio/MIDI multi-track sequencer
 - [Radium](http://users.notam02.no/~kjetism/radium/) — music editor
 - [Renoise](https://www.renoise.com/)
+- [Rikorose/DeepFilterNet](https://github.com/rikorose/deepfilternet) — Noise supression using deep filtering
 - [rncbc.org](https://www.rncbc.org/drupal)
 - [Sfxia](https://rxi.itch.io/sfxia) — Sound generator
 - [Single Cell Software](https://singlecellsoftware.com/) — Caustic

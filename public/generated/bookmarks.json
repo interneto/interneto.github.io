@@ -19257,6 +19257,27 @@
     "createdAt": "2023-11-01T09:49:27.274Z"
   },
   {
+    "id": "1971350550",
+    "title": "yctimlin/mcp_excalidraw: MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.",
+    "url": "https://github.com/yctimlin/mcp_excalidraw",
+    "description": "MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync",
+    "domain": "github.com",
+    "cover": "https://github.com/yctimlin/mcp_excalidraw/raw/main/demo.gif",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: Agentic"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T01:03:04.433Z"
+  },
+  {
     "id": "1675322560",
     "title": "Yeachan-Heo/oh-my-codex: OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more",
     "url": "https://github.com/Yeachan-Heo/oh-my-codex",
@@ -73554,6 +73575,25 @@
       "https://github.com/marqo-ai/marqo"
     ],
     "createdAt": "2023-02-28T13:09:50.286Z"
+  },
+  {
+    "id": "1970448581",
+    "title": "Mars Labs — desarrollo · infraestructura · medios",
+    "url": "https://marslabs.dev/",
+    "description": "Mars Labs: desarrollo de aplicaciones, webs y sistemas. Ingeniería con medición real, arquitecturas validadas y entrega por alcance cerrado.",
+    "domain": "marslabs.dev",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fmarslabs.dev%2F",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "Software Development Company"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-18T05:56:41.512Z"
   },
   {
     "id": "287105642",
@@ -138702,7 +138742,10 @@
       "IDE Extension",
       "Obsidian Plugin"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [
       "https://github.com/obsidianmd/jsoncanvas"
     ],
@@ -281238,6 +281281,28 @@
     "createdAt": "2022-08-28T00:13:20.560Z"
   },
   {
+    "id": "1970962343",
+    "title": "Rikorose/DeepFilterNet: Noise supression using deep filtering",
+    "url": "https://github.com/rikorose/deepfilternet",
+    "description": "Noise supression using deep filtering",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0774f57d279c6046814a938fc0d8aa0f9e562903bd10cf940b492ff4dc8cd866/Rikorose/DeepFilterNet",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-18T17:19:19.387Z"
+  },
+  {
     "id": "886587713",
     "title": "RiMusic",
     "url": "https://rimusic.xyz/",
@@ -352545,6 +352610,27 @@
     "createdAt": "2026-02-14T12:37:51.529Z"
   },
   {
+    "id": "1970448235",
+    "title": "mconcepcionb/threshold: A desktop app that interrupts your day with a full-screen typographic card and one impact sound",
+    "url": "https://github.com/mconcepcionb/threshold",
+    "description": "A desktop app that interrupts your day with a full-screen typographic card and one impact sound",
+    "domain": "github.com",
+    "cover": "https://github.com/mconcepcionb/threshold/raw/main/docs/screenshots/card.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Time & Tasks",
+      "Time Management"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-18T05:55:24.132Z"
+  },
+  {
     "id": "915489906",
     "title": "Me.bot - Your AI Second Brain",
     "url": "https://www.me.bot/",
@@ -362495,7 +362581,8 @@
     ],
     "tags": [
       "OS Compatibility: web app",
-      "❤️"
+      "❤️",
+      "Software: Agentic"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-22T18:58:55.054Z"
