@@ -5,7 +5,7 @@ description: Stores, marketplaces, product research, and resale
 
 # Business & Commerce
 
-**Total Bookmarks:** 5139
+**Total Bookmarks:** 5140
 
 
 ## Corporation
@@ -4888,6 +4888,7 @@ description: Stores, marketplaces, product research, and resale
 - [MiniMax](https://www.minimax.io/) — Intelligence with everyone
 - [Modular](https://www.modular.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/modular) — AI development starts here
 - [NOUS RESEARCH](https://nousresearch.com/)
+- [Nuance Labs • Face-to-face AI interaction](https://www.nuancelabs.ai/)
 - [Numier](https://www.numier.com/) — Software TPV
 - [ONNX Runtime](https://onnxruntime.ai/)
 - [Onpassive](https://www.onpassive.com/)

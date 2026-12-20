@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 817
+**Total Bookmarks:** 819
 
 
 ## Games
@@ -441,6 +441,7 @@ description: Games, launchers, emulators, and gaming utilities
 - ⭐ **[Parking Simulator Online](https://learnparking.academy/)** — ParkLab — Learn Parking Academy
 - [3D Solar System Simulator](https://theskylive.com/3dsolarsystem)
 - [100,000 Stars](https://stars.chromeexperiments.com/)
+- [A Superman Style Flight Experience (UE5) by Tyson Butler-Boschma](https://tjatomica.itch.io/superman-ue5)
 - [Aerofly FS Flight Simulator](https://www.aerofly.com/)
 - [Arma Reforger on Steam](https://store.steampowered.com/app/1874880/Arma_Reforger/)
 - [artificial life environment](https://alien-project.org/)
@@ -700,6 +701,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Prism Launcher](https://prismlauncher.org/)
 - [Razer Cortex](https://www.razer.com/cortex)
 - [Rockstar Games](https://socialclub.rockstargames.com/) — Social Club
+- [rogeriojunior31/CerberusLauncher](https://github.com/rogeriojunior31/CerberusLauncher) — Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, optional one-click PC recomps (Zelda 64: Recompiled, Ship of Harkinian and 2,000+ more) with Easy Setup, mods, save backups, RetroArch classics and Big Picture Mode. Built in Rust with Tauri + Leptos.
 - [Technic Platform](https://www.technicpack.net/)
 - [The RomM Project](https://romm.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rommapp/romm)
 - [tkashkin/GameHub · GitHub](https://github.com/tkashkin/GameHub)

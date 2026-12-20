@@ -15826,6 +15826,29 @@
     "createdAt": "2026-11-25T02:46:50.248Z"
   },
   {
+    "id": "1972584306",
+    "title": "rohitrppatil9188/ferrous-llm: From-scratch pure Rust (0 crates) + custom CUDA PTX + AVX-512 LLM & sparse MoE inference engine — 3x-6x faster than llama.cpp & Ollama on 4 GB VRAM laptops",
+    "url": "https://github.com/rohitrppatil9188/ferrous-llm",
+    "description": "From-scratch pure Rust (0 crates) + custom CUDA PTX + AVX-512 LLM & sparse MoE inference engine — 3x-6x faster than llama.cpp & Ollama on 4 GB VRAM laptops",
+    "domain": "github.com",
+    "cover": "https://github.com/rohitrppatil9188/ferrous-llm/raw/main/benchmarks/benchmark_comparison.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Model Serving",
+      "AI Serving Engines"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Windows",
+      "Software: AI",
+      "Software: LLM"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T03:06:15.228Z"
+  },
+  {
     "id": "985260834",
     "title": "rooklift/nibbler: Chess analysis GUI for UCI engines, with extra features for Leela (Lc0) in particular.",
     "url": "https://github.com/rooklift/nibbler",
@@ -82274,6 +82297,27 @@
     "createdAt": "2021-04-18T23:38:21.000Z"
   },
   {
+    "id": "1972407564",
+    "title": "Nuance Labs • Face-to-face AI interaction",
+    "url": "https://www.nuancelabs.ai/",
+    "description": "We are building visual conversational AI that feels human.",
+    "domain": "www.nuancelabs.ai",
+    "cover": "https://framerusercontent.com/images/0TaBTByStSoRyRv57c0MdVEFI.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "AI Lab Company"
+    ],
+    "tags": [
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T00:25:36.586Z"
+  },
+  {
     "id": "1675099665",
     "title": "Nuclear games",
     "url": "https://nucleargames.one/",
@@ -139109,6 +139153,29 @@
     "createdAt": "2022-08-01T23:49:15.685Z"
   },
   {
+    "id": "1972236720",
+    "title": "Kaanal: a single binary that pretends to be your backend",
+    "url": "https://kaanal.naveenr.in/",
+    "description": "Mocks that answer in 0 ms are a mirage. Kaanal models every hop, breaks the database on demand and finds the load knee.",
+    "domain": "kaanal.naveenr.in",
+    "cover": "https://kaanal.naveenr.in/og.jpg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Development Framework",
+      "Testing Framework"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Naveen2070/kaanal"
+    ],
+    "createdAt": "2026-12-19T22:11:31.311Z"
+  },
+  {
     "id": "742643381",
     "title": "kadisonm/obsidian-reference-generator · GitHub",
     "url": "https://github.com/kadisonm/obsidian-reference-generator",
@@ -156198,6 +156265,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-11-24T03:35:25.722Z"
+  },
+  {
+    "id": "1972233668",
+    "title": "PrimeJPEG: a fast JPEG 2000 and HTJ2K codec in Rust",
+    "url": "https://primejpeg.pages.dev/",
+    "description": "An open-source JPEG 2000 and HTJ2K codec written in Rust. The fastest decoder in our 10,000-file benchmark against Kakadu, OpenJPEG and Grok, with a drop-in libopenjp2. Apache 2.0.",
+    "domain": "primejpeg.pages.dev",
+    "cover": "https://primejpeg.pages.dev/og.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Library (computing)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform",
+      "Software: Library"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/alam00000/PrimeJPEG"
+    ],
+    "createdAt": "2026-12-19T22:04:04.949Z"
   },
   {
     "id": "672415396",
@@ -205526,6 +205616,29 @@
     "createdAt": "2024-09-12T18:28:45.538Z"
   },
   {
+    "id": "1972221474",
+    "title": "Glint, the fast file explorer for Windows",
+    "url": "https://glint.rafd.tech/",
+    "description": "Glint is a free, open-source file explorer for Windows 10 and 11. Folders open in milliseconds, every folder shows its size, and any file on any drive turns up as you type.",
+    "domain": "glint.rafd.tech",
+    "cover": "https://glint.rafd.tech/og.jpg",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "File Manager",
+      "File Manager GUI"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/shadijhade/glint"
+    ],
+    "createdAt": "2026-12-19T21:53:01.850Z"
+  },
+  {
     "id": "724378030",
     "title": "glotlabs/gdrive · GitHub",
     "url": "https://github.com/glotlabs/gdrive",
@@ -216538,6 +216651,25 @@
     "createdAt": "2023-07-13T18:51:15.649Z"
   },
   {
+    "id": "1972114816",
+    "title": "A Superman Style Flight Experience (UE5) by Tyson Butler-Boschma",
+    "url": "https://tjatomica.itch.io/superman-ue5",
+    "description": "A small flight sim experience where you play as a flying character in an open city. Available for Windows",
+    "domain": "tjatomica.itch.io",
+    "cover": "https://img.itch.zone/aW1nLzg2Nzk4MDMucG5n/508x254%23b/11QfYt.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T20:48:46.055Z"
+  },
+  {
     "id": "650039339",
     "title": "abdoutech19/hangman-game · GitHub",
     "url": "https://github.com/abdoutech19/hangman-game",
@@ -226849,6 +226981,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-02-02T19:47:26.000Z"
+  },
+  {
+    "id": "1972236494",
+    "title": "rogeriojunior31/CerberusLauncher: Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, optional one-click PC recomps (Zelda 64: Recompiled, Ship of Harkinian and 2,000+ more) with Easy Setup, mods, save backups, RetroArch classics and Big Picture Mode. Built in Rust with Tauri + Leptos.",
+    "url": "https://github.com/rogeriojunior31/CerberusLauncher",
+    "description": "Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, one-click PC recomps (Zelda 64: Recompiled, Ship of Harkinian and 2,000+ more) with Easy Setup, mods, save backups, RetroArch classics and Big Picture Mode. Built in Rust with Tauri + Leptos",
+    "domain": "github.com",
+    "cover": "https://github.com/rogeriojunior31/CerberusLauncher/raw/main/docs/screenshots/home.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Gaming Utilities",
+      "Game Launcher"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T22:10:38.647Z"
   },
   {
     "id": "287108845",
@@ -248669,6 +248822,30 @@
     "createdAt": "2022-09-07T21:43:32.653Z"
   },
   {
+    "id": "1972235527",
+    "title": "Aeri: YouTube Music, without the browser",
+    "url": "https://aerimusic.app/",
+    "description": "A native YouTube Music desktop app for Windows, macOS and Linux, written in Rust. Word-by-word lyrics, 30 themes, open source.",
+    "domain": "aerimusic.app",
+    "cover": "https://aerimusic.app/og.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Music Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/grapedjuice/ytm-rs"
+    ],
+    "createdAt": "2026-12-19T22:09:18.733Z"
+  },
+  {
     "id": "339871699",
     "title": "Affinity Designer - Graphic Design & Illustration Software",
     "url": "https://affinity.serif.com/en-us/designer/",
@@ -248820,6 +248997,28 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-18T00:16:50.880Z"
+  },
+  {
+    "id": "1972345757",
+    "title": "ahloiscreamo/keroro-search: Terminal-first YouTube client built with bash, fzf, yt-dlp, and mpv — search, browse, and stream with inline thumbnail previews.",
+    "url": "https://github.com/ahloiscreamo/keroro-search",
+    "description": "Terminal-first YouTube client built with bash, fzf, yt-dlp, and mpv — search, browse, and stream with inline thumbnail previews",
+    "domain": "github.com",
+    "cover": "https://github.com/ahloiscreamo/keroro-search/raw/master/screenshots/keroro-search-github.webp",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Client",
+      "YouTube Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: CLI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T22:41:59.685Z"
   },
   {
     "id": "736024356",
@@ -256787,6 +256986,31 @@
       "https://github.com/DynamoDS"
     ],
     "createdAt": "2020-06-09T17:13:15.000Z"
+  },
+  {
+    "id": "1972236915",
+    "title": "Dōri — Faster than sound. Pure-Rust DAW",
+    "url": "https://icantplaychess.github.io/dori-alloy/",
+    "description": null,
+    "domain": "icantplaychess.github.io",
+    "cover": "https://icantplaychess.github.io/dori-alloy/media/douri/tracks-and-mixer.webp",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Windows",
+      "OS Compatibility: Linux"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/triadwoozie/douri"
+    ],
+    "createdAt": "2026-12-19T22:12:01.458Z"
   },
   {
     "id": "1659289077",
@@ -279163,6 +279387,30 @@
     "createdAt": "2020-04-18T01:22:06.000Z"
   },
   {
+    "id": "1972236990",
+    "title": "Pro Wave — an open-source DAW in Rust",
+    "url": "https://fabox-os.github.io/Pro-Wave/",
+    "description": "Pro Wave is a Logic Pro–style music production app written in pure Rust. No Electron, no JUCE. Linux, Windows and macOS. Free and open source, GPL-3.0.",
+    "domain": "fabox-os.github.io",
+    "cover": "https://fabox-os.github.io/Pro-Wave/screenshots/piano-roll.webp",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/fabox-os/Pro-Wave"
+    ],
+    "createdAt": "2026-12-19T22:12:17.345Z"
+  },
+  {
     "id": "1465823757",
     "title": "ProCam",
     "url": "https://www.procamapp.com/",
@@ -286429,6 +286677,30 @@
     "createdAt": "2021-12-06T18:52:17.938Z"
   },
   {
+    "id": "1972236309",
+    "title": "Synkopa: a free, open-source DAW that works the FL Studio way",
+    "url": "https://miskibin.github.io/synkopa/",
+    "description": "Patterns, Channel Rack, piano roll, playlist. Recording, mixing and mastering, with AI tools that help instead of replacing you. Windows, macOS and Linux, AGPL-3.0.",
+    "domain": "miskibin.github.io",
+    "cover": "https://miskibin.github.io/synkopa/img/social-preview.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DAW (Digital Audio Workstation)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/miskibin/synkopa"
+    ],
+    "createdAt": "2026-12-19T22:09:59.742Z"
+  },
+  {
     "id": "451710725",
     "title": "Synology Photos | Synology",
     "url": "https://www.synology.com/en-us/dsm/feature/photos",
@@ -287334,6 +287606,30 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-15T17:28:34.800Z"
+  },
+  {
+    "id": "1972231750",
+    "title": "TheNihal/PureCut: Fast, lossless, offline Windows video utility (trim, join, convert, compress, GIF, audio, metadata, job queue) built with Tauri, Rust & FFmpeg.",
+    "url": "https://github.com/TheNihal/PureCut",
+    "description": "Fast, lossless, offline Windows video utility (trim, join, convert, compress, GIF, audio, metadata, job queue) built with Tauri, Rust & FFmpeg",
+    "domain": "github.com",
+    "cover": "https://github.com/TheNihal/PureCut/raw/main/public/logo-dark.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Editor",
+      "Video Cutter"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/TheNihal/PureCut"
+    ],
+    "createdAt": "2026-12-19T22:00:17.908Z"
   },
   {
     "id": "922247104",
@@ -369925,6 +370221,26 @@
     "createdAt": "2020-01-17T18:07:59.000Z"
   },
   {
+    "id": "1971517557",
+    "title": "Angle Ref: Head Angle Reference Photos for Artists",
+    "url": "https://angleref.com/?yaw=-46&pitch=58&roll=26",
+    "description": "Turn a 3D skull to any head angle and find real photos of people at that angle. Free reference search for drawing, painting and sculpting portraits.",
+    "domain": "angleref.com",
+    "cover": "https://angleref.com/og-v3.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Image Platform",
+      "Design Resources"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T05:59:04.005Z"
+  },
+  {
     "id": "411716653",
     "title": "Angle.sh",
     "url": "https://angle.sh/",
@@ -430628,6 +430944,25 @@
     "createdAt": "2023-06-05T14:08:54.512Z"
   },
   {
+    "id": "1972241669",
+    "title": "México OS · El país en datos públicos",
+    "url": "https://mexos.app/#i=PSINDER_PCT&n=est&c=censo&m=4.60/20.5023/-97.8446",
+    "description": "Mapa de México con datos públicos oficiales por estado y municipio, con fuente y fecha en cada cifra.",
+    "domain": "mexos.app",
+    "cover": "https://mexos.app/og/home.png?v=4fd5d6fb",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Data",
+      "Data Statistics"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T22:21:06.663Z"
+  },
+  {
     "id": "693642164",
     "title": "n8n Docs",
     "url": "https://docs.n8n.io/",
@@ -457015,6 +457350,27 @@
     "createdAt": "2022-07-04T21:55:35.859Z"
   },
   {
+    "id": "1972403959",
+    "title": "TectureLabs - Free Textures, Tutorials, and More",
+    "url": "https://texturelabs.org/",
+    "description": "Texturelabs is an online resource for free, original textures and tutorials for art and design.",
+    "domain": "texturelabs.org",
+    "cover": "https://texturelabs.org/wp-content/uploads/TXLHome.jpg",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Image Platform",
+      "Design Resources",
+      "Texture"
+    ],
+    "tags": [
+      "Monetization: Free"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T00:16:51.435Z"
+  },
+  {
     "id": "287102671",
     "title": "TED",
     "url": "https://www.ted.com/",
@@ -475241,6 +475597,28 @@
     "createdAt": "2026-11-11T16:46:52.834Z"
   },
   {
+    "id": "1972234750",
+    "title": "ahmtsahin/pc-aquarium: Every program running on your PC is a fish. A live wallpaper for Windows, macOS and Linux, written in Rust.",
+    "url": "https://github.com/ahmtsahin/pc-aquarium",
+    "description": "Every program running on your PC is a fish. A live wallpaper for Windows, written in Rust",
+    "domain": "github.com",
+    "cover": "https://github.com/ahmtsahin/pc-aquarium/raw/main/media/icon.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "Desktop Customization"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T22:06:27.720Z"
+  },
+  {
     "id": "817499903",
     "title": "AIO Launcher",
     "url": "https://aiolauncher.app/",
@@ -480161,7 +480539,8 @@
     ],
     "tags": [
       "Software: AI",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/commaai/openpilot"
@@ -485426,6 +485805,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-12T00:01:51.629Z"
+  },
+  {
+    "id": "1972598690",
+    "title": "Hidotu Labs — Systems, built from first principles",
+    "url": "https://avoryos.vercel.app/",
+    "description": "Hidotu Labs is an independent software group building operating systems, decompilers and developer tools from first principles.",
+    "domain": "avoryos.vercel.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Favoryos.vercel.app%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "Independent OS"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/Hidotu-Labs/AvoryOS"
+    ],
+    "createdAt": "2026-12-20T03:39:02.213Z"
   },
   {
     "id": "414017943",
@@ -498151,6 +498553,26 @@
       "https://github.com/ODEX-TOS/tos-live"
     ],
     "createdAt": "2023-03-20T04:13:26.090Z"
+  },
+  {
+    "id": "1972656183",
+    "title": "Toolyn | Windows Launcher, PDF Editor and Screen Recorder",
+    "url": "https://toolyn.app/",
+    "description": "Press Alt+Space to launch apps, edit PDFs, record your screen and send files to your phone. Try Toolyn free for 7 days on Windows 10 and 11. Pay once.",
+    "domain": "toolyn.app",
+    "cover": "https://toolyn.app/og-image-v3.png",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "App Launcher"
+    ],
+    "tags": [
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T05:47:08.987Z"
   },
   {
     "id": "1897316398",
@@ -522148,6 +522570,27 @@
     "createdAt": "2022-11-16T02:26:42.170Z"
   },
   {
+    "id": "1972232759",
+    "title": "Mister Download Manager — the download manager you already know, rebuilt to be faster",
+    "url": "https://misterdownloadmanager.com/",
+    "description": "Free and open source. The interface you already know, a faster engine underneath, torrents and video built in.",
+    "domain": "misterdownloadmanager.com",
+    "cover": "https://misterdownloadmanager.com/assets/social.png",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/TheNihal/PureCut"
+    ],
+    "createdAt": "2026-12-19T22:02:20.605Z"
+  },
+  {
     "id": "287100028",
     "title": "Mix.com",
     "url": "https://mix.com/",
@@ -523425,6 +523868,28 @@
       "https://github.com/nicotine-plus/nicotine-plus"
     ],
     "createdAt": "2023-07-03T16:36:32.514Z"
+  },
+  {
+    "id": "1972234099",
+    "title": "Nimbra: the blazing fast email client for Mac, Windows and Linux. No bloat.",
+    "url": "https://nimbra.me/",
+    "description": "A native, keyboard-first email client for Mac, Windows and Linux, written in Rust. Your mail stays on your computer. Gmail, Outlook and IMAP. Free and open-source.",
+    "domain": "nimbra.me",
+    "cover": "https://nimbra.me/twitter-image.png?twitter-image.0-49yzl3t_1d8.png",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Email Client"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/nimbra-mail"
+    ],
+    "createdAt": "2026-12-19T22:05:29.790Z"
   },
   {
     "id": "370492557",
@@ -531764,6 +532229,27 @@
     "createdAt": "2021-05-19T18:43:18.000Z"
   },
   {
+    "id": "1971516533",
+    "title": "WA Enhancer X | Download Latest APK Anti-Ban 2026",
+    "url": "https://waenhancer.com/",
+    "description": "WA Enhancer X 1.6.8 — Advanced privacy and customization for WhatsApp. An independent, improved fork with enhanced UI/UX.",
+    "domain": "waenhancer.com",
+    "cover": "https://waenhancer.com/og_image.webp",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Chat Client"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/WaEnhancerX/WaEnhancer"
+    ],
+    "createdAt": "2026-12-19T05:54:34.817Z"
+  },
+  {
     "id": "533730561",
     "title": "wabarc/wayback · GitHub",
     "url": "https://github.com/wabarc/wayback",
@@ -532604,6 +533090,28 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-04-25T15:23:35.000Z"
+  },
+  {
+    "id": "1971516853",
+    "title": "Wupp | Android Companion App with Privacy and Local History",
+    "url": "https://wupp-app.vercel.app/",
+    "description": "Wupp is an independent Android companion for your existing WhatsApp account. Explore Ghost Mode, anti-delete, edit history, status saving, and more.",
+    "domain": "wupp-app.vercel.app",
+    "cover": "https://wuppp.vercel.app/assets/wupp-logo.png",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Social Network",
+      "Instant Messaging"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "OS Compatibility: Android"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/hanzalaramz/Wupp"
+    ],
+    "createdAt": "2026-12-19T05:55:55.716Z"
   },
   {
     "id": "300368118",
@@ -534263,6 +534771,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-04-29T16:55:14.763Z"
+  },
+  {
+    "id": "1972232338",
+    "title": "0FL01/win10-task-manager-on-linux: Another windows 10 task manager on Linux, but on pure Rust now, BUT this is work like a thunderbolt",
+    "url": "https://github.com/0FL01/win10-task-manager-on-linux",
+    "description": "Another windows 10 task manager on Linux, but on pure Rust now, BUT this is work like a thunderbolt",
+    "domain": "github.com",
+    "cover": "https://github.com/0FL01/win10-task-manager-on-linux/raw/main/docs/screenshots/performance-light.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "System Tool",
+      "Desktop Monitoring"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Linux"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-19T22:01:09.259Z"
   },
   {
     "id": "456886154",
@@ -537759,6 +538288,32 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-03-02T23:58:39.709Z"
+  },
+  {
+    "id": "1972235443",
+    "title": "blip — picogeeks",
+    "url": "https://picogeeks.com/tools/blip/",
+    "description": "A lightweight, native internet speed test TUI and CLI written in Rust (ratatui, rusqlite, ureq). Ships as a standalone macOS/Linux binary, via Cargo, or via PyPI (blip-speedtest) with btop-style braille trends, 8 color themes, local SQLite history, and Privacy Mode.",
+    "domain": "picogeeks.com",
+    "cover": "https://picogeeks.com/og-default.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Online Networking Tools",
+      "Internet Speed Test"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Linux",
+      "OS Compatibility: macOS",
+      "Software: CLI"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/picogeeks/blip"
+    ],
+    "createdAt": "2026-12-19T22:09:01.410Z"
   },
   {
     "id": "287101240",
@@ -554148,6 +554703,30 @@
     "createdAt": "2021-03-08T14:43:00.000Z"
   },
   {
+    "id": "1972231166",
+    "title": "Preman - A lightweight API client that keeps your requests in Git",
+    "url": "https://tranphucbol.github.io/preman/",
+    "description": "A desktop app and a CLI that send gRPC, HTTP, Kafka and SQL requests kept as plain files in your repository. No server, no account.",
+    "domain": "tranphucbol.github.io",
+    "cover": "https://tranphucbol.github.io/preman/media/send.gif",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Client-Server App",
+      "API Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/tranphucbol/preman"
+    ],
+    "createdAt": "2026-12-19T21:58:55.975Z"
+  },
+  {
     "id": "287102892",
     "title": "PrimeOS | Android for PC",
     "url": "https://www.primeos.in/",
@@ -556423,6 +557002,30 @@
       "https://github.com/rustdesk/rustdesk"
     ],
     "createdAt": "2022-06-15T18:17:46.445Z"
+  },
+  {
+    "id": "1972224146",
+    "title": "Rustyard: find and install Rust alternatives to the apps you use",
+    "url": "https://rustyard.store/",
+    "description": "Free, open-source app store for apps written in Rust. Find Rust alternatives to VS Code, grep or Postman and install them on Windows, macOS and Linux.",
+    "domain": "rustyard.store",
+    "cover": "https://rustyard.store/art/hero.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "System Tool",
+      "Software Manager",
+      "GUI Package Manager"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/rustyardorg/rustyard"
+    ],
+    "createdAt": "2026-12-19T21:57:26.046Z"
   },
   {
     "id": "1694661989",
@@ -559190,6 +559793,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-03-05T19:27:15.948Z"
+  },
+  {
+    "id": "1972292846",
+    "title": "TailRemote - The Fastest Browser Remote Desktop over Tailscale & LAN",
+    "url": "https://tailremote.com/",
+    "description": "The fastest browser remote desktop over Tailscale & LAN for macOS, Windows, and Omarchy (Arch Linux · Hyprland). Hardware HEVC 120fps, virtual displays, remote unlock, zero-relay open-source host.",
+    "domain": "tailremote.com",
+    "cover": "https://tailremote.com/og-image.jpg?v=20261212",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Remote Desktop"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/LewisOrton/tailremote"
+    ],
+    "createdAt": "2026-12-19T22:35:03.697Z"
   },
   {
     "id": "808028220",

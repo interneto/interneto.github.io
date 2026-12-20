@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2366
+**Total Bookmarks:** 2372
 
 
 ## Audio & Music
@@ -378,6 +378,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Carla](https://kx.studio/Applications:Carla) — KXStudio
 - [Cubase](https://www.steinberg.net/cubase/) — Steinberg
 - [daw-ai](https://hrubiian.github.io/daw-ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hrubiian/daw-ai)
+- [Dōri](https://icantplaychess.github.io/dori-alloy/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/triadwoozie/douri) — Faster than sound. Pure-Rust DAW
 - [Fender Studio Pro](https://www.fender.com/pages/fender-studio-pro)
 - [GuitarLayers](https://www.guitarlayers.com/)
 - [Harrison Consoles](https://harrisonconsoles.com/)
@@ -395,10 +396,12 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [pierrecinema/ai-music-studio](https://github.com/pierrecinema/ai-music-studio) — Free, open-source AI music studio and DAW for Windows. Make songs, seamless loops and stems with AI on your own PC (ACE-Step, MusicGen, Demucs), then arrange them in a full studio with mixer, piano roll and automation
 - [PreSonus](https://www.presonus.com/en-US/start) — Wherever sound takes you.
 - [Pro Tools](https://www.avid.com/pro-tools) — Avid
+- [Pro Wave](https://fabox-os.github.io/Pro-Wave/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fabox-os/Pro-Wave) — an open-source DAW in Rust
 - [Reason 11](https://www.reasonstudios.com/en/reason)
 - [RipX](https://hitnmix.com/) — Remove Vocals, Create Stems, Learn & Practice Songs, Remix Tracks & Fix Audio
 - [Rosegarden](https://sourceforge.net/projects/rosegarden/) — SourceForge
 - [Studio One](https://www.presonus.com/en-US/studio-one.html) — PreSonus
+- [Synkopa](https://miskibin.github.io/synkopa/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/miskibin/synkopa) — a free, open-source DAW that works the FL Studio way
 - [ToneLib](https://tonelib.net/) — In search of perfect guitar tone
 - [Why Logic Pro Rules](https://whylogicprorules.com/)
 - [XLN Audio](https://www.xlnaudio.com/)
@@ -446,6 +449,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 #### Music Client
 - ⭐ **[Fastpotify](https://fastpotify.rocks/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/crmne/fastpotify)
 - ⭐ **[Spotube](https://spotube.krtirtho.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/KRTirtho/spotube)
+- [Aeri](https://aerimusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/grapedjuice/ytm-rs) — YouTube Music, without the browser
 - [AudioTube](https://apps.kde.org/audiotube/)
 - [BitChord](https://bitchord.kushagrasingh.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kushagrasinghx/BitChord) — Aesthetic Music Streaming
 - [Cider](https://cider.sh/) — FOSS Apple Music client
@@ -2366,6 +2370,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Flow](https://flow-tube.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Flow-Tube/Flow) — A YouTube Client That Learns With You
 - ⭐ **[LibreTube](https://libretube.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/libre-tube/LibreTube)
 - ⭐ **[pear-devs/pear-desktop · GitHub](https://github.com/th-ch/youtube-music)**
+- [ahloiscreamo/keroro-search](https://github.com/ahloiscreamo/keroro-search) — Terminal-first YouTube client built with bash, fzf, yt-dlp, and mpv — search, browse, and stream with inline thumbnail previews.
 - [Flow-Tube/Flow](https://github.com/Flow-Tube/Flow)
 - [Metrolist](https://metrolist.meowery.eu/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MetrolistGroup/Metrolist) — YouTube Music Client
 - [NewPipe](https://newpipe.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TeamNewPipe/NewPipe/) — a free YouTube client
@@ -2487,6 +2492,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 #### Video Cutter
 - [Ivan Molodetskikh / Video Trimmer · GitLab](https://gitlab.gnome.org/YaLTeR/video-trimmer)
 - [Khaleel Al-Adhami / Footage · GitLab](https://gitlab.com/adhami3310/Footage)
+- [TheNihal/PureCut](https://github.com/TheNihal/PureCut) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TheNihal/PureCut) — Fast, lossless, offline Windows video utility (trim, join, convert, compress, GIF, audio, metadata, job queue) built with Tauri, Rust & FFmpeg.
 - [Vdcutter](https://github.com/ozmartian/vidcutter)
 
 ### Video Library Manager

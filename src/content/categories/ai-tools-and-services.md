@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 966
+**Total Bookmarks:** 967
 
 
 ## Agents & Automation
@@ -943,6 +943,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [NVIDIA NIM APIs](https://build.nvidia.com/)
 - [OmniRoute](https://omniroute.online/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/diegosouzapw/OmniRoute) — Free AI Gateway for Multi-Provider LLMs
 - [Portkey](https://portkey.ai/) — Production Stack for Gen AI Builders
+- [rohitrppatil9188/ferrous-llm](https://github.com/rohitrppatil9188/ferrous-llm) — From-scratch pure Rust (0 crates) + custom CUDA PTX + AVX-512 LLM & sparse MoE inference engine — 3x-6x faster than llama.cpp & Ollama on 4 GB VRAM laptops
 - [sgl-project/sglang](https://github.com/sgl-project/sglang) — SGLang is a fast serving framework for large language models and vision language models.
 - [SGLang](https://www.sglang.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sgl-project/sglang) — Fast, Open-Source LLM & Multimodal Serving Framework
 - [Together AI](https://www.together.ai/) — Fast Inference, Fine-Tuning & Training

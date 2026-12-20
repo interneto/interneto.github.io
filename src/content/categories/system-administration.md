@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1583
+**Total Bookmarks:** 1588
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -814,6 +814,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Paw](https://paw.cloud/) — RapidAPI for Mac
 - [Pororoca](https://pororoca.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alexandrehtrb/Pororoca) — HTTP testing tool.
 - [Postman](https://www.postman.com/)
+- [Preman](https://tranphucbol.github.io/preman/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tranphucbol/preman) — A lightweight API client that keeps your requests in Git
 - [Public APIs](https://publicapis.dev/) — A Collaborative List Of 1400+ Public APIs For Developers
 - [PythonAnywhere](https://www.pythonanywhere.com/)
 - [Reqable = Fiddler + Charles + Postman](https://reqable.com/en-US/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/reqable/reqable-app)
@@ -1023,6 +1024,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [XLattice](https://xlattice.sourceforge.net/index.html)
 
 #### Internet Speed Test
+- [blip](https://picogeeks.com/tools/blip/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/picogeeks/blip) — picogeeks
 - [BroadBand](https://broadbandnow.com/speedtest) — NowSpeed Test
 - [Cloudflare Internet Speed Test](https://speed.cloudflare.com/) — Measure Network Performance
 - [Fast.com](https://fast.com/) — Internet Speed Test
@@ -1264,6 +1266,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [spice / spice-gtk · GitLab](https://gitlab.freedesktop.org/spice/spice-gtk)
 - [Spice space](https://www.spice-space.org/)
 - [Synergy](https://symless.com/synergy) — Share one mouse & keyboard across computers
+- [TailRemote](https://tailremote.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LewisOrton/tailremote) — The Fastest Browser Remote Desktop over Tailscale & LAN
 - [TeamViewer](https://www.teamviewer.com/en/) — The Remote Connectivity Software
 - [Thincast Client](https://thincast.com/en/products/client)
 - [TigerVNC](https://tigervnc.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TigerVNC/tigervnc)
@@ -1404,6 +1407,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [YL Computing](https://www.pcclean.io/) — Your satisfaction is our only goal
 
 ### Desktop Monitoring
+- [0FL01/win10-task-manager-on-linux](https://github.com/0FL01/win10-task-manager-on-linux) — Another windows 10 task manager on Linux, but on pure Rust now, BUT this is work like a thunderbolt
 - [1Panel](https://1panel.cn/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/1Panel-dev/1Panel) — 现代化、开源的 Linux 服务器运维管理面板
 - [aksakalli/gtop · GitHub](https://github.com/aksakalli/gtop)
 - [Apps/Sysprof](https://wiki.gnome.org/Apps/Sysprof) — GNOME
@@ -1505,6 +1509,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Plasma / Discover · GitLab](https://invent.kde.org/plasma/discover)
 - [prateekmedia/appimagepool · GitHub](https://github.com/prateekmedia/appimagepool)
 - [RudraSwat/modren](https://github.com/rudraswat/modren) — A modern store for Linux users
+- [Rustyard](https://rustyard.store/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rustyardorg/rustyard) — find and install Rust alternatives to the apps you use
 - [Shelly](https://www.seafoam-labs.org/shelly-alpm) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Seafoam-Labs/Shelly-ALPM) — Modern Arch Linux Package Manager
 - [shundhammer/myrlyn](https://github.com/shundhammer/myrlyn) — Myrlyn package manager GUI for Linux
 - [Sparkle project](https://sparkle-project.org/)

@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5780
+**Total Bookmarks:** 5783
 
 
 ## Biography
@@ -135,6 +135,7 @@ description: Search engines, web directories, software directories, corporations
 - [Google Trends](https://trends.google.com/trends?geo=US)
 - [Information Geographies](https://geography.oii.ox.ac.uk/) — U Oxford
 - [MarketShare](https://www.netmarketshare.com/welcome)
+- [México OS · El país en datos públicos](https://mexos.app/#i=PSINDER_PCT&n=est&c=censo&m=4.60/20.5023/-97.8446)
 - [Porcentual](https://www.porcentual.es/)
 - [Statistics and Data](https://www.statisticsanddata.org/)
 - [V1 Analytics](https://v1analytics.co/)
@@ -3669,6 +3670,7 @@ description: Search engines, web directories, software directories, corporations
 #### Design Resources
 - ⭐ **[Icons8](https://icons8.com/)** — Free Icons, Clipart illustrations, Photos and Music
 - [1001FreeDownloads](https://www.1001freedownloads.com/)
+- [Angle Ref](https://angleref.com/?yaw=-46&pitch=58&roll=26) — Head Angle Reference Photos for Artists
 - [bergside/design-md-chrome · GitHub](https://github.com/bergside/design-md-chrome)
 - [bookmarks.design](https://www.bookmarks.design/)
 - [Characters](https://characterdesignreferences.com/visual-library) — Visual Library
@@ -3802,6 +3804,7 @@ description: Search engines, web directories, software directories, corporations
 ##### Texture
 - [Architextures](https://architextures.org/)
 - [Free Stock Textures](https://freestocktextures.com/)
+- [TectureLabs](https://texturelabs.org/) — Free Textures, Tutorials, and More
 - [Texture Ninja](https://texture.ninja/)
 - [TexturePalace](https://www.texturepalace.com/)
 

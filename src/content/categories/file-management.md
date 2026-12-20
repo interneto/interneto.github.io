@@ -5,7 +5,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 # File Management
 
-**Total Bookmarks:** 940
+**Total Bookmarks:** 941
 
 
 ## Backup
@@ -709,6 +709,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [FossifyOrg/File-Manager · GitHub](https://github.com/FossifyOrg/File-Manager)
 - [Free Commander](https://freecommander.com/en/summary/)
 - [Free File Search](https://www.jam-software.com/ultrasearch_free) — JAM Software
+- [Glint, the fast file explorer for Windows](https://glint.rafd.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shadijhade/glint)
 - [HiFile](https://www.hifile.app/) — File Manager for Windows, macOS and Linux
 - [JumpFm](https://jumpfm.org/)
 - [KDE/dolphin](https://github.com/KDE/dolphin) — File manager by KDE

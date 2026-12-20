@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1280
+**Total Bookmarks:** 1283
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -304,6 +304,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Genode](https://genode.org/) — Genode Operating System Framework
 - [Greentea OS](https://greenteaos.github.io/)
 - [Haiku OS](https://www.haiku-os.org/)
+- [Hidotu Labs](https://avoryos.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Hidotu-Labs/AvoryOS) — Systems, built from first principles
 - [IBM z/OS operating system](https://www.ibm.com/products/zos)
 - [Inferno](https://www.vitanuova.com/inferno/)
 - [Inferno OS](https://inferno-os.org/) — operating system for portable distributed applications
@@ -989,6 +990,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Projectivy Launcher](https://play.google.com/store/apps/details?id=com.spocky.projengmenu) — Google Play Store
 - [Smart Launcher](https://www.smartlauncher.net/)
 - [tanujnotes/Olauncher](https://github.com/tanujnotes/Olauncher) — Minimal AF Launcher for Android
+- [Toolyn](https://toolyn.app/) — Windows Launcher, PDF Editor and Screen Recorder
 - [WebCatalog](https://webcatalog.io/en) — Software for managing apps and accounts
 
 #### Bar Manager
@@ -1013,6 +1015,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Waybar · GItHub](https://github.com/Alexays/Waybar)
 
 #### Desktop Customization
+- [ahmtsahin/pc-aquarium](https://github.com/ahmtsahin/pc-aquarium) — Every program running on your PC is a fish. A live wallpaper for Windows, macOS and Linux, written in Rust.
 - [alt-tab-macos · GitHub](https://github.com/lwouis/alt-tab-macos)
 - [Anthonyy232/Paperize · GitHub](https://github.com/Anthonyy232/Paperize)
 - [berkerol/photo-of-the-day · GitHub](https://github.com/berkerol/photo-of-the-day)

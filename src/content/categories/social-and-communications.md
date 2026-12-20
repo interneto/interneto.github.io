@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1380
+**Total Bookmarks:** 1384
 
 
 ## 2FA
@@ -80,6 +80,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [TruncatedDinosour/arigram · GitHub](https://github.com/TruncatedDinosour/arigram)
 - [Tuba](https://tuba.geopjr.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GeopJr/Tuba)
 - [Tusky](https://tusky.app/) — Mastodon client for Android
+- [WA Enhancer X](https://waenhancer.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/WaEnhancerX/WaEnhancer) — Download Latest APK Anti-Ban 2026
 - [World / fractal · GitLab](https://gitlab.gnome.org/World/fractal)
 - [ZapFast](https://zapfast.rocks/)
 
@@ -126,6 +127,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [KGet](https://apps.kde.org/kget/)
 - [LFTP](https://lftp.yar.ru/) — sophisticated file transfer program
 - [MateusRodCosta/SaveLocally](https://github.com/MateusRodCosta/SaveLocally) — Save files locally via the share menu
+- [Mister Download Manager](https://misterdownloadmanager.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TheNihal/PureCut) — the download manager you already know, rebuilt to be faster
 - [NeoDownloader](https://www.neodownloader.com/) — web image downloader
 - [Plexo](https://getplexo.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anmolkapil/plexo) — Combine your networks. Download faster.
 - [pyLoad](https://pyload.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pyload/pyload)
@@ -593,6 +595,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Mutt E-Mail Client](http://www.mutt.org/)
 - [myMail](https://mymail.my.com/)
 - [Newtonhq](https://newtonhq.com/)
+- [Nimbra](https://nimbra.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nimbra-mail) — the blazing fast email client for Mac, Windows and Linux. No bloat.
 - [Pelton](https://pelton.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TRC-Loop/Pelton) — a private, open-source email client
 - [ProtonApps](https://protonapps.com/)
 - [RainLoop Webmail](https://www.rainloop.net/)
@@ -1141,6 +1144,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [WhatsApp Web](https://web.whatsapp.com/)
 - [Wickr](https://wickr.com/)
 - [Wire.com](https://wire.com/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wireapp/wire) — Most secure collaboration platform
+- [Wupp](https://wupp-app.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hanzalaramz/Wupp) — Android Companion App with Privacy and Local History
 - [Zangi Messenger](https://zangi.com/)
 - [ZapZap](https://rtosta.com/zapzap/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rafatosta/zapzap)
 - [Zorium](https://zoriumapp.com/) — Your discord alternative

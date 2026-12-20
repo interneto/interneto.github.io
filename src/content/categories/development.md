@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2872
+**Total Bookmarks:** 2874
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -1054,6 +1054,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [google/oss-fuzz](https://github.com/google/oss-fuzz) — OSS-Fuzz - continuous fuzzing for open source software.
 - [Grafana k6](https://k6.io/)
 - [Jest](https://jestjs.io/)
+- [Kaanal](https://kaanal.naveenr.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Naveen2070/kaanal) — a single binary that pretends to be your backend
 - [microsoft/playwright · GitHub](https://github.com/microsoft/playwright)
 - [PHPUnit](https://phpunit.de/) — The PHP Testing Framework
 - [remorses/playwriter](https://github.com/remorses/playwriter) — Chrome extension & CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP
@@ -2327,6 +2328,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer) — The classic email sending library for PHP
 - [Poppler](https://poppler.freedesktop.org/)
 - [Press.css](https://press-css.io/)
+- [PrimeJPEG](https://primejpeg.pages.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alam00000/PrimeJPEG) — a fast JPEG 2000 and HTJ2K codec in Rust
 - [PROJ.org](https://proj.org/)
 - [Pulse-Eight/libcec · GitHub](https://github.com/Pulse-Eight/libcec)
 - [Puma.io](https://puma.io/)
