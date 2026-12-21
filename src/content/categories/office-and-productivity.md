@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1240
+**Total Bookmarks:** 1241
 
 
 ## Academic Research Tools
@@ -196,6 +196,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [OpenAIRE](https://explore.openaire.eu/)
 - [OpenML](https://www.openml.org/)
 - [OpenRefine](https://openrefine.org/)
+- [Parquet](https://parquet.apache.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/apache/parquet-format/)
 - [PlanetOS by Intertrust](https://planetos.com/)
 - [Qri Cloud](https://qri.cloud/)
 - [Registry of Open Data on AWS](https://registry.opendata.aws/) — Wikipedia

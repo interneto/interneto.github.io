@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 971
+**Total Bookmarks:** 973
 
 
 ## Agents & Automation
@@ -209,6 +209,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 178 tools, 36 AI skills, 55 installer packs. Local, LAN, VPS, or Comfy Cloud
 - [BANANASJIM/bitwig-agent](https://github.com/BANANASJIM/bitwig-agent) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
 - [Blender MCP](https://blendermcp.org/) — AI-Powered 3D Modeling Agent for Blender
+- [Bndrwe/bob](https://github.com/Bndrwe/bob)
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
 - [Claude for Creative Work \ Anthropic](https://www.anthropic.com/news/claude-for-creative-work)
 - [claude-mem](https://cmem.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/thedotmack/claude-mem) — All your context. Everywhere. All at once
@@ -918,6 +919,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [BentoML](https://bentoml.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bentoml/OpenLLM) — Build, Ship, Scale AI Applications
 - [BerriAI/litellm · GitHub](https://github.com/BerriAI/litellm)
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) — The agent-native LLM router for OpenClaw. 41+ models, 1ms routing, USDC payments on Base & Solana via x402
+- [boat](https://boat.dev/) — Cheapest, Most Powerful Sandboxes for Agents
 - [Cog](https://cog.run/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/replicate/cog)
 - [Cohere.ai](https://cohere.ai/)
 - [Colossal-AI](https://colossalai.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hpcaitech/ColossalAI)

@@ -5,7 +5,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 # File Management
 
-**Total Bookmarks:** 941
+**Total Bookmarks:** 942
 
 
 ## Backup
@@ -185,6 +185,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [rust-av/Av1an](https://github.com/rust-av/Av1an) — Cross-platform command-line AV1 / VP9 / HEVC / H264 encoding framework with per scene quality encoding
 - [Shutter Encoder](https://www.shutterencoder.com/en/)
 - [SVGO](https://svgo.dev/)
+- [The gzip home page](https://www.gzip.org/)
 - [TinyFast](https://tinyfast.app/) — Fast File Compressor Tool for MacOS
 - [Transmageddon](http://www.linuxrising.org/)
 - [UPX](https://upx.github.io/)

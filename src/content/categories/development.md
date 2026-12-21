@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2875
+**Total Bookmarks:** 2877
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -125,6 +125,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Ada Resource Association](https://www.adaic.org/)
 - [amCharts](https://www.amcharts.com/)
 - [AMPL Optimization](https://ampl.com/) — Empowering Businesses and Institutions
+- [anthropics/rattle](https://github.com/anthropics/rattle)
 - [Awesome Go](https://awesome-go.com/)
 - [Boriel Basic](https://boriel-basic.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/boriel-basic), [![Codeberg](/img/source-hosts/codeberg.svg)](https://codeberg.org/boriel-basic)
 - [Bundler](https://bundler.io/) — Ruby app gems
@@ -2537,6 +2538,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Simple DirectMedia Layer](https://www.libsdl.org/)
 - [spotipy-dev/spotipy · GitHub](https://github.com/spotipy-dev/spotipy)
 - [SymPy](https://www.sympy.org/en/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sympy/sympy)
+- [Textual](https://textual.textualize.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/textualize/textual) — TUI framework
 - [The Algorithms](https://the-algorithms.com/)
 - [Underscore.js](https://underscorejs.org/)
 - [webmproject/libwebm · GitHub](https://github.com/webmproject/libwebm)

@@ -2449,6 +2449,48 @@
     "createdAt": "2026-04-14T08:40:11.198Z"
   },
   {
+    "id": "1974349165",
+    "title": "Bndrwe/bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/143bc2eeb7f8bebbb3b167ddf3a222101bdc46aedcc1031c4ed4d672fa5576f5/Bndrwe/bob",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T15:15:09.587Z"
+  },
+  {
+    "id": "1974267208",
+    "title": "boat: Cheapest, Most Powerful Sandboxes for Agents",
+    "url": "https://boat.dev/",
+    "description": "The cheapest, most powerful sandboxes for building profitable long-running agents as a service. Persistent Linux VMs with SSH, Docker inside, and IPv6 or IPv4 per machine. One command: `boat new`. $20 = 555 hours of 4 vCPU / 8 GB. Bring any agent: Claude Code, Codex, OpenCode. Cheaper than E2B, Codespaces, or Daytona.",
+    "domain": "boat.dev",
+    "cover": "https://boat.dev/boat-social-v2.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Model Serving",
+      "AI Serving Engines"
+    ],
+    "tags": [
+      "Software: CLI",
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T13:41:19.677Z"
+  },
+  {
     "id": "287100893",
     "title": "Botika",
     "url": "https://botika.io/",
@@ -120199,6 +120241,26 @@
     "createdAt": "2026-06-25T08:34:35.389Z"
   },
   {
+    "id": "1974340742",
+    "title": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "description": "Contribute to anthropics/rattle development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/5fb2ff3580ba9be023dd89d51ef4b6441f1260ae51b08d357967aeb487bcff2f/anthropics/rattle",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Computing Language",
+      "Programming Language"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T14:55:50.920Z"
+  },
+  {
     "id": "598363382",
     "title": "Antigen | A plugin manager for zsh, inspired by oh-my-zsh and vundle.",
     "url": "https://antigen.sharats.me/",
@@ -165623,6 +165685,30 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-15T17:19:18.522Z"
+  },
+  {
+    "id": "1974613987",
+    "title": "Textual - TUI framework",
+    "url": "https://textual.textualize.io/",
+    "description": "Textual is a TUI framework for Python, inspired by modern web development.",
+    "domain": "textual.textualize.io",
+    "cover": "https://raw.githubusercontent.com/Textualize/textual/main/imgs/textual.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Library (computing)",
+      "Python Library"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform",
+      "Software: Framework"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/textualize/textual"
+    ],
+    "createdAt": "2026-12-21T18:31:59.314Z"
   },
   {
     "id": "405798362",
@@ -214207,6 +214293,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-20T23:26:48.000Z"
+  },
+  {
+    "id": "1974566638",
+    "title": "The gzip home page",
+    "url": "https://www.gzip.org/",
+    "description": null,
+    "domain": "www.gzip.org",
+    "cover": "https://www.gzip.org/ancient/gzip3d.png",
+    "favorite": false,
+    "category": "file-management",
+    "subcategory": [
+      "Compressor"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: CLI",
+      "Community: GNU"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T17:15:54.829Z"
   },
   {
     "id": "416389702",
@@ -356767,6 +356874,29 @@
     "createdAt": "2020-03-13T20:50:56.000Z"
   },
   {
+    "id": "1974614791",
+    "title": "Parquet",
+    "url": "https://parquet.apache.org/",
+    "description": "Apache Parquet Documentation Releases Apache Parquet is an open source, column-oriented data file format designed for efficient data storage and retrieval. It provides high performance compression and encoding schemes to handle complex data in bulk and is supported in many programming languages and analytics tools.",
+    "domain": "parquet.apache.org",
+    "cover": "https://parquet.apache.org/featured-background.jpeg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Data Tools",
+      "Dataset Tools"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Organization: Apache"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/apache/parquet-format/"
+    ],
+    "createdAt": "2026-12-21T18:34:09.307Z"
+  },
+  {
     "id": "649404163",
     "title": "Passfindr - The Swiss Army Knife of Note-Taking",
     "url": "https://passfindr.com/",
@@ -444260,6 +444390,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-27T21:01:22.870Z"
+  },
+  {
+    "id": "1974287735",
+    "title": "Radicle",
+    "url": "https://radicle.network/",
+    "description": "Explore open-source repositories, issues, and patches on the Radicle peer-to-peer code collaboration network. Sovereign hosting without central servers.",
+    "domain": "radicle.network",
+    "cover": "https://open-graph.radicle.network/cards/?host=radicle.network",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Text Platform",
+      "Coding Platform",
+      "Source-Code Hosting"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T13:50:36.759Z"
   },
   {
     "id": "287102132",
