@@ -1380,7 +1380,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 #### Productivity Extension
 - [Cat Gatekeeper](https://chromewebstore.google.com/detail/cat-gatekeeper/elbikiflgfhjdjmficnigpeegjbhdidh) — Chrome Web Store
-- [ChatGPT Bulk Delete](https://addons.mozilla.org/en-US/firefox/addon/chatgpt-bulk-delete/?utm_source=chatgpt.com) — Firefox
+- [ChatGPT Bulk Delete](https://addons.mozilla.org/en-US/firefox/addon/chatgpt-bulk-delete/) — Firefox
 - [HumbleNewTabPage · GitHub](https://github.com/ibillingsley/HumbleNewTabPage)
 - [Improved Potato](https://chrome.google.com/webstore/detail/improved-potato/kjnippnbinaiaophckfmlbicclieefpf) — Chrome web store
 - [inbasic/bookmarks-manager · GitHub](https://github.com/inbasic/bookmarks-manager/)
@@ -1425,7 +1425,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [bengaudry/split-tabs](https://github.com/bengaudry/split-tabs)
 - [jasonlong/isometric-contributions · GitHub](https://github.com/jasonlong/isometric-contributions)
 - [mozilla/side-view](https://github.com/mozilla/side-view/) — An experiment with opening mobile views of pages in the sidebar
-- [Multi Split View](https://addons.mozilla.org/en-US/firefox/addon/multi-split-view/?utm_source=chatgpt.com) — Get this Extension for 🦊 Firefox (en-US)
+- [Multi Split View](https://addons.mozilla.org/en-US/firefox/addon/multi-split-view/) — Get this Extension for 🦊 Firefox (en-US)
 
 #### YouTube Extension
 - [Anarios/return-youtube-dislike · GitHub](https://github.com/Anarios/return-youtube-dislike)

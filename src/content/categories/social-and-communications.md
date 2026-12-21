@@ -34,7 +34,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Stack](https://stack-auth.com/)
 - [Tofu Authenticator for iOS](https://tofuauth.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/iKenndac/Tofu)
 - [Utilities / Keysmith · GitLab](https://invent.kde.org/utilities/keysmith)
-- [winauth/winauth · GitHub](https://github.com/winauth/winauth?utm_source=chatgpt.com)
+- [winauth/winauth · GitHub](https://github.com/winauth/winauth)
 - [World / Authenticator · GitLab](https://gitlab.gnome.org/World/Authenticator)
 - [X1nto/Mauth · GotHub](https://github.com/X1nto/Mauth)
 - [Yubico Authenticator](https://www.yubico.com/products/yubico-authenticator/)
@@ -237,7 +237,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Subtitle Downloader](https://www.vidpaw.com/subtitle-downloader)
 - [TokScript](https://tokscript.com/) — Video Transcript Downloader for TikTok, Reels & Shorts Transcripts Instantly
 - [Your subtitle](https://www.yousubtitles.com/)
-- [YouTube Live Stream Transcript](https://transcript-yt.com/youtube-live-stream-transcript?utm_source=chatgpt.com)
+- [YouTube Live Stream Transcript](https://transcript-yt.com/youtube-live-stream-transcript)
 - [YouTube Transcript](https://www.youtube-transcript.io/)
 
 #### Image dl

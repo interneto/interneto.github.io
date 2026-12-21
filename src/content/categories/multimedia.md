@@ -13,7 +13,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Audio Computing
 - [BetterAudio](https://betteraudio.pro/) — Master your Mac's Audio
 - [Bland AI](https://www.bland.ai/) — Automate Phone Calls with Conversational AI for Enterprises
-- [deezer/spleeter](https://github.com/deezer/spleeter?utm_source=chatgpt.com) — Deezer source separation library including pretrained models
+- [deezer/spleeter](https://github.com/deezer/spleeter) — Deezer source separation library including pretrained models
 - [gaheldev/Millisecond](https://github.com/gaheldev/Millisecond) — Optimize your Linux system for low latency audio
 - [MelogenAI](https://melogenai.com/es) — Convert Sheet Music to Midi Online with Ai
 - [open-mmlab/Amphion](https://github.com/open-mmlab/Amphion) — Amphion (/æmˈfaɪən/) is a toolkit for Audio, Music, and Speech Generation. Its purpose is to support reproducible research and help junior researchers and engineers get started in the field of audio, music, and speech generation research and development.
@@ -204,7 +204,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Notevibes](https://notevibes.com/)
 - [numediart/MBROLA](https://github.com/numediart/MBROLA) — speech synthesizer based on the concatenation of diphones
 - [NVIDIA PersonaPlex](https://research.nvidia.com/labs/adlr/personaplex/) — Natural Conversational AI With Any Role and Voice - NVIDIA ADLR
-- [Otosaku/OtosakuTTS-iOS · GitHub](https://github.com/Otosaku/OtosakuTTS-iOS?utm_source=chatgpt.com)
+- [Otosaku/OtosakuTTS-iOS · GitHub](https://github.com/Otosaku/OtosakuTTS-iOS)
 - [Piper Voice Samples](https://rhasspy.github.io/piper-samples/)
 - [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) — Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
 - [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) — SoTA open-source TTS
@@ -227,7 +227,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) — PersonaPlex code.
 - [Open Voices](https://www.openvoiceos.org/)
 - [ProperCode/Work-by-Speech](https://github.com/ProperCode/Work-by-Speech?tab=readme-ov-file) — Windows app which allows efficient work on a computer by speech alone.
-- [Switchboard](https://switchboard.audio/hub/voice-control-on-device-ai/?utm_source=chatgpt.com) — Offline Voice Control: Building a Hands-Free Mobile App with On-Device AI
+- [Switchboard](https://switchboard.audio/hub/voice-control-on-device-ai/) — Offline Voice Control: Building a Hands-Free Mobile App with On-Device AI
 - [Talon voice](https://talonvoice.com/)
 - [Voicemod](https://www.voicemod.net/)
 
@@ -302,7 +302,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Vocal & Instrumental Isolation](https://mvsep.com/en)
 - [Voice Changer](https://voicechanger.io/)
 - [Voloco](https://resonantcavity.com/) — Auto Voice Tune & Harmony
-- [vsariola/sointu](https://github.com/vsariola/sointu?utm_source=chatgpt.com) — Fork of 4klang that can target 386, amd64 and WebAssembly. Tools run on Windows, Mac & Linux
+- [vsariola/sointu](https://github.com/vsariola/sointu) — Fork of 4klang that can target 386, amd64 and WebAssembly. Tools run on Windows, Mac & Linux
 - [Wapepad](https://www.nch.com.au/wavepad/index.html) — NCH
 - [Wavacity](https://wavacity.com/) — Drake_Stafford
 - [WaveShop](http://waveshop.sourceforge.net/)
@@ -1269,7 +1269,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Blockbench](https://www.blockbench.net/)
 - [Cinema 4D](https://www.maxon.net/en/cinema-4d)
 - [Clara.io](https://clara.io/) — Online 3D Modeling, 3D Rendering, Free 3D Models
-- [Cuberta](https://cuberta.com/?utm_source=chatgpt.com)
+- [Cuberta](https://cuberta.com/)
 - [DAZ 3D](https://www.daz3d.com/home)
 - [Doktor3D](https://doktor3d.tumblr.com/)
 - [Dust3D](https://dust3d.org/)
@@ -1696,7 +1696,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Syntax Tree Generator](http://mshang.ca/syntree/)
 - [Text2MindMap](https://tobloef.com/text2mindmap/)
 - [TheBrain.com](https://www.thebrain.com/)
-- [Timelory](https://timelory.com/?utm_source=chatgpt.com) — Interactive Historical Timelines & Empire Maps
+- [Timelory](https://timelory.com/) — Interactive Historical Timelines & Empire Maps
 - [Visual Paradigm Online](https://online.visual-paradigm.com/)
 - [vym](https://sourceforge.net/projects/vym/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/insilmaril/vym) — view your mind
 - [WiseMapping](https://www.wisemapping.com/)

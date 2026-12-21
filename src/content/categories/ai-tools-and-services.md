@@ -207,7 +207,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) — MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud
 - [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) — 🎵 Control Ableton Live with Claude AI — create tracks, arrange clips & compose music via MCP
 - [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 178 tools, 36 AI skills, 55 installer packs. Local, LAN, VPS, or Comfy Cloud
-- [BANANASJIM/bitwig-agent](https://github.com/BANANASJIM/bitwig-agent?utm_source=chatgpt.com) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
+- [BANANASJIM/bitwig-agent](https://github.com/BANANASJIM/bitwig-agent) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
 - [Blender MCP](https://blendermcp.org/) — AI-Powered 3D Modeling Agent for Blender
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
 - [Claude for Creative Work \ Anthropic](https://www.anthropic.com/news/claude-for-creative-work)
@@ -1034,7 +1034,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [facebookresearch/habitat-sim · GitHub](https://github.com/facebookresearch/habitat-sim)
 - [google-deepmind/weathernext](https://github.com/google-deepmind/weathernext)
 - [MarkFzp/act-plus-plus · GitHub](https://github.com/MarkFzp/act-plus-plus)
-- [NVIDIA Omniverse Libraries](https://developer.nvidia.com/omniverse?utm_source=chatgpt.com)
+- [NVIDIA Omniverse Libraries](https://developer.nvidia.com/omniverse)
 - [PWhiddy/PokemonRedExperiments · GitHub](https://github.com/PWhiddy/PokemonRedExperiments)
 - [TencentARC/GAE-GeometricAutoEncoder](https://github.com/TencentARC/GAE-GeometricAutoEncoder) — \[arxiv'26\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
 - [World Labs](https://worldlabs.ai/)

@@ -133,7 +133,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 ### Smart Device OS
 
 #### Smartphone OS
-- [Comparison of mobile operating systems](https://handwiki.org/wiki/Software%3AComparison_of_mobile_operating_systems?utm_source=chatgpt.com) — HandWiki
+- [Comparison of mobile operating systems](https://handwiki.org/wiki/Software%3AComparison_of_mobile_operating_systems) — HandWiki
 - [HarmonyOS](https://www.harmonyos.com/en/)
 - [OpenHarmony](https://openharmony.cn/)
 

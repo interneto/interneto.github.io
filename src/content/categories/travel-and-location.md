@@ -36,7 +36,7 @@ description: Maps, weather, travel agencies, and flights
 - [shokiami/GeoKnowr · GitHub](https://github.com/shokiami/GeoKnowr)
 - [Stelath/geoguessr-ai · GitHub](https://github.com/Stelath/geoguessr-ai)
 - [ulogger-android · GitHub](https://github.com/bfabiszewski/ulogger-android)
-- [VLMs as GeoGuessr Masters—Exceptional Performance, Hidden Biases, and Privacy Risks Mind the Photos You Post](https://arxiv.org/html/2502.11163v1?utm_source=chatgpt.com) — AI Knows Where You Are!
+- [VLMs as GeoGuessr Masters—Exceptional Performance, Hidden Biases, and Privacy Risks Mind the Photos You Post](https://arxiv.org/html/2502.11163v1) — AI Knows Where You Are!
 
 ### GPS App
 - [ALTLAS](https://altlas-app.com/) — GPS Trails
@@ -196,7 +196,7 @@ description: Maps, weather, travel agencies, and flights
 - [Best of History Web Sites](http://besthistorysites.net/)
 - [Boston Rare Maps](https://bostonraremaps.com/)
 - [GeaCron](http://geacron.com/home-es)
-- [GeaCron](http://geacron.com/home-en/?utm_source=chatgpt.com) — World History Maps & Timelines
+- [GeaCron](http://geacron.com/home-en/) — World History Maps & Timelines
 - [Globe of History](https://www.globeofhistory.com/) — Interactive Historical Events Map
 - [HistoAtlas](http://histoatlas.org/)
 - [Histography](https://histography.io/) — Timeline of History
