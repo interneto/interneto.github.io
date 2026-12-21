@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2874
+**Total Bookmarks:** 2875
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -1360,6 +1360,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Forget-me-not · GitHub](https://github.com/Lusito/forget-me-not/)
 - [HTTPS Everywhere](https://www.eff.org/https-everywhere)
 - [Just the Browser](https://justthebrowser.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/corbindavenport/just-the-browser) — Just the Browser
+- [Just the Links](https://www.eff.org/pages/just-links) — EFF's AI Overview Blocker
 - [KeePassXC-Browser](https://addons.mozilla.org/en-US/firefox/addon/keepassxc-browser/) — Firefox
 - [kkapsner/CanvasBlocker · GitHub](https://github.com/kkapsner/CanvasBlocker/)
 - [lz233/Tarnhelm](https://github.com/lz233/Tarnhelm) — The magic to clean sharing links up

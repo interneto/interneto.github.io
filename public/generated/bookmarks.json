@@ -18101,6 +18101,23 @@
     "createdAt": "2026-03-21T02:39:59.760Z"
   },
   {
+    "id": "1973840069",
+    "title": "TryItOn | AI Virtual Try-On for Clothes, Shoes, Hair & More",
+    "url": "https://tryiton.now/",
+    "description": "TryItOn is the AI fitting room that shows how clothes, shoes, eyewear, hair and more actually look on you before you buy, anywhere you shop.",
+    "domain": "tryiton.now",
+    "cover": "https://tryiton.now/images/og_image.jpg",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Video"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T03:35:15.632Z"
+  },
+  {
     "id": "1955814274",
     "title": "tskovlund/mcp-score: MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.",
     "url": "https://github.com/tskovlund/mcp-score",
@@ -139238,6 +139255,24 @@
       "https://github.com/corbindavenport/just-the-browser"
     ],
     "createdAt": "2026-01-14T21:55:26.947Z"
+  },
+  {
+    "id": "1973838580",
+    "title": "Just the Links – EFF's AI Overview Blocker",
+    "url": "https://www.eff.org/pages/just-links",
+    "description": "Just the Links is a free browser extension that blocks AI search summaries on Google and Bing. Made by member-supported digital rights nonprofit EFF. Take back control of your search by installing",
+    "domain": "www.eff.org",
+    "cover": "https://www.eff.org/files/2026/11/25/just-the-lynx-banner-2_1.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "Browser Extension",
+      "Privacy Extension"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T03:30:33.217Z"
   },
   {
     "id": "1044025471",

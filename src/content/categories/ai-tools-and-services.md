@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 970
+**Total Bookmarks:** 971
 
 
 ## Agents & Automation
@@ -654,6 +654,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Stable Video Diffusion Online](https://stablevideo.work/) — Convert Images and Text into Videos
 - [test-time-training/ttt-video-dit · GitHub](https://github.com/test-time-training/ttt-video-dit)
 - [THUDM/CogVideo](https://github.com/THUDM/CogVideo) — text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)
+- [TryItOn](https://tryiton.now/) — AI Virtual Try-On for Clothes, Shoes, Hair & More
 - [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) — Wan: Open and Advanced Large-Scale Video Generative Models
 - [Wonder Dynamics](https://wonderdynamics.com/)
 - [Wondershare Virbo](https://virbo.wondershare.com/) — Generate Engaging AI Video in Minutes!
