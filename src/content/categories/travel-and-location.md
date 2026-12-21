@@ -5,7 +5,7 @@ description: Maps, weather, travel agencies, and flights
 
 # Travel & Location
 
-**Total Bookmarks:** 822
+**Total Bookmarks:** 823
 
 - [itinio](https://www.itinio.app/) — What to Do in Madrid & Barcelona | Best Local Routes & Food
 - [TREK](https://demo-nomad.pakulat.org/dashboard) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mauriceboe/TREK)
@@ -115,6 +115,7 @@ description: Maps, weather, travel agencies, and flights
 - [gaeaplus/gaeaplus · GItHub](https://github.com/gaeaplus/gaeaplus)
 - [GEOamongus · Mapa interactivo de ciudades de España](https://geoamongus.lovable.app/)
 - [Global Forest Watch](https://www.globalforestwatch.org/map)
+- [GLOOBR · Mapa de noticias en vivo](https://gloobr.com/)
 - [Google Earth](https://earth.google.com/web/@0,0,0a,22251752d,35y,0h,0t,0r/data=Ci4SLBIgYjczNzM1Y2E0Y2FiMTFlODhlMTU3MTM3ODRlMDYzMjMiCGxheWVyc18w) — Deep Seafloor
 - [Google Earth Timelaps](https://developers.google.com/earth-engine/timelapse/videos)
 - [Google Maps](https://www.google.com/maps/@0,0,3z)

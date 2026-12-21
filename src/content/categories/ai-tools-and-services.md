@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 967
+**Total Bookmarks:** 970
 
 
 ## Agents & Automation
@@ -222,6 +222,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [gmoddev/MusicMCP](https://github.com/gmoddev/MusicMCP) — Local-first structured music engine and MCP server for agent-controlled composition, rendering, analysis, and interchange
 - [karl-andres/fl-studio-mcp](https://github.com/karl-andres/fl-studio-mcp) — MCP Server for FL Studio
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) — WhatsApp MCP server
+- [MCP for Blender](https://www.mcp-for-blender.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ahujasid/mcp-for-blender)
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Playwright MCP server
 - [Model Context Protocol](https://modelcontextprotocol.io/extensions/overview) / [![GitHub](/img/software/apps/github.svg)](https://github.com/modelcontextprotocol/servers) — Extensions Overview
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees
@@ -276,6 +277,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [PicoClaw](https://picoclaw.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sipeed/picoclaw) — Ultra-Lightweight AI Assistant in Go for Raspberry Pi, Linux & RISC-V
 - [Sana AI](https://sana.ai/) — Meet your AI assistant for work
 - [TinyHumans](https://tinyhumans.ai/) — open source AI agents that work for you
+- [Yasine8710/orbit](https://github.com/Yasine8710/orbit) — Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.
 
 ### Skills & Plugins
 - ⭐ **[REA](https://rea.tools/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineering for Your Coding Agent
@@ -329,6 +331,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [stevekinney/agent-plugins](https://github.com/stevekinney/agent-plugins) — The Lost Gradient plugin marketplace for Claude Code and Codex
 - [teamchong/pxpipe](https://github.com/teamchong/pxpipe) — cut Fable 5 token usage by rendering text context as images
 - [text-to-cad](https://www.texttocad.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/earthtojake/text-to-cad) — Give your agent CAD superpowers
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — LIST OF ALL MY JAILBREAKS
 - [unclebob/ub-mode · GitHub](https://github.com/unclebob/ub-mode)
 - [Wondel.ai Skills](https://skills.wondel.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wondelai/skills) — 41 Business & Engineering Frameworks as AI Agent Skills

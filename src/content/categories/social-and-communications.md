@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1384
+**Total Bookmarks:** 1385
 
 
 ## 2FA
@@ -293,6 +293,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Soundcloud Downloader](https://www.soundcloudme.com/)
 - [Soundcloud To MP3](https://www.soundcloudme.com/download)
 - [SoundCloud to MP3](https://www.dltracks.com/en)
+- [SoundExplore](https://holdmynuts.github.io/) — Music Charts & Previews
 - [spotDL/spotify-downloader · GitHub](https://github.com/spotDL/spotify-downloader/)
 - [Spotify Downloader](https://spotify-downloader.com/)
 - [StreamFox](https://www.streamfox.org/) — Ultimate Lossless Music and Video Converter

@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2372
+**Total Bookmarks:** 2373
 
 
 ## Audio & Music
@@ -1305,6 +1305,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Solid Edge](https://solidedge.siemens.com/en/) — Siemens
 - [Spline](https://spline.design/) — 3D Design tool in the browser
 - [Spline](https://spline.design/hana) — 3D Design tool in the browser with real-time collaboration
+- [starfrogdev/blender-gamepad-nav](https://github.com/starfrogdev/blender-gamepad-nav) — Use your gamepad (PlayStation, Xbox, Switch, etc) to control viewport navigation in Blender
 - [TeleSculptor](https://telesculptor.org/)
 - [TinyGLB](https://tinyglb.com/) — Publish 3D models online with ease
 - [Tooll.io](http://tooll.io/)

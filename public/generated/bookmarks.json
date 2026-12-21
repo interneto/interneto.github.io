@@ -11396,6 +11396,28 @@
     "createdAt": "2024-01-12T13:33:01.407Z"
   },
   {
+    "id": "1973409901",
+    "title": "MCP for Blender",
+    "url": "https://www.mcp-for-blender.com/",
+    "description": "Open-source plugin to control Blender 3D with any LLM of your choice.",
+    "domain": "www.mcp-for-blender.com",
+    "cover": "https://www.mcp-for-blender.com/favicons/android-chrome-512x512.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ahujasid/mcp-for-blender"
+    ],
+    "createdAt": "2026-12-20T16:50:33.118Z"
+  },
+  {
     "id": "1787402515",
     "title": "MCP Market - Discover Top MCP Servers",
     "url": "https://mcpmarket.com/",
@@ -17727,6 +17749,27 @@
     "createdAt": "2026-04-16T23:19:00.601Z"
   },
   {
+    "id": "1973098158",
+    "title": "TiElixir/blender-anything",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/d63abe4e36753001d30df176cabda9dc3dcad5ee75bbd08449e5367a2045e429/TiElixir/blender-anything",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Skills & Plugins"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T14:08:52.402Z"
+  },
+  {
     "id": "517376469",
     "title": "timothybrooks/instruct-pix2pix · GitHub",
     "url": "https://github.com/timothybrooks/instruct-pix2pix",
@@ -19280,6 +19323,29 @@
     "createdAt": "2023-11-01T09:49:27.274Z"
   },
   {
+    "id": "1973825624",
+    "title": "Yasine8710/orbit: Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.",
+    "url": "https://github.com/Yasine8710/orbit",
+    "description": "Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers",
+    "domain": "github.com",
+    "cover": "https://github.com/Yasine8710/orbit/raw/main/media/readme/banner.webp",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Personal AI Assistants"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI",
+      "OS Compatibility: Windows",
+      "OS Compatibility: Linux"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T03:00:03.053Z"
+  },
+  {
     "id": "1971350550",
     "title": "yctimlin/mcp_excalidraw: MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.",
     "url": "https://github.com/yctimlin/mcp_excalidraw",
@@ -20165,6 +20231,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-24T18:16:15.215Z"
+  },
+  {
+    "id": "1973517204",
+    "title": "3Dconnexion US - SpaceMouse, CadMouse, Keyboard, Drivers",
+    "url": "https://3dconnexion.com/us/",
+    "description": "Better ergonomics and efficient 3D modeling for CAD and 3D. Discover 3Dconnexion's high-end precision devices for professionals.",
+    "domain": "3dconnexion.com",
+    "cover": "https://3dconnexion.com/wp-content/uploads/2026/06/homepage-main-teaser_solidworks-for-makers-desktop-1536x458.avif",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Hardware Company",
+      "Computer Company",
+      "Gaming Peripherals Company"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T20:03:47.295Z"
   },
   {
     "id": "565057420",
@@ -57330,6 +57416,25 @@
     "createdAt": "2021-02-15T14:00:28.000Z"
   },
   {
+    "id": "1973773707",
+    "title": "Graylark — Frontline Intelligence Systems",
+    "url": "https://graylark.com/",
+    "description": "An applied AI research lab building frontline intelligence systems for a safer world. Raven, System 01, turns low-context imagery into ranked leads for human review.",
+    "domain": "graylark.com",
+    "cover": "https://graylark.com/assets/img/og-graylark.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "AI Lab Company"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T02:50:25.184Z"
+  },
+  {
     "id": "307888511",
     "title": "Grayscale",
     "url": "https://grayscale.com/",
@@ -67075,6 +67180,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-07-22T01:37:02.169Z"
+  },
+  {
+    "id": "1973444114",
+    "title": "Keyframe Labs — Bring AI to life with lifelike, interactive avatars",
+    "url": "https://keyframelabs.com/",
+    "description": "Keyframe Labs enables anyone to bring AI to life with photoreal, conversational humans.",
+    "domain": "keyframelabs.com",
+    "cover": "https://keyframelabs.com/opengraph-image?4c8ce0e10843b5c2",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "AI Lab Company"
+    ],
+    "tags": [
+      "Software: AI"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T17:53:25.853Z"
   },
   {
     "id": "287107627",
@@ -285451,6 +285577,29 @@
     "createdAt": "2022-05-31T22:50:45.578Z"
   },
   {
+    "id": "1973516515",
+    "title": "starfrogdev/blender-gamepad-nav: Use your gamepad (PlayStation, Xbox, Switch, etc) to control viewport navigation in Blender",
+    "url": "https://github.com/starfrogdev/blender-gamepad-nav",
+    "description": "Use your gamepad (PlayStation, Xbox, Switch, etc) to control viewport navigation in Blender",
+    "domain": "github.com",
+    "cover": "https://github.com/starfrogdev/blender-gamepad-nav/raw/main/docs/demo.gif",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "3D CG",
+      "3D Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Cross-platform",
+      "Software: Extension"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-20T20:01:34.403Z"
+  },
+  {
     "id": "287101926",
     "title": "StarMaker",
     "url": "https://www.starmakerstudios.com/#/",
@@ -356324,6 +356473,31 @@
     "createdAt": "2026-04-09T20:57:45.000Z"
   },
   {
+    "id": "1973483014",
+    "title": "PaddleOCR - 文档解析与智能文字识别 | 支持API调用与MCP服务 - 飞桨星河社区",
+    "url": "https://aistudio.baidu.com/paddleocr",
+    "description": "PaddleOCR 是智能文档解析与文字识别工具，支持多语言识别与手写体识别，轻松处理 PDF、图片等格式，高效提取文字信息。提供 API 调用与 MCP 服务，助力企业与个人在办公自动化、学术研究、医疗识别、合同解析等多种场景快速落地 OCR 应用",
+    "domain": "aistudio.baidu.com",
+    "cover": "https://paddlepaddle-org-cn.cdn.bcebos.com/paddle-site-front/static/media/paddlelogo.0b483fa7.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Scanner",
+      "OCR"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Software: AI",
+      "OS Compatibility: Cross-platform",
+      "Software: Library"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/PaddlePaddle/PaddleOCR"
+    ],
+    "createdAt": "2026-12-20T18:41:17.233Z"
+  },
+  {
     "id": "287100124",
     "title": "Padlet",
     "url": "https://padlet.com/",
@@ -424573,6 +424747,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-05-21T15:17:20.550Z"
+  },
+  {
+    "id": "1973703872",
+    "title": "Manitas de bosque de invierno",
+    "url": "https://manitasdebosquedeinverno.netlify.app/",
+    "description": "Aprende manualidades y artesanía: ganchillo, punto, bordado, fieltro, piedras, muñecas, Navidad y más.",
+    "domain": "manitasdebosquedeinverno.netlify.app",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fmanitasdebosquedeinverno.netlify.app%2F",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Hobbies",
+      "Bricolage"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T00:36:06.309Z"
   },
   {
     "id": "422395999",
@@ -528567,6 +528758,24 @@
     "createdAt": "2022-02-14T21:28:52.716Z"
   },
   {
+    "id": "1973712380",
+    "title": "SoundExplore — Music Charts & Previews",
+    "url": "https://holdmynuts.github.io/",
+    "description": "Explore trending tracks, albums, and playlists with instant audio previews.",
+    "domain": "holdmynuts.github.io",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/883edf51bd4b1e702cfac513cb7037ec/250x250-000000-80-0-0.jpg",
+    "favorite": false,
+    "category": "social-and-communications",
+    "subcategory": [
+      "Download Manager",
+      "Media Downloader",
+      "Music dl"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T01:02:05.499Z"
+  },
+  {
     "id": "746094079",
     "title": "SpacebarChat - Selfhosted, secure communication that you're already familiar with",
     "url": "https://spacebar.chat/",
@@ -569867,6 +570076,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-23T18:09:52.000Z"
+  },
+  {
+    "id": "1973830388",
+    "title": "GLOOBR · Mapa de noticias en vivo",
+    "url": "https://gloobr.com/",
+    "description": "See what is happening around the world, country by country.",
+    "domain": "gloobr.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fgloobr.com%2F",
+    "favorite": false,
+    "category": "travel-and-location",
+    "subcategory": [
+      "Maps",
+      "Geographic Maps"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-21T03:11:33.944Z"
   },
   {
     "id": "482239283",

@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1239
+**Total Bookmarks:** 1240
 
 
 ## Academic Research Tools
@@ -730,6 +730,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Offline OCR](https://play.google.com/store/apps/details?id=dev.abcapps.ocr) — Image To Text - Apps on Google Play
 - [Online-OCR.net](https://www.onlineocr.net/)
 - [Online-OCR.org](https://onlineocr.org/)
+- [PaddleOCR](https://aistudio.baidu.com/paddleocr) / [![GitHub](/img/software/apps/github.svg)](https://github.com/PaddlePaddle/PaddleOCR) — 文档解析与智能文字识别 | 支持API调用与MCP服务 - 飞桨星河社区
 - [Pantherbar](https://pantherbar-app.com/)
 - [Paperfile](http://www.paperfile.net/) — Free OCR
 - [Pen to Print](https://www.pen-to-print.com/) — Handwriting to Text Online OCR
