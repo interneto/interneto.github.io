@@ -256107,6 +256107,25 @@
     "createdAt": "2022-07-23T23:05:05.823Z"
   },
   {
+    "id": "1974852059",
+    "title": "DesktopDraw – Screen Annotation Tool",
+    "url": "https://desktopdraw.com/",
+    "description": "Draw, highlight and explain over any app on Windows: Zoom, Teams, PowerPoint, OBS. Screen annotation for classes, meetings and live streams. Free 7-day trial.",
+    "domain": "desktopdraw.com",
+    "cover": "https://desktopdraw.com/files/cropped-Captura-de-pantalla-2026-10-05-122857.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Screen Annotation Tool"
+    ],
+    "tags": [
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-22T01:05:16.099Z"
+  },
+  {
     "id": "429777654",
     "title": "Desygner",
     "url": "https://desygner.com/",

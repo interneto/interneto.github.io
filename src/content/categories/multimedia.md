@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2373
+**Total Bookmarks:** 2374
 
 
 ## Audio & Music
@@ -2099,6 +2099,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [YouROK.ru](https://yourok.ru/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/YouROK/TorrServer)
 
 ### Screen Annotation Tool
+- [DesktopDraw](https://desktopdraw.com/) — Screen Annotation Tool
 - [Epic Pen](https://epicpen.com/)
 - [EpicPencil](https://www.epicpencil.es/en/) — Draw on your screen for free
 - [iRehmanAhmad/RePen](https://github.com/iRehmanAhmad/RePen)
