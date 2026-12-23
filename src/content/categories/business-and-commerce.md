@@ -5599,6 +5599,7 @@ description: Stores, marketplaces, product research, and resale
 - [Welcome to the Jungle](https://www.welcometothejungle.com/en)
 
 ### Find Job
+- ⭐ **[career-ops](https://career-ops.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/santifer/career-ops) — AI-powered job search command center
 - ⭐ **[ERASMUSINTERN](https://erasmusintern.org/traineeships)** — Internships Search
 - [80,000 Hours Job Board](https://jobs.80000hours.org/)
 - [Activa Canarias](https://activacanarias.epreselec.com/Ofertas/Ofertas.aspx)
@@ -5611,7 +5612,6 @@ description: Stores, marketplaces, product research, and resale
 - [Built In](https://builtin.com/jobs) — Jobs
 - [Cabildo Emplea](https://cabildoemplea.es/)
 - [Career Vault](https://www.careervault.io/)
-- [career-ops](https://career-ops.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/santifer/career-ops) — AI-powered job search command center
 - [Cleverism](https://www.cleverism.com/)
 - [Contratación del Estado](https://contrataciondelestado.es/wps/portal/plataforma)
 - [CORNERJOB](https://www.cornerjob.com/es)

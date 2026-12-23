@@ -35021,7 +35021,7 @@
     "description": "Open source AI-powered job search system. Runs in your CLI. CLI-agnostic, MIT, local-first.",
     "domain": "career-ops.org",
     "cover": "https://career-ops.org/opengraph-image-12gd74?e87afa5d097d9282",
-    "favorite": false,
+    "favorite": true,
     "category": "business-and-commerce",
     "subcategory": [
       "Job Portal",
@@ -35030,7 +35030,8 @@
     "tags": [
       "Software: AI",
       "Type: Open-Source",
-      "Software: CLI"
+      "Software: CLI",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/santifer/career-ops"
