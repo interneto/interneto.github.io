@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 973
+**Total Bookmarks:** 976
 
 
 ## Agents & Automation
@@ -30,6 +30,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [BCG-X-Official/agentkit · GitHub](https://github.com/BCG-X-Official/agentkit)
 - [Buzz](https://buzz.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/block/buzz) — Your people, your agents, your project — all in one place
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) — The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
+- [CLI Anything](https://clianything.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/HKUDS/CLI-Anything) — Making ALL Software Agent-Native
 - [CLI-Anything Hub](https://clianything.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/HKUDS/CLI-Anything) — Agent-Friendly CLI Registry
 - [cloudflare/computer](https://github.com/cloudflare/computer) — Give your agent a computer 👾
 - [Cognitum](https://cognitum.one/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ruvnet/ruflo) — AI Agent Platform — Seed Device, MCP Tools & Developer SDK
@@ -79,6 +80,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [OpenCLI](https://opencli.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jackwener/OpenCLI) — Turn Any Website into a CLI & Automate Chrome for AI Agents
 - [OpenSRE](https://www.opensre.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tracer-Cloud/opensre) — Open-Source AI SRE Agent Framework
 - [Orkas](https://orkas.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Orkas-AI/Orkas) — Direct your AI team by chat, and scale your business.
+- [OXIL](https://oxil.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zach0028/oxil) — Local Rust + Direct Metal 4 LLM Engine for Apple Silicon
 - [Paca](https://paca-ai.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Paca-AI/paca) — Humans and AI agents, one Scrum team
 - [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs
 - [pinchtab/pinchtab](https://github.com/pinchtab/pinchtab) — High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard.
@@ -869,6 +871,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Cotabby](https://www.cotabby.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FuJacob/cotabby) — local AI autocomplete for macOS
 - [Desert Ant Labs](https://desertant.com/) — On-device AI models and SDKs
 - [Ensu](https://ente.io/ensu/)
+- [Every Local AI](https://everylocalai.com/) — Local AI Models Ranked: Benchmarks, VRAM & GPUs
 - [fullmoon](https://fullmoon.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mainframecomputer/fullmoon-ios) — local intelligence
 - [getumbrel/llama-gpt · GitHub](https://github.com/getumbrel/llama-gpt)
 - [GitHub](https://github.com/chatboxai/chatbox) — chatbox/chatbox: User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)

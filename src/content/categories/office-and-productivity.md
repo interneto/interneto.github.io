@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1241
+**Total Bookmarks:** 1243
 
 
 ## Academic Research Tools
@@ -43,6 +43,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 ## Business Software
 - [aktive](https://www.aktive.cloud/)
+- [La Gaveta](https://lagaveta.es/) — Tu carta digital siempre al día
 - [Pallyy](https://pallyy.com/) — Social media management platform for growing brands and agencies
 
 ### Customer Relationship Management (CRM)
@@ -544,6 +545,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Google Keep](https://keep.google.com/)
 - [Google NotebookLM](https://notebooklm.google/) — Note Taking & Research Assistant Powered by AI
 - [GoogleKeep / Application · GitLab](https://gitlab.com/googlekeep-desktop/application)
+- [Granola](https://www.granola.ai/) — The AI notepad for back-to-back meetings
 - [Hyprnote](https://hyprnote.com/) — AI Notepad for Meetings
 - [Ichinichi](https://ichinichi.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/katspaugh/ichinichi) — One Note Per Day
 - [Inkdrop](https://www.inkdrop.app/) — Note-taking App with Robust Markdown Editor

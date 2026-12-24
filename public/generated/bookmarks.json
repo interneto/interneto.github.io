@@ -3484,6 +3484,25 @@
     "createdAt": "2026-02-13T23:44:41.622Z"
   },
   {
+    "id": "1976835651",
+    "title": "CLI Anything — Making ALL Software Agent-Native",
+    "url": "https://clianything.org/",
+    "description": "Open-source Claude Code plugin that auto-generates production-ready CLI interfaces for any software. 1,436 tests, 100% pass rate. Works with GIMP, Blender, LibreOffice and more.",
+    "domain": "clianything.org",
+    "cover": "http://localhost:9077/preview.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [
+      "https://github.com/HKUDS/CLI-Anything"
+    ],
+    "createdAt": "2026-12-23T17:47:51.578Z"
+  },
+  {
     "id": "1894240238",
     "title": "CLI-Anything Hub - Agent-Friendly CLI Registry",
     "url": "https://clianything.cc/",
@@ -5662,6 +5681,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-05-05T15:53:22.545Z"
+  },
+  {
+    "id": "1976910726",
+    "title": "Every Local AI - Local AI Models Ranked: Benchmarks, VRAM & GPUs",
+    "url": "https://everylocalai.com/",
+    "description": "Find every tool, model, workflow, and the hardware to run AI privately.",
+    "domain": "everylocalai.com",
+    "cover": "https://everylocalai.com/og/page/home.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Model Serving",
+      "AI Local On-Device"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-23T19:56:36.380Z"
   },
   {
     "id": "1688756879",
@@ -14337,6 +14373,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-07-14T23:09:32.343Z"
+  },
+  {
+    "id": "1976910386",
+    "title": "OXIL | Local Rust + Direct Metal 4 LLM Engine for Apple Silicon",
+    "url": "https://oxil.dev/",
+    "description": "Run Qwen4 35B at up to 4,081 tok/s prefill and 218 tok/s decode, Mistral 5 Nano (95B, 34.9 GiB FITQ), Muse Glimmer 1.5, and Qwen3 locally on your Mac up to 1M context.",
+    "domain": "oxil.dev",
+    "cover": "https://oxil.dev/og-image-v021.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/zach0028/oxil"
+    ],
+    "createdAt": "2026-12-23T19:55:30.148Z"
   },
   {
     "id": "1759106450",
@@ -262353,6 +262411,24 @@
     "createdAt": "2022-06-17T23:30:25.239Z"
   },
   {
+    "id": "1977184351",
+    "title": "grodri99/bambi: Tu propio Netflix para Android TV (NVIDIA Shield): TMDB + Torrentio + Real-Debrid, 4K HDR10/Dolby Vision, perfiles y sincronización con Trakt",
+    "url": "https://github.com/grodri99/bambi",
+    "description": "Tu propio Netflix para Android TV (NVIDIA Shield): TMDB + Torrentio + Real-Debrid, 4K HDR10/Dolby Vision, perfiles y sincronización con Trakt",
+    "domain": "github.com",
+    "cover": "https://github.com/grodri99/bambi/raw/main/docs/logo.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Client",
+      "Video Streaming App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-23T23:50:22.100Z"
+  },
+  {
     "id": "313070088",
     "title": "GroupMap",
     "url": "https://www.groupmap.com/",
@@ -349689,6 +349765,23 @@
     "createdAt": "2021-07-27T18:30:26.117Z"
   },
   {
+    "id": "1976451705",
+    "title": "Granola: The AI notepad for back-to-back meetings",
+    "url": "https://www.granola.ai/",
+    "description": "Granola is the AI notepad for people in back-to-back meetings. You jot rough notes during the meeting and Granola enhances them with context from the transcript. Granola uses your device's audio, works with Zoom, Google Meet, Teams and other meeting apps, and runs on macOS, Windows, iOS and Android.",
+    "domain": "www.granola.ai",
+    "cover": "https://www.granola.ai/og-image.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Notes & Personal Info",
+      "Note Taking Tool"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-23T10:12:36.395Z"
+  },
+  {
     "id": "313646025",
     "title": "GraphAware",
     "url": "https://www.graphaware.com/",
@@ -351952,6 +352045,22 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-03-31T20:26:27.398Z"
+  },
+  {
+    "id": "1976489023",
+    "title": "La Gaveta | Tu carta digital siempre al día",
+    "url": "https://lagaveta.es/",
+    "description": "Crea tu menú digital con códigos QR dinámicos para tus mesas. Modifica platos, precios y alérgenos en tiempo real sin descargas ni comisiones.",
+    "domain": "lagaveta.es",
+    "cover": "https://lagaveta.es/default-og.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-23T10:54:45.002Z"
   },
   {
     "id": "542032598",
