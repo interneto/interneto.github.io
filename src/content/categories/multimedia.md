@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2375
+**Total Bookmarks:** 2376
 
 
 ## Audio & Music
@@ -2078,6 +2078,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Emby](https://emby.media/)** — The open media solution
 - ⭐ **[Jellyfin](https://jellyfin.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/jellyfin/jellyfin) — The Free Software Media System
 - ⭐ **[Plex.tv](https://www.plex.tv/)** — Stream movies and TV shows
+- [Ampchor](https://ampchor.com/) — Take control of your digital media
 - [eleven-am/frames](https://github.com/Eleven-am/frames) — Frames is a modern SVOD (Streaming Video on Demand) streaming service built with React and NestJS. It allows you to stream MP4 files from virtually any provider including local storage, S3, Dropbox, Google Drive, and more.
 - [Gerbera](https://gerbera.io/)
 - [Kaleidescape](https://www.kaleidescape.com/) — The Ultimate Movie Platform

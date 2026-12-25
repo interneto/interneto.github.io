@@ -250035,6 +250035,23 @@
     "createdAt": "2022-02-20T04:45:35.647Z"
   },
   {
+    "id": "1978436261",
+    "title": "Ampchor: Take control of your digital media",
+    "url": "https://ampchor.com/",
+    "description": "Ampchor builds private apps that run on your own devices. No surveillance, no data harvesting, no cloud. Tech for the people.",
+    "domain": "ampchor.com",
+    "cover": "https://ampchor.com/og-image.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Media Server"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-25T03:29:28.609Z"
+  },
+  {
     "id": "1664937718",
     "title": "AmpliTube 5 amp simulation and guitar gear modeling software",
     "url": "https://www.ikmultimedia.com/products/amplitube5/",
