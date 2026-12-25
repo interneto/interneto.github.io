@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1243
+**Total Bookmarks:** 1244
 
 
 ## Academic Research Tools
@@ -216,6 +216,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [anuraghazra/github-readme-stats · GitHub](https://github.com/anuraghazra/github-readme-stats)
 - [cgag/loc](https://github.com/cgag/loc) — Count lines of code quickly
 - [Git History](https://githistory.xyz/)
+- [git.gp](http://git.gp/) — Race your commits
 - [github-linguist/linguist](https://github.com/github-linguist/linguist) — Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 - [github/gh-skyline · GitHub](https://github.com/github/gh-skyline)
 - [ryo-ma/github-profile-trophy · GitHub](https://github.com/ryo-ma/github-profile-trophy)

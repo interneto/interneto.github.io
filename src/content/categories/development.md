@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2877
+**Total Bookmarks:** 2878
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -127,6 +127,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [AMPL Optimization](https://ampl.com/) — Empowering Businesses and Institutions
 - [anthropics/rattle](https://github.com/anthropics/rattle)
 - [Awesome Go](https://awesome-go.com/)
+- [Blood](https://blood-lang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anomalyco/blood) — a stupidly fast language for building anything
 - [Boriel Basic](https://boriel-basic.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/boriel-basic), [![Codeberg](/img/source-hosts/codeberg.svg)](https://codeberg.org/boriel-basic)
 - [Bundler](https://bundler.io/) — Ruby app gems
 - [carbon-langguage · GitHub](https://github.com/carbon-language/carbon-lang)

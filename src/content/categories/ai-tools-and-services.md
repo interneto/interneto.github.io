@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 976
+**Total Bookmarks:** 977
 
 
 ## Agents & Automation
@@ -150,6 +150,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [OpenHands](https://openhands.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/OpenHands/OpenHands) — The Open Platform for Cloud Coding Agents
 - [Orca](https://www.onorca.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/stablyai/orca) — The Worktree IDE for Claude Code, Ghostty & AI Coding Agents
 - [Paseo](https://play.google.com/store/apps/details?id=sh.paseo) — Claude Code & Codex - Apps on Google Play
+- [Pi Roam](https://pi.dev/roam) / [![GitHub](/img/software/apps/github.svg)](https://github.com/earendil-works/pi/tree/main/apps/roam) — craft anything, with anyone, anywhere
 - [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) — The first real AI developer
 - [Qoder](https://qoder.com/) — The Agentic Coding Platform
 - [Replit Agent](https://replit.com/products/agent)

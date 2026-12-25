@@ -14751,6 +14751,28 @@
     "createdAt": "2026-05-24T13:19:21.619Z"
   },
   {
+    "id": "1977936124",
+    "title": "Pi Roam: craft anything, with anyone, anywhere",
+    "url": "https://pi.dev/roam",
+    "description": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser.",
+    "domain": "pi.dev",
+    "cover": "https://pi.dev/social.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Coding Agent"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/earendil-works/pi/tree/main/apps/roam"
+    ],
+    "createdAt": "2026-12-24T17:56:39.895Z"
+  },
+  {
     "id": "999247805",
     "title": "Pickle - Your AI body double in zoom calls",
     "url": "https://getpickle.ai/",
@@ -122911,6 +122933,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-01-03T20:14:55.000Z"
+  },
+  {
+    "id": "1977709437",
+    "title": "Blood: a stupidly fast language for building anything",
+    "url": "https://blood-lang.org/",
+    "description": "A programming language for humans.",
+    "domain": "blood-lang.org",
+    "cover": "https://blood-lang.org/og.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Computing Language",
+      "Programming Language"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/anomalyco/blood"
+    ],
+    "createdAt": "2026-12-24T13:23:04.449Z"
   },
   {
     "id": "287101283",
@@ -349073,6 +349117,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-30T12:31:42.203Z"
+  },
+  {
+    "id": "1978708064",
+    "title": "git.gp — Race your commits",
+    "url": "http://git.gp/",
+    "description": "Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend.",
+    "domain": "git.gp",
+    "cover": "https://www.git.gp/og.jpg?v=2",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Data Tools",
+      "Software Repository Visualization"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-25T12:09:36.509Z"
   },
   {
     "id": "728314730",
