@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2376
+**Total Bookmarks:** 2378
 
 
 ## Audio & Music
@@ -453,6 +453,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [AudioTube](https://apps.kde.org/audiotube/)
 - [BitChord](https://bitchord.kushagrasingh.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kushagrasinghx/BitChord) — Aesthetic Music Streaming
 - [Cider](https://cider.sh/) — FOSS Apple Music client
+- [Davidonchik/rustify · GitHub](https://github.com/Davidonchik/rustify)
 - [deep5050/radio-active](https://github.com/deep5050/radio-active)
 - [dweymouth/supersonic](https://github.com/dweymouth/supersonic) — A lightweight and full-featured cross-platform desktop client for self-hosted music servers
 - [Ernani1234/musike](https://github.com/Ernani1234/musike)
@@ -1019,6 +1020,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Bestsnip animation](https://bestsnip.com/animation)
 - [Draw Cafe](https://draw.cafe/d/OzMbHqIyooijwC8gnWYJ)
 - [GitHub](https://github.com/Catrobat/Paintroid) — Catrobat/Paintroid
+- [Hanmo 翰墨](https://hanmo.oooo.so/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CatsJuice/hanmo) — Chinese brush calligraphy on iPad
 - [Inspirograph](https://nathanfriend.io/inspirograph)
 - [ItsPaint](https://itspaintmac.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/joshlin2201/itspaint) — MS Paint for Mac, free and open source
 - [Koalas to the Max](http://www.koalastothemax.com/)

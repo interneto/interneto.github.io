@@ -2170,7 +2170,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [pseudo3dbash · GitHub](https://github.com/diejuse/pseudo3dbash)
 - [Quixel](https://quixel.com/) — 3D world-building made easy
 - [Reallusion Animation](https://www.reallusion.com/)
-- [Recast Navigation](https://recastnav.com/) — Recast Navigation
+- [Recast Navigation](https://recastnav.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/recastnavigation/recastnavigation) — Recast Navigation
 - [Redot Engine](https://www.redotengine.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Redot-Engine/redot-engine)
 - [Ren'Py](https://www.renpy.org/) — Visual Novel Engine
 - [Solar2D](https://solar2d.com/)

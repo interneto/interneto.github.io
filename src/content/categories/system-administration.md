@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1588
+**Total Bookmarks:** 1590
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -401,6 +401,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Sandboxie-Plus](https://sandboxie-plus.com/) — sandbox-based isolation software
 - [sandboxie-plus/Sandboxie](https://github.com/sandboxie-plus/Sandboxie) — Sandboxie Plus & Classic
 - [SmartOS container](https://www.joyent.com/smartos)
+- [storytold/boxcraft · GitHub](https://github.com/storytold/boxcraft)
 - [tobimensch/aqemu · GitHub](https://github.com/tobimensch/aqemu)
 - [tteck/Proxmox · GitHub](https://github.com/tteck/Proxmox)
 - [UTM](https://getutm.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/utmapp/UTM)
@@ -942,6 +943,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [PRTG Network Monitor](https://www.paessler.com/prtg) — All-in-One Network Monitoring Software
 - [pucherot/Pi.Alert · GitHub](https://github.com/pucherot/Pi.Alert)
 - [SimpleWall](https://www.henrypp.org/product/simplewall) — HeryPP
+- [Skydive](https://skydive.network/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/skydive-project/skydive) — Real-time network analyzer
 - [Sniffnet](https://sniffnet.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GyulyVGC/sniffnet) — comfortably monitor your Internet traffic
 - [SoftPerfect](https://www.softperfect.com/) — system and network management software
 - [Suricata.io](https://suricata.io/)

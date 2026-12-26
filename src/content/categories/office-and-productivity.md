@@ -607,7 +607,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Office / KleverNotes · GitLab](https://invent.kde.org/office/klevernotes)
 - [Omi AI](https://www.omi.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BasedHardware/omi) — note taking app recorder for voice to notes transcription
 - [Open Notebook](https://www.open-notebook.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lfnovo/open-notebook)
-- [Opensidian](https://opensidian.org/) — open-source, vault-compatible markdown notes app
+- [Opensidian](https://opensidian.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jpzk/opensidian) — open-source, vault-compatible markdown notes app
 - [Org preview HTML · GitHub](https://github.com/jakebox/org-preview-html/)
 - [Orgmode.nvim](https://nvim-orgmode.github.io/)
 - [Orgzly](http://www.orgzly.com/)

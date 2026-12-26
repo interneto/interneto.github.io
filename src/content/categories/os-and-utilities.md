@@ -1100,7 +1100,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [jbuchermn/newm · GitHub](https://github.com/jbuchermn/newm)
 - [kiwmi · GitHub](https://github.com/buffet/kiwmi)
 - [KWin/Wayland](https://community.kde.org/KWin/Wayland)
-- [labwc](https://labwc.github.io/)
+- [labwc](https://labwc.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/labwc/labwc)
 - [labwc/labwc · GitHub](https://github.com/labwc/labwc)
 - [letoram/arcan · GitHub](https://github.com/letoram/arcan)
 - [mangowm/mango](https://github.com/mangowm/mango) — Practical and Powerful wayland compositor (dwm but wayland)
@@ -1370,7 +1370,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Rust-for-Linux/linux · GitHub](https://github.com/Rust-for-Linux/linux)
 - [The Linux Kernel documentation](https://docs.kernel.org/)
 - [torvalds/linux • GitHub](https://github.com/torvalds/linux)
-- [unkernel](https://unkernel.dev/)
+- [unkernel](https://unkernel.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pithings/unkernel)
 - [XanMod Kernel](https://xanmod.org/)
 
 ## Software-Defined Radio (SDR)

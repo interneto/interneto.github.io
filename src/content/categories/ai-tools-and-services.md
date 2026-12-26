@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 977
+**Total Bookmarks:** 978
 
 
 ## Agents & Automation
@@ -14,7 +14,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - ⭐ **[AutoGPT](https://agpt.co/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Significant-Gravitas/AutoGPT)
 - ⭐ **[AX](https://agentexecutor.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/ax)
 - ⭐ **[Blackbox](https://www.blackbox.ai/)** — The high-trust platform for frontier inference
-- ⭐ **[OpenRig](https://openrig.dev/)** — Talk to one agent. Build with a whole team.
+- ⭐ **[OpenRig](https://openrig.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/mvschwarz/openrig) — Talk to one agent. Build with a whole team.
 - ⭐ **[Paperclip](https://paperclip.ing/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/paperclipai/paperclip) — Open-source orchestration for zero-human companies
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) — Agent Substrate: the core system
 - [AgentCraft](https://www.getagentcraft.com/) — RTS interface for agent orchestration
@@ -244,7 +244,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [cpacker/MemGPT · GitHub](https://github.com/cpacker/MemGPT)
 - [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) — Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.
 - [Future-House/paper-qa](https://github.com/Future-House/paper-qa) — High accuracy RAG for answering questions from scientific documents with citations
-- [Hindsight](https://hindsight.vectorize.io/)
+- [Hindsight](https://hindsight.vectorize.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hindsightai/hindsight)
 - [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) — "LightRAG: Simple and Fast Retrieval-Augmented Generation"
 - [labring/FastGPT · GitHub](https://github.com/labring/FastGPT)
 - [Letta](https://letta.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/letta-ai)
@@ -577,6 +577,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Stypox/dicio-android](https://github.com/Stypox/dicio-android) — Dicio assistant app for Android
 - [Supertone (Supertone)](https://huggingface.co/Supertone)
 - [Voice AI](https://voice.ai/) — Change your voice on the Fly
+- [VoiceStudio](https://voicestudio.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/debpalash/VoiceStudio) — Free Open-Source AI Voice Cloning & Dubbing
 - [Voyp](https://voyp.app/) — Voice Over Your Phone
 - [Web Assist](https://webassistextension.com/) — Surf the Web with just your voice
 

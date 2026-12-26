@@ -5,7 +5,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 # News & Books
 
-**Total Bookmarks:** 2569
+**Total Bookmarks:** 2570
 
 
 ## News
@@ -2649,6 +2649,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 ### Comic-Manga Reader
 - [Aniyomi](https://aniyomi.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aniyomiorg/aniyomi)
 - [BatCave.biz](https://batcave.biz/) — Comics
+- [Futon](https://futon.wtf/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AppFuton/Futon) — Manga in Your Pocket
 - [HakuNeko](https://hakuneko.download/)
 - [Houdoku](https://houdoku.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xgi/houdoku)
 - [josueBarretogit/manga-tui](https://github.com/josueBarretogit/manga-tui) — Terminal-based manga reader and downloader with image rendering support
