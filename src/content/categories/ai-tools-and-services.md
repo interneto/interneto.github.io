@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 978
+**Total Bookmarks:** 979
 
 
 ## Agents & Automation
@@ -219,6 +219,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [cloudflare/mcp-server-cloudflare · GitHub](https://github.com/cloudflare/mcp-server-cloudflare)
 - [codebase-memory-mcp](https://deusdata.github.io/codebase-memory-mcp/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DeusData/codebase-memory-mcp)
 - [codegraph](https://colbymchenry.github.io/codegraph/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/colbymchenry/codegraph/stargazers)
+- [CVE MCP Server](https://www.mahipal.engineer/CVE-MCP-Server/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mukul975/cve-mcp-server) — Live CVE, EPSS & KEV Lookup for Claude
 - [DBHub](https://dbhub.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bytebase/dbhub) — Universal database MCP. Minimal context overhead
 - [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)
 - [enuno/unifi-mcp-server](https://github.com/enuno/unifi-mcp-server) — An MCP server that leverages official UniFi API

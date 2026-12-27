@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2878
+**Total Bookmarks:** 2879
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2527,6 +2527,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [OpenVDB](https://www.openvdb.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AcademySoftwareFoundation/openvdb)
 - [Pallets Projects](https://palletsprojects.com/)
 - [pandas](https://pandas.pydata.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pandas-dev/pandas) — Python Data Analysis Library
+- [Polars](https://polars.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pola-rs/polars) — One framework for all your data processing
 - [Pooch](https://www.fatiando.org/pooch/latest/)
 - [Prism JS](https://prismjs.com/index.html)
 - [pyglet](https://pyglet.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pyglet/pyglet)

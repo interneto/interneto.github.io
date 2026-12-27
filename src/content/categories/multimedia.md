@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2378
+**Total Bookmarks:** 2379
 
 
 ## Audio & Music
@@ -807,6 +807,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [eSound Music](https://esound.app/)
 - [JoyTunes](https://www.joytunes.com/)
 - [La Touche Musicale](https://latouchemusicale.com/en/)
+- [Riff Quest](https://riff.quest/) — Free Guitar Practice App & Progress Tracker
 - [Yousician](https://yousician.com/)
 
 #### Tuner

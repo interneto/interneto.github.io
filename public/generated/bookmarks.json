@@ -4340,6 +4340,28 @@
     "createdAt": "2026-08-21T13:06:41.804Z"
   },
   {
+    "id": "1979756154",
+    "title": "CVE MCP Server: Live CVE, EPSS & KEV Lookup for Claude",
+    "url": "https://www.mahipal.engineer/CVE-MCP-Server/",
+    "description": "Production-grade MCP server with 27 security intelligence tools across 21 APIs. Real-time CVE lookup, EPSS scoring, threat intel, network analysis for Claude.",
+    "domain": "www.mahipal.engineer",
+    "cover": "https://www.mahipal.engineer/assets/og-image.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/mukul975/cve-mcp-server"
+    ],
+    "createdAt": "2026-12-26T10:24:54.162Z"
+  },
+  {
     "id": "1692837923",
     "title": "CX Enterprise Coworker | AI marketing workflow automation",
     "url": "https://business.adobe.com/products/cx-enterprise-coworker.html",
@@ -155998,6 +156020,29 @@
     "createdAt": "2026-06-05T21:52:01.853Z"
   },
   {
+    "id": "1980370193",
+    "title": "Polars: One framework for all your data processing",
+    "url": "https://polars.io/",
+    "description": "Polars is the fastest open-source DataFrame library for Python and Rust, and the framework that takes the same query from a laptop to the cloud.",
+    "domain": "polars.io",
+    "cover": "https://polars.io/share.jpg",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Library (computing)",
+      "Python Library"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: Library"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/pola-rs/polars"
+    ],
+    "createdAt": "2026-12-26T23:24:53.253Z"
+  },
+  {
     "id": "452264219",
     "title": "PolyGit",
     "url": "https://www.polygitapp.com/",
@@ -223876,6 +223921,23 @@
     "createdAt": "2020-01-19T14:31:05.000Z"
   },
   {
+    "id": "1980407890",
+    "title": "Loftia",
+    "url": "https://loftia.gg/",
+    "description": "Welcome to Loftia - a cozy, solarpunk MMO game about working to build a better, more sustainable world - together.",
+    "domain": "loftia.gg",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Floftia.gg%2F",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-26T23:50:47.360Z"
+  },
+  {
     "id": "1946839840",
     "title": "Lollop",
     "url": "https://lollop.io/",
@@ -282009,6 +282071,30 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-11-10T00:30:17.215Z"
+  },
+  {
+    "id": "1980147481",
+    "title": "Riff Quest - Free Guitar Practice App & Progress Tracker",
+    "url": "https://riff.quest/",
+    "description": "The free guitar practice tracker that turns random sessions into visible progress. Track songs, skills, and streaks without the stress.",
+    "domain": "riff.quest",
+    "cover": "https://riff.quest/promo.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Music Tool App"
+    ],
+    "tags": [
+      "OS Compatibility: web app",
+      "OS Compatibility: Windows",
+      "OS Compatibility: macOS",
+      "OS Compatibility: Linux",
+      "Monetization: Free"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-26T19:31:29.469Z"
   },
   {
     "id": "437725653",
@@ -344072,9 +344158,13 @@
       "Note Taking Tool"
     ],
     "tags": [
-      "Software: PKM"
+      "Software: PKM",
+      "Source Code: GitHub",
+      "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/andreafeccomandi/bibisco"
+    ],
     "createdAt": "2023-09-18T13:52:19.085Z"
   },
   {
@@ -350289,6 +350379,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-08-03T18:53:37.110Z"
+  },
+  {
+    "id": "1980721074",
+    "title": "HeyPuter/everything · GitHub",
+    "url": "https://github.com/HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1417456983/5c0a81d9-f7dd-47d5-aaf1-e55aca876fea",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T09:08:49.869Z"
   },
   {
     "id": "1562659309",
@@ -478922,6 +479029,27 @@
     "createdAt": "2022-07-29T22:18:21.857Z"
   },
   {
+    "id": "1980134776",
+    "title": "Ayoub-Yone/Lucent-Obsidian: Glass bar that replaces the Windows 10/11 taskbar. Native Rust, no WebView.",
+    "url": "https://github.com/Ayoub-Yone/Lucent-Obsidian",
+    "description": "Glass bar that replaces the Windows 10/11 taskbar. Native Rust, no WebView",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/2a83d86a011f8a816d6237ab12282202fdf2f78f9e598e1c449b6933a21c382d/Ayoub-Yone/Lucent-Obsidian",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "Bar Manager"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-26T19:01:58.282Z"
+  },
+  {
     "id": "807631739",
     "title": "Azure RTOS Is Now Eclipse ThreadX | The Eclipse Foundation",
     "url": "https://threadx.io/",
@@ -491314,6 +491442,33 @@
     "createdAt": "2023-01-19T17:36:10.077Z"
   },
   {
+    "id": "1980310663",
+    "title": "My PC My Software",
+    "url": "https://mypcmysoftware.com/",
+    "description": "Quería construir software, pero no sabía qué. ¿Y por qué no todo? Empecé con Arch Linux y un escritorio casi vacío.",
+    "domain": "mypcmysoftware.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fmypcmysoftware.com%2F",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "Unix-Like",
+      "Linux-Based",
+      "Arch-Based"
+    ],
+    "tags": [
+      "OS: Linux-based",
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/javicordero"
+    ],
+    "createdAt": "2026-12-26T21:52:11.701Z"
+  },
+  {
     "id": "1305668521",
     "title": "MyNode",
     "url": "https://mynodebtc.com/",
@@ -495275,6 +495430,33 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-23T15:44:40.397Z"
+  },
+  {
+    "id": "1979455524",
+    "title": "Quantum Linux 2.7 «Pulsar» · Como Windows, pero mejor",
+    "url": "https://quantumlinux-arch.github.io/",
+    "description": "Como Windows, pero mejor. Hecho con la comunidad. Gratis y sin anuncios.",
+    "domain": "quantumlinux-arch.github.io",
+    "cover": "https://quantumlinux-arch.github.io/assets/og.jpg",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "Unix-Like",
+      "Linux-Based",
+      "Arch-Based"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS: Linux-based"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/QuantumLinux-arch"
+    ],
+    "createdAt": "2026-12-26T02:29:59.087Z"
   },
   {
     "id": "287102891",
@@ -537563,6 +537745,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-15T16:26:53.737Z"
+  },
+  {
+    "id": "1979960563",
+    "title": "App Marketing for iOS & Android: ASO, Keywords & Growth",
+    "url": "https://reachfront.ai/",
+    "description": "ReachFront is app marketing for iOS and Android. Find people asking for your app on Reddit & X and climb App Store & Google Play rankings. 7-day free trial.",
+    "domain": "reachfront.ai",
+    "cover": "https://reachfront.ai/opengraph-image",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Web Server Panel",
+      "Marketing Account"
+    ],
+    "tags": [
+      "Monetization: Subscription"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-26T15:26:39.830Z"
   },
   {
     "id": "838473810",

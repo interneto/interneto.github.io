@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1283
+**Total Bookmarks:** 1286
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -455,6 +455,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Manjaro Linux](https://sourceforge.net/projects/manjarolinux/) — SourceForge
 - [Maze Linux](https://mazelinux.berkkucukk.com.tr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/berk-kucuk/Maze-Linux) — Arch, hardened and ready
 - [METIS Linux](https://metislinux.org/)
+- [My PC My Software](https://mypcmysoftware.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/javicordero)
 - [Nyarch Linux](https://nyarchlinux.moe/)
 - [Obarun](https://web.obarun.org/index.php)
 - [Omarchy](https://omarchy.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/basecamp/omarchy)
@@ -463,6 +464,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Peux OS](https://peux-os.netlify.app/)
 - [PuppyRus Linux](https://wiki.puppyrus.org/start)
 - [PuppyRus.org](https://puppyrus.org/)
+- [Quantum Linux 2.7 «Pulsar» · Como Windows, pero mejor](https://quantumlinux-arch.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/QuantumLinux-arch)
 - [RebornOS](https://rebornos.org/)
 - [RebornOS](https://sourceforge.net/projects/rebornos/) — SourceForge
 - [Revenge OS](http://revengeos.weebly.com/)
@@ -994,6 +996,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [WebCatalog](https://webcatalog.io/en) — Software for managing apps and accounts
 
 #### Bar Manager
+- [Ayoub-Yone/Lucent-Obsidian](https://github.com/Ayoub-Yone/Lucent-Obsidian) — Glass bar that replaces the Windows 10/11 taskbar. Native Rust, no WebView.
 - [Bartender](https://www.macbartender.com/)
 - [DarkBar · GitHub](https://github.com/bluesabre/darkbar)
 - [DockFix](https://www.dockfix.app/) — Reimagine your macOS Dock

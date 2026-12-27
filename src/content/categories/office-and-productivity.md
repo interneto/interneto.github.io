@@ -5,8 +5,9 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1244
+**Total Bookmarks:** 1245
 
+- [HeyPuter/everything · GitHub](https://github.com/HeyPuter/everything)
 
 ## Academic Research Tools
 
@@ -507,7 +508,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Bamboo Paper](https://www.wacom.com/en-us/products/apps-services/bamboo-paper) — Wacom
 - [Bear App](https://bear.app/)
 - [Best Notes App](https://getupnote.com/) — Write and Organize with UpNote
-- [bibisco](https://bibisco.com/) — Novel Writing Software for Writers
+- [bibisco](https://bibisco.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/andreafeccomandi/bibisco) — Novel Writing Software for Writers
 - [blackhole89/notekit · GitHub](https://github.com/blackhole89/notekit)
 - [Boost Note](https://boostnote.io/)
 - [Brainio](https://brainio.com/#/)

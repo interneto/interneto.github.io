@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 819
+**Total Bookmarks:** 820
 
 
 ## Games
@@ -490,6 +490,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Light No Fire](https://lightnofire.com/) — a fantasy game from the makers of No Man’s Sky
 - [Limitless Flight](https://www.limitlessflight.com/) — Hyperreal Wingsuit Simulator
 - [Lincity](https://lincity.sourceforge.net/) — A City Simulation Game
+- [Loftia](https://loftia.gg/)
 - [Microsoft Flight Simulator](https://www.flightsimulator.com/)
 - [Minetest](https://www.minetest.net/) — Open source voxel game engine
 - [MIRA](https://mira-wm.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mira-wm/mira)
