@@ -4,7 +4,8 @@
 //   pnpm db:push plan.json            show what would change; sends nothing
 //   pnpm db:push plan.json --apply    send it, then `pnpm db:mirror` and verify
 //
-// Plan format: scripts/db/lib/push-plan.js (move, title, note, tags, favorite).
+// Plan format: scripts/db/lib/push-plan.js (move, link, title, note, tags, favorite).
+// Before sending, --apply saves data/proposals/<time>-undo.plan.json, itself a plan for db:push.
 // Writes go through Raindrop's MCP `update_bookmarks` tool, which cannot delete or merge.
 // Needs RAINDROP_TOKEN.
 
@@ -14,7 +15,7 @@ import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { DatabaseSync } from 'node:sqlite'
 import { createMcpClient, requireToken, sleep } from './lib/raindrop-api.js'
-import { describe, toCalls, validatePlan, verify } from './lib/push-plan.js'
+import { describe, toCalls, undoPlan, validatePlan, verify } from './lib/push-plan.js'
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url))
 const DB_PATH = path.resolve(SCRIPT_DIR, '../../data/raindrop.db')
@@ -48,6 +49,7 @@ const calls = toCalls(ops)
 const total = ops.reduce((sum, op) => sum + op.bookmark_ids.length, 0)
 console.log(`📝 ${ops.length} operation(s), ${total} bookmark update(s), ${calls.length} call(s):`)
 for (const op of ops) console.log(`   - ${describe(db, op)}`)
+const undo = undoPlan(db, ops)
 db.close()
 
 if (!apply) {
@@ -56,6 +58,10 @@ if (!apply) {
 }
 
 const callTool = createMcpClient(requireToken())
+const undoPath = path.resolve(SCRIPT_DIR, `../../data/proposals/${new Date().toISOString().replace(/[:.]/g, '-')}-undo.plan.json`)
+fs.mkdirSync(path.dirname(undoPath), { recursive: true })
+fs.writeFileSync(undoPath, JSON.stringify(undo, null, 2))
+console.log(`↩️  Old values saved in ${undoPath}`)
 let updated = 0
 let failed = false
 for (const [i, args] of calls.entries()) {

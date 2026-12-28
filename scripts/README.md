@@ -235,14 +235,15 @@ Raindrop stays the source of truth. The working loop is:
 1. `pnpm db:mirror` to bring the mirror up to date.
 2. Query the mirror and write a plan: a JSON array of operations in the shape of
    the MCP `update_bookmarks` tool (`bookmark_ids` plus any of `collection_id`,
-   `title`, `note`, `tags: { add, remove }`, `favorite`):
+   `link` (one bookmark per operation), `title`, `note`, `tags: { add, remove }`, `favorite`):
 
    ```json
    [{ "bookmark_ids": [1932154497, 1932151601], "collection_id": 66230045 },
     { "bookmark_ids": [1930784160], "note": "Source-code: https://github.com/a/b", "tags": { "add": ["Type: Open-Source"] } }]
    ```
 
-3. `pnpm db:push plan.json` to review it, then again with `--apply`.
+3. `pnpm db:push plan.json` to review it, then again with `--apply`. Before sending, `--apply`
+   saves the old values in `data/proposals/<time>-undo.plan.json`; push that file to undo.
 4. `pnpm db:pull` (or the daily workflow) regenerates the site's Markdown from Raindrop.
 
 `db:push` refuses the whole plan, sending nothing, if any operation names an unknown

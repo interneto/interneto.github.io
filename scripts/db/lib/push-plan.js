@@ -2,12 +2,14 @@
 //   [{ "bookmark_ids": [1, 2], "collection_id": 123 },
 //    { "bookmark_ids": [3], "note": "Source-code: https://github.com/a/b", "tags": { "add": ["x"], "remove": ["y"] } }]
 // Validated against the local mirror before anything is sent. Nothing here can delete.
+// `link` changes one bookmark per operation; undoPlan() records the old values first.
 
-const FIELDS = ['bookmark_ids', 'collection_id', 'title', 'note', 'tags', 'favorite']
+const FIELDS = ['bookmark_ids', 'collection_id', 'link', 'title', 'note', 'tags', 'favorite']
 export const MAX_IDS_PER_CALL = 150 // MCP update_bookmarks limit
 const OFF_LIMITS_ROOT = '!nfo' // the other off-limits root, ".", is not in the mirror at all
 
 const isId = (v) => Number.isSafeInteger(v) && v !== 0
+const isUrl = (v) => typeof v === 'string' && /^https?:\/\/[^\s]+$/i.test(v)
 const strings = (v) => Array.isArray(v) && v.every((s) => typeof s === 'string' && s.trim())
 
 /** Returns { ops, errors }. ops are the plan's operations, checked against `db`; errors are human-readable. */
@@ -38,6 +40,10 @@ export function validatePlan(db, plan) {
       if (!c) errors.push(`${at}: collection_id ${op.collection_id} is not a collection in the local mirror`)
       else if (offLimits(c.path)) errors.push(`${at}: collection ${op.collection_id} is under the off-limits root ${OFF_LIMITS_ROOT}`)
     }
+    if ('link' in op) {
+      if (!isUrl(op.link)) errors.push(`${at}: link must be an http(s) URL`)
+      if (op.bookmark_ids.length > 1) errors.push(`${at}: link changes one bookmark per operation`)
+    }
     if ('title' in op && (typeof op.title !== 'string' || !op.title.trim() || op.title.length > 1000)) errors.push(`${at}: title must be 1-1000 characters`)
     if ('note' in op && (typeof op.note !== 'string' || op.note.length > 10000)) errors.push(`${at}: note must be a string of at most 10000 characters`)
     if ('favorite' in op && typeof op.favorite !== 'boolean') errors.push(`${at}: favorite must be true or false`)
@@ -66,6 +72,7 @@ export function toCalls(ops) {
 export function describe(db, op) {
   const parts = []
   if ('collection_id' in op) parts.push(`move to "${db.prepare('SELECT path FROM collections WHERE id = ?').get(op.collection_id).path}"`)
+  if ('link' in op) parts.push(`link ${db.prepare('SELECT link FROM raindrops WHERE id = ?').get(op.bookmark_ids[0]).link} -> ${op.link}`)
   if ('title' in op) parts.push(`title -> "${op.title}"`)
   if ('note' in op) parts.push(op.note ? `note -> "${op.note.slice(0, 80)}${op.note.length > 80 ? '…' : ''}"` : 'clear note')
   if (op.tags?.add?.length) parts.push(`add tags ${op.tags.add.join(', ')}`)
@@ -76,9 +83,33 @@ export function describe(db, op) {
   return `${op.bookmark_ids.length} bookmark(s): ${parts.join('; ')}  [${titles.map((t) => String(t).slice(0, 40)).join(' | ')}${more}]`
 }
 
+/** A plan that puts back what `ops` is about to overwrite, read from the mirror before sending. */
+export function undoPlan(db, ops) {
+  const row = db.prepare('SELECT collection_id, link, title, note, important FROM raindrops WHERE id = ?')
+  const hasTag = db.prepare('SELECT 1 FROM raindrop_tags WHERE raindrop_id = ? AND tag = ?')
+  const undo = []
+  for (const op of ops) {
+    for (const id of op.bookmark_ids) {
+      const r = row.get(id)
+      const back = { bookmark_ids: [id] }
+      if ('collection_id' in op) back.collection_id = r.collection_id
+      if ('link' in op) back.link = r.link
+      if ('title' in op && r.title?.trim()) back.title = r.title
+      if ('note' in op) back.note = r.note ?? ''
+      if ('favorite' in op) back.favorite = Boolean(r.important)
+      const remove = (op.tags?.add ?? []).filter((t) => !hasTag.get(id, t))
+      const add = (op.tags?.remove ?? []).filter((t) => hasTag.get(id, t))
+      if (add.length || remove.length) back.tags = { ...(add.length && { add }), ...(remove.length && { remove }) }
+      if (Object.keys(back).length > 1) undo.push(back)
+    }
+  }
+  // Newest change first, so a bookmark named by two operations ends on its oldest value.
+  return undo.reverse()
+}
+
 /** After pulling: bookmarks whose local row does not show the change that was sent. */
 export function verify(db, ops) {
-  const row = db.prepare('SELECT collection_id, title, note, important FROM raindrops WHERE id = ?')
+  const row = db.prepare('SELECT collection_id, link, title, note, important FROM raindrops WHERE id = ?')
   const hasTag = db.prepare('SELECT 1 FROM raindrop_tags WHERE raindrop_id = ? AND tag = ?')
   const problems = []
   for (const op of ops) {
@@ -88,6 +119,7 @@ export function verify(db, ops) {
       if (!r) bad.push('not in the mirror any more')
       else {
         if ('collection_id' in op && r.collection_id !== op.collection_id) bad.push(`collection is ${r.collection_id}`)
+        if ('link' in op && r.link !== op.link) bad.push(`link is ${r.link}`)
         if ('title' in op && r.title !== op.title) bad.push('title differs')
         if ('note' in op && (r.note ?? '') !== op.note) bad.push('note differs')
         if ('favorite' in op && Boolean(r.important) !== op.favorite) bad.push('favorite differs')

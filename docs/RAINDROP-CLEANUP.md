@@ -1,7 +1,7 @@
 # Raindrop cleanup — runbook
 
 > **Status**: Active. Classification system defined (this doc). Every branch has had a first pass: all 19 `Apps & Services` categories, all of `Society`, and all of `Saved` (`Content`, `Creator`, `Places`, `Upload`). `Saved > Content > Source-Code > App Repository` (1,985 repos on 2026-11-17) has been fully worked through: repos whose app page is bookmarked became a `Source-code:` note on that page, the rest were classified by topic, and the empty collection now sits under `REVIEW`. Optional later work: a second, deeper content-reading pass on the large branches, and `Office & Productivity` (22 children) is still above target by design. Day-to-day: classify `Unsorted` (`pnpm db:classify` proposes a plan and a report to review first, see "Semantic search and Unsorted classifier" in `scripts/README.md`), then the scheduled sync publishes it. Progress is in [`RAINDROP-LOG.md`](./RAINDROP-LOG.md).
-> **Last updated**: 2026-11-17
+> **Last updated**: 2026-12-28
 > **Audience**: the maintainer and any Claude Code session continuing this work. Read this file first; it is meant to be enough to resume without the original conversation.
 > **Related**: [`TAXONOMY.md`](./TAXONOMY.md) (the 19 fixed content categories), [`ROADMAP.md`](./ROADMAP.md), `scripts/README.md` (CSV → Markdown pipeline).
 >
@@ -19,8 +19,8 @@ From the maintainer, override any convenience:
 2. ~~Never create anything net-new~~ — **superseded 2026-09-22**: creating collections (and bookmarks) is now allowed. `REVIEW` and `TEST` were the original pre-existing utility folders, created by hand by the maintainer before this changed.
 3. Allowed operations: **rename** a collection, **reparent** a collection (group it under an existing one, or under a newly created one), **move** a bookmark to a collection, **create** a collection (e.g. a new umbrella/grouping folder) when grouping calls for one that doesn't exist yet — prefer reusing or reparenting under an existing collection first (rule 4/5 in the classification system below), create only when no existing one fits.
 4. **Merging is allowed as long as nothing is deleted**: consolidating means moving every bookmark out of the redundant collection into the target — never `merge_collections`, which deletes the source collections. **Standing rule, 2026-09-22: every merge always leaves its source collection empty (0 links) — that's expected, not a mistake, since deleting it is still forbidden. Reparent that now-empty shell under `REVIEW` in the same batch, immediately after the merge, rather than waiting for a separate sweep.** A rename never does this (same collection, same links, just relabeled) — only merges need this step.
-5. ~~Not allowed on bookmarks: changing title, link, note, tags or metadata~~ — **superseded 2026-09-22**: editing a bookmark's link (or other fields) is allowed, but should be rare, only for clearly necessary cases (e.g. a broken or demonstrably wrong link found while reclassifying) — verify the replacement before applying (fetch/curl it, don't guess from memory) and note it in the progress log. The default is still: only the collection changes. Reclassification is the job; fixing bookmark content is the rare exception, not a parallel task.
-6. Anything uncertain, or without a good home, goes to `REVIEW`. The maintainer decides later.
+5. Bookmark edits (link, note, tags) are allowed where a rule here calls for them: a web page becoming the main link of a repo (see "Source-code repositories"), or a broken or wrong link. Verify the new link before applying, and send it with `pnpm db:push`, which saves the old values in an undo plan.
+6. **Doubts stay in `Unsorted`, with a comment** (2026-12-28; replaces "send them to `REVIEW`"). Append the doubt to the note, never overwrite what is there. A bookmark that is already filed stays where it is and is listed in the report. `REVIEW` is for the maintainer alone to look at, and they delete it once it is clean: if it does not exist, do not recreate it; list what would have gone there.
 7. Empty (orphan) collections are never removed by Claude. They are left in place or moved under `REVIEW`; the maintainer deletes them in the Raindrop app if they choose to.
 8. Verify before claiming: after every rename/move batch, re-fetch the affected collections/bookmarks and confirm the change stuck before reporting it done.
 
@@ -41,12 +41,16 @@ If this deny file is missing on a machine, recreate it before touching Raindrop.
 
 ## Setup
 
+The account is **Pro** (2026-12-28): MCP search (semantic and full text) and `find_misplaced_bookmarks` / `find_mistagged_bookmarks` work. `find_misplaced_bookmarks` gives false positives: read before moving.
+
+The claude.ai connector names its tools `mcp__claude_ai_Raindrop_io__*`, so its `delete_bookmarks`, `delete_collections` and `merge_collections` need their own deny entries, next to the `mcp__raindrop__*` ones.
+
 - **MCP server**: official Raindrop server, `https://api.raindrop.io/rest/v2/ai/mcp` (OAuth, dynamic client registration, scopes `read`/`write`).
   - Add: `claude mcp add --transport http raindrop https://api.raindrop.io/rest/v2/ai/mcp`
   - Authenticate: `/mcp` in an interactive session → raindrop → Authenticate. Reconnect or restart so tools load.
 - **Tools available under the deny list**: `find_collections`, `find_bookmarks`, `find_misplaced_bookmarks`, `find_mistagged_bookmarks`, `fetch_current_user`, `search_help_docs`, `fetch_bookmark_content`, `update_collections` (rename, reparent), `update_bookmarks` (move only — never change title/link/note/tags).
 - **Gotchas**:
-  - `find_collections` with no arguments returns the whole library (~386k characters) — too large for the chat; the harness saves it to a file. Copy it to `links/snapshot/collections.raw.json` and process with a script; don't read it into context directly. Its `search` param is Pro-only (fails on this account).
+  - `find_collections` with no arguments returns the whole library (~386k characters) — too large for the chat; the harness saves it to a file. Copy it to `links/snapshot/collections.raw.json` and process with a script; don't read it into context directly.
   - `find_bookmarks` returns at most 150 per call; page or filter (`collection_ids`, `url_pattern`, etc.) rather than dumping everything.
   - `update_bookmarks` / `update_collections` take at most 150 ids per call. Batch by destination collection.
 - **Key ids** (verify with a fresh `find_collections` if in doubt — ids are only valid for this account): `REVIEW` = `77312734` (recreated 2026-11-17; the old `75353467` is gone), `TEST` no longer exists (gone by 2026-11-13), Unsorted = `-1`, Trash = `-99`, `Apps & Services` = `32372311`, `Saved` = `63994454`, `Society` = `19046155`.
@@ -107,11 +111,13 @@ MDL picks the tree that minimizes the sum. In practice that gives concrete, chec
 
 ### Source-code repositories
 
-There is no longer a catch-all folder for repos. A new repository bookmark is handled like this:
+There is no longer a catch-all folder for repos. Decided by the maintainer on 2026-12-28:
 
-1. If the app's own page is bookmarked, put the repo on that page's note as `Source-code: <url>` (several repos on one line, comma-separated; that is the form `extractSourceCodeUrls` reads) and move the repo bookmark to `REVIEW` for the maintainer to delete.
-2. Otherwise classify the repo by what the software does, exactly like any other bookmark.
-3. Repos that are not software (profiles, exercises, archives) follow the same rule as their content: profiles to `Society > Portfolio`, tutorials and exercises to `Saved > Content > Source-Code > Coding Content`, the rest to `REVIEW`.
+1. **If the software has a web page, the web page is the bookmark.** It is the link, and the note carries `Source-code: <url>` (several repos on one line, comma-separated; that is the form `extractSourceCodeUrls` reads).
+2. **What counts as a web page:** its own site, `.github.io` included, and normally a deployed app too, judged by quality.
+3. If the web page is not bookmarked, change the repo bookmark's link to it and put the repo in the note. If it is already bookmarked, add the note there; the repo bookmark is then a duplicate: list it for the maintainer to delete.
+4. A repo with no web page is classified by what the software does, like any other bookmark.
+5. Repos that are not software (profiles, exercises, archives) follow the rule of their content: profiles to `Society > Portfolio`, tutorials and exercises to `Saved > Content > Source-Code > Coding Content`, the rest stay where they are and are listed.
 
 ## Workflow
 

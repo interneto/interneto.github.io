@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { DatabaseSync } from 'node:sqlite'
 import { writeRaindropDb } from './raindrop-db.js'
-import { MAX_IDS_PER_CALL, toCalls, validatePlan, verify } from './push-plan.js'
+import { MAX_IDS_PER_CALL, toCalls, undoPlan, validatePlan, verify } from './push-plan.js'
 
 function mirror() {
   const db = new DatabaseSync(':memory:')
@@ -26,7 +26,8 @@ test('validatePlan refuses unknown fields, unknown ids, the off-limits root and 
   const db = mirror()
   const errors = (plan) => validatePlan(db, plan).errors.join('\n')
   assert.match(errors([]), /non-empty JSON array/)
-  assert.match(errors([{ bookmark_ids: [100], link: 'https://x' }]), /unsupported field\(s\) link/)
+  assert.match(errors([{ bookmark_ids: [100], link: 'x.dev' }]), /link must be an http/)
+  assert.match(errors([{ bookmark_ids: [100, 101], link: 'https://x.dev' }]), /one bookmark per operation/)
   assert.match(errors([{ bookmark_ids: [100], delete: true }]), /unsupported field\(s\) delete/)
   assert.match(errors([{ bookmark_ids: [999], title: 'X' }]), /999 is not in the local mirror/)
   assert.match(errors([{ bookmark_ids: [102], title: 'X' }]), /off-limits root/)
@@ -50,4 +51,12 @@ test('verify reports bookmarks that do not show the change after a pull', () => 
   const db = mirror()
   assert.deepEqual(verify(db, [{ bookmark_ids: [100], collection_id: 1, tags: { add: ['old'] } }]), [])
   assert.deepEqual(verify(db, [{ bookmark_ids: [100, 999], collection_id: 2 }]), ['100: collection is 1', '999: not in the mirror any more'])
+})
+
+test('undoPlan records the old values as a valid plan', () => {
+  const db = mirror()
+  const undo = undoPlan(db, [{ bookmark_ids: [100], link: 'https://new.dev', note: 'n', tags: { add: ['old', 'x'], remove: ['gone'] } }])
+  assert.deepEqual(undo, [{ bookmark_ids: [100], link: 'https://a.dev', note: '', tags: { remove: ['x'] } }])
+  assert.deepEqual(validatePlan(db, undo).errors, [])
+  assert.deepEqual(verify(db, [{ bookmark_ids: [100], link: 'https://new.dev' }]), ['100: link is https://a.dev'])
 })
