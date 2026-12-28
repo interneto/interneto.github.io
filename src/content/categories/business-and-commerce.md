@@ -5,7 +5,7 @@ description: Stores, marketplaces, product research, and resale
 
 # Business & Commerce
 
-**Total Bookmarks:** 5143
+**Total Bookmarks:** 5142
 
 
 ## Corporation
@@ -5629,7 +5629,7 @@ description: Stores, marketplaces, product research, and resale
 - [Indeed](https://www.indeed.com/companies) — Companies
 - [InfoConcurso](https://www.infoconcurso.com/)
 - [Infoempleo](https://www.infoempleo.com/)
-- [InfoJobs](https://www.infojobs.net/) — Bolsa de trabajo, ofertas de empleo
+- [InfoJobs](https://www.infojobs.net/ofertas-trabajo) — Bolsa de trabajo, ofertas de empleo
 - [Intesa Canarias](https://www.intesacanarias.com/)
 - [Ivalisjob](https://www.ivalisjob.es/)
 - [Job today](https://jobtoday.com/es)
@@ -5659,7 +5659,6 @@ description: Stores, marketplaces, product research, and resale
 - [remote.io](https://www.remote.io/)
 - [Robin en busca de curro](https://www.facebook.com/groups/1435355136753528/) — Facebook
 - [Salarytics](https://www.salarytics.com/)
-- [santifer/career-ops](https://github.com/santifer/career-ops/) — AI-powered job search system built on Claude Code
 - [SarkariResult](https://www.sarkariresult.com/)
 - [SimplyHired](https://www.simplyhired.com/)
 - [Snagajob](https://www.snagajob.com/)

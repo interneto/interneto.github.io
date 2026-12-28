@@ -5,7 +5,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 # News & Books
 
-**Total Bookmarks:** 2570
+**Total Bookmarks:** 2568
 
 
 ## News
@@ -2658,8 +2658,9 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Komikku · Codeberg](https://codeberg.org/valos/Komikku)
 - [Kotatsu](https://kotatsu.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KotatsuApp/Kotatsu)
 - [MangaTime](https://mangatime.net/en/) — The best mobile app to track manga
-- [mihonapp/mihon](https://github.com/mihonapp/mihon) — Free and open source manga reader for Android
+- [Mihon](https://mihon.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mihonapp/mihon)
 - [OpenComic · GitHub](https://github.com/ollm/OpenComic)
+- [Suwayomi Server](https://github.com/Suwayomi/Suwayomi-Server) — Manga reader server
 - [Tachiyomi](https://tachiyomi.org/)
 - [tachiyomi · GitHub](https://github.com/tachiyomiorg/tachiyomi)
 
@@ -2686,7 +2687,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [dstark5/Openlib · GitHub](https://github.com/dstark5/Openlib)
 - [Ebook Reader](https://icecreamapps.com/Ebook-Reader)
 - [eBoox](https://eboox.ru/en)
-- [edrlab/thorium-reader · GitHub](https://github.com/edrlab/thorium-reader)
 - [ePUB EBook Reader](https://play.google.com/store/apps/details?id=com.s2apps.reader) — Google Play
 - [EPUB File Reader](http://www.epubfilereader.com/)
 - [Epubor](https://epubor.com/)
@@ -2767,7 +2767,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Feeds Pub](https://feeds.pub/)
 - [Feedspot](https://www.feedspot.com/)
 - [FiveFilters.org](https://www.fivefilters.org/)
-- [fossar/selfoss](https://github.com/fossar/selfoss) — multipurpose rss reader
 - [FreshRSS demo](https://demo.freshrss.org/i/)
 - [Gabmus Feeds](https://gfeeds.gabmus.org/)
 - [GetStream/Winds](https://github.com/GetStream/Winds) — A Beautiful Open Source RSS & Podcast App
@@ -2812,7 +2811,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [RSS Search Hub](https://www.rsssearchhub.com/)
 - [RSSHub Docs](https://docs.rsshub.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DIYgod/RSSHub)
 - [ruby/rss](https://github.com/ruby/rss) — RSS reading and writing
-- [samuelclay/NewsBlur · GitHub](https://github.com/samuelclay/NewsBlur)
 - [Saul-Mirone/homura](https://github.com/Saul-Mirone/homura) — Homura RSS Reader
 - [selfoss](https://selfoss.aditu.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fossar/selfoss) — rss reader and multi source mashup aggregator
 - [shgysk8zer0/awesome-rss · GitHub](https://github.com/shgysk8zer0/awesome-rss)

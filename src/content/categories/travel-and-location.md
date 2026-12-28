@@ -22,6 +22,7 @@ description: Maps, weather, travel agencies, and flights
 - [Distancefromto.net](https://www.distancefromto.net/)
 - [Distancia entre dos ciudades](https://www.distanciasentreciudades.com/)
 - [Ladistancia.es](https://ladistancia.es/)
+- [Sea Distance Calculator](https://seadistancecalculator.com/)
 
 ## GPS
 
@@ -619,7 +620,7 @@ description: Maps, weather, travel agencies, and flights
 - [TouchTrails](https://www.touchtrails.com/)
 - [Trackbook](https://trackbook.com/?lat=25.165173&lng=-27.158203&z=3.00&basemap=7) — tool for your outdoors
 - [Travel Scan](https://play.google.com/store/apps/details?id=com.travelscan.app) — Trip Planner - Apps on Google Play
-- [valhalla/valhalla · GitHub](https://github.com/valhalla/valhalla)
+- [valhalla/valhalla · GitHub](https://valhalla.github.io/valhalla/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/valhalla/valhalla)
 - [ViewRanger](https://www.viewranger.com/en-gb)
 - [wanderer](https://wanderer.to/)
 - [Wanderlog travel planner](https://wanderlog.com/) — free vacation planner and itinerary app
@@ -650,7 +651,6 @@ description: Maps, weather, travel agencies, and flights
 - [Spot Azores](https://www.spotazores.com/) — Azpres webcam
 - [Webcamtaxi](https://www.webcamtaxi.com/en/)
 - [WindowSwap](https://www.window-swap.com/)
-- [WindowSwap](https://www.window-swap.com/) — Watch windows around the world
 - [Windy](https://www.windy.com/-Webcams/webcams?0.000%2C0.000%2C3=) — Webcams
 - [World Cams](https://worldcams.tv/)
 - [Yorescape](https://www.yorescape.com/)

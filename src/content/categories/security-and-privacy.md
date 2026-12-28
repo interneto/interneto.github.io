@@ -231,7 +231,7 @@ description: Password managers, cybersecurity, and web privacy
 - [mxrch/GHunt](https://github.com/mxrch/ghunt) — 🕵️‍♂️ Offensive Google framework.
 - [NexVision Web Threat Intelligence](https://www.nexvisionlab.com/) — OSINT
 - [Orodruin](https://orodruin.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Dev-next-gen/orodruin) — Open-source intelligence
-- [p1ngul1n0/blackbird](https://github.com/p1ngul1n0/blackbird) — An OSINT tool to search for accounts by username and email in social networks.
+- [p1ngul1n0/blackbird](https://p1ngul1n0.gitbook.io/blackbird/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/p1ngul1n0/blackbird) — An OSINT tool to search for accounts by username and email in social networks.
 - [Sherlock Project](https://sherlock-project.github.io/)
 - [smicallef/spiderfoot · GitHub](https://github.com/smicallef/spiderfoot)
 - [sundowndev/phoneinfoga · GitHub](https://github.com/sundowndev/phoneinfoga)
@@ -260,7 +260,7 @@ description: Password managers, cybersecurity, and web privacy
 - [MegaManSec/SSH-Snake· GitHub](https://github.com/MegaManSec/SSH-Snake)
 - [Metasploit](https://metasploit.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rapid7/metasploit-framework) — Penetration Testing Software, Pen Testing Security
 - [niwciu/ModbusSniffer](https://github.com/niwciu/ModbusSniffer) — Modbus RTU packet sniffer with GUI
-- [nmap/ncrack · GitHub](https://github.com/nmap/ncrack)
+- [nmap/ncrack · GitHub](https://nmap.org/ncrack/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nmap/ncrack)
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) — the LLM vulnerability scanner
 - [Openwall](https://www.openwall.com/)
 - [openwall/john](https://www.openwall.com/john/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/openwall/john) — John the Ripper jumbo · GitHub

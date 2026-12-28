@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1591
+**Total Bookmarks:** 1562
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -398,6 +398,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [proxmox/qemu-server · GitHub](https://github.com/proxmox/qemu-server)
 - [QEMU](https://www.qemu.org/) / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.com/qemu-project/qemu)
 - [Qt Virtual manager](https://github.com/F1ash/qt-virt-manager)
+- [Quickemu](https://github.com/quickemu-project/quickemu) — Quickly create and run virtual machines
 - [Sandboxie-Plus](https://sandboxie-plus.com/) — sandbox-based isolation software
 - [sandboxie-plus/Sandboxie](https://github.com/sandboxie-plus/Sandboxie) — Sandboxie Plus & Classic
 - [SmartOS container](https://www.joyent.com/smartos)
@@ -485,7 +486,6 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Vineyard Project](http://vineyardproject.org/)
 - [Vysp3r/ProtonPlus](https://github.com/Vysp3r/protonplus) — A modern compatibility tools manager
 - [Whisky](https://getwhisky.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Whisky-App/Whisky) — A modern Wine wrapper for macOS built with SwiftUI
-- [Whisky-App/Whisky](https://github.com/Whisky-App/Whisky) — A modern Wine wrapper for macOS built with SwiftUI
 - [WineBottler](https://winebottler.kronenberg.org/)
 - [Winetricks/winetricks · GitHub](https://github.com/Winetricks/winetricks)
 - [Winlator](https://winlator.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/brunodev85/winlator) — Android app
@@ -646,7 +646,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - ⭐ **[Docker](https://www.docker.com/)** — Accelerated Container Application Development
 - [Anbox Cloud](https://anbox-cloud.io/) — Scalable Android in the cloud
 - [anbox/anbox · GitHub](https://github.com/anbox/anbox)
-- [apple/container · GitHub](https://github.com/apple/container)
+- [apple/container · GitHub](https://apple.github.io/container/documentation/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/apple/container)
 - [Arcane](https://arcane.ofkm.dev/) — Simple and Elegant Docker Management UI
 - [astro/microvm.nix](https://github.com/astro/microvm.nix) — NixOS MicroVMs
 - [Bird's-eye view for Kubernetes](https://getseabird.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/getseabird/seabird)
@@ -654,7 +654,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [container toolbx](https://containertoolbx.org/)
 - [containerd](https://containerd.io/)
 - [Crane](https://michaelsauter.github.io/crane/)
-- [docker/compose · GitHub](https://github.com/docker/compose)
+- [docker/compose · GitHub](https://docs.docker.com/compose/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/docker/compose)
 - [Dockge](https://dockge.kuma.pet/)
 - [dokku/dokku](https://github.com/dokku/dokku) — A docker-powered PaaS that helps you build and manage the lifecycle of applications
 - [Dvlv/BoxBuddyRS](https://github.com/Dvlv/BoxBuddyRS) — A Graphical Interface for Distrobox
@@ -873,7 +873,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [UnifiedPush](https://unifiedpush.org/)
 
 #### SMTP Server
-- [axllent/mailpit · GitHub](https://github.com/axllent/mailpit)
+- [axllent/mailpit · GitHub](https://mailpit.axllent.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/axllent/mailpit)
 - [BillionMail](https://www.billionmail.com/) — An Open-Source MailServer, NewsLetter, Email Marketing
 - [ChangemakerStudios/Papercut-SMTP](https://github.com/ChangemakerStudios/Papercut-SMTP) — Papercut SMTP -- The Simple Desktop Email Server
 - [citadel.org](https://www.citadel.org/)
@@ -1230,6 +1230,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Proxyman · Debug, intercept & mock HTTP with Proxyman](https://proxyman.com/)
 - [raboof/nethogs](https://github.com/raboof/nethogs) — Linux 'net top' tool
 - [TCPDUMP & LIBPCAP](https://www.tcpdump.org/)
+- [The Zeek Network Security Monitor](https://zeek.org/)
 - [Tshark](https://tshark.dev/)
 - [VioLens](https://violens.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MarkSPowell/VioLens)
 
@@ -1499,9 +1500,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [imikado/dupotEasyFlatpak · GitHub](https://github.com/imikado/dupotEasyFlatpak)
 - [kolunmi/bazaar](https://github.com/kolunmi/bazaar) — New App Store for GNOME
 - [Manjaro/pamac · GitLab](https://gitlab.manjaro.org/applications/pamac)
-- [marticliment/UniGetUI · GitHub](https://github.com/marticliment/UniGetUI)
+- [marticliment/UniGetUI · GitHub](https://devolutions.net/unigetui/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marticliment/UniGetUI)
 - [marticliment/WingetUI · GitHub](https://github.com/marticliment/WingetUI)
-- [mijorus/gearlever](https://github.com/mijorus/gearlever) — Manage AppImages with ease 📦
 - [moson-mo/pacseek · GitHub](https://github.com/moson-mo/pacseek)
 - [NeoApplications/Neo-Store · GitHub](https://github.com/NeoApplications/Neo-Store)
 - [Obtainium](https://obtainium.imranr.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ImranR98/Obtainium)
@@ -1558,7 +1558,6 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Homebrew](https://brew.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Homebrew/brew), [![GitHub](/img/software/apps/github.svg)](https://github.com/Homebrew/homebrew-core)
 - [Keryx Project](https://launchpad.net/keryxproject) — Launchpad
 - [List of software package management systems](https://en.wikipedia.org/wiki/List_of_software_package_management_systems) — Wikipedia
-- [LykosAI/StabilityMatrix · GitHub](https://github.com/LykosAI/StabilityMatrix)
 - [MacPorts Project](https://www.macports.org/)
 - [macports/macports-ports · GitHub](https://github.com/macports/macports-ports)
 - [matlink/gplaycli](https://github.com/matlink/gplaycli) — Google Play Downloader via Command line
@@ -1599,7 +1598,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Timoni](https://timoni.sh/)
 - [topgrade-rs/topgrade](https://github.com/topgrade-rs/topgrade) — Upgrade all the things
 - [UPM](https://github.com/replit/upm) — Replit
-- [Vanilla-OS/apx · GitHub](https://github.com/Vanilla-OS/apx)
+- [Vanilla-OS/apx · GitHub](https://dev-apx.vanillaos.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Vanilla-OS/apx)
 - [vcpkg](https://vcpkg.io/en/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/vcpkg) — Open source C/C++ dependency manager from Microsoft
 - [volitank/nala · GitHub](https://github.com/volitank/nala)
 - [Wapitiii/WSAppBak](https://github.com/Wapitiii/WSAppBak) — APPX Backupper and Repacker
@@ -1615,9 +1614,9 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 ### Sys Administrator
 - [AleG03/awsm · GitHub](https://github.com/AleG03/awsm)
-- [alibaba/arthas · GitHub](https://github.com/alibaba/arthas)
+- [alibaba/arthas · GitHub](https://arthas.aliyun.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alibaba/arthas)
 - [blueman-project/blueman · GitHub](https://github.com/blueman-project/blueman)
-- [ChrisTitusTech/linutil · GitHub](https://github.com/ChrisTitusTech/linutil)
+- [ChrisTitusTech/linutil · GitHub](https://linutil.christitus.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ChrisTitusTech/linutil)
 - [CodingWonders/DISMTools · GitHub](https://github.com/CodingWonders/DISMTools)
 - [coreutils/coreutils · GitHub](https://github.com/coreutils/coreutils)
 - [Duncaen/OpenDoas · GitHub](https://github.com/Duncaen/OpenDoas)
@@ -1722,36 +1721,6 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [WorkOS](https://workos.com/)
 - [XenForo](https://xenforo.com/)
 - [Zendesk](https://www.zendesk.com/)
-
-### Marketing Account
-- [AdManage.ai](https://admanage.ai/) — Bulk Ad Launching Platform for Meta & 8 Other Ad Channels
-- [App Marketing for iOS & Android](https://reachfront.ai/) — ASO, Keywords & Growth
-- [AppTweak](https://www.apptweak.com/en) — App Store Marketing & Intelligence Platform
-- [Attentive](https://www.attentivemobile.com/)
-- [BOOM](https://boom.co/) — automated visual production platform
-- [Branch.io](https://branch.io/)
-- [Conecta Software](https://conectasoftware.com/)
-- [ConvertKit](https://convertkit.com/)
-- [DirectIQ](https://www.directiq.com/) — Email marketing automation
-- [gitroomhq/postiz-app · GitHub](https://github.com/gitroomhq/postiz-app)
-- [Kolsquare](https://www.kolsquare.com/en)
-- [MailerLite](https://www.mailerlite.com/)
-- [MobileAction](https://www.mobileaction.co/) — Growth partner of apps and games
-- [NoxInfluencer](https://es.noxinfluencer.com/)
-- [Numberly](https://numberly.com/en/)
-- [Omnisend](https://www.omnisend.com/) — Ecommerce Email Marketing and SMS Platform
-- [OptinMonster](https://optinmonster.com/)
-- [plantoost](https://plantoost.com/)
-- [PlaylistStreams](https://playliststreams.com/)
-- [Podia](https://www.podia.com/)
-- [Quantcast](https://www.quantcast.com/)
-- [Siteefy](https://siteefy.com/)
-- [SocialFlow](https://www.socialflow.com/)
-- [Systeme.io](https://systeme.io/)
-- [Tech Target](https://www.techtarget.com/)
-- [Thinkific](https://www.thinkific.com/)
-- [WatchThemLive](https://watchthem.live/)
-- [Wealthy Affiliate](https://www.wealthyaffiliate.com/home)
 
 ### Monitoring Account
 - [Digital Experience Monitoring](https://www.devraven.io/) — DevRaven

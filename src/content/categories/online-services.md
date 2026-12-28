@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5785
+**Total Bookmarks:** 5784
 
 
 ## Biography
@@ -373,7 +373,6 @@ description: Search engines, web directories, software directories, corporations
 - [fmhy/FMHYedit · GitHub](https://github.com/fmhy/FMHYEdit)
 - [fosslife/awesome-ricing · GitHub](https://github.com/fosslife/awesome-ricing)
 - [Free for developers](https://free-for.dev/#/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ripienaar/free-for-dev)
-- [Free-for-dev · GitHub](https://github.com/ripienaar/free-for-dev)
 - [Frontend-feeds](https://github.com/impressivewebs/frontend-feeds) — RSS feed · GitHub
 - [Furthir/awesome-useful-projects · GitHub](https://github.com/Furthir/awesome-useful-projects)
 - [fynks/debrid-services-comparison](https://github.com/fynks/debrid-services-comparison) — Compare leading debrid / multi-hoster services for pricing, host coverage, policies & tools.
@@ -1987,7 +1986,6 @@ description: Search engines, web directories, software directories, corporations
 
 #### Web Directory
 - ⭐ **[Free Media Heck Yeah (FMHY)](https://fmhy.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/fmhy/FMHY)
-- ⭐ **[FreeMediaHeckYeah](https://old.fmhy.net/)**
 - [01Webdirectory](https://www.01webdirectory.com/)
 - [247WebDirectory](https://www.247webdirectory.com/)
 - [2345.com](https://www.2345.com/)
@@ -2017,6 +2015,7 @@ description: Search engines, web directories, software directories, corporations
 - [ExactSeek](https://www.exactseek.com/)
 - [Ezilon](https://www.ezilon.com/)
 - [Findelio](https://www.findelio.com/)
+- [FMHY Tracker](https://fmhy-tracker.pages.dev/?starred=1&minor=0) — what changed in the wiki
 - [Furl.net](https://furl.net/)
 - [Gain Web](https://gainweb.org/)
 - [GeoAd](https://geoad.org/)
@@ -4931,6 +4930,7 @@ description: Search engines, web directories, software directories, corporations
 - [Voiranime](https://v3.voiranime.com/)
 
 ##### Free Video Streaming
+- ⭐ **[Aether](https://aether.st/)**
 - ⭐ **[Braflix](https://www.braflix.ru/)** — Watch TV Shows Online, Watch Movies Online
 - ⭐ **[Cinecat](https://cinecat.eu/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/xp-technologies-dev/p-stream)
 - ⭐ **[Cinejoy](https://cinejoy.pk/)**
@@ -4941,7 +4941,6 @@ description: Search engines, web directories, software directories, corporations
 - [67movies.net](https://67movies.net/)
 - [247movie](https://247movie.net/)
 - [Actvid.com](https://www.actvid.com/) — Free HD Movies Streaming
-- [Aether](https://aether.bar/)
 - [All movies](https://all-movies.club/)
 - [AniCine](https://anicine.xyz/) — Watch Free Movies, TV Shows & Anime Online HD
 - [Anixtv](https://anixtv.in/) — Watch Anime Online Free
@@ -5662,7 +5661,7 @@ description: Search engines, web directories, software directories, corporations
 - [Circle](https://www.circle.com/en/)
 - [epsbancs.com](https://epsbancs.com/)
 - [GNU Taler](https://www.taler.net/en/) — Taxable Anonymous Libre Electronic Resources
-- [juspay/hyperswitch · GitHub](https://github.com/juspay/hyperswitch)
+- [juspay/hyperswitch · GitHub](https://hyperswitch.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/juspay/hyperswitch)
 - [Lightspark](https://www.lightspark.com/) — Global Payments Platform | Instant Bitcoin & Fiat Transfers
 - [Malum](https://malum.to/)
 - [NOWPayments](https://nowpayments.io/) — Accept Crypto Payments as a Business

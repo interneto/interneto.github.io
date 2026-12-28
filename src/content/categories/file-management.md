@@ -5,7 +5,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 # File Management
 
-**Total Bookmarks:** 942
+**Total Bookmarks:** 940
 
 
 ## Backup
@@ -698,7 +698,6 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [FileBrowser](https://filebrowser.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/filebrowser/filebrowser)
 - [FileOctopus](https://www.fileoctopus.com/) — Finder, but more thoughtful
 - [Files (Nautilus)](https://gitlab.gnome.org/GNOME/nautilus) — GNOME · GitLab
-- [files-community/files · GitHub](https://github.com/files-community/Files)
 - [Fileside](https://www.fileside.app/)
 - [Filestash](https://www.filestash.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mickael-kerjean/filestash)
 - [FileVoyager](https://www.filevoyager.com/)
@@ -890,7 +889,6 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Celluloid](https://celluloid-player.github.io/)
 - [Clapper](https://rafostar.github.io/clapper/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Rafostar/clapper)
 - [Elmedia Player](https://www.elmedia-video-player.com/)
-- [MPC-hc](https://github.com/clsid2/mpc-hc/)
 - [philn/glide · GitHub](https://github.com/philn/glide)
 - [QMPlay2 · GitHub](https://github.com/zaps166/QMPlay2)
 - [wang-bin/QtAV · GitHub](https://github.com/wang-bin/QtAV)

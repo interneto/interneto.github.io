@@ -235,9 +235,9 @@
   {
     "id": "681905968",
     "title": "Acly/krita-ai-diffusion · GitHub",
-    "url": "https://github.com/Acly/krita-ai-diffusion",
+    "url": "https://www.interstice.cloud/",
     "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required. - GitHub - Acly/krita-ai-diffusion: Streamlined interface for gen...",
-    "domain": "github.com",
+    "domain": "www.interstice.cloud",
     "cover": "https://opengraph.githubassets.com/0b8cec3d505236dec08646a9ab9f40ff62cae4a1fdefcc124406eed28fece82c/Acly/krita-ai-diffusion",
     "favorite": false,
     "category": "ai-tools-and-services",
@@ -250,7 +250,9 @@
       "Software: AI",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/Acly/krita-ai-diffusion"
+    ],
     "createdAt": "2023-11-20T20:04:04.760Z"
   },
   {
@@ -1135,26 +1137,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-22T18:40:33.881Z"
-  },
-  {
-    "id": "1833304467",
-    "title": "androoAGI/starnet: A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.",
-    "url": "https://github.com/androoAGI/starnet",
-    "description": "A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run. - androoAGI/starnet",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/c6fcb0d403f7252adfefdd8370dda26ca6aa81ae70afc214087183a545086633/androoAGI/starnet",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Agents & Automation",
-      "Agent Frameworks & UIs"
-    ],
-    "tags": [
-      "❤️",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-08-24T19:55:58.013Z"
   },
   {
     "id": "985260353",
@@ -2085,27 +2067,6 @@
     "createdAt": "2024-01-16T23:20:24.411Z"
   },
   {
-    "id": "755662517",
-    "title": "BerriAI/litellm · GitHub",
-    "url": "https://github.com/BerriAI/litellm",
-    "description": "Call all LLM APIs using the OpenAI format. Use Bedrock, Azure, OpenAI, Cohere, Anthropic, Ollama, Sagemaker, HuggingFace, Replicate (100+ LLMs) - BerriAI/litellm",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/0b94977505c1891a7a5d32a8a059ef41b217fe8d57ad1d804a75c55d258bb4fb/BerriAI/litellm",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Model Serving",
-      "AI Serving Engines"
-    ],
-    "tags": [
-      "Software: LLM",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-03-17T14:22:37.444Z"
-  },
-  {
     "id": "1875869555",
     "title": "bespokelabsai/nimble: Local typed decisions, contrastive data curation, and model evaluation.",
     "url": "https://github.com/bespokelabsai/nimble",
@@ -2732,26 +2693,6 @@
       "https://github.com/midudev/canirun.ai"
     ],
     "createdAt": "2026-03-19T14:16:04.329Z"
-  },
-  {
-    "id": "1817508370",
-    "title": "cathrynlavery/diagram-design: 29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop.",
-    "url": "https://github.com/cathrynlavery/diagram-design",
-    "description": "29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop. - cathrynlavery/diagram-design",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/47a8a03352ced23a7fdc925c067b82c26e7de1d9ed6c669eda6c56d54fe06908/cathrynlavery/diagram-design",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Agents & Automation",
-      "Skills & Plugins"
-    ],
-    "tags": [
-      "Type: Open-Source",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-08-11T20:09:54.496Z"
   },
   {
     "id": "1707527655",
@@ -5688,26 +5629,6 @@
     "createdAt": "2026-05-05T20:47:55.074Z"
   },
   {
-    "id": "1706975601",
-    "title": "espressif/esp-claw: ESP-Claw, a \"Chat Coding\" AI agent framework for IoT devices · GitHub",
-    "url": "https://github.com/espressif/esp-claw",
-    "description": "ESP-Claw, a \"Chat Coding\" AI agent framework for IoT devices - espressif/esp-claw",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/d0d544528a573fc1bf0c2eb8689cc14160259218658f81637f68b245baaf2881/espressif/esp-claw",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Agents & Automation",
-      "Agent Frameworks & UIs"
-    ],
-    "tags": [
-      "Type: Open-Source",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-05-05T15:53:22.545Z"
-  },
-  {
     "id": "1976910726",
     "title": "Every Local AI - Local AI Models Ranked: Benchmarks, VRAM & GPUs",
     "url": "https://everylocalai.com/",
@@ -6879,27 +6800,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-08-19T00:30:31.605Z"
-  },
-  {
-    "id": "904460048",
-    "title": "GitHub - chatbox/chatbox: User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)",
-    "url": "https://github.com/chatboxai/chatbox",
-    "description": "User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...) - Bin-Huang/chatbox",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/1558f6d3b0735c090c8d4d6ab68c05bab98fbccda90a69f05f8c7d77b52086ac/Bin-Huang/chatbox",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Model Serving",
-      "AI Local On-Device"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Software: LLM",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-11-19T18:05:24.683Z"
   },
   {
     "id": "779686365",
@@ -10319,7 +10219,7 @@
   },
   {
     "id": "755662462",
-    "title": "LiteLLM",
+    "title": "LiteLLM — Open-Source AI Gateway & LLM Proxy",
     "url": "https://litellm.ai/",
     "description": "Built by LiteLLM",
     "domain": "litellm.ai",
@@ -13353,27 +13253,6 @@
     "createdAt": "2026-08-27T00:06:00.134Z"
   },
   {
-    "id": "704291978",
-    "title": "official-stockfish/Stockfish: A free and strong UCI chess engine",
-    "url": "https://github.com/official-stockfish/Stockfish",
-    "description": "A free and strong UCI chess engine. Contribute to official-stockfish/Stockfish development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/a9757d05d9e0f97334842136ff3279c7efdd99edd0f29783e417066de1893edd/official-stockfish/Stockfish",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Specialized Models",
-      "AI Chess Engine"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Software: AI",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-12-28T20:03:14.028Z"
-  },
-  {
     "id": "1746430059",
     "title": "officialskills.sh — Official Agent Skills Directory",
     "url": "https://officialskills.sh/",
@@ -16106,28 +15985,6 @@
     "createdAt": "2026-10-24T00:49:12.282Z"
   },
   {
-    "id": "1720163823",
-    "title": "ruvnet/ruflo: 🌊 The leading agent orchestration platform for Claude",
-    "url": "https://github.com/ruvnet/ruflo",
-    "description": "🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features enterprise-grade arch...",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/995029641/095f6349-c2bf-4850-b1bf-87ebfa3091db",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Agents & Automation",
-      "Agent Frameworks & UIs"
-    ],
-    "tags": [
-      "Software: AI",
-      "Software: Agentic",
-      "Type: Open-Source",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-05-16T14:54:54.679Z"
-  },
-  {
     "id": "1771290685",
     "title": "saddam213/AmuseAI · GitHub",
     "url": "https://github.com/saddam213/AmuseAI",
@@ -16442,27 +16299,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-10-19T18:28:49.438Z"
-  },
-  {
-    "id": "1028141461",
-    "title": "sgl-project/sglang: SGLang is a fast serving framework for large language models and vision language models.",
-    "url": "https://github.com/sgl-project/sglang",
-    "description": "SGLang is a fast serving framework for large language models and vision language models. - sgl-project/sglang",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/eaccd0c82cf2cec617a4c0ce7d8c8115d8b17d6af75e18ef5a59c3f787da48ed/sgl-project/sglang",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Model Serving",
-      "AI Serving Engines"
-    ],
-    "tags": [
-      "Software: LLM",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-04-29T12:08:26.943Z"
   },
   {
     "id": "1946842239",
@@ -16983,6 +16819,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-04-29T16:46:31.906Z"
+  },
+  {
+    "id": "1980858580",
+    "title": "Stacklok - Kubernetes-native AI agent infrastructure",
+    "url": "https://stacklok.com/",
+    "description": "Stacklok offers the most complete and secure MCP Platform for enterprises to use the Model Context Protocol in production.",
+    "domain": "stacklok.com",
+    "cover": "https://stacklok.com/wp-content/uploads/2025/12/stacklok-default-social-share.jpg",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Agent Frameworks & UIs"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/stacklok/toolhive"
+    ],
+    "createdAt": "2026-12-27T11:46:46.372Z"
   },
   {
     "id": "1828576935",
@@ -18701,27 +18559,6 @@
       "https://github.com/vllm-project/vllm"
     ],
     "createdAt": "2026-06-06T01:13:21.771Z"
-  },
-  {
-    "id": "1028141502",
-    "title": "vllm-project/vllm: A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "url": "https://github.com/vllm-project/vllm",
-    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/7383162b41863325a44d17e56ff7bff28f00eaada55c37d5fe0b18a9b8ac3c03/vllm-project/vllm",
-    "favorite": false,
-    "category": "ai-tools-and-services",
-    "subcategory": [
-      "Model Serving",
-      "AI Serving Engines"
-    ],
-    "tags": [
-      "Software: LLM",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-04-29T12:08:44.788Z"
   },
   {
     "id": "450647647",
@@ -35162,7 +34999,9 @@
       "Software: AI",
       "Type: Open-Source",
       "Software: CLI",
-      "❤️"
+      "❤️",
+      "Software: Agentic",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/santifer/career-ops"
@@ -63408,10 +63247,10 @@
   {
     "id": "287107734",
     "title": "InfoJobs - Bolsa de trabajo, ofertas de empleo",
-    "url": "https://www.infojobs.net/",
-    "description": null,
+    "url": "https://www.infojobs.net/ofertas-trabajo",
+    "description": "¿Buscas trabajo en todas las ubicaciones? Consulta todas las ofertas de trabajo y encuentra trabajo en la mayor bolsa de empleo online, InfoJobs.",
     "domain": "www.infojobs.net",
-    "cover": null,
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.infojobs.net%2Fofertas-trabajo",
     "favorite": false,
     "category": "business-and-commerce",
     "subcategory": [
@@ -96089,27 +95928,6 @@
     "createdAt": "2020-01-04T04:33:51.000Z"
   },
   {
-    "id": "1674391501",
-    "title": "santifer/career-ops: AI-powered job search system built on Claude Code",
-    "url": "https://github.com/santifer/career-ops/",
-    "description": "AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing. - santifer/career-ops",
-    "domain": "github.com",
-    "cover": "https://github.com/santifer/career-ops/raw/main/docs/demo.gif",
-    "favorite": false,
-    "category": "business-and-commerce",
-    "subcategory": [
-      "Job Portal",
-      "Find Job"
-    ],
-    "tags": [
-      "Software: AI",
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-04-06T10:49:09.751Z"
-  },
-  {
     "id": "287104021",
     "title": "SANYO AV",
     "url": "https://www.sanyo-av.com/us/index.php",
@@ -119724,9 +119542,9 @@
   {
     "id": "1427750169",
     "title": "aloth/trackless-link · GitHub",
-    "url": "https://github.com/aloth/trackless-links/",
+    "url": "https://trackless.alexloth.com/",
     "description": "Safari Extension for iPhone, iPad & Mac with automatic tracker removal, smart redirects, and restored website functionality. Universal purchase with iCloud sync. Clean URLs, skip unwanted sites, bypass restrictions. Drag-and-drop management, statistics, full customization. 100% privacy-focused.",
-    "domain": "github.com",
+    "domain": "trackless.alexloth.com",
     "cover": "https://github.com/aloth/trackless-links/raw/main/screenshots/trackless-links-ios-safari-extension-dashboard.png",
     "favorite": false,
     "category": "development",
@@ -119740,7 +119558,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/aloth/trackless-links"
+    ],
     "createdAt": "2025-11-09T21:02:04.017Z"
   },
   {
@@ -126089,9 +125909,9 @@
   {
     "id": "398099173",
     "title": "Collective Knowledge framework",
-    "url": "https://github.com/mlcommons/ck",
+    "url": "https://ctuning.ai/project/cmeta",
     "description": "CK framework helps to share artifacts, knowledge and experience in a more reusable, automated, portable, reproducible and unified way. It transforms Git repositories, Docker containers, Jupyter not...",
-    "domain": "github.com",
+    "domain": "ctuning.ai",
     "cover": "https://opengraph.githubassets.com/f6b1c6d1f12ac837ba477f50fe4ffb8227f891230cec3f81cb21ec888ae4f1d5/mlcommons/ck",
     "favorite": false,
     "category": "development",
@@ -126102,7 +125922,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/mlcommons/ck"
+    ],
     "createdAt": "2022-05-24T21:01:46.439Z"
   },
   {
@@ -126318,27 +126140,6 @@
     "createdAt": "2022-07-27T23:16:19.990Z"
   },
   {
-    "id": "791568000",
-    "title": "continuedev/continue · GitHub",
-    "url": "https://github.com/continuedev/continue",
-    "description": "⏩ Open-source VS Code and JetBrains extensions that enable you to easily create your own modular AI software development system - continuedev/continue",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/5e6c62b2c44b4264d4220bdd3fa044b335d113d2171c3c380304aa24a4dcbe66/continuedev/continue",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Extension",
-      "IDE Extension",
-      "VS Code Extension"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-05-26T22:10:46.142Z"
-  },
-  {
     "id": "439066471",
     "title": "Continuous Integration and Delivery",
     "url": "https://circleci.com/",
@@ -126415,6 +126216,30 @@
       "https://github.com/Moustachauve/cookie-editor"
     ],
     "createdAt": "2023-03-31T01:12:42.098Z"
+  },
+  {
+    "id": "1982050930",
+    "title": "CookieZero — la extensión que dice NO por ti",
+    "url": "https://d1se0.github.io/cookiezero/",
+    "description": "CookieZero rechaza los avisos de cookies automáticamente. Nunca acepta. Gratis, sin límites y 100 % local.",
+    "domain": "d1se0.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fd1se0.github.io%2Fcookiezero%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "Browser Extension",
+      "Cookies Manager"
+    ],
+    "tags": [
+      "Software: Extension",
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/D1se0/cookiezero"
+    ],
+    "createdAt": "2026-12-28T12:00:50.246Z"
   },
   {
     "id": "802286276",
@@ -128597,9 +128422,9 @@
   {
     "id": "1182888724",
     "title": "discordeno/discordeno: Discord API library for Node and Deno",
-    "url": "https://github.com/discordeno/discordeno",
+    "url": "https://discordeno.js.org/",
     "description": "Discord API library for Node and Deno. Contribute to discordeno/discordeno development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "discordeno.js.org",
     "cover": "https://opengraph.githubassets.com/ede2055cca55d7fd83fd52106a6cd3bc76fea5b7932ada6cc628b41fc35ec66a/discordeno/discordeno",
     "favorite": false,
     "category": "development",
@@ -128612,7 +128437,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/discordeno/discordeno"
+    ],
     "createdAt": "2025-06-19T17:03:03.056Z"
   },
   {
@@ -131701,9 +131528,9 @@
   {
     "id": "903223143",
     "title": "fibbojs/fibbo: The open-source library for building games on the web",
-    "url": "https://github.com/fibbojs/fibbo",
+    "url": "https://fibbo.dev/",
     "description": "The open-source library for building games on the web - fibbojs/fibbo",
-    "domain": "github.com",
+    "domain": "fibbo.dev",
     "cover": "https://opengraph.githubassets.com/1af2c253e73a1c6b2c736c102618906a4b15199c8f393254c5a417f9d12a7428/fibbojs/fibbo",
     "favorite": false,
     "category": "development",
@@ -131714,7 +131541,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/fibbojs/fibbo"
+    ],
     "createdAt": "2024-11-17T21:33:16.010Z"
   },
   {
@@ -135129,28 +134958,10 @@
     "tags": [
       "Software: Framework"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/NorthwoodsSoftware/GoJS"
+    ],
     "createdAt": "2021-05-08T10:55:26.000Z"
-  },
-  {
-    "id": "314020915",
-    "title": "GoJS - GitHub",
-    "url": "https://github.com/NorthwoodsSoftware/GoJS",
-    "description": "JavaScript diagramming library for interactive flowcharts, org charts, design tools, planning tools, visual languages. - GitHub - NorthwoodsSoftware/GoJS: JavaScript diagramming library for interac...",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/fba6353cef5cee3f383a174b05ef91e3950dbde36e7d1816494731f2ba439646/NorthwoodsSoftware/GoJS",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Library (computing)",
-      "JS Library"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-09-25T03:16:37.868Z"
   },
   {
     "id": "1967148582",
@@ -137298,9 +137109,9 @@
   {
     "id": "567232603",
     "title": "hugolabe/Wike · GitHub",
-    "url": "https://github.com/hugolabe/Wike",
+    "url": "https://hugolabe.github.io/Wike/",
     "description": "Wikipedia Reader for the GNOME Desktop. Contribute to hugolabe/Wike development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "hugolabe.github.io",
     "cover": "https://opengraph.githubassets.com/cc28cb6782d63f73648b3b6aaae7039ad65a47616829a39629a1c77fe6c8f992/hugolabe/Wike",
     "favorite": false,
     "category": "development",
@@ -137313,7 +137124,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/hugolabe/Wike"
+    ],
     "createdAt": "2023-05-02T23:32:19.241Z"
   },
   {
@@ -138838,9 +138651,9 @@
   {
     "id": "674570098",
     "title": "jooy2/vitepress-sidebar · GitHub",
-    "url": "https://github.com/jooy2/vitepress-sidebar",
+    "url": "https://vitepress-sidebar.cdget.com/",
     "description": "🔌 VitePress Sidebar is a plugin for VitePress that automatically configures and manages the sidebar of your page with simple settings. - jooy2/vitepress-sidebar: 🔌 VitePress Sidebar is a plugin for...",
-    "domain": "github.com",
+    "domain": "vitepress-sidebar.cdget.com",
     "cover": "https://opengraph.githubassets.com/51dd57f79127f9772f110fbbd2dd2eec3a5f2f100628e152ecde7f58ce5af853/jooy2/vitepress-sidebar",
     "favorite": false,
     "category": "development",
@@ -138852,7 +138665,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/jooy2/vitepress-sidebar"
+    ],
     "createdAt": "2023-11-07T23:03:10.896Z"
   },
   {
@@ -141246,26 +141061,6 @@
     "createdAt": "2020-12-20T02:47:35.000Z"
   },
   {
-    "id": "556293877",
-    "title": "Leaflet/Leaflet · GitHub",
-    "url": "https://github.com/Leaflet/Leaflet",
-    "description": "🍃 JavaScript library for mobile-friendly interactive maps 🇺🇦",
-    "domain": "github.com",
-    "cover": "https://camo.githubusercontent.com/efe5825f7b954f1bdfea52541875c2d3c05da61c645a59d4b08c03e1ff6fbc4c/68747470733a2f2f7261776769742e636f6d2f4c6561666c65742f4c6561666c65742f6d61696e2f7372632f696d616765732f6c6f676f2e737667",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Library (computing)",
-      "JS Library"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-04-13T02:28:21.242Z"
-  },
-  {
     "id": "451993658",
     "title": "Learn WordPress",
     "url": "https://learn.wordpress.org/",
@@ -142781,9 +142576,9 @@
   {
     "id": "572880514",
     "title": "maks/MGit · GitHub",
-    "url": "https://github.com/maks/MGit",
+    "url": "https://manichord.com/projects/mgit.html",
     "description": "A Git client for Android. Contribute to maks/MGit development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "manichord.com",
     "cover": "https://opengraph.githubassets.com/40afa02d4a9b00595f7b1d78dc602835d32c8d2bc82860e90ad3c0527a106fc4/maks/MGit",
     "favorite": false,
     "category": "development",
@@ -142795,7 +142590,9 @@
       "Type: Open-Source",
       "OS Compatibility: Android"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/maks/MGit"
+    ],
     "createdAt": "2023-05-15T01:42:49.863Z"
   },
   {
@@ -143328,9 +143125,9 @@
   {
     "id": "405819030",
     "title": "markText/markText · GitHub",
-    "url": "https://github.com/marktext/marktext",
+    "url": "https://marktext.me/",
     "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows. - marktext/marktext: 📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
-    "domain": "github.com",
+    "domain": "marktext.me",
     "cover": "https://opengraph.githubassets.com/c82fcc52417d861e88ea0532b58d9c9ca4208f79c2ee8dc56c184255f52eaefb/marktext/marktext",
     "favorite": false,
     "category": "development",
@@ -143343,7 +143140,9 @@
       "Device: Desktop",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/marktext/marktext"
+    ],
     "createdAt": "2022-06-15T17:43:50.427Z"
   },
   {
@@ -143471,9 +143270,9 @@
   {
     "id": "572114006",
     "title": "masastack/MASA.Blazor · GitHub",
-    "url": "https://github.com/masastack/MASA.Blazor",
+    "url": "https://docs.masastack.com/blazor/getting-started/installation",
     "description": "Blazor UI component library based on Material Design. Support Blazor Server, Blazor WebAssembly and MAUI Blazor. - masastack/MASA.Blazor: Blazor UI component library based on Material Design. Supp...",
-    "domain": "github.com",
+    "domain": "docs.masastack.com",
     "cover": "https://opengraph.githubassets.com/53745d759338aeac399994399e24ff807b82dd635262d8e95df28d9b004ccb52/masastack/MASA.Blazor",
     "favorite": false,
     "category": "development",
@@ -143485,7 +143284,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/masastack/MASA.Blazor"
+    ],
     "createdAt": "2023-05-13T13:23:13.541Z"
   },
   {
@@ -144686,26 +144487,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-14T12:44:29.188Z"
-  },
-  {
-    "id": "581725375",
-    "title": "microsoft/playwright · GitHub",
-    "url": "https://github.com/microsoft/playwright",
-    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. - GitHub - microsoft/playwright: Playwright is a framework for Web Testi...",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/221981891/8c5c6942-c91f-4df1-825f-4cf474056bd7",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Development Framework",
-      "Testing Framework"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-05-31T01:20:38.465Z"
   },
   {
     "id": "627377954",
@@ -146796,6 +146577,27 @@
     "createdAt": "2021-12-19T23:22:43.973Z"
   },
   {
+    "id": "1980972899",
+    "title": "Narwhals - Dataframe compatibility layer",
+    "url": "https://github.com/narwhals-dev/narwhals",
+    "description": "Lightweight and extensible compatibility layer between dataframe libraries!",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/0e84523d2a93e87ef8d5c693335ba5c0a145ede8984218c7b47397f4bef1cdff/narwhals-dev/narwhals",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Library (computing)",
+      "Python Library"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: Library"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T15:15:51.682Z"
+  },
+  {
     "id": "636387134",
     "title": "NASM - x86 assembler",
     "url": "https://www.nasm.us/",
@@ -148228,27 +148030,6 @@
     "createdAt": "2022-08-23T16:56:38.806Z"
   },
   {
-    "id": "431626129",
-    "title": "nushell/nushell · GitHub",
-    "url": "https://github.com/nushell/nushell",
-    "description": "A new type of shell. Contribute to nushell/nushell development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/3f0f4ec49a4eca74809ce3965be908497d652abb4067277290f01b2c66b3d71b/nushell/nushell",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Terminal Emulator",
-      "Terminal Customization"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "Software: CLI"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-08-15T10:54:37.571Z"
-  },
-  {
     "id": "1424388767",
     "title": "Nuxt Studio - The Git-based CMS for Nuxt",
     "url": "https://nuxt.studio/",
@@ -149196,9 +148977,9 @@
   {
     "id": "459955192",
     "title": "obsidian-bible-reference · GitHub",
-    "url": "https://github.com/tim-hub/obsidian-bible-reference",
+    "url": "https://antiochtech.bai.uno/obsidian-bible-reference/",
     "description": "Taking Bible Study note in Obsidian.md application easily. Automatically suggesting Bible Verses as references. - tim-hub/obsidian-bible-reference: Taking Bible Study note in Obsidian.md applicatio...",
-    "domain": "github.com",
+    "domain": "antiochtech.bai.uno",
     "cover": "https://opengraph.githubassets.com/7a1188ae831cc4497dab9dab996a34c40ade521f4645d7ea72d57aa610072aa9/tim-hub/obsidian-bible-reference",
     "favorite": false,
     "category": "development",
@@ -149211,7 +148992,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/tim-hub/obsidian-bible-reference"
+    ],
     "createdAt": "2022-10-18T18:56:14.515Z"
   },
   {
@@ -152785,9 +152568,9 @@
   {
     "id": "623112936",
     "title": "Obsidian-WordNet · GitHub",
-    "url": "https://github.com/TfTHacker/Obsidian-WordNet",
+    "url": "https://tfthacker.com/wordnet",
     "description": "WordNet plugin for Obsidian. WordNet is a large lexical database of English developed by Princeton University and its license allows use in other applications. This plugin is a part of the Obsidia...",
-    "domain": "github.com",
+    "domain": "tfthacker.com",
     "cover": "https://opengraph.githubassets.com/5c0c0d3452d553d03b3f4f529263ea4d05908d3142b9bd11e947dc9925c3583f/TfTHacker/Obsidian-WordNet",
     "favorite": false,
     "category": "development",
@@ -152800,7 +152583,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/TfTHacker/Obsidian-WordNet"
+    ],
     "createdAt": "2023-08-08T13:14:31.293Z"
   },
   {
@@ -153016,9 +152801,9 @@
   {
     "id": "669168442",
     "title": "ObsidianJustSharePlease · GitHub",
-    "url": "https://github.com/Ellpeck/ObsidianJustSharePlease",
+    "url": "https://jsp.ellpeck.de/",
     "description": "An Obsidian plugin that allows quickly and easily sharing individual notes online using an anonymized link - GitHub - Ellpeck/ObsidianJustSharePlease: An Obsidian plugin that allows quickly and eas...",
-    "domain": "github.com",
+    "domain": "jsp.ellpeck.de",
     "cover": "https://opengraph.githubassets.com/38ee196cbffbdfdee19b5082f10c642ddaa48ab51a0adb6504561646c7106f91/Ellpeck/ObsidianJustSharePlease",
     "favorite": false,
     "category": "development",
@@ -153031,7 +152816,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/Ellpeck/ObsidianJustSharePlease"
+    ],
     "createdAt": "2023-10-28T11:20:55.650Z"
   },
   {
@@ -153369,9 +153156,9 @@
   {
     "id": "561444753",
     "title": "ohmybash/oh-my-bash · GitHub",
-    "url": "https://github.com/ohmybash/oh-my-bash",
+    "url": "https://ohmybash.github.io/",
     "description": "A delightful community-driven framework for managing your bash configuration, and an auto-update tool so that makes it easy to keep up with the latest updates from the community. - ohmybash/oh-my-b...",
-    "domain": "github.com",
+    "domain": "ohmybash.github.io",
     "cover": "https://opengraph.githubassets.com/9d181bc42b9fb1cd8cf7f369b4b9289a91e13719e1072ea3e22caa869acd5cc2/ohmybash/oh-my-bash",
     "favorite": false,
     "category": "development",
@@ -153383,7 +153170,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/ohmybash/oh-my-bash"
+    ],
     "createdAt": "2023-04-22T15:03:29.437Z"
   },
   {
@@ -156497,9 +156286,9 @@
   {
     "id": "565717518",
     "title": "preservim/tagbar · GitHub",
-    "url": "https://github.com/preservim/tagbar",
+    "url": "https://preservim.github.io/tagbar",
     "description": "Vim plugin that displays tags in a window, ordered by scope - preservim/tagbar: Vim plugin that displays tags in a window, ordered by scope",
-    "domain": "github.com",
+    "domain": "preservim.github.io",
     "cover": "https://opengraph.githubassets.com/8ac0d622119f0a85548d8ad7b9036385b313f60baa456a6c9ad352ead08f3ce9/preservim/tagbar",
     "favorite": false,
     "category": "development",
@@ -156512,7 +156301,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/preservim/tagbar"
+    ],
     "createdAt": "2023-04-30T16:31:54.914Z"
   },
   {
@@ -163920,26 +163711,6 @@
     "createdAt": "2022-06-15T18:33:55.051Z"
   },
   {
-    "id": "1936549170",
-    "title": "storytold/craft-anything: Craft Anything: understand how any software works, and craft your own",
-    "url": "https://github.com/storytold/craft-anything",
-    "description": "Craft Anything: understand how any software works, and craft your own. - storytold/craft-anything",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/89d7de444522cc9761094792db50b036e9bb01ba95339671407f0ce311614002/storytold/craft-anything",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Development Framework",
-      "Disassembler Framework"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-19T23:59:19.939Z"
-  },
-  {
     "id": "452039828",
     "title": "Strapi - Open source Node.js Headless CMS 🚀",
     "url": "https://strapi.io/",
@@ -165846,26 +165617,6 @@
     "createdAt": "2021-12-19T23:26:22.700Z"
   },
   {
-    "id": "405798348",
-    "title": "Textual - TUI (Text User Interface)",
-    "url": "https://github.com/Textualize/textual",
-    "description": "Textual is a TUI (Text User Interface) framework for Python inspired by modern web development. - Textualize/textual: Textual is a TUI (Text User Interface) framework for Python inspired by modern ...",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/355959597/d340aee4-a12c-4bd2-807c-bd9c3f960a79",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Development Framework",
-      "App Dev Framework"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-06-15T17:19:18.522Z"
-  },
-  {
     "id": "1974613987",
     "title": "Textual - TUI framework",
     "url": "https://textual.textualize.io/",
@@ -167033,9 +166784,9 @@
   {
     "id": "662686690",
     "title": "TodePond/DreamBerd: perfect programming language",
-    "url": "https://github.com/TodePond/DreamBerd",
+    "url": "https://www.dreamberd.computer/",
     "description": "perfect programming language. Contribute to TodePond/DreamBerd development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "www.dreamberd.computer",
     "cover": "https://opengraph.githubassets.com/b5b1d666df6b338ed2ac9b7aec04b4f7487d82aaac4b059c908bfb65952c97ff/TodePond/DreamBerd",
     "favorite": false,
     "category": "development",
@@ -167047,7 +166798,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/TodePond/DreamBerd"
+    ],
     "createdAt": "2023-10-17T20:10:02.506Z"
   },
   {
@@ -170950,6 +170703,26 @@
     "createdAt": "2020-10-17T13:33:59.000Z"
   },
   {
+    "id": "1981536105",
+    "title": "WebGPU Storm Clouds",
+    "url": "https://github.com/anriku-ventures/webgpu-storm-clouds",
+    "description": "How we use WebGPU and WGSL to draw the clouds and lightning on anriku.com",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1497695803/bc7950bf-8968-4d91-8f30-21cdfe33c11d",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Library (computing)",
+      "JS Library"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-28T02:47:24.401Z"
+  },
+  {
     "id": "454153742",
     "title": "Webiny",
     "url": "https://www.webiny.com/",
@@ -171303,26 +171076,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-05-12T02:41:40.170Z"
-  },
-  {
-    "id": "636373601",
-    "title": "WerWolv/ImHex · GitHub",
-    "url": "https://github.com/WerWolv/ImHex",
-    "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. - WerWolv/ImHex: 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value th...",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/311683390/e4e22d20-6a6e-403a-b7cb-10a3b94a8e63",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Text Editing",
-      "Hex Editor"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-08-29T01:59:10.985Z"
   },
   {
     "id": "413213299",
@@ -173532,9 +173285,9 @@
   {
     "id": "943948837",
     "title": "yugabyte/yugabyte-db · GitHub",
-    "url": "https://github.com/yugabyte/yugabyte-db",
+    "url": "https://www.yugabyte.com/",
     "description": "YugabyteDB - the cloud native distributed SQL database for mission-critical applications. - yugabyte/yugabyte-db",
-    "domain": "github.com",
+    "domain": "www.yugabyte.com",
     "cover": "https://repository-images.githubusercontent.com/105944401/cfeafc80-8af0-11eb-9ec5-4157bcddf54d",
     "favorite": false,
     "category": "development",
@@ -173546,7 +173299,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/yugabyte/yugabyte-db"
+    ],
     "createdAt": "2025-01-12T19:48:46.142Z"
   },
   {
@@ -173911,26 +173666,6 @@
       "https://github.com/madler/zlib"
     ],
     "createdAt": "2022-03-10T23:52:48.612Z"
-  },
-  {
-    "id": "518606795",
-    "title": "zloirock/core-js · GitHub",
-    "url": "https://github.com/zloirock/core-js",
-    "description": "Standard Library. Contribute to zloirock/core-js development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/11481338/9f911778-bd91-488c-ac30-c4cb061b11c1",
-    "favorite": false,
-    "category": "development",
-    "subcategory": [
-      "Library (computing)",
-      "JS Library"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-02-15T20:39:01.272Z"
   },
   {
     "id": "309913965",
@@ -204944,26 +204679,6 @@
     "createdAt": "2022-04-13T23:57:19.367Z"
   },
   {
-    "id": "302777039",
-    "title": "files-community/files · GitHub",
-    "url": "https://github.com/files-community/Files",
-    "description": "A modern file manager that pushes the boundaries of the platform. - GitHub - files-community/Files: A modern file manager that pushes the boundaries of the platform.",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/164140756/04eb9c00-c264-11eb-87cc-bce2adddb068",
-    "favorite": false,
-    "category": "file-management",
-    "subcategory": [
-      "File Manager",
-      "File Manager GUI"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-08-27T00:39:53.403Z"
-  },
-  {
     "id": "302777038",
     "title": "Files.community",
     "url": "https://files.community/",
@@ -209358,26 +209073,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-10-28T23:49:49.637Z"
-  },
-  {
-    "id": "287431091",
-    "title": "MPC-hc",
-    "url": "https://github.com/clsid2/mpc-hc/",
-    "description": "Media Player Classic. Contribute to clsid2/mpc-hc development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/03da4743753d97b4dd805c308b4d0946ee2a009957ce6b392006b3b8c37aa47f/clsid2/mpc-hc",
-    "favorite": false,
-    "category": "file-management",
-    "subcategory": [
-      "File Viewer",
-      "Media Player"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-07-17T17:03:01.595Z"
   },
   {
     "id": "477453617",
@@ -234507,6 +234202,26 @@
     "createdAt": "2026-12-09T15:46:15.371Z"
   },
   {
+    "id": "1981536106",
+    "title": "Health Vietnam - Health Calculators",
+    "url": "https://healthvietnam.com/en/tools",
+    "description": "Free, private, evidence-based health calculators on Health Vietnam: WHO Asia-Pacific BMI/TDEE, protein targets, WHtR & body fat, macros, HbA1c, lipid panel, blood pressure, HOMA-IR, lab unit converter, CKD-EPI eGFR, FIB-4, CBC, sleep, exercise METs, due date, and ovulation.",
+    "domain": "healthvietnam.com",
+    "cover": "https://healthvietnam.com/assets/images/og/og-tools-hub.jpg?v=1",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Health Care"
+    ],
+    "tags": [
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/healthvietnam/healthvietnam.com"
+    ],
+    "createdAt": "2026-12-28T02:47:24.402Z"
+  },
+  {
     "id": "287110241",
     "title": "Healthfully",
     "url": "https://healthfully.com/",
@@ -247042,25 +246757,6 @@
     "createdAt": "2024-08-02T17:19:27.620Z"
   },
   {
-    "id": "1324591524",
-    "title": "teelur/budget-board: A simple app for tracking monthly spending and working towards financial goals",
-    "url": "https://github.com/teelur/budget-board",
-    "description": "A simple app for tracking monthly spending and working towards financial goals. - teelur/budget-board",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/c5a140d81430e051b1e0b9775b1460d78f06dbeba33b3464e35656df7b2603e8/teelur/budget-board",
-    "favorite": false,
-    "category": "money-and-finance",
-    "subcategory": [
-      "Finance Manager"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-09-04T11:57:53.792Z"
-  },
-  {
     "id": "400567268",
     "title": "Terra money",
     "url": "https://www.terra.money/",
@@ -248135,23 +247831,6 @@
     "createdAt": "2020-12-30T02:40:02.000Z"
   },
   {
-    "id": "287113832",
-    "title": "Zcash Blockchain Explorer",
-    "url": "https://explorer.zcha.in/",
-    "description": "Zchain: Zcash Block Explorer, Analytics Platform & API. Browse and search blocks, transactions, accounts, statistics and more.",
-    "domain": "explorer.zcha.in",
-    "cover": "https://explorer.zcha.in/static/logo.png",
-    "favorite": false,
-    "category": "money-and-finance",
-    "subcategory": [
-      "Cryptocurrency Platform",
-      "Cryptocurrency Explorer"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2020-12-30T02:39:51.000Z"
-  },
-  {
     "id": "287113816",
     "title": "ZebPay",
     "url": "https://zebpay.com/",
@@ -248167,6 +247846,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-18T22:21:03.000Z"
+  },
+  {
+    "id": "287113832",
+    "title": "ZecBlock - Zcash Blockchain Explorer",
+    "url": "https://zecblock.com/",
+    "description": "Zchain: Zcash Block Explorer, Analytics Platform & API. Browse and search blocks, transactions, accounts, statistics and more.",
+    "domain": "zecblock.com",
+    "cover": "https://explorer.zcha.in/static/logo.png",
+    "favorite": false,
+    "category": "money-and-finance",
+    "subcategory": [
+      "Cryptocurrency Platform",
+      "Cryptocurrency Explorer"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2020-12-30T02:39:51.000Z"
   },
   {
     "id": "743310284",
@@ -250324,9 +250020,9 @@
   {
     "id": "836599739",
     "title": "anonfaded/FadCam · GitHub",
-    "url": "https://github.com/anonfaded/FadCam",
+    "url": "https://fadcam.fadseclab.com/",
     "description": "Seamless background video recorder for Android – ad-free and open-source, with customizable options. - anonfaded/FadCam",
-    "domain": "github.com",
+    "domain": "fadcam.fadseclab.com",
     "cover": "https://opengraph.githubassets.com/8a589320c1d7fd18f97e3625187d0dc7ead7e1813f9db5d0cf832807fd3e7564/anonfaded/FadCam",
     "favorite": false,
     "category": "multimedia",
@@ -250339,7 +250035,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/anonfaded/FadCam"
+    ],
     "createdAt": "2024-08-16T16:47:41.109Z"
   },
   {
@@ -252873,9 +252571,9 @@
   {
     "id": "826805433",
     "title": "bragefuglseth/fretboard: Look up guitar chords",
-    "url": "https://github.com/bragefuglseth/fretboard",
+    "url": "https://apps.gnome.org/Fretboard",
     "description": "Look up guitar chords. Contribute to bragefuglseth/fretboard development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "apps.gnome.org",
     "cover": "https://opengraph.githubassets.com/6d1c5e6da4c9d45471aee7464da32831f4eeb696d96b1f999a5f2bc70e8f9a89/bragefuglseth/fretboard",
     "favorite": false,
     "category": "multimedia",
@@ -252888,7 +252586,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/bragefuglseth/fretboard"
+    ],
     "createdAt": "2024-08-01T22:18:06.591Z"
   },
   {
@@ -259343,6 +259043,27 @@
     "createdAt": "2022-07-04T17:13:24.632Z"
   },
   {
+    "id": "1980972897",
+    "title": "Feishin - Self-hosted music player",
+    "url": "https://github.com/jeffvli/feishin",
+    "description": "A modern self-hosted music player",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/b91161ee5bc7246c89df788a3faa1bf8dad2e1ff353636a083d1b984baed7e6b/jeffvli/feishin",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Music Client"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T15:15:51.681Z"
+  },
+  {
     "id": "1548252193",
     "title": "Fender Studio Pro",
     "url": "https://www.fender.com/pages/fender-studio-pro",
@@ -260049,27 +259770,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-11T22:27:58.207Z"
-  },
-  {
-    "id": "1916875703",
-    "title": "Flow-Tube/Flow",
-    "url": "https://github.com/Flow-Tube/Flow",
-    "description": "A modern, feature-rich YouTube and YouTube Music client with local recommendation for Android built with Jetpack Compose",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/1079329832/babe2922-d06f-4f02-b252-26c330dfff41",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Video & Movies",
-      "Video Client",
-      "YouTube Client"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-07T12:54:29.625Z"
   },
   {
     "id": "393451843",
@@ -267494,27 +267194,6 @@
     "createdAt": "2021-08-23T16:50:25.077Z"
   },
   {
-    "id": "455911370",
-    "title": "KRTirtho/spotube · GitHub",
-    "url": "https://github.com/KRTirtho/spotube",
-    "description": "A lightweight free Spotify 🎧 crossplatform-client 🖥📱 which handles playback manually, streams music using Youtube &amp; no Spotify premium account is needed 😱 - KRTirtho/spotube: A lightweight free...",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/338719962/8597756d-d06f-4ea5-8070-7365fb255b70",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Audio & Music",
-      "Audio Player",
-      "Music Client"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-10-08T17:14:22.314Z"
-  },
-  {
     "id": "1962534866",
     "title": "kryptccgit/KryStudio: DAW Program for easily creating and editing music with ai",
     "url": "https://github.com/kryptccgit/KryStudio",
@@ -270588,6 +270267,30 @@
     "createdAt": "2026-02-23T11:56:12.801Z"
   },
   {
+    "id": "1982101112",
+    "title": "Metrolist · Music without the noise",
+    "url": "https://metrolist.cc/",
+    "description": "A free, open-source YouTube Music player for Android, iOS, Windows, macOS, and Linux. No ads, background play, synced lyrics, offline downloads, and casting.",
+    "domain": "metrolist.cc",
+    "cover": "https://metrolist.cc/og-image.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Music Client"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "Monetization: Free"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/MetrolistGroup/Metrolist"
+    ],
+    "createdAt": "2026-12-28T13:00:45.361Z"
+  },
+  {
     "id": "740635687",
     "title": "MewPurPur/GodSVG · GitHub",
     "url": "https://github.com/MewPurPur/GodSVG",
@@ -271793,9 +271496,9 @@
   {
     "id": "831060521",
     "title": "More-Than-Solitaire/Tabs-Lite · GitHub",
-    "url": "https://github.com/More-Than-Solitaire/Tabs-Lite",
+    "url": "https://tabslite.com/",
     "description": "An ad-free open source guitar tablature application using an existing popular tabs database. Built for speed and simplicity. - More-Than-Solitaire/Tabs-Lite",
-    "domain": "github.com",
+    "domain": "tabslite.com",
     "cover": "https://repository-images.githubusercontent.com/249057023/00a58080-7b83-11ea-9ca9-663721c26c8d",
     "favorite": false,
     "category": "multimedia",
@@ -271808,7 +271511,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/More-Than-Solitaire/Tabs-Lite"
+    ],
     "createdAt": "2024-08-07T23:54:17.154Z"
   },
   {
@@ -273671,26 +273376,6 @@
     "createdAt": "2023-05-18T01:42:57.573Z"
   },
   {
-    "id": "574759664",
-    "title": "navidrome/navidrome · GitHub",
-    "url": "https://github.com/navidrome/navidrome",
-    "description": "🎧☁️ Modern Music Server and Streamer compatible with Subsonic/Airsonic - navidrome/navidrome: 🎧☁️ Modern Music Server and Streamer compatible with Subsonic/Airsonic",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/52481933/4df80600-6648-11ea-86c8-59a3cec7424b",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Audio & Music",
-      "Music Server"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-05-18T01:30:26.145Z"
-  },
-  {
     "id": "342387754",
     "title": "NCH - Audio",
     "url": "https://www.nch.com.au/software/audio.html",
@@ -273929,27 +273614,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-08T23:41:38.903Z"
-  },
-  {
-    "id": "886590404",
-    "title": "nicotine-plus/nicotine-plus: Graphical client for the Soulseek peer-to-peer network",
-    "url": "https://github.com/nicotine-plus/nicotine-plus",
-    "description": "Graphical client for the Soulseek peer-to-peer network - nicotine-plus/nicotine-plus",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/12091187/87648be5-7bc2-4d81-9f30-334bdd122630",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Audio & Music",
-      "Audio Player",
-      "Music Client"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-10-26T20:25:12.049Z"
   },
   {
     "id": "407144049",
@@ -274558,27 +274222,6 @@
     "createdAt": "2021-11-08T18:48:46.329Z"
   },
   {
-    "id": "564454423",
-    "title": "nukeop/nuclear · GitHub",
-    "url": "https://github.com/nukeop/nuclear",
-    "description": "Streaming music player that finds free music for you",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/68968979/c88d1c71-f086-4058-b3fa-67fd20defb4f",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Audio & Music",
-      "Audio Player",
-      "Music Client"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-04-27T13:50:14.681Z"
-  },
-  {
     "id": "840623667",
     "title": "nullobsi/cantata: Qt Graphical MPD Client",
     "url": "https://github.com/nullobsi/cantata",
@@ -274722,27 +274365,6 @@
       "https://github.com/nvaccess/nvda"
     ],
     "createdAt": "2021-06-25T20:57:40.000Z"
-  },
-  {
-    "id": "812725928",
-    "title": "nvaccess/nvda: NVDA, the free and open source Screen Reader for Microsoft Windows",
-    "url": "https://github.com/nvaccess/nvda",
-    "description": "NVDA, the free and open source Screen Reader for Microsoft Windows - nvaccess/nvda",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/73f4d610252da16c3ef701d8dd124e91d98ee6971618406ceea7d83b7dfcfdae/nvaccess/nvda",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Audio & Music",
-      "Audio Computing",
-      "Screen Reader"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-07-06T21:11:34.163Z"
   },
   {
     "id": "1593039945",
@@ -281348,6 +280970,29 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-01T22:46:02.033Z"
+  },
+  {
+    "id": "483169782",
+    "title": "recloudstream/cloudstream · GitHub",
+    "url": "https://github.com/recloudstream/cloudstream",
+    "description": "Android app for streaming and downloading Movies, TV-Series and Anime. - GitHub - recloudstream/cloudstream: Android app for streaming and downloading Movies, TV-Series and Anime.",
+    "domain": "github.com",
+    "cover": "https://camo.githubusercontent.com/8c068c09b74f2f43a9bb8f0cf1b290c2b5cc373e48d98ca7ce3b52ff6ab0b43f/68747470733a2f2f696e7669646765742e737769746368626c6164652e78797a2f3548757336664d",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "Video Client",
+      "Video Streaming App"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "❤️",
+      "OS Compatibility: Android"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-12-09T00:52:50.430Z"
   },
   {
     "id": "1648057047",
@@ -290732,27 +290377,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-26T19:09:34.920Z"
-  },
-  {
-    "id": "404502725",
-    "title": "video-dev/hls.js · GitHub",
-    "url": "https://github.com/video-dev/hls.js",
-    "description": "HLS.js is a JavaScript library that plays HLS in browsers with support for MSE. - video-dev/hls.js: HLS.js is a JavaScript library that plays HLS in browsers with support for MSE.",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/30064588/9a9df480-8f9a-11ea-8469-6ed60c0e7943",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Video & Movies",
-      "Video Player",
-      "Web Player"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-06-12T12:57:13.834Z"
   },
   {
     "id": "378826933",
@@ -306567,26 +306191,6 @@
     "createdAt": "2020-09-09T02:30:51.000Z"
   },
   {
-    "id": "662636106",
-    "title": "edrlab/thorium-reader · GitHub",
-    "url": "https://github.com/edrlab/thorium-reader",
-    "description": "A cross platform desktop reading app, based on the Readium Desktop toolkit - edrlab/thorium-reader: A cross platform desktop reading app, based on the Readium Desktop toolkit",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/1da64d8bd8037f8ab4652d83b03370d13278090049459307477a8ae04dec7556/edrlab/thorium-reader",
-    "favorite": false,
-    "category": "news-and-books",
-    "subcategory": [
-      "Reading",
-      "eBook Reader"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-10-17T16:31:10.278Z"
-  },
-  {
     "id": "287110737",
     "title": "EDUCACIÓN 3.0",
     "url": "https://www.educaciontrespuntocero.com/",
@@ -310722,26 +310326,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-11-02T23:38:04.428Z"
-  },
-  {
-    "id": "500107401",
-    "title": "fossar/selfoss: multipurpose rss reader",
-    "url": "https://github.com/fossar/selfoss",
-    "description": "multipurpose rss reader, live stream, mashup, aggregation web application - fossar/selfoss: multipurpose rss reader, live stream, mashup, aggregation web application",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/e7e25d790f32ac368c42f5eca95e123214fae1def6dac84078d9e04132bb2a46/fossar/selfoss",
-    "favorite": false,
-    "category": "news-and-books",
-    "subcategory": [
-      "Reading",
-      "RSS Reader"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-01-12T05:09:47.924Z"
   },
   {
     "id": "287111437",
@@ -322137,12 +321721,12 @@
     "createdAt": "2020-03-01T15:27:16.000Z"
   },
   {
-    "id": "717455632",
-    "title": "mihonapp/mihon: Free and open source manga reader for Android",
-    "url": "https://github.com/mihonapp/mihon",
-    "description": "Free and open source manga reader for Android. Contribute to mihonapp/mihon development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/329642c302512ef4bd6f2f609d79cd82e4300edc35a1a854898ed547047cdf74/mihonapp/mihon",
+    "id": "1981506356",
+    "title": "Mihon",
+    "url": "https://mihon.app/",
+    "description": "Discover and read manga, webtoons, comics, and more – easier than ever on your Android device.",
+    "domain": "mihon.app",
+    "cover": "https://mihon.app/__og_image__/og.png",
     "favorite": false,
     "category": "news-and-books",
     "subcategory": [
@@ -322150,11 +321734,13 @@
       "Comic-Manga Reader"
     ],
     "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-01-19T12:36:59.866Z"
+    "sourceCodeUrls": [
+      "https://github.com/mihonapp/mihon"
+    ],
+    "createdAt": "2026-12-28T01:58:41.145Z"
   },
   {
     "id": "287110647",
@@ -330288,26 +329874,6 @@
     "createdAt": "2021-04-28T15:16:02.000Z"
   },
   {
-    "id": "500109740",
-    "title": "samuelclay/NewsBlur · GitHub",
-    "url": "https://github.com/samuelclay/NewsBlur",
-    "description": "NewsBlur is a personal news reader that brings people together to talk about the world. A new sound of an old instrument. - samuelclay/NewsBlur: NewsBlur is a personal news reader that brings peopl...",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/52edb5d41f2fe287fdaca23ee178b75c556c6a76c72fa06d820404b8d69f2db8/samuelclay/NewsBlur",
-    "favorite": false,
-    "category": "news-and-books",
-    "subcategory": [
-      "Reading",
-      "RSS Reader"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-01-12T05:14:47.389Z"
-  },
-  {
     "id": "287110843",
     "title": "SANDFLAIR",
     "url": "https://sandflair.com/",
@@ -333545,6 +333111,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-08-09T19:06:42.000Z"
+  },
+  {
+    "id": "1980972898",
+    "title": "Suwayomi Server - Manga reader server",
+    "url": "https://github.com/Suwayomi/Suwayomi-Server",
+    "description": "A rewrite of Tachiyomi for the Desktop",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/3cd7f7d3947d7728a930eb9286a4331d85d2e0289d61cdd62bc94c8daf3c22da/Suwayomi/Suwayomi-Server",
+    "favorite": false,
+    "category": "news-and-books",
+    "subcategory": [
+      "Reading",
+      "Comic-Manga Reader"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T15:15:51.681Z"
   },
   {
     "id": "425982932",
@@ -342885,6 +342471,23 @@
     "createdAt": "2021-07-16T16:43:44.000Z"
   },
   {
+    "id": "1812419660",
+    "title": "AdManage.ai | Bulk Ad Launching Platform for Meta & 8 Other Ad Channels",
+    "url": "https://admanage.ai/",
+    "description": "Launch and manage ads faster across Meta, TikTok, Google Ads, Snapchat, Pinterest, Reddit, LinkedIn, AppLovin, and Taboola. Bulk upload ads, automate creative testing, and scale campaigns from one workflow.",
+    "domain": "admanage.ai",
+    "cover": "https://admanage.ai/admanage-ai-bulk-launch-9-channels-og-3d.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-08-06T13:34:58.763Z"
+  },
+  {
     "id": "287100539",
     "title": "Adobe Acrobat Pro DC",
     "url": "https://www.adobe.com/acrobat/acrobat-pro.html",
@@ -343520,6 +343123,25 @@
     "createdAt": "2021-05-21T13:03:27.000Z"
   },
   {
+    "id": "1979960563",
+    "title": "App Marketing for iOS & Android: ASO, Keywords & Growth",
+    "url": "https://reachfront.ai/",
+    "description": "ReachFront is app marketing for iOS and Android. Find people asking for your app on Reddit & X and climb App Store & Google Play rankings. 7-day free trial.",
+    "domain": "reachfront.ai",
+    "cover": "https://reachfront.ai/opengraph-image",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [
+      "Monetization: Subscription"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-26T15:26:39.830Z"
+  },
+  {
     "id": "287101532",
     "title": "AppBlock",
     "url": "https://www.appblock.app/",
@@ -343638,6 +343260,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-04-11T22:02:56.000Z"
+  },
+  {
+    "id": "818221819",
+    "title": "AppTweak - App Store Marketing & Intelligence Platform",
+    "url": "https://www.apptweak.com/en",
+    "description": "Best-in-class solutions to help you increase your app’s visibility, create high converting app pages and drive high-quality downloads.",
+    "domain": "www.apptweak.com",
+    "cover": "https://apptweak-blog.imgix.net/2024/02/New-opengraph-image-for-website-1200x630.jpg?auto=format&q=95",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2024-07-17T03:41:40.057Z"
   },
   {
     "id": "377813231",
@@ -343797,6 +343436,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-05-04T02:48:05.473Z"
+  },
+  {
+    "id": "405763471",
+    "title": "Attentive",
+    "url": "https://www.attentivemobile.com/",
+    "description": "Attentive is the most comprehensive personalized text messaging solution. 99% open rates, 30%+ click-through rates, and 25x+ ROI.",
+    "domain": "www.attentivemobile.com",
+    "cover": "https://assets-global.website-files.com/5f8dd331b45e61acc8ac985c/606dedfeb8fb8b813ce79552_Homepage%20Sharing%20Image-01.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-06-15T15:42:37.338Z"
   },
   {
     "id": "1775110122",
@@ -344532,6 +344188,23 @@
     "createdAt": "2020-09-20T23:24:54.000Z"
   },
   {
+    "id": "479330633",
+    "title": "BOOM | automated visual production platform",
+    "url": "https://boom.co/",
+    "description": "BOOM is the all-in-one production platform that enables companies to easily automate visual content, at speed and scale. It's simple to set up and easy to use.",
+    "domain": "boom.co",
+    "cover": "https://boom.co/wp-content/uploads/2022/07/platform-simplified-boom-1024x1024.webp",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-11-30T01:30:27.770Z"
+  },
+  {
     "id": "384589315",
     "title": "Boost Note",
     "url": "https://boostnote.io/",
@@ -344646,6 +344319,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-31T22:04:52.051Z"
+  },
+  {
+    "id": "339043739",
+    "title": "Branch.io",
+    "url": "https://branch.io/",
+    "description": "The gold standard in mobile growth. Branch's deep linking and mobile attribution helps you build great user experiences and measure your users' journeys.",
+    "domain": "branch.io",
+    "cover": "https://branch.io/img/open-graph/og-img.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-12-03T22:11:31.887Z"
   },
   {
     "id": "1392777915",
@@ -345988,6 +345678,23 @@
     "createdAt": "2024-04-18T18:49:32.328Z"
   },
   {
+    "id": "287106464",
+    "title": "Conecta Software",
+    "url": "https://conectasoftware.com/",
+    "description": "Agencia Ecommerce Intelligence para conectar tu ERP y automatizar tus ventas. Conecta Software y Business Intelligence. PrestaShop Partner.",
+    "domain": "conectasoftware.com",
+    "cover": "https://h2m8x3y5.rocketcdn.me/wp-content/uploads/2019/11/almacenes-oscuros.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2020-11-02T14:22:38.000Z"
+  },
+  {
     "id": "306032101",
     "title": "Confluence | Atlassian",
     "url": "https://www.atlassian.com/software/confluence",
@@ -346044,6 +345751,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-08-24T08:54:30.153Z"
+  },
+  {
+    "id": "310416904",
+    "title": "ConvertKit",
+    "url": "https://convertkit.com/",
+    "description": "Connect with your fans, foster your community, and earn a living online with the only marketing platform built for creators, by creators.",
+    "domain": "convertkit.com",
+    "cover": "https://convertkit.com/wp-content/uploads/page/homepage-og.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-09-13T20:19:20.220Z"
   },
   {
     "id": "287100538",
@@ -346953,6 +346677,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2019-12-01T19:33:56.000Z"
+  },
+  {
+    "id": "478909231",
+    "title": "DirectIQ - Email marketing automation",
+    "url": "https://www.directiq.com/",
+    "description": "We provide email marketing services including marketing automation, templates, avoiding spam filters, list segmentation, Best font size for newsletters, and listing funnel stages to generate more lead!",
+    "domain": "www.directiq.com",
+    "cover": "https://www.directiq.com/wp-content/uploads/2019/01/logo-2019-blue-new.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-11-29T04:46:14.647Z"
   },
   {
     "id": "371121369",
@@ -349402,6 +349143,26 @@
     "createdAt": "2024-09-19T16:02:24.613Z"
   },
   {
+    "id": "846560441",
+    "title": "gitroomhq/postiz-app · GitHub",
+    "url": "https://github.com/gitroomhq/postiz-app",
+    "description": "📨 Schedule social posts, measure them, exchange with other members and get a lot of help from AI 🚀 - gitroomhq/postiz-app",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/664013991/8b16b484-683a-4ed9-a132-6d070704cc12",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2024-09-02T21:45:42.097Z"
+  },
+  {
     "id": "287101371",
     "title": "giuspen",
     "url": "https://www.giuspen.com/",
@@ -349609,9 +349370,9 @@
   {
     "id": "688727169",
     "title": "goniszewski/grimoire: Bookmark manager for the wizards 🧙",
-    "url": "https://github.com/goniszewski/grimoire",
+    "url": "https://goniszewski.com/grimoire/",
     "description": "Bookmark manager for the wizards 🧙. Contribute to goniszewski/grimoire development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "goniszewski.com",
     "cover": "https://opengraph.githubassets.com/b124e57cdb60a3523f91b2733fcb0164edf955ef2ec152b5c74b9abd55203225/goniszewski/grimoire",
     "favorite": false,
     "category": "office-and-productivity",
@@ -349623,7 +349384,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/goniszewski/grimoire"
+    ],
     "createdAt": "2023-12-03T17:36:30.480Z"
   },
   {
@@ -350389,7 +350152,10 @@
     "cover": "https://repository-images.githubusercontent.com/1417456983/5c0a81d9-f7dd-47d5-aaf1-e55aca876fea",
     "favorite": false,
     "category": "office-and-productivity",
-    "subcategory": [],
+    "subcategory": [
+      "Writing & Documents",
+      "Office Suite"
+    ],
     "tags": [
       "Type: Open-Source",
       "Source Code: GitHub"
@@ -352255,6 +352021,23 @@
     "createdAt": "2022-05-01T17:06:22.070Z"
   },
   {
+    "id": "287106456",
+    "title": "Kolsquare",
+    "url": "https://www.kolsquare.com/en",
+    "description": "Captivate your audience with 1M+ influencers for unforgettable and authentic Influencer Marketing campaigns!",
+    "domain": "www.kolsquare.com",
+    "cover": "https://static.kolsquare.com/_next/static/images/social-share-ee9fbc0c3ba53bb9faf0593a446e6e1d.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-06-07T17:48:43.000Z"
+  },
+  {
     "id": "339025064",
     "title": "Kontact - KDE",
     "url": "https://kontact.kde.org/",
@@ -352789,27 +352572,6 @@
     "createdAt": "2024-10-17T17:22:11.944Z"
   },
   {
-    "id": "287100653",
-    "title": "Linkding · GitHub",
-    "url": "https://github.com/sissbruecker/linkding",
-    "description": "Self-hosted bookmark service. Contribute to sissbruecker/linkding development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/02d3a6b787314f57dc46c69736f415efcf9f0cdb116ad5c74b8c6aa1049bf917/sissbruecker/linkding",
-    "favorite": false,
-    "category": "office-and-productivity",
-    "subcategory": [
-      "Notes & Personal Info",
-      "Bookmark Manager"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Web server: Self-Host",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-05-19T18:13:51.000Z"
-  },
-  {
     "id": "922313136",
     "title": "Linkeeper 2.0 - visionOS Support, a new Mac App, and more.",
     "url": "https://www.starlightapps.org/post/introducing-linkeeper-2-0-with-visionos-support-a-new-mac-app-and-more",
@@ -353328,6 +353090,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-05-15T09:23:22.000Z"
+  },
+  {
+    "id": "314312316",
+    "title": "MailerLite",
+    "url": "https://www.mailerlite.com/",
+    "description": "Create advanced email marketing campaigns with features like automation, landing pages and surveys. Get free access to premium features with a 14-day trial!",
+    "domain": "www.mailerlite.com",
+    "cover": "https://www.mailerlite.com/assets/SEO/meta-homepage-1568727809.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-09-26T00:14:31.034Z"
   },
   {
     "id": "991337821",
@@ -354296,6 +354075,23 @@
     "createdAt": "2021-01-09T00:38:08.000Z"
   },
   {
+    "id": "1098443977",
+    "title": "MobileAction - Growth partner of apps and games",
+    "url": "https://www.mobileaction.co/",
+    "description": "Maximize your app's potential with intelligence, automation and expertise. Rank higher, attract more users and get installs for your games and apps.",
+    "domain": "www.mobileaction.co",
+    "cover": "https://www.mobileaction.co/wp-content/uploads/2024/02/meta-1-1.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2025-05-26T18:09:15.589Z"
+  },
+  {
     "id": "437723586",
     "title": "monday.com",
     "url": "https://monday.com/",
@@ -354521,26 +354317,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-11-20T22:51:53.159Z"
-  },
-  {
-    "id": "829486619",
-    "title": "mrvladus/Errands: Todo application for those who prefer simplicity",
-    "url": "https://github.com/mrvladus/Errands",
-    "description": "Todo application for those who prefer simplicity. - GitHub - mrvladus/Errands: Todo application for those who prefer simplicity.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/0784984c7fd0b6f0ecaa337326b2aaf8afdeec2729d99fa1a562d0dea12865b7/mrvladus/Errands",
-    "favorite": false,
-    "category": "office-and-productivity",
-    "subcategory": [
-      "Time & Tasks",
-      "GTD App"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-08-05T15:41:25.790Z"
   },
   {
     "id": "714585082",
@@ -355955,6 +355731,23 @@
     "createdAt": "2025-08-23T13:41:13.138Z"
   },
   {
+    "id": "287106452",
+    "title": "NoxInfluencer",
+    "url": "https://es.noxinfluencer.com/",
+    "description": "The world leading influencer marketing platform on YouTube. Help you analyze growth, track your channel, optimize performance and estimate value!",
+    "domain": "es.noxinfluencer.com",
+    "cover": "https://res06.bignox.com/noxinfluencer/youtube/avatar/influencer_launcher_app.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-05-17T20:19:09.000Z"
+  },
+  {
     "id": "287100240",
     "title": "Nuclino",
     "url": "https://www.nuclino.com/",
@@ -355974,6 +355767,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2020-06-23T18:04:51.000Z"
+  },
+  {
+    "id": "472045147",
+    "title": "Numberly",
+    "url": "https://numberly.com/en/",
+    "description": "Numberly is a Marketing Technologist helping its clients to transform their marketing expenses into long-term investments in order to boost performance.",
+    "domain": "numberly.com",
+    "cover": "https://numberly.com/2020/01/picto-crm-gif.gif",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-11-13T14:59:15.571Z"
   },
   {
     "id": "899219353",
@@ -356253,6 +356063,23 @@
       "https://github.com/BasedHardware/omi"
     ],
     "createdAt": "2026-04-18T15:24:33.392Z"
+  },
+  {
+    "id": "477980136",
+    "title": "Omnisend - Ecommerce Email Marketing and SMS Platform",
+    "url": "https://www.omnisend.com/",
+    "description": "Ecommerce email marketing, automated emails and SMS - switch to Omnisend and increase your sales without increasing your workload.",
+    "domain": "www.omnisend.com",
+    "cover": "https://www.omnisend.com/wp-content/uploads/2022/08/Omnisend-cover.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-11-27T13:35:04.009Z"
   },
   {
     "id": "639507308",
@@ -356772,6 +356599,23 @@
       "https://github.com/jpzk/opensidian"
     ],
     "createdAt": "2026-10-18T23:48:26.879Z"
+  },
+  {
+    "id": "287106422",
+    "title": "OptinMonster",
+    "url": "https://optinmonster.com/",
+    "description": "Powerful lead generation software that converts abandoning visitors into subscribers with our dynamic marketing tools and Exit Intent® technology.",
+    "domain": "optinmonster.com",
+    "cover": "https://optinmonster.com/wp-content/uploads/2014/10/fbdefaultimage.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-05-30T18:27:54.000Z"
   },
   {
     "id": "1672643343",
@@ -358142,6 +357986,23 @@
     "createdAt": "2025-04-16T16:43:16.357Z"
   },
   {
+    "id": "443268443",
+    "title": "plantoost",
+    "url": "https://plantoost.com/",
+    "description": "Plantoost is an all-in-one business & marketing suite for coaches who want to sell and get paid on their own terms. No technical skills required and only takes minutes to start selling online courses, digital downloads, articles, webinars, memberships and more.",
+    "domain": "plantoost.com",
+    "cover": "https://plantoost.com/assets/features/raw-interfaces/plantoost-mrr-dashboard-a13bc7ac7749da45a7b6e48240706de16e023c7422bf131e1631fc287c96eb69.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-09-08T22:12:11.999Z"
+  },
+  {
     "id": "586273694",
     "title": "Planzone | Online collaborative project management software",
     "url": "https://www.planzone.fr/en/",
@@ -358181,6 +358042,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-23T16:10:38.000Z"
+  },
+  {
+    "id": "287106450",
+    "title": "PlaylistStreams",
+    "url": "https://playliststreams.com/",
+    "description": "Looking to grow your Spotify play ethically & organically? Learn how we help artists around the world grow through organic Spotify promotions.",
+    "domain": "playliststreams.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fplayliststreams.com",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-01-10T16:12:28.000Z"
   },
   {
     "id": "1392774492",
@@ -358279,6 +358157,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-05T17:13:21.569Z"
+  },
+  {
+    "id": "310785041",
+    "title": "Podia",
+    "url": "https://www.podia.com/",
+    "description": "Podia is your all-in-one digital storefront. The easiest way to sell online courses, downloads, webinars, and memberships, no technical skills required. Try it free!",
+    "domain": "www.podia.com",
+    "cover": "https://images.ctfassets.net/19dvw6heztyg/pgfZYOKQXxoOfKggz0P2J/b0f22f2662d98dbfcbdb93456a05082d/social.png?w=1200&h=600&fit=fill&q=75&fm=jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-09-15T01:34:08.835Z"
   },
   {
     "id": "313039187",
@@ -359202,6 +359097,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-06T18:03:44.267Z"
+  },
+  {
+    "id": "287106420",
+    "title": "Quantcast",
+    "url": "https://www.quantcast.com/",
+    "description": "We are taking an entirely new approach to advertising on the open internet.",
+    "domain": "www.quantcast.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.quantcast.com",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-04-17T18:04:00.000Z"
   },
   {
     "id": "1780184120",
@@ -360943,6 +360855,23 @@
     "createdAt": "2022-07-01T21:16:41.542Z"
   },
   {
+    "id": "287106447",
+    "title": "Siteefy",
+    "url": "https://siteefy.com/",
+    "description": "Everything about websites. Guides, articles, checklists, original research, and study. Learn how to start and run a successful website in the Digital Age.",
+    "domain": "siteefy.com",
+    "cover": "https://siteefy.com/wp-content/uploads/2020/06/Siteefy-Everything-About-Websites.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-02-04T00:06:09.000Z"
+  },
+  {
     "id": "1573896133",
     "title": "sitraorg/sitra: Install fonts on your system",
     "url": "https://github.com/sitraorg/sitra",
@@ -361300,6 +361229,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-06T22:02:47.000Z"
+  },
+  {
+    "id": "287106446",
+    "title": "SocialFlow",
+    "url": "https://www.socialflow.com/",
+    "description": "SocialFlow helps publishers extract more revenue from their best content on social platforms. Solutions cover content distribution, subscriptions, and advertising.",
+    "domain": "www.socialflow.com",
+    "cover": "https://www.socialflow.com/wp-content/uploads/2020/10/122088401_3970141872999279_4699419400202613490_o.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-01-29T12:52:29.000Z"
   },
   {
     "id": "287100520",
@@ -361701,27 +361647,6 @@
       "https://github.com/Stirling-Tools/Stirling-PDF"
     ],
     "createdAt": "2025-04-29T11:33:49.255Z"
-  },
-  {
-    "id": "821734359",
-    "title": "Stirling-Tools/Stirling-PDF",
-    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
-    "description": "#1 Locally hosted web application that allows you to perform various operations on PDF files - Stirling-Tools/Stirling-PDF",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/a586f0b88083ede4c5439970999919d055a8c79c625c29f0924689901dcaa4d6/Stirling-Tools/Stirling-PDF",
-    "favorite": false,
-    "category": "office-and-productivity",
-    "subcategory": [
-      "Writing & Documents",
-      "PDF Tools",
-      "PDF Editor"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-07-25T00:47:57.966Z"
   },
   {
     "id": "287100117",
@@ -362315,6 +362240,23 @@
     "createdAt": "2022-04-12T16:27:54.293Z"
   },
   {
+    "id": "383452800",
+    "title": "Systeme.io",
+    "url": "https://systeme.io/",
+    "description": "Systeme.io has all the tools you need to grow your online business. Click here to create your FREE account!",
+    "domain": "systeme.io",
+    "cover": "https://d1yei2z3i6k35z.cloudfront.net/161/60ad0c73e34fc_socialNcopie.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-04-09T15:02:03.429Z"
+  },
+  {
     "id": "789012466",
     "title": "taaabs",
     "url": "https://taaabs.com/",
@@ -362819,6 +362761,23 @@
     "createdAt": "2021-06-25T01:41:51.000Z"
   },
   {
+    "id": "287106445",
+    "title": "Tech Target",
+    "url": "https://www.techtarget.com/",
+    "description": "Identify, influence and engage active buyers in your tech market with TechTarget's purchase intent insight-powered solutions. Activity matters.",
+    "domain": "www.techtarget.com",
+    "cover": "https://www.techtarget.com/wp-content/uploads/2020/11/Homepage-ripple-element-111720-01-R1.png",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-06-23T23:24:07.000Z"
+  },
+  {
     "id": "287869776",
     "title": "Tefter.io",
     "url": "https://tefter.io/explore",
@@ -363165,6 +363124,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-12-15T11:07:30.626Z"
+  },
+  {
+    "id": "287106444",
+    "title": "Thinkific",
+    "url": "https://www.thinkific.com/",
+    "description": "Create online courses and membership sites with Thinkific and feel confident that you’ve got the easiest technology and the best support in the industry.",
+    "domain": "www.thinkific.com",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.thinkific.com",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-03-04T23:57:34.000Z"
   },
   {
     "id": "825913370",
@@ -365001,6 +364977,23 @@
     "createdAt": "2021-11-07T23:58:20.032Z"
   },
   {
+    "id": "474382064",
+    "title": "WatchThemLive",
+    "url": "https://watchthem.live/",
+    "description": "The best conversion rate optimization (CRO) tool that you can find! Create free website heatmaps and watch session recording by one click.",
+    "domain": "watchthem.live",
+    "cover": "https://950475.smushcdn.com/2587986/wp-content/uploads/2022/01/HOME-PAGE_2-1.png?size=960x591&lossy=0&strip=1&webp=1",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2022-11-18T21:46:13.221Z"
+  },
+  {
     "id": "783650892",
     "title": "WBO — Collaborative whiteboard",
     "url": "https://wbo.ophir.dev/",
@@ -365039,6 +365032,23 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-31T20:37:09.634Z"
+  },
+  {
+    "id": "287106441",
+    "title": "Wealthy Affiliate",
+    "url": "https://www.wealthyaffiliate.com/home",
+    "description": "Absolutely everything you need to create and grow a successful business online is included at Wealthy Affiliate. We cater to all levels of experience. Someone with zero knowledge to someone with years of success online, we can help.",
+    "domain": "www.wealthyaffiliate.com",
+    "cover": "https://cdn4.wealthyaffiliate.com/img/nichemarketing/wa-og-facebook-1200x630-index.jpg",
+    "favorite": false,
+    "category": "office-and-productivity",
+    "subcategory": [
+      "Business Software",
+      "Marketing Account"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2021-03-23T23:45:59.000Z"
   },
   {
     "id": "371126370",
@@ -368755,11 +368765,11 @@
   {
     "id": "1808014391",
     "title": "Aether",
-    "url": "https://aether.bar/",
+    "url": "https://aether.st/",
     "description": "Watch your favorite shows and movies for free with no ads ever! (っ'ヮ'c)",
-    "domain": "aether.bar",
+    "domain": "aether.st",
     "cover": "https://aether.bar/embed-preview.png",
-    "favorite": false,
+    "favorite": true,
     "category": "online-services",
     "subcategory": [
       "Online Platform",
@@ -368767,7 +368777,9 @@
       "Video Streaming",
       "Free Video Streaming"
     ],
-    "tags": [],
+    "tags": [
+      "❤️"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-02T17:12:33.305Z"
   },
@@ -399569,6 +399581,24 @@
     "createdAt": "2022-06-15T17:57:10.485Z"
   },
   {
+    "id": "1981488241",
+    "title": "FMHY Tracker: what changed in the wiki",
+    "url": "https://fmhy-tracker.pages.dev/?starred=1&minor=0",
+    "description": "See which links were added, changed or removed in the FMHY wiki, with search, RSS and Telegram alerts.",
+    "domain": "fmhy-tracker.pages.dev",
+    "cover": "https://fmhy-tracker.pages.dev/favicon_io/android-chrome-512x512.png",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Database",
+      "Website Db",
+      "Web Directory"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-28T01:24:09.979Z"
+  },
+  {
     "id": "709616946",
     "title": "fmhy/FMHYedit · GitHub",
     "url": "https://github.com/fmhy/FMHYEdit",
@@ -401332,27 +401362,6 @@
     "createdAt": "2022-06-28T21:37:29.445Z"
   },
   {
-    "id": "287112133",
-    "title": "Free-for-dev · GitHub",
-    "url": "https://github.com/ripienaar/free-for-dev",
-    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev - exentrich/free-for-dev",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/7d69e8efa4678161f69f67a4c42497914d2785deb63b696642067ed6b6837b58/exentrich/free-for-dev",
-    "favorite": false,
-    "category": "online-services",
-    "subcategory": [
-      "Database",
-      "List Db",
-      "Awesome List"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-04-08T21:20:57.000Z"
-  },
-  {
     "id": "1323473407",
     "title": "Free-TV/IPTV: M3U Playlist for free TV channels",
     "url": "https://github.com/Free-TV/IPTV",
@@ -401668,28 +401677,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-11-26T20:34:45.377Z"
-  },
-  {
-    "id": "779300523",
-    "title": "FreeMediaHeckYeah",
-    "url": "https://old.fmhy.net/",
-    "description": "The Largest collection of Free stuff on the Internet! | FMHY",
-    "domain": "old.fmhy.net",
-    "cover": "https://fmhy.tk/assets/logo.png",
-    "favorite": true,
-    "category": "online-services",
-    "subcategory": [
-      "Database",
-      "Website Db",
-      "Web Directory"
-    ],
-    "tags": [
-      "❤️",
-      "Web: Database",
-      "Content: List"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-05-02T19:39:03.406Z"
   },
   {
     "id": "287102492",
@@ -416057,9 +416044,9 @@
   {
     "id": "672413516",
     "title": "juspay/hyperswitch · GitHub",
-    "url": "https://github.com/juspay/hyperswitch",
+    "url": "https://hyperswitch.io/",
     "description": "An open source payments switch written in Rust to make payments fast, reliable and affordable - GitHub - juspay/hyperswitch: An open source payments switch written in Rust to make payments fast, re...",
-    "domain": "github.com",
+    "domain": "hyperswitch.io",
     "cover": "https://repository-images.githubusercontent.com/552877440/f4e5d987-f66c-4752-b46c-ca5c3a313105",
     "favorite": false,
     "category": "online-services",
@@ -416072,7 +416059,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/juspay/hyperswitch"
+    ],
     "createdAt": "2023-11-03T13:45:02.108Z"
   },
   {
@@ -445790,7 +445779,10 @@
       "Book Platform",
       "Comics"
     ],
-    "tags": [],
+    "tags": [
+      "❤️",
+      "OS Compatibility: web app"
+    ],
     "sourceCodeUrls": [],
     "createdAt": "2021-11-22T19:51:33.405Z"
   },
@@ -477275,9 +477267,9 @@
   {
     "id": "929833267",
     "title": "Anthonyy232/Paperize · GitHub",
-    "url": "https://github.com/Anthonyy232/Paperize",
+    "url": "https://anthonyy232.github.io/Paperize/",
     "description": "Paperize is a modern fully offline dynamic wallpaper changer application built for Android using Kotlin, Jetpack Compose, and Material 3 - Anthonyy232/Paperize",
-    "domain": "github.com",
+    "domain": "anthonyy232.github.io",
     "cover": "https://repository-images.githubusercontent.com/646227237/1ccc11d3-92d6-43c6-9de6-89e82e649866",
     "favorite": false,
     "category": "os-and-utilities",
@@ -477290,7 +477282,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/Anthonyy232/Paperize"
+    ],
     "createdAt": "2024-12-26T19:07:25.127Z"
   },
   {
@@ -478777,29 +478771,6 @@
       "https://github.com/Atlas-OS/Atlas"
     ],
     "createdAt": "2023-11-18T15:49:31.883Z"
-  },
-  {
-    "id": "552236193",
-    "title": "Atlas-OS/Atlas · GitHub",
-    "url": "https://github.com/Atlas-OS/Atlas",
-    "description": "🚀 An open and transparent Windows operating system, designed to optimize performance and latency. - Atlas-OS/Atlas: 🚀 An open and transparent Windows operating system, designed to optimize performa...",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/336920522/1bad209d-08b4-41bb-b98b-390ec14ef2ee",
-    "favorite": false,
-    "category": "os-and-utilities",
-    "subcategory": [
-      "OS by Devices",
-      "Workstation OS (generic)",
-      "Windows NT"
-    ],
-    "tags": [
-      "Company: Microsoft",
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "OS: Windows"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-04-07T03:38:41.394Z"
   },
   {
     "id": "1030881468",
@@ -481666,6 +481637,28 @@
     "createdAt": "2026-02-14T22:38:50.722Z"
   },
   {
+    "id": "1980966842",
+    "title": "cosmo/pectin · GitHub",
+    "url": "https://github.com/Cosmo/pectin",
+    "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/50722b87281cb71ab900022bb86960c5d257b4e7153b25cab3e2b25c94e27896/Cosmo/pectin",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "macOS"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T15:03:18.910Z"
+  },
+  {
     "id": "287102943",
     "title": "crDroid",
     "url": "https://crdroid.net/",
@@ -481893,9 +481886,12 @@
     ],
     "tags": [
       "Page: GitHub",
-      "OS: Linux-based"
+      "OS: Linux-based",
+      "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/cutefishos-ubuntu"
+    ],
     "createdAt": "2021-12-24T12:17:20.181Z"
   },
   {
@@ -482008,9 +482004,9 @@
   {
     "id": "476811875",
     "title": "daniel-thompson/wasp-os · GItHub",
-    "url": "https://github.com/daniel-thompson/wasp-os",
+    "url": "https://wasp-os.org/",
     "description": "A MicroPython based development environment for smart watches (including Pine64 PineTime) - daniel-thompson/wasp-os: A MicroPython based development environment for smart watches (including Pine64 ...",
-    "domain": "github.com",
+    "domain": "wasp-os.org",
     "cover": "https://repository-images.githubusercontent.com/234031876/1bdcb600-9b5b-11ea-997b-2533f6c15bcd",
     "favorite": false,
     "category": "os-and-utilities",
@@ -482023,7 +482019,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/daniel-thompson/wasp-os"
+    ],
     "createdAt": "2022-11-25T00:10:08.182Z"
   },
   {
@@ -482351,26 +482349,6 @@
     "createdAt": "2024-01-22T23:03:50.448Z"
   },
   {
-    "id": "407175950",
-    "title": "dinit · GitHub",
-    "url": "https://github.com/davmac314/dinit",
-    "description": "Service monitoring / \"init\" system. Contribute to davmac314/dinit development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/27ba8cc01926a4cfacb8022b433d8976d16d65d99ce7598500818edcc111e9a9/davmac314/dinit",
-    "favorite": false,
-    "category": "os-and-utilities",
-    "subcategory": [
-      "OS Components",
-      "Init System"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-06-18T01:04:15.741Z"
-  },
-  {
     "id": "1734647415",
     "title": "Dinit — service manager, init system",
     "url": "https://davmac.org/projects/dinit/",
@@ -482664,9 +482642,9 @@
   {
     "id": "841683728",
     "title": "dracut-ng/dracut-ng: dracut - the event driven initramfs infrastructure",
-    "url": "https://github.com/dracut-ng/dracut-ng",
+    "url": "https://dracut-ng.github.io/",
     "description": "dracut - the event driven initramfs infrastructure - dracut-ng/dracut-ng",
-    "domain": "github.com",
+    "domain": "dracut-ng.github.io",
     "cover": "https://opengraph.githubassets.com/36f11240fbdd7c7a3c8e37c46a2ca635ba408a4a348ece440f3a96125518a094/dracut-ng/dracut-ng",
     "favorite": false,
     "category": "os-and-utilities",
@@ -482678,7 +482656,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/dracut-ng/dracut-ng"
+    ],
     "createdAt": "2024-08-26T02:46:09.836Z"
   },
   {
@@ -491442,33 +491422,6 @@
     "createdAt": "2023-01-19T17:36:10.077Z"
   },
   {
-    "id": "1980310663",
-    "title": "My PC My Software",
-    "url": "https://mypcmysoftware.com/",
-    "description": "Quería construir software, pero no sabía qué. ¿Y por qué no todo? Empecé con Arch Linux y un escritorio casi vacío.",
-    "domain": "mypcmysoftware.com",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fmypcmysoftware.com%2F",
-    "favorite": false,
-    "category": "os-and-utilities",
-    "subcategory": [
-      "OS by Devices",
-      "Workstation OS (generic)",
-      "UNIX-Based",
-      "Unix-Like",
-      "Linux-Based",
-      "Arch-Based"
-    ],
-    "tags": [
-      "OS: Linux-based",
-      "Type: Open-Source",
-      "Source Code: GitHub"
-    ],
-    "sourceCodeUrls": [
-      "https://github.com/javicordero"
-    ],
-    "createdAt": "2026-12-26T21:52:11.701Z"
-  },
-  {
     "id": "1305668521",
     "title": "MyNode",
     "url": "https://mynodebtc.com/",
@@ -494851,6 +494804,28 @@
     "createdAt": "2023-04-11T21:56:12.041Z"
   },
   {
+    "id": "1980972895",
+    "title": "Project Malum - macOS on Raspberry Pi",
+    "url": "https://github.com/Cam396/ProjectMalum",
+    "description": "Project Malum (WIP): Bare-metal Apple macOS 27.2.1 (Golden Gate) on Raspberry Pi 5 (BCM2712) — Pure EL1 zero-Stage-2 binary translation + Hardware Broadcom VideoCore VII (V3D 7.1.7) 16-QPU Metal GPU acceleration",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/3f080a3480982b816690b6be7edff4a201afece2b58fcd424a50dddc7d31eb77/Cam396/ProjectMalum",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS by Devices",
+      "Workstation OS (generic)",
+      "UNIX-Based",
+      "macOS"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T15:15:51.681Z"
+  },
+  {
     "id": "580319611",
     "title": "Project Penguin",
     "url": "https://projectpenguin.dev/",
@@ -495230,8 +495205,14 @@
       "Workstation OS (generic)",
       "Independent OS"
     ],
-    "tags": [],
-    "sourceCodeUrls": [],
+    "tags": [
+      "Type: Open-Source",
+      "OS: Linux-based",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/PureDarwin/PureDarwin"
+    ],
     "createdAt": "2022-03-10T12:19:48.393Z"
   },
   {
@@ -495393,9 +495374,9 @@
   {
     "id": "414054247",
     "title": "qtile/qtile · GItHub",
-    "url": "https://github.com/qtile/qtile",
+    "url": "https://qtile.org/",
     "description": ":cookie: A full-featured, hackable tiling window manager written and configured in Python (X11 + Wayland) - qtile/qtile: A full-featured, hackable tiling window manager written and configured in Py...",
-    "domain": "github.com",
+    "domain": "qtile.org",
     "cover": "https://repository-images.githubusercontent.com/47476/9059dd0e-fea0-4ee4-91eb-192d25f9259d",
     "favorite": false,
     "category": "os-and-utilities",
@@ -495410,7 +495391,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/qtile/qtile"
+    ],
     "createdAt": "2022-07-05T19:24:48.867Z"
   },
   {
@@ -503102,6 +503085,26 @@
     "createdAt": "2021-08-24T14:28:59.260Z"
   },
   {
+    "id": "1981036502",
+    "title": "Yadokari, a glass dock and menu bar for Windows 11",
+    "url": "https://yadokari.dev/en/",
+    "description": "Yadokari gives Windows 11 a new shell: a glass dock, a bar at the top of the screen, controls and search. Windows stays underneath, untouched.",
+    "domain": "yadokari.dev",
+    "cover": "https://yadokari.dev/img/partage-fr.jpg",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "Bar Manager"
+    ],
+    "tags": [
+      "OS Compatibility: Windows"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T16:20:14.792Z"
+  },
+  {
     "id": "580338958",
     "title": "Yahoo Smart TV",
     "url": "https://smarttv.yahoo.com/",
@@ -506866,9 +506869,9 @@
   {
     "id": "589102753",
     "title": "nmap/ncrack · GitHub",
-    "url": "https://github.com/nmap/ncrack",
+    "url": "https://nmap.org/ncrack/",
     "description": "Ncrack network authentication tool. Contribute to nmap/ncrack development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "nmap.org",
     "cover": "https://opengraph.githubassets.com/e41a183e782b249321a76afb37f11903d168567a27db8cb274255583f1aca41e/nmap/ncrack",
     "favorite": false,
     "category": "security-and-privacy",
@@ -506880,7 +506883,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/nmap/ncrack"
+    ],
     "createdAt": "2023-06-10T18:31:22.113Z"
   },
   {
@@ -507422,9 +507427,9 @@
   {
     "id": "1182332012",
     "title": "p1ngul1n0/blackbird: An OSINT tool to search for accounts by username and email in social networks.",
-    "url": "https://github.com/p1ngul1n0/blackbird",
+    "url": "https://p1ngul1n0.gitbook.io/blackbird/",
     "description": "An OSINT tool to search for accounts by username and email in social networks. - p1ngul1n0/blackbird",
-    "domain": "github.com",
+    "domain": "p1ngul1n0.gitbook.io",
     "cover": "https://opengraph.githubassets.com/38f01ebe39ee0abe593fe526efab48b47386d1b29081298ab2586b1fddc2ed20/p1ngul1n0/blackbird",
     "favorite": false,
     "category": "security-and-privacy",
@@ -507436,7 +507441,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/p1ngul1n0/blackbird"
+    ],
     "createdAt": "2025-06-19T14:24:05.370Z"
   },
   {
@@ -526718,27 +526725,6 @@
     "createdAt": "2022-12-07T20:29:34.730Z"
   },
   {
-    "id": "482239162",
-    "title": "Prowlarr/Prowlarr · GitHub",
-    "url": "https://github.com/Prowlarr/Prowlarr/",
-    "description": null,
-    "domain": "github.com",
-    "cover": "https://camo.githubusercontent.com/ce89e5313e3ba9ef2ed4279aed23ad50d452545082a322d271e3d7949c2a16ae/68747470733a2f2f6f70656e636f6c6c6563746976652e636f6d2f50726f776c6172722f636f6e7472696275746f72732e7376673f77696474683d38393026627574746f6e3d66616c7365",
-    "favorite": false,
-    "category": "social-and-communications",
-    "subcategory": [
-      "Download Manager",
-      "Client Downloader",
-      "Usenet Client"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-12-06T21:20:45.015Z"
-  },
-  {
     "id": "287103231",
     "title": "PSU Tier List",
     "url": "https://linustechtips.com/topic/1116640-psucultists-psu-tier-list",
@@ -527435,28 +527421,6 @@
       "https://github.com/Readarr/Readarr"
     ],
     "createdAt": "2022-12-06T21:21:17.675Z"
-  },
-  {
-    "id": "483169782",
-    "title": "recloudstream/cloudstream · GitHub",
-    "url": "https://github.com/recloudstream/cloudstream",
-    "description": "Android app for streaming and downloading Movies, TV-Series and Anime. - GitHub - recloudstream/cloudstream: Android app for streaming and downloading Movies, TV-Series and Anime.",
-    "domain": "github.com",
-    "cover": "https://camo.githubusercontent.com/8c068c09b74f2f43a9bb8f0cf1b290c2b5cc373e48d98ca7ce3b52ff6ab0b43f/68747470733a2f2f696e7669646765742e737769746368626c6164652e78797a2f3548757336664d",
-    "favorite": false,
-    "category": "social-and-communications",
-    "subcategory": [
-      "Download Manager",
-      "Client Downloader"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "❤️",
-      "OS Compatibility: Android"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-12-09T00:52:50.430Z"
   },
   {
     "id": "287103365",
@@ -534151,26 +534115,6 @@
     "createdAt": "2023-01-05T17:41:48.920Z"
   },
   {
-    "id": "1940756729",
-    "title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。",
-    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-    "description": "The only downloader you need. 下载器的集大成者。. Contribute to XiaoYouChR/Ghost-Downloader-3 development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/679086250/850fce55-365a-4e38-9a48-b1060bfb17c7",
-    "favorite": false,
-    "category": "social-and-communications",
-    "subcategory": [
-      "Download Manager",
-      "Client Downloader"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-24T00:24:22.338Z"
-  },
-  {
     "id": "287108575",
     "title": "xkcd: Scientific Briefing",
     "url": "https://xkcd.com/",
@@ -535250,27 +535194,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-05-31T19:24:20.000Z"
-  },
-  {
-    "id": "494089015",
-    "title": "zedeus/nitter: Alternative Twitter front-end · GitHub",
-    "url": "https://github.com/zedeus/nitter",
-    "description": "Alternative Twitter front-end. Contribute to zedeus/nitter development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/5eb4b6bd83f5cd10f1dee617ce0902b4ba0a9ad72c9a93bf000e8d043806e5e7/zedeus/nitter",
-    "favorite": false,
-    "category": "social-and-communications",
-    "subcategory": [
-      "Social Network",
-      "Social Net (frontend)",
-      "Twitter Frontend"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-12-31T02:19:18.298Z"
   },
   {
     "id": "870225830",
@@ -536524,23 +536447,6 @@
     "createdAt": "2019-06-22T23:45:23.000Z"
   },
   {
-    "id": "1812419660",
-    "title": "AdManage.ai | Bulk Ad Launching Platform for Meta & 8 Other Ad Channels",
-    "url": "https://admanage.ai/",
-    "description": "Launch and manage ads faster across Meta, TikTok, Google Ads, Snapchat, Pinterest, Reddit, LinkedIn, AppLovin, and Taboola. Bulk upload ads, automate creative testing, and scale campaigns from one workflow.",
-    "domain": "admanage.ai",
-    "cover": "https://admanage.ai/admanage-ai-bulk-launch-9-channels-og-3d.jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-08-06T13:34:58.763Z"
-  },
-  {
     "id": "435479572",
     "title": "AdnanHodzic/auto-cpufreq · GitHub",
     "url": "https://github.com/AdnanHodzic/auto-cpufreq",
@@ -536847,9 +536753,9 @@
   {
     "id": "629226692",
     "title": "alibaba/arthas · GitHub",
-    "url": "https://github.com/alibaba/arthas",
+    "url": "https://arthas.aliyun.com/",
     "description": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas - alibaba/arthas: Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas",
-    "domain": "github.com",
+    "domain": "arthas.aliyun.com",
     "cover": "https://opengraph.githubassets.com/d27c3a2f57b58aef75d10642d012b90526dd75c811fac7619b54522153c2a5d7/alibaba/arthas",
     "favorite": false,
     "category": "system-administration",
@@ -536861,7 +536767,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/alibaba/arthas"
+    ],
     "createdAt": "2023-08-16T01:01:32.919Z"
   },
   {
@@ -537747,25 +537655,6 @@
     "createdAt": "2023-01-15T16:26:53.737Z"
   },
   {
-    "id": "1979960563",
-    "title": "App Marketing for iOS & Android: ASO, Keywords & Growth",
-    "url": "https://reachfront.ai/",
-    "description": "ReachFront is app marketing for iOS and Android. Find people asking for your app on Reddit & X and climb App Store & Google Play rankings. 7-day free trial.",
-    "domain": "reachfront.ai",
-    "cover": "https://reachfront.ai/opengraph-image",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [
-      "Monetization: Subscription"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-26T15:26:39.830Z"
-  },
-  {
     "id": "838473810",
     "title": "AppImageCommunity/AppImageUpdate · GitHub",
     "url": "https://github.com/AppImageCommunity/AppImageUpdate",
@@ -537829,9 +537718,9 @@
   {
     "id": "1160629953",
     "title": "apple/container · GitHub",
-    "url": "https://github.com/apple/container",
+    "url": "https://apple.github.io/container/documentation/",
     "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It&#39;s written in Swift, and optimized for Apple silicon. - GitHub - apple/container: A tool for cre...",
-    "domain": "github.com",
+    "domain": "apple.github.io",
     "cover": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
     "favorite": false,
     "category": "system-administration",
@@ -537843,7 +537732,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/apple/container"
+    ],
     "createdAt": "2025-06-12T19:08:21.768Z"
   },
   {
@@ -537862,23 +537753,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-12-12T20:55:42.282Z"
-  },
-  {
-    "id": "818221819",
-    "title": "AppTweak - App Store Marketing & Intelligence Platform",
-    "url": "https://www.apptweak.com/en",
-    "description": "Best-in-class solutions to help you increase your app’s visibility, create high converting app pages and drive high-quality downloads.",
-    "domain": "www.apptweak.com",
-    "cover": "https://apptweak-blog.imgix.net/2024/02/New-opengraph-image-for-website-1200x630.jpg?auto=format&q=95",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-07-17T03:41:40.057Z"
   },
   {
     "id": "475935657",
@@ -538363,23 +538237,6 @@
     "createdAt": "2023-10-01T21:41:16.347Z"
   },
   {
-    "id": "405763471",
-    "title": "Attentive",
-    "url": "https://www.attentivemobile.com/",
-    "description": "Attentive is the most comprehensive personalized text messaging solution. 99% open rates, 30%+ click-through rates, and 25x+ ROI.",
-    "domain": "www.attentivemobile.com",
-    "cover": "https://assets-global.website-files.com/5f8dd331b45e61acc8ac985c/606dedfeb8fb8b813ce79552_Homepage%20Sharing%20Image-01.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-06-15T15:42:37.338Z"
-  },
-  {
     "id": "413226633",
     "title": "Audiobus",
     "url": "https://audiob.us/",
@@ -538702,9 +538559,9 @@
   {
     "id": "597531969",
     "title": "axllent/mailpit · GitHub",
-    "url": "https://github.com/axllent/mailpit",
+    "url": "https://mailpit.axllent.org/",
     "description": "An email and SMTP testing tool with API for developers",
-    "domain": "github.com",
+    "domain": "mailpit.axllent.org",
     "cover": "https://opengraph.githubassets.com/29d4b059d2550c1ebfd0a6bd53a4ba144b061692ccfd86c98f293e8b46afbcf7/axllent/mailpit",
     "favorite": false,
     "category": "system-administration",
@@ -538717,7 +538574,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/axllent/mailpit"
+    ],
     "createdAt": "2023-06-27T14:26:43.548Z"
   },
   {
@@ -539511,23 +539370,6 @@
     "createdAt": "2022-11-29T04:46:14.688Z"
   },
   {
-    "id": "479330633",
-    "title": "BOOM | automated visual production platform",
-    "url": "https://boom.co/",
-    "description": "BOOM is the all-in-one production platform that enables companies to easily automate visual content, at speed and scale. It's simple to set up and easy to use.",
-    "domain": "boom.co",
-    "cover": "https://boom.co/wp-content/uploads/2022/07/platform-simplified-boom-1024x1024.webp",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-11-30T01:30:27.770Z"
-  },
-  {
     "id": "375609029",
     "title": "Bottles - Run Windows on Linux",
     "url": "https://usebottles.com/",
@@ -539661,23 +539503,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-05-27T22:29:28.899Z"
-  },
-  {
-    "id": "339043739",
-    "title": "Branch.io",
-    "url": "https://branch.io/",
-    "description": "The gold standard in mobile growth. Branch's deep linking and mobile attribution helps you build great user experiences and measure your users' journeys.",
-    "domain": "branch.io",
-    "cover": "https://branch.io/img/open-graph/og-img.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-12-03T22:11:31.887Z"
   },
   {
     "id": "1946080092",
@@ -540474,9 +540299,9 @@
   {
     "id": "789375739",
     "title": "ChrisTitusTech/linutil · GitHub",
-    "url": "https://github.com/ChrisTitusTech/linutil",
+    "url": "https://linutil.christitus.com/",
     "description": "Contribute to ChrisTitusTech/linutil development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "linutil.christitus.com",
     "cover": "https://opengraph.githubassets.com/5088abf9d29a7b0d628effd3f31e41ee2df6aee4f136ab3f18fd0a6da147dbc2/ChrisTitusTech/linutil",
     "favorite": false,
     "category": "system-administration",
@@ -540488,7 +540313,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/ChrisTitusTech/linutil"
+    ],
     "createdAt": "2024-05-21T20:01:44.098Z"
   },
   {
@@ -541089,23 +540916,6 @@
     "createdAt": "2023-06-27T15:43:55.571Z"
   },
   {
-    "id": "287106464",
-    "title": "Conecta Software",
-    "url": "https://conectasoftware.com/",
-    "description": "Agencia Ecommerce Intelligence para conectar tu ERP y automatizar tus ventas. Conecta Software y Business Intelligence. PrestaShop Partner.",
-    "domain": "conectasoftware.com",
-    "cover": "https://h2m8x3y5.rocketcdn.me/wp-content/uploads/2019/11/almacenes-oscuros.jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2020-11-02T14:22:38.000Z"
-  },
-  {
     "id": "373384306",
     "title": "Conky · GitHub",
     "url": "https://github.com/brndnmtthws/conky",
@@ -541194,23 +541004,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-07-29T22:03:53.582Z"
-  },
-  {
-    "id": "310416904",
-    "title": "ConvertKit",
-    "url": "https://convertkit.com/",
-    "description": "Connect with your fans, foster your community, and earn a living online with the only marketing platform built for creators, by creators.",
-    "domain": "convertkit.com",
-    "cover": "https://convertkit.com/wp-content/uploads/page/homepage-og.jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-09-13T20:19:20.220Z"
   },
   {
     "id": "568906485",
@@ -541856,7 +541649,8 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Source Code: GitHub"
+      "Source Code: GitHub",
+      "OS Compatibility: Linux"
     ],
     "sourceCodeUrls": [
       "https://github.com/darlinghq/darling"
@@ -542301,23 +542095,6 @@
     "createdAt": "2023-01-13T18:38:21.619Z"
   },
   {
-    "id": "478909231",
-    "title": "DirectIQ - Email marketing automation",
-    "url": "https://www.directiq.com/",
-    "description": "We provide email marketing services including marketing automation, templates, avoiding spam filters, list segmentation, Best font size for newsletters, and listing funnel stages to generate more lead!",
-    "domain": "www.directiq.com",
-    "cover": "https://www.directiq.com/wp-content/uploads/2019/01/logo-2019-blue-new.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-11-29T04:46:14.647Z"
-  },
-  {
     "id": "1551714107",
     "title": "DirectX graphics and gaming - Win32 apps",
     "url": "https://learn.microsoft.com/en-us/windows/win32/directx",
@@ -542593,9 +542370,9 @@
   {
     "id": "468852083",
     "title": "docker/compose · GitHub",
-    "url": "https://github.com/docker/compose",
+    "url": "https://docs.docker.com/compose/",
     "description": "Define and run multi-container applications with Docker - GitHub - docker/compose: Define and run multi-container applications with Docker",
-    "domain": "github.com",
+    "domain": "docs.docker.com",
     "cover": "https://github.com/docker/compose/raw/v2/logo.png?raw=true",
     "favorite": false,
     "category": "system-administration",
@@ -542607,7 +542384,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/docker/compose"
+    ],
     "createdAt": "2022-11-06T18:29:22.540Z"
   },
   {
@@ -545131,26 +544910,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-23T13:06:26.825Z"
-  },
-  {
-    "id": "846560441",
-    "title": "gitroomhq/postiz-app · GitHub",
-    "url": "https://github.com/gitroomhq/postiz-app",
-    "description": "📨 Schedule social posts, measure them, exchange with other members and get a lot of help from AI 🚀 - gitroomhq/postiz-app",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/664013991/8b16b484-683a-4ed9-a132-6d070704cc12",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-09-02T21:45:42.097Z"
   },
   {
     "id": "374353210",
@@ -548908,23 +548667,6 @@
     "createdAt": "2021-06-23T01:34:43.000Z"
   },
   {
-    "id": "287106456",
-    "title": "Kolsquare",
-    "url": "https://www.kolsquare.com/en",
-    "description": "Captivate your audience with 1M+ influencers for unforgettable and authentic Influencer Marketing campaigns!",
-    "domain": "www.kolsquare.com",
-    "cover": "https://static.kolsquare.com/_next/static/images/social-share-ee9fbc0c3ba53bb9faf0593a446e6e1d.jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-06-07T17:48:43.000Z"
-  },
-  {
     "id": "1304008382",
     "title": "kolunmi/bazaar: New App Store for GNOME",
     "url": "https://github.com/kolunmi/bazaar",
@@ -550072,27 +549814,6 @@
     "createdAt": "2025-01-12T19:44:08.200Z"
   },
   {
-    "id": "802266245",
-    "title": "LykosAI/StabilityMatrix · GitHub",
-    "url": "https://github.com/LykosAI/StabilityMatrix",
-    "description": "Multi-Platform Package Manager for Stable Diffusion - LykosAI/StabilityMatrix",
-    "domain": "github.com",
-    "cover": "https://camo.githubusercontent.com/9d9ce18e32f6234a56f5125d96e7ebc56dd44158b2de6606ffea8d546be844fe/68747470733a2f2f63646e2e6c796b6f732e61692f7374617469632f736d2d62616e6e65722d726f756e6465642e77656270",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "System Tool",
-      "Software Manager",
-      "Package Manager"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-06-17T00:41:51.395Z"
-  },
-  {
     "id": "533654940",
     "title": "M/Monit",
     "url": "https://mmonit.com/",
@@ -550366,23 +550087,6 @@
     "createdAt": "2026-03-17T10:55:40.800Z"
   },
   {
-    "id": "314312316",
-    "title": "MailerLite",
-    "url": "https://www.mailerlite.com/",
-    "description": "Create advanced email marketing campaigns with features like automation, landing pages and surveys. Get free access to premium features with a 14-day trial!",
-    "domain": "www.mailerlite.com",
-    "cover": "https://www.mailerlite.com/assets/SEO/meta-homepage-1568727809.jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-09-26T00:14:31.034Z"
-  },
-  {
     "id": "576774997",
     "title": "Majestic Monitor - Influencer Discovery tool",
     "url": "https://majesticmonitor.com/",
@@ -550544,9 +550248,9 @@
   {
     "id": "890205545",
     "title": "marticliment/UniGetUI · GitHub",
-    "url": "https://github.com/marticliment/UniGetUI",
+    "url": "https://devolutions.net/unigetui/",
     "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers - marticliment/UniGetUI",
-    "domain": "github.com",
+    "domain": "devolutions.net",
     "cover": "https://repository-images.githubusercontent.com/377163326/3423f81d-7eee-4423-90cb-d8165a728798",
     "favorite": false,
     "category": "system-administration",
@@ -550559,7 +550263,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/marticliment/UniGetUI"
+    ],
     "createdAt": "2024-11-01T21:56:59.588Z"
   },
   {
@@ -551196,27 +550902,6 @@
     "createdAt": "2026-10-19T14:41:45.472Z"
   },
   {
-    "id": "888952899",
-    "title": "mijorus/gearlever: Manage AppImages with ease 📦",
-    "url": "https://github.com/mijorus/gearlever",
-    "description": "Manage AppImages with ease 📦. Contribute to mijorus/gearlever development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/a2b2545f4d397136fbb046b5d62962c65d01db1ea61d4251b55c2f1fa5eb36f7/mijorus/gearlever",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "System Tool",
-      "Software Manager",
-      "GUI Package Manager"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-10-30T18:29:11.057Z"
-  },
-  {
     "id": "403131305",
     "title": "MinGW-w64",
     "url": "https://www.mingw-w64.org/",
@@ -551376,23 +551061,6 @@
       "https://github.com/mltframework/mlt"
     ],
     "createdAt": "2022-11-07T16:20:09.462Z"
-  },
-  {
-    "id": "1098443977",
-    "title": "MobileAction - Growth partner of apps and games",
-    "url": "https://www.mobileaction.co/",
-    "description": "Maximize your app's potential with intelligence, automation and expertise. Rank higher, attract more users and get installs for your games and apps.",
-    "domain": "www.mobileaction.co",
-    "cover": "https://www.mobileaction.co/wp-content/uploads/2024/02/meta-1-1.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-05-26T18:09:15.589Z"
   },
   {
     "id": "406519127",
@@ -552740,23 +552408,6 @@
     "createdAt": "2024-01-03T14:24:52.162Z"
   },
   {
-    "id": "287106452",
-    "title": "NoxInfluencer",
-    "url": "https://es.noxinfluencer.com/",
-    "description": "The world leading influencer marketing platform on YouTube. Help you analyze growth, track your channel, optimize performance and estimate value!",
-    "domain": "es.noxinfluencer.com",
-    "cover": "https://res06.bignox.com/noxinfluencer/youtube/avatar/influencer_launcher_app.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-05-17T20:19:09.000Z"
-  },
-  {
     "id": "287102924",
     "title": "NoxPlayer - Bignox",
     "url": "https://www.bignox.com/",
@@ -552932,23 +552583,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-08-21T12:46:01.001Z"
-  },
-  {
-    "id": "472045147",
-    "title": "Numberly",
-    "url": "https://numberly.com/en/",
-    "description": "Numberly is a Marketing Technologist helping its clients to transform their marketing expenses into long-term investments in order to boost performance.",
-    "domain": "numberly.com",
-    "cover": "https://numberly.com/2020/01/picto-crm-gif.gif",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-11-13T14:59:15.571Z"
   },
   {
     "id": "373148095",
@@ -553374,23 +553008,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-07-28T16:45:55.292Z"
-  },
-  {
-    "id": "477980136",
-    "title": "Omnisend - Ecommerce Email Marketing and SMS Platform",
-    "url": "https://www.omnisend.com/",
-    "description": "Ecommerce email marketing, automated emails and SMS - switch to Omnisend and increase your sales without increasing your workload.",
-    "domain": "www.omnisend.com",
-    "cover": "https://www.omnisend.com/wp-content/uploads/2022/08/Omnisend-cover.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-11-27T13:35:04.009Z"
   },
   {
     "id": "1727698827",
@@ -553986,23 +553603,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-01-19T02:01:22.647Z"
-  },
-  {
-    "id": "287106422",
-    "title": "OptinMonster",
-    "url": "https://optinmonster.com/",
-    "description": "Powerful lead generation software that converts abandoning visitors into subscribers with our dynamic marketing tools and Exit Intent® technology.",
-    "domain": "optinmonster.com",
-    "cover": "https://optinmonster.com/wp-content/uploads/2014/10/fbdefaultimage.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-05-30T18:27:54.000Z"
   },
   {
     "id": "1960052692",
@@ -555020,23 +554620,6 @@
     "createdAt": "2022-05-24T18:57:43.423Z"
   },
   {
-    "id": "443268443",
-    "title": "plantoost",
-    "url": "https://plantoost.com/",
-    "description": "Plantoost is an all-in-one business & marketing suite for coaches who want to sell and get paid on their own terms. No technical skills required and only takes minutes to start selling online courses, digital downloads, articles, webinars, memberships and more.",
-    "domain": "plantoost.com",
-    "cover": "https://plantoost.com/assets/features/raw-interfaces/plantoost-mrr-dashboard-a13bc7ac7749da45a7b6e48240706de16e023c7422bf131e1631fc287c96eb69.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-09-08T22:12:11.999Z"
-  },
-  {
     "id": "562187158",
     "title": "Plasma / Discover · GitLab",
     "url": "https://invent.kde.org/plasma/discover",
@@ -555116,23 +554699,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-02-10T02:31:38.000Z"
-  },
-  {
-    "id": "287106450",
-    "title": "PlaylistStreams",
-    "url": "https://playliststreams.com/",
-    "description": "Looking to grow your Spotify play ethically & organically? Learn how we help artists around the world grow through organic Spotify promotions.",
-    "domain": "playliststreams.com",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fplayliststreams.com",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-01-10T16:12:28.000Z"
   },
   {
     "id": "287108771",
@@ -555226,23 +554792,6 @@
       "https://github.com/pnpm/pnpm"
     ],
     "createdAt": "2022-06-15T18:11:43.113Z"
-  },
-  {
-    "id": "310785041",
-    "title": "Podia",
-    "url": "https://www.podia.com/",
-    "description": "Podia is your all-in-one digital storefront. The easiest way to sell online courses, downloads, webinars, and memberships, no technical skills required. Try it free!",
-    "domain": "www.podia.com",
-    "cover": "https://images.ctfassets.net/19dvw6heztyg/pgfZYOKQXxoOfKggz0P2J/b0f22f2662d98dbfcbdb93456a05082d/social.png?w=1200&h=600&fit=fill&q=75&fm=jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-09-15T01:34:08.835Z"
   },
   {
     "id": "406403944",
@@ -556481,21 +556030,24 @@
     "createdAt": "2025-11-25T00:51:18.766Z"
   },
   {
-    "id": "287106420",
-    "title": "Quantcast",
-    "url": "https://www.quantcast.com/",
-    "description": "We are taking an entirely new approach to advertising on the open internet.",
-    "domain": "www.quantcast.com",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.quantcast.com",
+    "id": "1980972896",
+    "title": "Quickemu - Quickly create and run virtual machines",
+    "url": "https://github.com/quickemu-project/quickemu",
+    "description": "Quickly create and run optimised Windows, macOS and Linux virtual machines",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/43416210c6e96c3e698d2d082e7009fef2dc0675ebcaa68df142d39b8c44d2e9/quickemu-project/quickemu",
     "favorite": false,
     "category": "system-administration",
     "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
+      "Emulation & Virtualization",
+      "Hypervisor"
     ],
-    "tags": [],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
     "sourceCodeUrls": [],
-    "createdAt": "2021-04-17T18:04:00.000Z"
+    "createdAt": "2026-12-27T15:15:51.681Z"
   },
   {
     "id": "1660092480",
@@ -559132,23 +558684,6 @@
     "createdAt": "2022-04-19T11:25:48.823Z"
   },
   {
-    "id": "287106447",
-    "title": "Siteefy",
-    "url": "https://siteefy.com/",
-    "description": "Everything about websites. Guides, articles, checklists, original research, and study. Learn how to start and run a successful website in the Digital Age.",
-    "domain": "siteefy.com",
-    "cover": "https://siteefy.com/wp-content/uploads/2020/06/Siteefy-Everything-About-Websites.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-02-04T00:06:09.000Z"
-  },
-  {
     "id": "604446310",
     "title": "Sken.io - The ultimate website checker. Monitor website changes",
     "url": "https://sken.io/",
@@ -559490,23 +559025,6 @@
       "https://github.com/pkgforge/soar"
     ],
     "createdAt": "2025-12-27T11:36:01.556Z"
-  },
-  {
-    "id": "287106446",
-    "title": "SocialFlow",
-    "url": "https://www.socialflow.com/",
-    "description": "SocialFlow helps publishers extract more revenue from their best content on social platforms. Solutions cover content distribution, subscriptions, and advertising.",
-    "domain": "www.socialflow.com",
-    "cover": "https://www.socialflow.com/wp-content/uploads/2020/10/122088401_3970141872999279_4699419400202613490_o.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-01-29T12:52:29.000Z"
   },
   {
     "id": "1419043628",
@@ -560613,23 +560131,6 @@
     "createdAt": "2024-03-16T12:21:44.986Z"
   },
   {
-    "id": "383452800",
-    "title": "Systeme.io",
-    "url": "https://systeme.io/",
-    "description": "Systeme.io has all the tools you need to grow your online business. Click here to create your FREE account!",
-    "domain": "systeme.io",
-    "cover": "https://d1yei2z3i6k35z.cloudfront.net/161/60ad0c73e34fc_socialNcopie.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-04-09T15:02:03.429Z"
-  },
-  {
     "id": "287100733",
     "title": "SystemRescue",
     "url": "https://www.system-rescue.org/",
@@ -560900,23 +560401,6 @@
     "createdAt": "2023-04-11T12:16:15.469Z"
   },
   {
-    "id": "287106445",
-    "title": "Tech Target",
-    "url": "https://www.techtarget.com/",
-    "description": "Identify, influence and engage active buyers in your tech market with TechTarget's purchase intent insight-powered solutions. Activity matters.",
-    "domain": "www.techtarget.com",
-    "cover": "https://www.techtarget.com/wp-content/uploads/2020/11/Homepage-ripple-element-111720-01-R1.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-06-23T23:24:07.000Z"
-  },
-  {
     "id": "691861164",
     "title": "TechUnRestricted/windiskwriter · GitHub",
     "url": "https://github.com/TechUnRestricted/windiskwriter",
@@ -561125,6 +560609,26 @@
     "createdAt": "2022-09-18T15:05:20.525Z"
   },
   {
+    "id": "1980972900",
+    "title": "The Zeek Network Security Monitor",
+    "url": "https://zeek.org/",
+    "description": "Zeek (formerly Bro) is the world’s leading platform for network security monitoring. Flexible, open source, and powered by defenders.",
+    "domain": "zeek.org",
+    "cover": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC96ZWVrLm9yZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMDNcL2Nyb3BwZWQtemVlay1mYXZpY29uLTEucG5nP2ZpdD01MTIlMkM1MTImc3NsPTEiLCJ0eHQiOiJaZWVrIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjE3NDAyOTc4MX0.NpOW6yECBYHWYnHGfUn8lSe9ywM7BRNYzSiTJRlDZ3MMQ",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking",
+      "Packet Analyzer"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-27T15:15:51.682Z"
+  },
+  {
     "id": "682046548",
     "title": "thebarbican19/BatteryBoi · GitHub",
     "url": "https://github.com/thebarbican19/BatteryBoi",
@@ -561220,23 +560724,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-04-15T20:01:22.078Z"
-  },
-  {
-    "id": "287106444",
-    "title": "Thinkific",
-    "url": "https://www.thinkific.com/",
-    "description": "Create online courses and membership sites with Thinkific and feel confident that you’ve got the easiest technology and the best support in the industry.",
-    "domain": "www.thinkific.com",
-    "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.thinkific.com",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-03-04T23:57:34.000Z"
   },
   {
     "id": "307888508",
@@ -563074,9 +562561,9 @@
   {
     "id": "506167479",
     "title": "Vanilla-OS/apx · GitHub",
-    "url": "https://github.com/Vanilla-OS/apx",
+    "url": "https://dev-apx.vanillaos.org/",
     "description": "apx is the Vanilla OS package manager. It’s meant to be simple to use, but also powerful with support to installing packages from multiple sources without altering the root filesystem. - Vanilla-OS...",
-    "domain": "github.com",
+    "domain": "dev-apx.vanillaos.org",
     "cover": "https://opengraph.githubassets.com/4123f7d38101dd0dda744810e29d003779fad6e7ce6565951f2c1ebe36d3b7f8/Vanilla-OS/apx",
     "favorite": false,
     "category": "system-administration",
@@ -563089,7 +562576,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/Vanilla-OS/apx"
+    ],
     "createdAt": "2023-01-22T23:11:52.626Z"
   },
   {
@@ -563818,23 +563307,6 @@
     "createdAt": "2023-03-25T22:42:15.951Z"
   },
   {
-    "id": "474382064",
-    "title": "WatchThemLive",
-    "url": "https://watchthem.live/",
-    "description": "The best conversion rate optimization (CRO) tool that you can find! Create free website heatmaps and watch session recording by one click.",
-    "domain": "watchthem.live",
-    "cover": "https://950475.smushcdn.com/2587986/wp-content/uploads/2022/01/HOME-PAGE_2-1.png?size=960x591&lossy=0&strip=1&webp=1",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2022-11-18T21:46:13.221Z"
-  },
-  {
     "id": "496507419",
     "title": "Waydroid - Android in a Linux container",
     "url": "https://waydro.id/",
@@ -563889,23 +563361,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-01-19T13:13:36.828Z"
-  },
-  {
-    "id": "287106441",
-    "title": "Wealthy Affiliate",
-    "url": "https://www.wealthyaffiliate.com/home",
-    "description": "Absolutely everything you need to create and grow a successful business online is included at Wealthy Affiliate. We cater to all levels of experience. Someone with zero knowledge to someone with years of success online, we can help.",
-    "domain": "www.wealthyaffiliate.com",
-    "cover": "https://cdn4.wealthyaffiliate.com/img/nichemarketing/wa-og-facebook-1200x630-index.jpg",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Web Server Panel",
-      "Marketing Account"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2021-03-23T23:45:59.000Z"
   },
   {
     "id": "421263868",
@@ -564147,28 +563602,6 @@
       "https://github.com/Whisky-App/Whisky"
     ],
     "createdAt": "2023-09-18T10:25:35.132Z"
-  },
-  {
-    "id": "758036427",
-    "title": "Whisky-App/Whisky: A modern Wine wrapper for macOS built with SwiftUI",
-    "url": "https://github.com/Whisky-App/Whisky",
-    "description": "A modern Wine wrapper for macOS built with SwiftUI - Whisky-App/Whisky",
-    "domain": "github.com",
-    "cover": "https://private-user-images.githubusercontent.com/42140194/296299511-d0a405e8-76ee-48f0-92b5-165d184a576b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTExMDc5OTIsIm5iZiI6MTcxMTEwNzY5MiwicGF0aCI6Ii80MjE0MDE5NC8yOTYyOTk1MTEtZDBhNDA1ZTgtNzZlZS00OGYwLTkyYjUtMTY1ZDE4NGE1NzZiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzIyVDExNDEzMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTI0Y2NlMzNhYjNjNDZlMjQwMTZiMTljN2UwYzQyZjU4OTliZDllZTU3Mjc3NDJhMTBkOTE5Yzc4ODdhNGUyNTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.us-3I15sJrQ7oAKm7S7Ebra2OR2odTB-AWzVsQJ9Hi4",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Windows Translation Layer",
-      "WINE Prefixer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2024-03-22T11:42:03.309Z"
   },
   {
     "id": "287103533",
@@ -576748,6 +576181,22 @@
     "createdAt": "2024-12-09T00:09:34.639Z"
   },
   {
+    "id": "1981541223",
+    "title": "Sea Distance Calculator",
+    "url": "https://seadistancecalculator.com/",
+    "description": "Use this sea distance calculator to measure routes between ports in nautical miles and kilometres, estimate sailing time, and compare canal detours.",
+    "domain": "seadistancecalculator.com",
+    "cover": "https://seadistancecalculator.com/p4u/share.bb49587688.png",
+    "favorite": false,
+    "category": "travel-and-location",
+    "subcategory": [
+      "Distance-Routes"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-28T02:49:50.842Z"
+  },
+  {
     "id": "1155168162",
     "title": "seanmorley15/AdventureLog: Self-hostable travel tracker and trip planner.",
     "url": "https://github.com/seanmorley15/AdventureLog",
@@ -578914,9 +578363,9 @@
   {
     "id": "652798318",
     "title": "valhalla/valhalla · GitHub",
-    "url": "https://github.com/valhalla/valhalla",
+    "url": "https://valhalla.github.io/valhalla/",
     "description": "Open Source Routing Engine for OpenStreetMap. Contribute to valhalla/valhalla development by creating an account on GitHub.",
-    "domain": "github.com",
+    "domain": "valhalla.github.io",
     "cover": "https://opengraph.githubassets.com/91317ee8a6de0cb1e6b6d92399b9b083ba2c8426737895747f21a075196a9a04/valhalla/valhalla",
     "favorite": false,
     "category": "travel-and-location",
@@ -578927,7 +578376,9 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [],
+    "sourceCodeUrls": [
+      "https://github.com/valhalla/valhalla"
+    ],
     "createdAt": "2023-09-27T15:48:16.335Z"
   },
   {
@@ -580273,23 +579724,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-01-17T00:59:19.000Z"
-  },
-  {
-    "id": "975527765",
-    "title": "WindowSwap - Watch windows around the world",
-    "url": "https://www.window-swap.com/",
-    "description": "Open a new window somewhere in the world",
-    "domain": "www.window-swap.com",
-    "cover": "https://www.window-swap.com/TwitterCardImg.png",
-    "favorite": false,
-    "category": "travel-and-location",
-    "subcategory": [
-      "Street Webcam",
-      "Street Cam"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2025-02-19T13:18:32.099Z"
   },
   {
     "id": "287110113",

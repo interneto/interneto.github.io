@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 979
+**Total Bookmarks:** 971
 
 
 ## Agents & Automation
@@ -25,7 +25,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [ajsahni/agents-office](https://github.com/ajsahni/agents-office) — Agents Office v3 (Beta) — a headless office where AI agents do real work
 - [AlphaCode](https://alphacode.ai/en)
 - [Amazon Bedrock](https://aws.amazon.com/bedrock/) — Build genAI applications and agents at production scale – AWS
-- [androoAGI/starnet](https://github.com/androoAGI/starnet) — A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.
 - [Arcanna.ai](https://www.arcanna.ai/) — AI-Assisted Cybersecurity
 - [BCG-X-Official/agentkit · GitHub](https://github.com/BCG-X-Official/agentkit)
 - [Buzz](https://buzz.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/block/buzz) — Your people, your agents, your project — all in one place
@@ -44,7 +43,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [DeerFlow](https://deerflow.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bytedance/deer-flow)
 - [DIYgod/pinky · GitHub](https://github.com/DIYgod/pinky)
 - [ESP-Claw](https://esp-claw.com/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/espressif/esp-claw) — Chat-as-Coding Edge Agent Framework for IoT | by Espressif
-- [espressif/esp-claw](https://github.com/espressif/esp-claw) — ESP-Claw, a "Chat Coding" AI agent framework for IoT devices · GitHub
 - [EvoMap](https://evomap.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/EvoMap/evolver) — AI Self-Evolution Infrastructure
 - [Flue](https://flueframework.com/) — The Open Agent Framework
 - [Freehand](https://microsoft.github.io/FreeHand/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/FreeHand) — The Bitter Lesson Comes to Agent Harnesses
@@ -90,9 +88,9 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Recall.ai](https://www.recall.ai/) — The API for Meeting Recording
 - [repowise](https://www.repowise.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/repowise-dev/repowise) — codebase intelligence that compounds AI velocity
 - [Rowboat](https://www.rowboatlabs.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rowboatlabs/rowboat) — Your AI coworker, with memory
-- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — 🌊 The leading agent orchestration platform for Claude
 - [Semantica](https://getsemantica.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/semantica-agi/semantica) — AI Context Graphs & Decision Intelligence
 - [SocialSweep](https://socialsweep.ai/) — Your AI-Powered Search Engine For Your Network
+- [Stacklok](https://stacklok.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/stacklok/toolhive) — Kubernetes-native AI agent infrastructure
 - [StarNet](https://starnetos.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/androoAGI/starnet) — Give your AI a world to work in
 - [SuperAGI](https://superagi.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TransformerOptimus/SuperAGI) — Build, Manage & Run Autonomous AI Agents
 - [Swarms AI](https://www.swarms.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kyegomez/swarms) — Multi-Agent Framework & Agent Marketplace
@@ -296,7 +294,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Archify](https://tt-a1i.github.io/archify/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tt-a1i/archify) — Technical Diagrams from Plain English
 - [ayghri/i-have-adhd · GitHub](https://github.com/ayghri/i-have-adhd)
 - [BuilderIO/skills](https://github.com/BuilderIO/skills) — Skills for coding agents
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop.
 - [Caveman](https://getcaveman.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/juliusbrussee/caveman) — the token-efficient stack for agent-native builders
 - [Caveman](https://caveman.so/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/juliusbrussee/caveman) — the token-efficient stack for agent-native development
 - [Claude SEO](https://claude-seo.md/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AgriciDaniel/claude-seo) — Free AI SEO Audit Tool for Claude Code
@@ -401,7 +398,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - ⭐ **[lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)** — Focus on prompting and generating
 - ⭐ **[Microsoft Designer](https://designer.microsoft.com/)** — Stunning designs in a flash
 - ⭐ **[Text-To-Image Generator](https://boredhumans.com/text-to-image.php)** — Bored Humans
-- [Acly/krita-ai-diffusion · GitHub](https://github.com/Acly/krita-ai-diffusion)
+- [Acly/krita-ai-diffusion · GitHub](https://www.interstice.cloud/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Acly/krita-ai-diffusion)
 - [Adobe Firefly](https://firefly.adobe.com/)
 - [ai-forever/Kandinsky-2.0 · GitHub](https://github.com/ai-forever/Kandinsky-2.0)
 - [ali-vilab/AnyDoor · GitHub](https://github.com/ali-vilab/AnyDoor)
@@ -877,7 +874,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Every Local AI](https://everylocalai.com/) — Local AI Models Ranked: Benchmarks, VRAM & GPUs
 - [fullmoon](https://fullmoon.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mainframecomputer/fullmoon-ios) — local intelligence
 - [getumbrel/llama-gpt · GitHub](https://github.com/getumbrel/llama-gpt)
-- [GitHub](https://github.com/chatboxai/chatbox) — chatbox/chatbox: User-friendly Desktop Client App for AI Models/LLMs (GPT, Claude, Gemini, Ollama...)
 - [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) — A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
 - [h2oai/h2ogpt · GitHub](https://github.com/h2oai/h2ogpt)
 - [imartinez/privateGPT · GitHub](https://github.com/imartinez/privateGPT)
@@ -923,7 +919,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) — Find the local LLM that actually runs and performs best on your hardware
 - [Arthur](https://www.arthur.ai/)
 - [BentoML](https://bentoml.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bentoml/OpenLLM) — Build, Ship, Scale AI Applications
-- [BerriAI/litellm · GitHub](https://github.com/BerriAI/litellm)
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) — The agent-native LLM router for OpenClaw. 41+ models, 1ms routing, USDC payments on Base & Solana via x402
 - [boat](https://boat.dev/) — Cheapest, Most Powerful Sandboxes for Agents
 - [Cog](https://cog.run/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/replicate/cog)
@@ -940,7 +935,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Haystack AI](https://www.haystack.ai/)
 - [Lambda](https://lambda.ai/) — The Superintelligence Cloud
 - [Langfuse](https://langfuse.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/langfuse/langfuse)
-- [LiteLLM](https://litellm.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BerriAI/litellm)
+- [LiteLLM](https://litellm.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BerriAI/litellm) — Open-Source AI Gateway & LLM Proxy
 - [lkarlslund/laya.cpp](https://github.com/lkarlslund/laya.cpp) — C++ inference for Laya typed decisions - supports CUDA, Vulkan, Core ML, CPU
 - [Llama.cpp](https://llama-cpp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ggml-org/llama.cpp) — Run LLM Inference in C/C++
 - [LLMLingua Series](https://llmlingua.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/LLMLingua) — Effectively Deliver Information to LLMs via Prompt Compression
@@ -956,14 +951,12 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [OmniRoute](https://omniroute.online/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/diegosouzapw/OmniRoute) — Free AI Gateway for Multi-Provider LLMs
 - [Portkey](https://portkey.ai/) — Production Stack for Gen AI Builders
 - [rohitrppatil9188/ferrous-llm](https://github.com/rohitrppatil9188/ferrous-llm) — From-scratch pure Rust (0 crates) + custom CUDA PTX + AVX-512 LLM & sparse MoE inference engine — 3x-6x faster than llama.cpp & Ollama on 4 GB VRAM laptops
-- [sgl-project/sglang](https://github.com/sgl-project/sglang) — SGLang is a fast serving framework for large language models and vision language models.
 - [SGLang](https://www.sglang.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sgl-project/sglang) — Fast, Open-Source LLM & Multimodal Serving Framework
 - [Together AI](https://www.together.ai/) — Fast Inference, Fine-Tuning & Training
 - [Tokenomy](https://tokenomy.ai/) — Predict. Optimize. Ship AI with confidence.
 - [Transformers.js · Hugging Face](https://huggingface.co/docs/transformers.js/index)
 - [Unsloth](https://unsloth.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/unslothai/unsloth) — Train and Run Models Locally
 - [vLLM](https://vllm.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vllm-project/vllm)
-- [vllm-project/vllm](https://github.com/vllm-project/vllm) — A high-throughput and memory-efficient inference and serving engine for LLMs
 - [Weave](https://weaveos.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/weave-os/router) — AI to measure engineers and agents
 - [Weights & Biases](https://wandb.ai/site) — Developer tools for ML
 - [wilpel/caveman-compression](https://github.com/wilpel/caveman-compression) — Caveman Compression is a semantic compression method for LLM contexts
@@ -1006,7 +999,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Matthies/RubiChess](https://github.com/Matthies/RubiChess) — Another chess engine
 - [niklasf/python-chess](https://github.com/niklasf/python-chess) — A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication
 - [nmrugg/stockfish.js](https://github.com/nmrugg/stockfish.js) — The Stockfish chess engine in Javascript
-- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) — A free and strong UCI chess engine
 - [PGG106/Alexandria](https://github.com/PGG106/Alexandria) — bitboard chess engine
 - [rooklift/nibbler](https://github.com/rooklift/nibbler) — Chess analysis GUI for UCI engines, with extra features for Leela (Lc0) in particular.
 - [Sazgr/peacekeeper](https://github.com/Sazgr/peacekeeper) — Strong UCI Chess Engine written in C++17 (Not C, GitHub!!!)

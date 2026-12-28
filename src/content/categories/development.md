@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2879
+**Total Bookmarks:** 2873
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -210,7 +210,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Swift](https://www.apple.com/swift/) — Apple
 - [Swift.org](https://www.swift.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/swiftlang/swift)
 - [The Slang Shading Language](https://shader-slang.com/)
-- [TodePond/DreamBerd](https://github.com/TodePond/DreamBerd) — perfect programming language
+- [TodePond/DreamBerd](https://www.dreamberd.computer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TodePond/DreamBerd) — perfect programming language
 - [TOML](https://toml.io/en)
 - [TypeScript](https://www.typescriptlang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/TypeScript) — JavaScript With Syntax For Types
 - [Uiua](https://www.uiua.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/uiua-lang/uiua)
@@ -365,7 +365,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [TypeDB](https://typedb.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/typedb/typedb) — Built for systems, not records
 - [Vector database](https://milvus.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/milvus-io/milvus) — Milvus
 - [Weavite](https://weaviate.io/) — vector database
-- [yugabyte/yugabyte-db · GitHub](https://github.com/yugabyte/yugabyte-db)
+- [yugabyte/yugabyte-db · GitHub](https://www.yugabyte.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/yugabyte/yugabyte-db)
 - [Zvec](https://zvec.org/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alibaba/zvec) — A lightweight, lightning-fast, in-process vector database
 
 ### Serverless Database
@@ -384,7 +384,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Angular Material](https://material.angular.io/)
 - [Cappuccino on Node.js](https://www.cappuccino.dev/)
 - [CodeTracer](https://github.com/metacraft-labs/codetracer) — time-traveling debugger
-- [Collective Knowledge framework](https://github.com/mlcommons/ck)
+- [Collective Knowledge framework](https://ctuning.ai/project/cmeta) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mlcommons/ck)
 - [farbrausch/fr_public](https://github.com/farbrausch/fr_public) — Farbrausch demo tools 2001-2011
 - [GORM.io](https://gorm.io/)
 - [Jamroom](https://www.jamroom.net/)
@@ -435,7 +435,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Skip](https://skip.tools/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/skiptools/skip)
 - [TanStack](https://tanstack.com/) — High Quality Open-Source Software for Web Developers
 - [Tauri App](https://tauri.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tauri-apps/tauri)
-- [Textual](https://github.com/Textualize/textual) — TUI (Text User Interface)
 - [ToolJet](https://www.tooljet.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ToolJet/ToolJet) — Open-source low-code platform to build internal tools
 - [Trigger.dev](https://trigger.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/triggerdotdev/trigger.dev) — Open source background jobs with no timeouts.
 - [Wails](https://wails.io/) — The Wails Project
@@ -893,7 +892,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [NationalSecurityAgency/ghidra · GitHub](https://github.com/NationalSecurityAgency/ghidra)
 - [NTInfo](https://horsicq.github.io/)
 - [radare.org](https://www.radare.org/n/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/radareorg/radare2)
-- [storytold/craft-anything](https://github.com/storytold/craft-anything) — Craft Anything: understand how any software works, and craft your own
 - [x64dbg](https://x64dbg.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/x64dbg/x64dbg)
 
 ### Front-End Framework
@@ -1057,7 +1055,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Grafana k6](https://k6.io/)
 - [Jest](https://jestjs.io/)
 - [Kaanal](https://kaanal.naveenr.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Naveen2070/kaanal) — a single binary that pretends to be your backend
-- [microsoft/playwright · GitHub](https://github.com/microsoft/playwright)
 - [PHPUnit](https://phpunit.de/) — The PHP Testing Framework
 - [remorses/playwriter](https://github.com/remorses/playwriter) — Chrome extension & CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP
 - [REST Assured](https://rest-assured.io/)
@@ -1089,7 +1086,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Disboard](https://disboard.org/)
 - [Discord Me](https://discord.me/servers)
 - [Discord Servers](https://discordservers.com/)
-- [discordeno/discordeno](https://github.com/discordeno/discordeno) — Discord API library for Node and Deno
+- [discordeno/discordeno](https://discordeno.js.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/discordeno/discordeno) — Discord API library for Node and Deno
 - [JMusicBot Wiki](https://jmusicbot.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jagrosh/MusicBot)
 - [Midjourney Bot](https://discord.com/application-directory/936929561302675456)
 - [Pancake Discord Bot](https://pancake.gg/)
@@ -1295,6 +1292,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - ⭐ **[I don't care about cookies](https://www.i-dont-care-about-cookies.eu/)**
 - [cavi-au/Consent-O-Matic · GitHub](https://github.com/cavi-au/Consent-O-Matic)
 - [Cookie Consent](https://www.cookieconsent.com/)
+- [CookieZero](https://d1se0.github.io/cookiezero/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/D1se0/cookiezero) — la extensión que dice NO por ti
 - [EditThisCookie](https://www.editthiscookie.com/)
 - [JobcenterTycoon/cookie-auto-decline](https://github.com/JobcenterTycoon/cookie-auto-decline) — Die Erweiterung akzeptiert Cookie Banner automatisch mit minimaler Zustimmung.
 - [joue-quroi/cookie-editor](https://github.com/joue-quroi/cookie-editor/) — a browser extension to display and modify page-related cookies
@@ -1348,7 +1346,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - ⭐ **[Privacy Badger](https://privacybadger.org/)**
 - ⭐ **[SimonBrazell/privacy-redirect · GitHub](https://github.com/SimonBrazell/privacy-redirect)**
 - ⭐ **[εxodus](https://reports.exodus-privacy.eu.org/en)**
-- [aloth/trackless-link · GitHub](https://github.com/aloth/trackless-links/)
+- [aloth/trackless-link · GitHub](https://trackless.alexloth.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aloth/trackless-links)
 - [arkenfox/user.js](https://github.com/arkenfox/user.js) — Firefox privacy, security and anti-tracking · GitHub
 - [Canvas Blocker (Fingerprint Protect)](https://add0n.com/canvas-fingerprint-blocker.html)
 - [Chameleon](https://sereneblue.github.io/chameleon/)
@@ -1498,7 +1496,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [EF Core Power Tools](https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools) — Visual Studio Marketplace
 - [fniessen/org-html-themes · GitHub](https://github.com/fniessen/org-html-themes)
 - [Joomlack extensions and documentations](https://www.joomlack.fr/en/)
-- [jooy2/vitepress-sidebar · GitHub](https://github.com/jooy2/vitepress-sidebar)
+- [jooy2/vitepress-sidebar · GitHub](https://vitepress-sidebar.cdget.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jooy2/vitepress-sidebar)
 - [jrblevin/markdown-mode](https://github.com/jrblevin/markdown-mode) — Emacs Markdown Mode · GitHub
 - [masasam/emacs-easy-hugo · GitHub](https://github.com/masasam/emacs-easy-hugo)
 - [PECL](https://pecl.php.net/) — The PHP Extension Community Library
@@ -1600,7 +1598,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [obsidian-beautitab · GitHub](https://github.com/andrewmcgivery/obsidian-beautitab)
 - [obsidian-better-export-pdf · GitHub](https://github.com/l1xnan/obsidian-better-export-pdf)
 - [obsidian-bible-linker-plugin · GitHub](https://github.com/kuchejak/obsidian-bible-linker-plugin)
-- [obsidian-bible-reference · GitHub](https://github.com/tim-hub/obsidian-bible-reference)
+- [obsidian-bible-reference · GitHub](https://antiochtech.bai.uno/obsidian-bible-reference/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tim-hub/obsidian-bible-reference)
 - [Obsidian-Birthday-Tracker-Plugin · GitHub](https://github.com/Raboro/Obsidian-Birthday-Tracker-Plugin)
 - [Obsidian-calendar-plugin · GitHub](https://github.com/liamcain/obsidian-calendar-plugin)
 - [Obsidian-Canvas-MindMap · GitHub](https://github.com/Quorafind/Obsidian-Canvas-MindMap)
@@ -1758,7 +1756,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [obsidian-vscode-editor · GitHub](https://github.com/sunxvming/obsidian-vscode-editor)
 - [obsidian-weread-plugin · GitHub](https://github.com/zhaohongxuan/obsidian-weread-plugin)
 - [obsidian-wikipedia-search · GitHub](https://github.com/StrangeGirlMurph/obsidian-wikipedia-search)
-- [Obsidian-WordNet · GitHub](https://github.com/TfTHacker/Obsidian-WordNet)
+- [Obsidian-WordNet · GitHub](https://tfthacker.com/wordnet) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TfTHacker/Obsidian-WordNet)
 - [obsidian-writing-goals · GitHub](https://github.com/lynchjames/obsidian-writing-goals)
 - [Obsidian-ZettelFlow · GitHub](https://github.com/RafaelGB/Obsidian-ZettelFlow)
 - [obsidian-zotero-sync-client · GitHub](https://github.com/frthjf/obsidian-zotero-sync-client)
@@ -1767,7 +1765,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Obsidian42-text-transporter · GitHub](https://github.com/TfTHacker/obsidian42-text-transporter)
 - [ObsidianAnkiBridge · GitHub](https://github.com/JeppeKlitgaard/ObsidianAnkiBridge)
 - [ObsidianCustomFrames · GitHub](https://github.com/Ellpeck/ObsidianCustomFrames)
-- [ObsidianJustSharePlease · GitHub](https://github.com/Ellpeck/ObsidianJustSharePlease)
+- [ObsidianJustSharePlease · GitHub](https://jsp.ellpeck.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ellpeck/ObsidianJustSharePlease)
 - [obsidianmd/obsidian-maps](https://github.com/obsidianmd/obsidian-maps) — Map layout for Obsidian Bases. Display your notes as an interactive map view.
 - [ObsidianSimpleTimeTracker · GitHub](https://github.com/Ellpeck/ObsidianSimpleTimeTracker)
 - [obsidianworldbuildingtables · GitHub](https://github.com/jethoof/obsidianworldbuildingtables)
@@ -1885,7 +1883,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [nvim-telescope/telescope.nvim · GitHub](https://github.com/nvim-telescope/telescope.nvim)
 - [nvim-treesitter/nvim-treesitter · GitHub](https://github.com/nvim-treesitter/nvim-treesitter)
 - [preservim/nerdtree · GitHub](https://github.com/preservim/nerdtree)
-- [preservim/tagbar · GitHub](https://github.com/preservim/tagbar)
+- [preservim/tagbar · GitHub](https://preservim.github.io/tagbar) / [![GitHub](/img/software/apps/github.svg)](https://github.com/preservim/tagbar)
 - [preservim/vim-indent-guides · GitHub](https://github.com/preservim/vim-indent-guides)
 - [ryanoasis/vim-devicons · GitHub](https://github.com/ryanoasis/vim-devicons)
 - [tpope/vim-fugitive · GitHub](https://github.com/tpope/vim-fugitive)
@@ -1918,7 +1916,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [ChristianKohler/PathIntellisense · GitHub](https://github.com/ChristianKohler/PathIntellisense)
 - [Code GPT](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt) — Visual Studio Marketplace
 - [Console Ninja](https://console-ninja.com/) — Console log output right next to your code
-- [continuedev/continue · GitHub](https://github.com/continuedev/continue)
 - [cweijan/vscode-database-client · GitHub](https://github.com/cweijan/vscode-database-client)
 - [cweijan/vscode-office · GitHub](https://github.com/cweijan/vscode-office)
 - [Database Client](https://database-client.com/#/)
@@ -2098,7 +2095,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 #### Wikipedia Reader
 - [Aard 2](https://aarddict.org/)
 - [hmong.es](https://hmong.es/)
-- [hugolabe/Wike · GitHub](https://github.com/hugolabe/Wike)
+- [hugolabe/Wike · GitHub](https://hugolabe.github.io/Wike/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hugolabe/Wike)
 - [Metastem Wiki](https://wiki.metastem.su/#/)
 - [qaz.wiki](https://es.qaz.wiki/wiki/Main_Page)
 - [Wiikiless.org](https://wikiless.org/)
@@ -2137,7 +2134,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Erincatto/box3d](https://github.com/erincatto/box3d) — Box3D is a 3D physics engine for games · GitHub
 - [Falco 3D Engine](https://falco3d.com/) — Game Engine
 - [Felgo](https://felgo.com/)
-- [fibbojs/fibbo](https://github.com/fibbojs/fibbo) — The open-source library for building games on the web
+- [fibbojs/fibbo](https://fibbo.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fibbojs/fibbo) — The open-source library for building games on the web
 - [Flame engine](https://flame-engine.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/flame-engine/flame)
 - [Flax Engine](https://flaxengine.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FlaxEngine/FlaxEngine)
 - [FNA-XNA/FNA](https://github.com/FNA-XNA/FNA) — FNA - Accuracy-focused XNA4 reimplementation for open platforms
@@ -2224,7 +2221,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [GitWand](https://gitwand.devlint.fr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/devlint/GitWand)
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) / [![GitHub](/img/software/apps/github.svg)](https://github.com/junegunn/fzf) — simple terminal UI for git commands
 - [lazygit](https://lazygit.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jesseduffield/lazygit) — Simple Terminal UI for Git Commands
-- [maks/MGit · GitHub](https://github.com/maks/MGit)
+- [maks/MGit · GitHub](https://manichord.com/projects/mgit.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/maks/MGit)
 - [MGit](https://play.google.com/store/apps/details?id=com.manichord.mgit) — Google Play
 - [PolyGit](https://www.polygitapp.com/)
 - [Retcon](https://retcon.app/)
@@ -2416,8 +2413,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Fuse.js](https://fusejs.io/)
 - [GeoJS](https://www.geojs.io/)
 - [Gio.js](https://giojs.org/)
-- [GoJS](https://gojs.net/latest/index.html) — Build Interactive Diagrams for the Web
-- [GoJS](https://github.com/NorthwoodsSoftware/GoJS) — GitHub
+- [GoJS](https://gojs.net/latest/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NorthwoodsSoftware/GoJS) — Build Interactive Diagrams for the Web
 - [GreenSock](https://greensock.com/)
 - [GSAP](https://gsap.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/greensock/gsap)
 - [Hammer.JS](https://hammerjs.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hammerjs/hammer.js)
@@ -2436,7 +2432,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Knockout JS](https://knockoutjs.com/)
 - [Laws of Form React Library](https://lof-react.web.app/)
 - [Leaflet](https://leafletjs.com/) / [![GitHub](/img/software/apps/github.svg)](http://github.com/Leaflet/Leaflet) — a JavaScript library for interactive maps
-- [Leaflet/Leaflet · GitHub](https://github.com/Leaflet/Leaflet)
 - [Lit](https://lit.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lit/lit)
 - [Lodash](https://lodash.com/)
 - [lucaong/minisearch · GitHub](https://github.com/lucaong/minisearch)
@@ -2481,11 +2476,11 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Vanta JS](https://www.vantajs.com/)
 - [vercel/avatar · GitHub](https://github.com/vercel/avatar)
 - [vue-chartjs](https://vue-chartjs.org/)
+- [WebGPU Storm Clouds](https://github.com/anriku-ventures/webgpu-storm-clouds)
 - [Webix](https://webix.com/) — JavaScript UI Library
 - [wojtekmaj/react-pdf](https://github.com/wojtekmaj/react-pdf) — Display PDFs in your React app
 - [yjs/yjs · GitHub](https://github.com/yjs/yjs)
 - [YusufB5/ASCILINE](https://github.com/YusufB5/ASCILINE) — A high-performance, real-time ASCII video rendering engine. Streams binary-encoded frames via WebSockets for ultra-low latency, 30 FPS playback using HTML5 Canvas and requestAnimationFrame
-- [zloirock/core-js · GitHub](https://github.com/zloirock/core-js)
 
 ### Python Library
 - ⭐ **[abb128/april-asr](https://github.com/abb128/april-asr/)** — Speech-to-text library in C
@@ -2515,10 +2510,11 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Manim Community](https://www.manim.community/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ManimCommunity/manim)
 - [mapbox/delaunator · GitHub](https://github.com/mapbox/delaunator)
 - [marimo](https://marimo.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marimo-team/marimo) — a next-generation Python notebook
-- [masastack/MASA.Blazor · GitHub](https://github.com/masastack/MASA.Blazor)
+- [masastack/MASA.Blazor · GitHub](https://docs.masastack.com/blazor/getting-started/installation) / [![GitHub](/img/software/apps/github.svg)](https://github.com/masastack/MASA.Blazor)
 - [Matplotlib](https://matplotlib.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/matplotlib/matplotlib) — Visualization with Python
 - [mlpack.org](https://www.mlpack.org/)
 - [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)
+- [Narwhals](https://github.com/narwhals-dev/narwhals) — Dataframe compatibility layer
 - [NetworkX.org](https://networkx.org/)
 - [NLTK](https://www.nltk.org/) — Natural Language Toolkit
 - [Open Graph protocol](https://ogp.me/)
@@ -2739,10 +2735,9 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [fetch-master-6000 · GitHub](https://github.com/anhsirk0/fetch-master-6000)
 - [GitHub](https://github.com/pls-rs/pls) — pls-rs/pls: `pls` is a prettier and powerful `ls(1)` for the pros.
 - [New tab terminal · GitHub](https://github.com/NayamAmarshe/please)
-- [nushell/nushell · GitHub](https://github.com/nushell/nushell)
 - [Oh My Posh](https://ohmyposh.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/JanDeDobbeleer/oh-my-posh)
 - [Oh My Zsh](https://ohmyz.sh/)
-- [ohmybash/oh-my-bash · GitHub](https://github.com/ohmybash/oh-my-bash)
+- [ohmybash/oh-my-bash · GitHub](https://ohmybash.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ohmybash/oh-my-bash)
 - [OhMyZSH/OhMyZSH · GitHub](https://github.com/ohmyzsh/ohmyzsh)
 - [Pkete · GitHub](https://github.com/lxgr-linux/pokete)
 - [plp13/qman](https://github.com/plp13/qman) — A more modern man page viewer for our terminals
@@ -2884,7 +2879,6 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [SweetScape Software Inc](https://www.sweetscape.com/) — Pro Text/Hex Editor
 - [Utilities / Okteta · GitLab](https://invent.kde.org/utilities/okteta)
 - [wader/fq](https://github.com/wader/fq) — jq for binary formats - tool · GitHub
-- [WerWolv/ImHex · GitHub](https://github.com/WerWolv/ImHex)
 
 ### Latex Editor
 - ⭐ **[Overleaf](https://www.overleaf.com/)**
@@ -2931,7 +2925,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [MarkD](https://markd.it/) — Advanced Markdown Editor
 - [Markdownify](https://markdownify.js.org/)
 - [Marked 2](https://marked2app.com/)
-- [markText/markText · GitHub](https://github.com/marktext/marktext)
+- [markText/markText · GitHub](https://marktext.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marktext/marktext)
 - [MWeb](https://www.mweb.im/) — Pro Markdown writing, note taking and static blog generator App
 - [nvUltra](https://nvultra.com/)
 - [Office / ghostwriter · GitLab](https://invent.kde.org/office/ghostwriter)

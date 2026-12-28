@@ -5,7 +5,7 @@ description: Banking, cryptocurrency, and financial tracking
 
 # Money & Finance
 
-**Total Bookmarks:** 495
+**Total Bookmarks:** 494
 
 - [brokeronline](https://www.brokeronline.es/)
 - [IPIP](https://whois.ipip.net/)
@@ -176,7 +176,7 @@ description: Banking, cryptocurrency, and financial tracking
 - [VergeExplorer](https://verge-blockchain.info/)
 - [Vertcoin Explorer](https://chainz.cryptoid.info/vtc/)
 - [xmrchain.net](https://xmrchain.net/)
-- [Zcash Blockchain Explorer](https://explorer.zcha.in/)
+- [ZecBlock](https://zecblock.com/) — Zcash Blockchain Explorer
 
 #### Filecoin
 - [Filecoin](https://filecoin.io/)
@@ -445,7 +445,6 @@ description: Banking, cryptocurrency, and financial tracking
 - [Splitser.com](https://splitser.com/) — Divide and settle expenses in the app
 - [SplitWise](https://www.splitwise.com/) — Split expenses with friends.
 - [Summit](https://summitfinance.app/) — Open Source Invoicing & Finance App
-- [teelur/budget-board](https://github.com/teelur/budget-board) — A simple app for tracking monthly spending and working towards financial goals
 - [tomfunk/fungible](https://github.com/tomfunk/fungible) — Terminal UI for personal finance — Plaid sync, CSV import, AI assistant, and MCP server
 - [Tricount](https://www.tricount.com/) — Organize group expenses
 - [Wallet by BudgetBakers](https://budgetbakers.com/) — Your New Personal Finance Manager

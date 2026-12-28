@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2379
+**Total Bookmarks:** 2375
 
 
 ## Audio & Music
@@ -36,7 +36,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [evuraan/mintPiper](https://github.com/evuraan/mintPiper) — Make Linux speak what's on the screen: clearly and securely.
 - [GNOME / orca · GitLab](https://gitlab.gnome.org/GNOME/orca)
 - [NV Access](https://www.nvaccess.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nvaccess/nvda)
-- [nvaccess/nvda](https://github.com/nvaccess/nvda) — NVDA, the free and open source Screen Reader for Microsoft Windows
 - [Orca](https://orca.gnome.org/) / [🔗](https://orca.gnome.org/source.html)
 - [Recordly](https://recordly.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/webadderall/Recordly) — Open-source app for incredible screen recordings
 - [Screen reader on your Chromebook](https://support.google.com/chromebook/answer/7031755?hl=en#zippy=%2Cchoose-text-with-your-cursor) — Chromebook Help
@@ -457,23 +456,22 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [deep5050/radio-active](https://github.com/deep5050/radio-active)
 - [dweymouth/supersonic](https://github.com/dweymouth/supersonic) — A lightweight and full-featured cross-platform desktop client for self-hosted music servers
 - [Ernani1234/musike](https://github.com/Ernani1234/musike)
+- [Feishin](https://github.com/jeffvli/feishin) — Self-hosted music player
 - [HemantKArya/BloomeeTunes · GitHub](https://github.com/HemantKArya/BloomeeTunes?tab=readme-ov-file)
 - [hrkfdn/ncspot · GitHub](https://github.com/hrkfdn/ncspot)
 - [jmshrv/finamp](https://github.com/jmshrv/finamp) — A Jellyfin music client for mobile
 - [jpochyla/psst · GitHub](https://github.com/jpochyla/psst)
 - [kraxarn/spotify-qt · GitHub](https://github.com/kraxarn/spotify-qt)
-- [KRTirtho/spotube · GitHub](https://github.com/KRTirtho/spotube)
 - [librespot-org/librespot · GitHub](https://github.com/librespot-org/librespot)
 - [Limusic, a lightweight desktop player for YouTube Music](https://simohypers.github.io/limusic/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SimoHypers/limusic)
 - [Maloy-Android/Muzza](https://github.com/Maloy-Android/Muzza) — A Material 3 YouTube Music client for Android
 - [Mellow Player](https://colinduquesnoy.gitlab.io/MellowPlayer/)
+- [Metrolist · Music without the noise](https://metrolist.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MetrolistGroup/Metrolist)
 - [Metrolist](https://mostafaalagamy.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mostafaalagamy/Metrolist) — YT Music Client
 - [Mopidy](https://mopidy.com/)
 - [Multimedia / AudioTube · GitLab](https://invent.kde.org/multimedia/audiotube)
 - [Music Assistant](https://music-assistant.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/music-assistant/hass-music-assistant)
-- [nicotine-plus/nicotine-plus](https://github.com/nicotine-plus/nicotine-plus) — Graphical client for the Soulseek peer-to-peer network
 - [Nokse22/high-tide](https://github.com/Nokse22/high-tide) — Libadwaita TIDAL client for Linux
-- [nukeop/nuclear · GitHub](https://github.com/nukeop/nuclear)
 - [nullobsi/cantata](https://github.com/nullobsi/cantata) — Qt Graphical MPD Client
 - [OpenTune](https://justshivv.github.io/Opentune/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/justshivv/Opentune) — a free, open-source music player
 - [Power Ampache 2](https://power.ampache.dev/)
@@ -705,7 +703,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[TuxGuitar](https://www.tuxguitar.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/helge17/tuxguitar)
 - [Aria Maestosa](https://ariamaestosa.github.io/ariamaestosa/docs/index.html)
 - [Avid Sibelius](https://www.avid.com/sibelius)
-- [bragefuglseth/fretboard](https://github.com/bragefuglseth/fretboard) — Look up guitar chords
+- [bragefuglseth/fretboard](https://apps.gnome.org/Fretboard) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bragefuglseth/fretboard) — Look up guitar chords
 - [Denemo](http://www.denemo.org/)
 - [Finale](https://www.finalemusic.com/) — Music notation software
 - [Flat.io](https://flat.io/)
@@ -715,7 +713,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Improvisor](https://www.cs.hmc.edu/~keller/jazz/improvisor/)
 - [Laborejo](https://www.laborejo.org/laborejo/) — Laborejo Software
 - [LilyPond](https://lilypond.org/) — Music notation for everyone
-- [More-Than-Solitaire/Tabs-Lite · GitHub](https://github.com/More-Than-Solitaire/Tabs-Lite)
+- [More-Than-Solitaire/Tabs-Lite · GitHub](https://tabslite.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/More-Than-Solitaire/Tabs-Lite)
 - [NoteEdit](https://www.berlios.de/software/noteedit/)
 - [Open Sheet Music Display](https://opensheetmusicdisplay.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay)
 - [paulrosen/abcjs](https://github.com/paulrosen/abcjs) — javascript for rendering abc music notation
@@ -889,7 +887,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Ampache](https://ampache.org/) — Music Streaming Server
 - [Arthi-chaud/Meelo](https://github.com/Arthi-chaud/Meelo) — Self-Hosted, Personal Music Server, designed for collectors and music maniacs
 - [Daphile](https://www.daphile.com/) — player OS
-- [navidrome/navidrome · GitHub](https://github.com/navidrome/navidrome)
 - [OwnTone](https://owntone.github.io/owntone-server/)
 
 ## Photos & Graphics
@@ -2013,7 +2010,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Windows Camera](https://apps.microsoft.com/detail/9wzdncrfjbbg?hl=en-US&gl=ES) — Free download and install on Windows | Microsoft Store
 
 #### Webcam
-- [anonfaded/FadCam · GitHub](https://github.com/anonfaded/FadCam)
+- [anonfaded/FadCam · GitHub](https://fadcam.fadseclab.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anonfaded/FadCam)
 - [Camera Graph](https://cameragraph.app/)
 - [CamON Live Streaming](https://play.google.com/store/apps/details?id=com.spynet.camon) — Google Play
 - [Dev47Apps](https://www.dev47apps.com/) — Droidcam
@@ -2370,6 +2367,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [CloudStream APK Official Download v4.8.0](https://cloudstream-apk.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/recloudstream/cloudstream) — All Repositories
 - [Fly Stream](https://flystream.net/) — Free Movies & TV, No Login
 - [grodri99/bambi](https://github.com/grodri99/bambi) — Tu propio Netflix para Android TV (NVIDIA Shield): TMDB + Torrentio + Real-Debrid, 4K HDR10/Dolby Vision, perfiles y sincronización con Trakt
+- [recloudstream/cloudstream · GitHub](https://github.com/recloudstream/cloudstream)
 - [tokudai-vs/nocturne](https://github.com/tokudai-vs/nocturne) — ⚡ The native Windows 11 Emby desktop client. Built with .NET 8, WPF-UI, and mpv. Ultra-fast direct playback, multi-server library deduplication, TheIntroDB skip, WatchParty, and Trakt scrobbler.
 - [ZorrillosDev/watchit-app](https://github.com/ZorrillosDev/watchit-app) — Open movies everywhere
 
@@ -2378,7 +2376,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[LibreTube](https://libretube.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/libre-tube/LibreTube)
 - ⭐ **[pear-devs/pear-desktop · GitHub](https://github.com/th-ch/youtube-music)**
 - [ahloiscreamo/keroro-search](https://github.com/ahloiscreamo/keroro-search) — Terminal-first YouTube client built with bash, fzf, yt-dlp, and mpv — search, browse, and stream with inline thumbnail previews.
-- [Flow-Tube/Flow](https://github.com/Flow-Tube/Flow)
 - [Metrolist](https://metrolist.meowery.eu/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MetrolistGroup/Metrolist) — YouTube Music Client
 - [NewPipe](https://newpipe.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TeamNewPipe/NewPipe/) — a free YouTube client
 - [nonbili/NouTube](https://github.com/nonbili/NouTube) — YouTube and YouTube Music in a single app. No ads, plays in the background.
@@ -2582,5 +2579,4 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [DPlayer](https://dplayer.js.org/)
 - [mifi/editly · GitHub](https://github.com/mifi/editly)
 - [Pion.ly](https://pion.ly/)
-- [video-dev/hls.js · GitHub](https://github.com/video-dev/hls.js)
 - [Zulko/moviepy · GitHub](https://github.com/Zulko/moviepy)

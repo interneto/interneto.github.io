@@ -269,7 +269,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 #### Smartwatch OS
 - [argrento/huami-token](https://codeberg.org/argrento/huami-token/) — Script to obtain watch or band bluetooth token from Huami servers - Codeberg.org
 - [AsteroidOS](https://asteroidos.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AsteroidOS/asteroid)
-- [daniel-thompson/wasp-os · GItHub](https://github.com/daniel-thompson/wasp-os)
+- [daniel-thompson/wasp-os · GItHub](https://wasp-os.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/daniel-thompson/wasp-os)
 - [Espruino](https://www.espruino.com/) — JavaScript for Microcontrollers
 - [Fitbit](https://www.fitbit.com/global/us/home)
 - [InfiniTimeOrg/InfiniTime · GitHub](https://github.com/InfiniTimeOrg/InfiniTime)
@@ -319,7 +319,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [opuntiaOS-Project/opuntiaOS · GitHub](https://github.com/opuntiaOS-Project/opuntiaOS)
 - [Oro Operating System](https://oro.sh/)
 - [pranaOS/pranaOS · GitHub](https://github.com/pranaOS/pranaOS)
-- [PureDarwin](https://www.puredarwin.org/)
+- [PureDarwin](https://www.puredarwin.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/PureDarwin/PureDarwin)
 - [ReactOS](https://reactos.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/reactos/reactos)
 - [ReactOS](https://sourceforge.net/projects/reactos/) — SourceForge
 - [RISC OS](https://www.riscosopen.org/content)
@@ -355,12 +355,14 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 ##### macOS
 - [Apple Copland OS](https://archive.org/details/apple-copland-os.-7z) — Internet Archive
+- [cosmo/pectin · GitHub](https://github.com/Cosmo/pectin)
 - [dockur/macos](https://github.com/dockur/macos) — macOS inside a Docker container.
 - [Fink](https://www.finkproject.org/)
 - [Hackintosh.com](https://hackintosh.com/)
 - [macOS](https://www.apple.com/macos/) — apple
 - [macOS 14](https://archive.org/details/macOS_14_Sonoma_beta_4_ISO) — Internet Archive
 - [OpenCore Legacy Patcher](https://dortania.github.io/OpenCore-Legacy-Patcher/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dortania/OpenCore-Legacy-Patcher/)
+- [Project Malum](https://github.com/Cam396/ProjectMalum) — macOS on Raspberry Pi
 
 ##### Unix-Like
 
@@ -455,7 +457,6 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Manjaro Linux](https://sourceforge.net/projects/manjarolinux/) — SourceForge
 - [Maze Linux](https://mazelinux.berkkucukk.com.tr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/berk-kucuk/Maze-Linux) — Arch, hardened and ready
 - [METIS Linux](https://metislinux.org/)
-- [My PC My Software](https://mypcmysoftware.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/javicordero)
 - [Nyarch Linux](https://nyarchlinux.moe/)
 - [Obarun](https://web.obarun.org/index.php)
 - [Omarchy](https://omarchy.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/basecamp/omarchy)
@@ -790,7 +791,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [canonical/mini-iso-tools · GitHub](https://github.com/canonical/mini-iso-tools)
 - [canonical/subiquity · GitHub](https://github.com/canonical/subiquity)
 - [Cloud-int](https://cloud-init.io/)
-- [CutefishOS](https://cutefish-ubuntu.github.io/)
+- [CutefishOS](https://cutefish-ubuntu.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cutefishos-ubuntu)
 - [Drauger OS](https://draugeros.org/)
 - [elementaryOS AppCenter](https://appcenter.elementary.io/)
 - [Emmabuntüs](https://emmabuntus.org/)
@@ -853,7 +854,6 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - ⭐ **[tiny11 23H2](https://archive.org/details/tiny-10-23-h2)** — Internet Archive
 - [andrisgauracs/bevel-os](https://github.com/andrisgauracs/bevel-os) — A small Windows-95-style desktop OS for a single ESP32-S3 on a VGA monitor, written by Claude Fable 5.2
 - [Atlas](https://atlasos.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Atlas-OS/Atlas) — An optimized modification of Windows
-- [Atlas-OS/Atlas · GitHub](https://github.com/Atlas-OS/Atlas)
 - [HickerDicker/SapphireOS](https://github.com/HickerDicker/SapphireOS)
 - [itsmattkc/dotnet9x · GitHub](https://github.com/itsmattkc/dotnet9x)
 - [Massgrave](https://massgrave.dev/genuine-installation-media) — Download Windows / Office
@@ -1016,11 +1016,12 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Start11](https://www.stardock.com/products/start11/) — Stardock
 - [Vorssaint](https://vorssaint.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vorssaint/vorssaint-utils) — The modular Swiss Army knife for macOS
 - [Waybar · GItHub](https://github.com/Alexays/Waybar)
+- [Yadokari, a glass dock and menu bar for Windows 11](https://yadokari.dev/en/)
 
 #### Desktop Customization
 - [ahmtsahin/pc-aquarium](https://github.com/ahmtsahin/pc-aquarium) — Every program running on your PC is a fish. A live wallpaper for Windows, macOS and Linux, written in Rust.
 - [alt-tab-macos · GitHub](https://github.com/lwouis/alt-tab-macos)
-- [Anthonyy232/Paperize · GitHub](https://github.com/Anthonyy232/Paperize)
+- [Anthonyy232/Paperize · GitHub](https://anthonyy232.github.io/Paperize/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Anthonyy232/Paperize)
 - [berkerol/photo-of-the-day · GitHub](https://github.com/berkerol/photo-of-the-day)
 - [betterlockscreen/betterlockscreen · GitHub](https://github.com/betterlockscreen/betterlockscreen)
 - [ChrisAnd1998/TaskbarXI](https://github.com/ChrisAnd1998/TaskbarXI) — An application written in C++ to modify the Windows 11 Taskbar.
@@ -1229,7 +1230,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Notion](https://notionwm.net/) — Window Manager
 - [outfoxxed/hy3 · GitHub](https://github.com/outfoxxed/hy3)
 - [paperwm/PaperWM · GItHub](https://github.com/paperwm/PaperWM)
-- [qtile/qtile · GItHub](https://github.com/qtile/qtile)
+- [qtile/qtile · GItHub](https://qtile.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/qtile/qtile)
 - [RatPoison-dev/RatPoison · GitHub](https://github.com/RatPoison-dev/RatPoison)
 - [Rectangle](https://rectangleapp.com/)
 - [Regolith](https://regolith-linux.org/)
@@ -1316,8 +1317,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [apple-oss-distributions/launchd · GitHub](https://github.com/apple-oss-distributions/launchd)
 - [Buildroot](https://buildroot.org/)
 - [Dinit](https://davmac.org/projects/dinit/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/davmac314/dinit) — service manager, init system
-- [dinit · GitHub](https://github.com/davmac314/dinit)
-- [dracut-ng/dracut-ng](https://github.com/dracut-ng/dracut-ng) — dracut - the event driven initramfs infrastructure
+- [dracut-ng/dracut-ng](https://dracut-ng.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dracut-ng/dracut-ng) — dracut - the event driven initramfs infrastructure
 - [dracutdevs/dracut · GitHub](https://github.com/dracutdevs/dracut)
 - [No systemd](https://nosystemd.org/)
 - [OpenRC init system · GitHub](https://github.com/OpenRC/openrc)

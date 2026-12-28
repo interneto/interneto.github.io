@@ -5,9 +5,8 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1245
+**Total Bookmarks:** 1270
 
-- [HeyPuter/everything · GitHub](https://github.com/HeyPuter/everything)
 
 ## Academic Research Tools
 
@@ -101,6 +100,36 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [OpenGest ERP](https://www.astra.es/opengest-erp-gestion-empresas/) — Astra Nuevas Tecnologías
 - [Presto Software Presupuestos y Control de Obras](https://presto-software.com/)
 - [VeriFactus](https://verifactus.com/) — Facturación electrónica certificada
+
+### Marketing Account
+- [AdManage.ai](https://admanage.ai/) — Bulk Ad Launching Platform for Meta & 8 Other Ad Channels
+- [App Marketing for iOS & Android](https://reachfront.ai/) — ASO, Keywords & Growth
+- [AppTweak](https://www.apptweak.com/en) — App Store Marketing & Intelligence Platform
+- [Attentive](https://www.attentivemobile.com/)
+- [BOOM](https://boom.co/) — automated visual production platform
+- [Branch.io](https://branch.io/)
+- [Conecta Software](https://conectasoftware.com/)
+- [ConvertKit](https://convertkit.com/)
+- [DirectIQ](https://www.directiq.com/) — Email marketing automation
+- [gitroomhq/postiz-app · GitHub](https://github.com/gitroomhq/postiz-app)
+- [Kolsquare](https://www.kolsquare.com/en)
+- [MailerLite](https://www.mailerlite.com/)
+- [MobileAction](https://www.mobileaction.co/) — Growth partner of apps and games
+- [NoxInfluencer](https://es.noxinfluencer.com/)
+- [Numberly](https://numberly.com/en/)
+- [Omnisend](https://www.omnisend.com/) — Ecommerce Email Marketing and SMS Platform
+- [OptinMonster](https://optinmonster.com/)
+- [plantoost](https://plantoost.com/)
+- [PlaylistStreams](https://playliststreams.com/)
+- [Podia](https://www.podia.com/)
+- [Quantcast](https://www.quantcast.com/)
+- [Siteefy](https://siteefy.com/)
+- [SocialFlow](https://www.socialflow.com/)
+- [Systeme.io](https://systeme.io/)
+- [Tech Target](https://www.techtarget.com/)
+- [Thinkific](https://www.thinkific.com/)
+- [WatchThemLive](https://watchthem.live/)
+- [Wealthy Affiliate](https://www.wealthyaffiliate.com/home)
 
 ### Survey or Poll
 - [BlockSurvey.io](https://blocksurvey.io/)
@@ -332,7 +361,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Dropmark](https://www.dropmark.com/)
 - [Fastbmk](http://fastbmk.com/)
 - [GGather](https://web.ggather.com/)
-- [goniszewski/grimoire](https://github.com/goniszewski/grimoire) — Bookmark manager for the wizards 🧙
+- [goniszewski/grimoire](https://goniszewski.com/grimoire/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/goniszewski/grimoire) — Bookmark manager for the wizards 🧙
 - [GoSuki](https://gosuki.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/blob42/gosuki)
 - [historious](https://historio.us/)
 - [Hoarder](https://hoarder.app/)
@@ -345,7 +374,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Lasso](https://www.lasso.net/go)
 - [linkaGoGo](https://www.linkagogo.com/)
 - [LinkBook.io](https://linkbook.io/) — Your Ultimate Digital Bookmark Companion
-- [Linkding · GitHub](https://github.com/sissbruecker/linkding)
 - [Linkeeper 2.0](https://www.starlightapps.org/post/introducing-linkeeper-2-0-with-visionos-support-a-new-mac-app-and-more) — visionOS Support, a new Mac App, and more.
 - [Linkish.io](https://linkish.io/)
 - [LinkLocker](https://linklocker.co/)
@@ -1043,7 +1071,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Memorigi](https://memorigi.com/)
 - [micasa](https://micasa.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cpcloud/micasa) — your house, in a terminal
 - [Microsoft To Do](https://to-do.microsoft.com/tasks/)
-- [mrvladus/Errands](https://github.com/mrvladus/Errands) — Todo application for those who prefer simplicity
 - [MyDay app for Mac](https://trymyday.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ghaith-Ayadi/myday-app) — see where each minute of your day went
 - [mylifeorganized.com](https://www.mylifeorganized.net/)
 - [MyTasks](https://mytasksapp.com/)
@@ -1244,6 +1271,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Google Sheets](https://www.google.com/sheets/about)
 - [GridCraft](https://getartcraft.com/apps/gridcraft) / [![GitHub](/img/software/apps/github.svg)](https://github.com/storytold/gridcraft) — Fast, native spreadsheets, rebuilt in pure Rust.
 - [Hancom Office](https://office.hancom.com/)
+- [HeyPuter/everything · GitHub](https://github.com/HeyPuter/everything)
 - [iWork](https://www.apple.com/iwork/) — apple
 - [Microsoft 365 (account)](https://account.microsoft.com/services/microsoft365/details) — Microsoft Corporation
 - [Microsoft 365 Setup](https://setup.office.com/)
@@ -1305,7 +1333,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [SimplePDF](https://simplepdf.eu/) — A free PDF editor to easily edit documents and fill in forms
 - [Smallpdf](https://smallpdf.com/)
 - [Soda PDF](https://www.sodapdf.com/)
-- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
 - [UPDF](https://updf.com/) — A Free PDF Editor, Converter, Annotator, and Reader
 
 #### PDF Reader
