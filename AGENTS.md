@@ -79,4 +79,4 @@ Global stylesheets live in `public/styles/` (not `src/`) and are linked by URL i
 
 ## License
 
-Source-available under PolyForm Strict 1.0.0, deliberately not open source: the maintainer does not want the work copied or monetized, but welcomes issues and pull requests (`CONTRIBUTING.md`). Don't relicense it, and don't add code or content whose license conflicts with that. Copied code goes in `THIRD_PARTY_NOTICES.md`.
+Source-available under PolyForm Strict 1.0.0, deliberately not open source: the maintainer does not want the work copied or monetized, welcomes issues, and does not accept outside pull requests (`CONTRIBUTING.md`). Don't relicense it, and don't add code or content whose license conflicts with that. Copied code goes in `THIRD_PARTY_NOTICES.md`.

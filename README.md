@@ -53,9 +53,9 @@ See [MANIFESTO.md](./MANIFESTO.md) for the editorial and curation principles beh
 [PolyForm Strict License 1.0.0](./LICENSE): read it and use it, but do not publish copies or modified
 versions, or make money from it.
 
-Issues and pull requests are welcome: [CONTRIBUTING.md](./CONTRIBUTING.md) gives the permission they
-need, and explains the earlier terms. Logos, icons, trademarks, and the titles and descriptions of
-linked sites belong to their owners. Third-party code keeps its own license, see
+Issues are welcome, pull requests are not: [CONTRIBUTING.md](./CONTRIBUTING.md) explains how to help and the
+earlier terms. Logos, icons, trademarks, and the titles and descriptions of linked sites belong to
+their owners. Third-party code keeps its own license, see
 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 
 ## Site Goal

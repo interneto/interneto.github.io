@@ -1,9 +1,9 @@
 # Contributing to Interneto
 
-Issues and pull requests are welcome. Interneto is **source-available**, not open source:
+Issues are welcome. Pull requests from outside are not accepted. Interneto is **source-available**, not open source:
 anyone may read it, use it and help improve it, but the [PolyForm Strict License 1.0.0](LICENSE)
 does not allow republishing it or making money from it. This page gives the extra permission
-that contributing and everyday use need.
+that everyday use needs.
 
 ## How to contribute
 
@@ -13,8 +13,8 @@ that contributing and everyday use need.
   It is accepted when it adds something the category does not already have; open source, or free
   without an account, counts in its favour. Declaring your affiliation is required and does not
   guarantee inclusion, and neither does a suggestion that goes unanswered. One link per issue.
-- **Add or fix a Toolbox package:** a pull request on `public/pkgs/`.
-- **Fix code, styles, texts or a translation:** a pull request. Open an issue first if it is large.
+- **Add or fix a Toolbox package:** open an issue with the package and its install names.
+- **Report a problem in code, styles, texts or a translation:** open an issue. Describe the fix if you have one.
 
 [MANIFESTO.md](MANIFESTO.md) explains what gets listed.
 
@@ -24,13 +24,10 @@ In addition to the license, David7ce grants you permission to:
 
 - use the website and the Toolbox, and run the commands it generates, for any purpose,
   **including at work**;
-- link to any page, and quote or screenshot short parts, monetised or not, with credit;
-- fork this repository on GitHub, and change that fork and your local copies, **only to prepare
-  contributions** to <https://github.com/interneto/interneto.github.io>, and publish those changes
-  in your fork and in pull requests to this repository.
+- link to any page, and quote or screenshot short parts, monetised or not, with credit.
 
-The last two end if you break these conditions. The "Violations" section of the license, with its
-chance to put things right, applies to them too.
+The permission to quote and screenshot ends if you break these conditions. The "Violations" section
+of the license, with its chance to put things right, applies to it too.
 
 ## What this does not allow
 
@@ -51,7 +48,7 @@ Where you quote or show it, credit: Interneto — https://interneto.github.io/
 
 ## Your contributions
 
-By opening a pull request, or suggesting text in an issue, you confirm that it is yours or that you
+By suggesting text or code in an issue, you confirm that it is yours or that you
 may contribute it, and you grant David7ce a perpetual, worldwide, non-exclusive, royalty-free and
 irrevocable license to use, change, distribute and relicense it as part of Interneto. You keep your
 copyright, and the repository history credits you.
