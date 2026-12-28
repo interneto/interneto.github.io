@@ -28,7 +28,7 @@ description: Browsers and browser-related tools
 - [sonalder-darlene/sofa-tv-browser](https://github.com/sonalder-darlene/sofa-tv-browser) — Sofa is a Free and Open Source private web browser for Android TV and Google TV, built to be used with a remote. No ads, no accounts, no tracking.
 - [suprow](https://suprow.app/) — Lightweight browser for web apps
 - [Surfinite](https://surfinite.com/en/)
-- [truefedex/tv-bro](https://github.com/truefedex/tv-bro) — Simple web browser for android optimized to use with TV remote
+- [truefedex/tv-bro](https://tvbro.phlox.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/truefedex/tv-bro) — Simple web browser for android optimized to use with TV remote
 - [W3M](https://w3m.sourceforge.net/)
 - [web-platform-tests dashboard](https://wpt.fyi/results/?label=experimental&label=master&aligned) / [![GitHub](/img/software/apps/github.svg)](https://github.com/web-platform-tests/wpt.fyi)
 - [Zigzag](https://zigzagbrowser.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ZigaoWang/zigzag) — A Lightweight Web Browser for Mac
@@ -52,7 +52,7 @@ description: Browsers and browser-related tools
 - [Chrome Enterprise](https://chromeenterprise.google/)
 - [Chrome Platform Status](https://chromestatus.com/roadmap)
 - [Chrome Web Store](https://chrome.google.com/webstore)
-- [chromium/chromium · GitHub](https://github.com/chromium/chromium)
+- [chromium/chromium · GitHub](https://www.chromium.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/chromium/chromium)
 - [Cobalt](https://developers.google.com/youtube/cobalt) / [![GitHub](/img/software/apps/github.svg)](https://github.com/youtube/cobalt) — Google for Developers
 - [Cốc Cốc](https://coccoc.com/)
 - [Colibri](https://colibri.opqr.co/) — Browse
@@ -122,14 +122,14 @@ description: Browsers and browser-related tools
 - [SeaMonkey Project](https://www.seamonkey-project.org/)
 - [SlimBrowser](https://www.slimbrowser.net/)
 - [Waterfox, Free Web Browser](https://www.waterfox.net/en-US/)
-- [WaterfoxCo/Waterfox · GitHub](https://github.com/WaterfoxCo/Waterfox)
+- [WaterfoxCo/Waterfox · GitHub](https://www.waterfox.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/WaterfoxCo/Waterfox)
 
 ## Independent Browser
 - ⭐ **[Ladybird](https://ladybird.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/LadybirdBrowser/ladybird)
-- [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) — Nyxt the hacker's browser
+- [atlas-engineer/nyxt](https://nyxt-browser.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/atlas-engineer/nyxt) — Nyxt the hacker's browser
 - [BriskBard](https://www.briskbard.com/index.php?lang=en)
-- [dillo-browser/dillo](https://github.com/dillo-browser/dillo) — Dillo, a multi-platform graphical web browser
-- [DioxusLabs/blitz](https://github.com/DioxusLabs/blitz) — High performance HTML and CSS renderer powered by WGPU
+- [dillo-browser/dillo](https://dillo-browser.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dillo-browser/dillo) — Dillo, a multi-platform graphical web browser
+- [DioxusLabs/blitz](https://blitz.is/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DioxusLabs/blitz) — High performance HTML and CSS renderer powered by WGPU
 - [Links](http://links.twibright.com/) — Twibright Labs
 - [Lunascape](https://www.lunascape.tv/)
 - [LYNX](https://lynx.invisible-island.net/) — The Text Web-Browser
@@ -156,7 +156,7 @@ description: Browsers and browser-related tools
 - [Biscuit](https://eatbiscuit.com/)
 - [Ferdium](https://ferdium.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ferdium/ferdium-app) — The home for all your services
 - [Franz messaging](https://meetfranz.com/)
-- [getstation/desktop-app · GitHub](https://github.com/getstation/desktop-app)
+- [getstation/desktop-app · GitHub](https://getstation.web.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/getstation/desktop-app)
 - [nativefier/nativefier · GitHub](https://github.com/nativefier/nativefier)
 - [Rambox](https://rambox.app/) — Workspace Simplifier to Boost your Productivity
 - [Shift](https://tryshift.com/) — Manage All of Your Email and App Accounts
@@ -166,8 +166,8 @@ description: Browsers and browser-related tools
 - [Stack browser](https://stackbrowser.com/)
 - [Station • One app to rule them all](https://getstation.com/)
 - [Switch Extension](https://switchextension.com/)
-- [Tangram · GitHub](https://github.com/sonnyp/Tangram)
-- [tw93/Pake](https://github.com/tw93/Pake) — 🤱🏻 Turn any webpage into a desktop app with one command
+- [Tangram · GitHub](https://apps.gnome.org/app/re.sonny.Tangram/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sonnyp/Tangram)
+- [tw93/Pake](https://pake.run/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tw93/Pake) — 🤱🏻 Turn any webpage into a desktop app with one command
 - [Wavebox Productivity](https://wavebox.io/)
 - [WebCatalog](https://webcatalog.io/webcatalog/)
 

@@ -35,14 +35,14 @@ description: Password managers, cybersecurity, and web privacy
 - [Norton](https://us.norton.com/)
 - [Panda Security](https://www.pandasecurity.com/en)
 - [SentinelOne](https://es.sentinelone.com/)
-- [Sophos](https://www.sophos.com/en-us.aspx)
+- [Sophos](https://www.sophos.com/es-es)
 - [Spybot Anti-Malware and Antivirus](https://www.safer-networking.org/)
 - [SpyHunter](https://www.enigmasoftware.com/)
 - [SpyShelter](https://www.spyshelter.com/) — Best Free Antispyware Software 2025
 - [Systweak](https://www.systweak.com/)
 - [TotalAV](https://www.totalav.com/)
 - [TrustArc](https://trustarc.com/) — Data Privacy Management Software & Solutions
-- [TrustPort](https://www.trustport.com/en)
+- [TrustPort](https://www.trustport.com/)
 - [Webroot](https://www.webroot.com/es/es)
 
 ## Delete Account
@@ -51,7 +51,7 @@ description: Password managers, cybersecurity, and web privacy
 - [Just Delete Me](https://justdeleteme.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jdm-contrib/jdm)
 
 ## DNS Filter
-- ⭐ **[Pi-hole](https://pi-hole.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/pi-hole/pi-hole) — Network wide Ad-blocking
+- ⭐ **[Pi-hole](https://pi-hole.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/pi-hole/pi-hole), [![GitHub](/img/software/apps/github.svg)](https://github.com/pi-hole/docker-pi-hole) — Network wide Ad-blocking
 - [AdGuard](https://adguard.com/en/welcome.html)
 - [bol-van/zapret](https://github.com/bol-van/zapret) — DPI bypass multi platform
 - [Cisco Umbrella](https://umbrella.cisco.com/) — Leader in DNS and Cloud Cybersecurity Solutions
@@ -62,7 +62,7 @@ description: Password managers, cybersecurity, and web privacy
 - [doubleangels/NextDNSManager · GitHub](https://github.com/doubleangels/NextDNSManager)
 - [NextDNS](https://nextdns.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nextdns/nextdns)
 - [Rethink](https://rethinkdns.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/celzero/rethink-app) — Fast, secure, configurable, private DNS + Firewall for Android
-- [tsutsu3/pi-hole-client](https://github.com/tsutsu3/pi-hole-client) — Unofficial Pi-hole client
+- [tsutsu3/pi-hole-client](https://pi-hole-client.tsutsu3.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tsutsu3/pi-hole-client) — Unofficial Pi-hole client
 - [WebTitan DNS filtering with AI threat protection & DNS security](https://www.titanhq.com/dns-filtering/)
 
 ## DNS Resolver
@@ -89,7 +89,7 @@ description: Password managers, cybersecurity, and web privacy
 - [OpenNIC Project](https://www.opennic.org/)
 - [Quad9](https://www.quad9.net/)
 - [SafeDNS](https://www.safedns.com/)
-- [TechnitiumSoftware/DnsServer · GitHub](https://github.com/TechnitiumSoftware/DnsServer)
+- [TechnitiumSoftware/DnsServer · GitHub](https://technitium.com/dns/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TechnitiumSoftware/DnsServer)
 - [Unbound](https://nlnetlabs.nl/projects/unbound/about/) — NLNetLabs
 - [Yandex.DNS](https://dns.yandex.com/)
 - [YogaDNS](https://yogadns.com/) — The Most Advanced DNS Client for Windows
@@ -97,7 +97,7 @@ description: Password managers, cybersecurity, and web privacy
 
 ## Firewall
 - ⭐ **[OPNsense](https://opnsense.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/opnsense) — open-source firewall
-- [apernet/OpenGFW · GitHub](https://github.com/apernet/OpenGFW)
+- [apernet/OpenGFW · GitHub](https://github.com/HyNetworks/OpenGFW)
 - [deminimis/minimalfirewall](https://github.com/deminimis/minimalfirewall) — Minimal Firewall is a portable Windows firewall frontend that alerts users to internet connections without requiring custom kernel modifications or disabling core isolation, striking a balance between Window Defender's security and Simplewall's functionality.
 - [DynFi Firewall](https://dynfi.com/en/dynfi-firewall/)
 - [firewalld](https://firewalld.org/)
@@ -145,7 +145,7 @@ description: Password managers, cybersecurity, and web privacy
 - [AuthPass](https://authpass.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/authpass/authpass)
 - [AuthPass](https://authpass.com/)
 - [Bitwarden Web Vault](https://vault.bitwarden.com/#/register)
-- [boazeb/papervault](https://github.com/boazeb/papervault) — Paper vault for passwords and secrets
+- [boazeb/papervault](https://papervault.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/boazeb/papervault) — Paper vault for passwords and secrets
 - [Catima](https://catima.app/) — Libre Card Wallet
 - [Cédric Bellegarde / SyncPassword · GitLab](https://gitlab.gnome.org/gnumdk/syncpasswd)
 - [Dashlane](https://www.dashlane.com/) — Password Manager
@@ -191,7 +191,7 @@ description: Password managers, cybersecurity, and web privacy
 - [polypixeldev/polypass](https://github.com/polypixeldev/polypass) — · GitHub
 - [Qtkeychain](https://github.com/frankosterfeld/qtkeychain)
 - [quexten/goldwarden](https://github.com/quexten/goldwarden) — A feature-packed Bitwarden compatible desktop client
-- [Rench321/sklad](https://github.com/Rench321/sklad) — Industrial-grade secure snippet warehouse for your system tray. 📦 Built with Rust (Tauri v2) & React. Offline-first, AES-256 encrypted, and recursive.
+- [Rench321/sklad](https://rench321.github.io/sklad/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Rench321/sklad) — Industrial-grade secure snippet warehouse for your system tray. 📦 Built with Rust (Tauri v2) & React. Offline-first, AES-256 encrypted, and recursive.
 - [RoboForm Password Manager](https://www.roboform.com/en/)
 - [RoboForm Password Manager](https://www.roboform.com/) — Best Password Manager for 2025
 - [Rot](https://rotx.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/candiddev/rot)
@@ -234,7 +234,7 @@ description: Password managers, cybersecurity, and web privacy
 - [p1ngul1n0/blackbird](https://p1ngul1n0.gitbook.io/blackbird/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/p1ngul1n0/blackbird) — An OSINT tool to search for accounts by username and email in social networks.
 - [Sherlock Project](https://sherlock-project.github.io/)
 - [smicallef/spiderfoot · GitHub](https://github.com/smicallef/spiderfoot)
-- [sundowndev/phoneinfoga · GitHub](https://github.com/sundowndev/phoneinfoga)
+- [sundowndev/phoneinfoga · GitHub](https://sundowndev.github.io/phoneinfoga/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sundowndev/phoneinfoga)
 - [ThoughtfulDev/EagleEye · GitHub](https://github.com/ThoughtfulDev/EagleEye)
 - [WORLDVIEW](https://akashic.cavira.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CaviraOSS/Akashic) — OSINT Platform
 
@@ -247,7 +247,7 @@ description: Password managers, cybersecurity, and web privacy
 - [CIRT.net](https://www.cirt.net/)
 - [Decepticon](https://decepticon.red/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BitterSecurity/Decepticon) — The agent harness for security research
 - [derv82/wifit3](https://github.com/derv82/wifit3) — Wifite but USB-only & cross-platform
-- [evilsocket/legba · GitHub](https://github.com/evilsocket/legba)
+- [evilsocket/legba · GitHub](https://legba.evilsocket.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/evilsocket/legba)
 - [Fern-wifi-cracker · GitHub](https://github.com/savio-code/fern-wifi-cracker)
 - [gentilkiwi/mimikatz · GitHub](https://github.com/gentilkiwi/mimikatz)
 - [GitHub](https://github.com/PurpleAILAB/Decepticon) — PurpleAILAB/Decepticon: Autonomous Hacking Agent for Red Team · GitHub
@@ -259,25 +259,25 @@ description: Password managers, cybersecurity, and web privacy
 - [Keytap](https://keytap.ggerganov.com/) — acoustic keyboard · GitHub
 - [MegaManSec/SSH-Snake· GitHub](https://github.com/MegaManSec/SSH-Snake)
 - [Metasploit](https://metasploit.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rapid7/metasploit-framework) — Penetration Testing Software, Pen Testing Security
-- [niwciu/ModbusSniffer](https://github.com/niwciu/ModbusSniffer) — Modbus RTU packet sniffer with GUI
+- [niwciu/ModbusSniffer](https://niwciu.github.io/ModbusSniffer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/niwciu/ModbusSniffer) — Modbus RTU packet sniffer with GUI
 - [nmap/ncrack · GitHub](https://nmap.org/ncrack/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nmap/ncrack)
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) — the LLM vulnerability scanner
 - [Openwall](https://www.openwall.com/)
 - [openwall/john](https://www.openwall.com/john/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/openwall/john) — John the Ripper jumbo · GitHub
 - [Ophcrack](https://ophcrack.sourceforge.io/) — SourceForge
 - [Pixiewps](https://github.com/wiire-a/pixiewps)
-- [protectai/llm-guard](https://github.com/protectai/llm-guard) — The Security Toolkit for LLM Interactions
+- [protectai/llm-guard](https://protectai.github.io/llm-guard/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/protectai/llm-guard) — The Security Toolkit for LLM Interactions
 - [Snort](https://www.snort.org/)
 - [stacksmashing/pico-tpmsniffer · GitHub](https://github.com/stacksmashing/pico-tpmsniffer)
 - [Strix](https://www.strix.ai/) — AI Penetration Testing & Autonomous Security
-- [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) — A list of useful payloads and bypass for Web Application Security and Pentest/CTF
+- [swisskyrepo/PayloadsAllTheThings](https://swisskyrepo.github.io/PayloadsAllTheThings/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/swisskyrepo/PayloadsAllTheThings) — A list of useful payloads and bypass for Web Application Security and Pentest/CTF
 - [tgies/copy-fail-c](https://github.com/tgies/copy-fail-c) — Cross-platform C port of the Copy Fail Linux LPE (CVE-2026-31431). Disclosed 2026-04-29 by Theori / Xint.
 - [TheRook/subbrute](https://github.com/TheRook/subbrute) — A DNS meta-query spider that enumerates DNS records, and subdomains
 - [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper?tab=readme-ov-file) — Playground (and dump) of stuff I make or modify for the Flipper Zero
 - [unode/firefox_decrypt · GItHub](https://github.com/Unode/firefox_decrypt/)
 - [v1s1t0r1sh3r3/airgeddon · GitHub](https://github.com/v1s1t0r1sh3r3/airgeddon)
 - [vanhauser-thc/thc-hydra · GitHub](https://github.com/vanhauser-thc/thc-hydra)
-- [vulhub/vulhub · GitHub](https://github.com/vulhub/vulhub)
+- [vulhub/vulhub · GitHub](https://vulhub.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vulhub/vulhub)
 - [YoteZip/LinuxCrackingBible](https://github.com/YoteZip/LinuxCrackingBible) — A thorough guide to defeating DRM on Linux
 - [zakirkun/deep-eye](https://github.com/zakirkun/deep-eye) — An advanced AI-driven vulnerability scanner and penetration testing tool
 
@@ -325,7 +325,7 @@ description: Password managers, cybersecurity, and web privacy
 - [NordSecurity/nordvpn-linux · GitHub](https://github.com/NordSecurity/nordvpn-linux)
 - [NordVPN](https://nordvpn.com/) — The best online VPN service for speed and security
 - [Nym](https://nymtech.net/) — The Next Generation of Privacy Infrastructure
-- [nymtech/nym · GitHub](https://github.com/nymtech/nym)
+- [nymtech/nym · GitHub](https://nym.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nymtech/nym)
 - [Obscura VPN](https://obscura.net/) — Privacy that’s more than a promise
 - [Obscura VPN](https://obscura.com/) — Privacy that’s more than a promise
 - [OpenVPN](https://openvpn.net/)
@@ -369,7 +369,7 @@ description: Password managers, cybersecurity, and web privacy
 - ⭐ **[Web Check](https://web-check.xyz/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Lissy93/web-check) — OSINT Scanner
 - [AboutUs](https://aboutus.com/)
 - [Bulk URL HTTP Status Code, Header & Redirect Checker](https://httpstatus.io/)
-- [FreeSiteStatus](http://www.freesitestatus.com/en)
+- [FreeSiteStatus](https://www.freesitestatus.com/)
 - [GWhois.org](https://gwhois.org/)
 - [Host.io](https://host.io/)
 - [lychee](https://lychee.cli.rs/)

@@ -340,7 +340,7 @@ description: Banking, cryptocurrency, and financial tracking
 - [Polkadot](https://polkadot.network/)
 - [Polycat Finance](https://polycat.finance/)
 - [Polygon](https://polygon.technology/)
-- [Project-DARC/DARC · GitHub](https://github.com/Project-DARC/DARC)
+- [Project-DARC/DARC · GitHub](https://darc.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Project-DARC/DARC)
 - [QDAO DeFi](https://qdefi.io/en)
 - [Reef.finance](https://reef.finance/)
 - [Solana](https://solana.com/)
@@ -445,7 +445,7 @@ description: Banking, cryptocurrency, and financial tracking
 - [Splitser.com](https://splitser.com/) — Divide and settle expenses in the app
 - [SplitWise](https://www.splitwise.com/) — Split expenses with friends.
 - [Summit](https://summitfinance.app/) — Open Source Invoicing & Finance App
-- [tomfunk/fungible](https://github.com/tomfunk/fungible) — Terminal UI for personal finance — Plaid sync, CSV import, AI assistant, and MCP server
+- [tomfunk/fungible](https://thisisfungible.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tomfunk/fungible) — Terminal UI for personal finance — Plaid sync, CSV import, AI assistant, and MCP server
 - [Tricount](https://www.tricount.com/) — Organize group expenses
 - [Wallet by BudgetBakers](https://budgetbakers.com/) — Your New Personal Finance Manager
 - [Wealthfolio](https://wealthfolio.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wealthfolio/wealthfolio) — Desktop Investment Tracker
@@ -520,11 +520,11 @@ description: Banking, cryptocurrency, and financial tracking
 ## Visual Trading
 - ⭐ **[FINVIZ](https://finviz.com/)**
 - ⭐ **[TradingView](https://www.tradingview.com/)**
-- [AI4Finance-Foundation/FinGPT · GitHub](https://github.com/AI4Finance-Foundation/FinGPT)
+- [AI4Finance-Foundation/FinGPT · GitHub](https://fingpt.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AI4Finance-Foundation/FinGPT)
 - [CompaniesMarketCap](https://companiesmarketcap.com/) — Companies ranked by Market Cap
 - [Infobolsa](https://www.infobolsa.es/mercados/bolsa) — Bolsa
 - [IQ Option](https://eu.iqoption.com/en)
-- [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) — One AI trade decision every Monad block. Jev on Kuru MON-USDC.
+- [jarrodwatts/jev-trader](https://jev-trader.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jarrodwatts/jev-trader) — One AI trade decision every Monad block. Jev on Kuru MON-USDC.
 - [Jev Trade](https://www.jev-trade.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aowang-ai/jev-trade) — Live Jev trading bot on crypto and other assets
 - [Libremercado](https://www.libremercado.com/mercados) — bolsa
 - [Markets Insider](https://markets.businessinsider.com/)

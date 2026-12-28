@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1381
+**Total Bookmarks:** 1376
 
 
 ## 2FA
@@ -30,7 +30,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [paolostivanin/OTPClient · GitHub](https://github.com/paolostivanin/OTPClient)
 - [Proton Authenticator](https://proton.me/authenticator) — Private, secure 2FA authenticator
 - [Raivo OTP](https://raivo-otp.com/) — Simply the best authenticator
-- [Robert-Stackflow/CloudOTP · GitHub](https://github.com/Robert-Stackflow/CloudOTP)
+- [Robert-Stackflow/CloudOTP · GitHub](https://otp.cloudchewie.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Robert-Stackflow/CloudOTP)
 - [Stack](https://stack-auth.com/)
 - [Tofu Authenticator for iOS](https://tofuauth.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/iKenndac/Tofu)
 - [Utilities / Keysmith · GitLab](https://invent.kde.org/utilities/keysmith)
@@ -94,8 +94,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [IRC Nerds](https://webchat.irc-nerds.net/#/connect)
 - [IRCCloud](https://www.irccloud.com/)
 - [IRCv3](https://ircv3.net/)
-- [Irssi](https://irssi.org/)
-- [irssi/irssi](https://github.com/irssi/irssi) — The client of the future
+- [Irssi](https://irssi.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/irssi/irssi)
 - [KiwiIRC](https://kiwiirc.com/)
 - [Konversation](https://konversation.kde.org/)
 - [KVIrc.net](http://www.kvirc.net/)
@@ -108,7 +107,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Quassel IRC](https://quassel-irc.org/)
 - [Smuxi](https://smuxi.im/)
 - [Synapse Documentation](https://matrix-org.github.io/synapse/latest/) — Matrix.org
-- [Synapse](https://github.com/matrix-org/synapse) — Matrix
+- [Synapse](https://element-hq.github.io/synapse/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/matrix-org/synapse) — Matrix
 - [The Lounge](https://thelounge.chat/)
 - [WeeChat](https://weechat.org/)
 - [Whalebird.social](https://whalebird.social/en)
@@ -117,17 +116,17 @@ description: Email, messaging, forums, social networks, and video conferencing
 ## Download Manager
 - ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/amir1376/ab-download-manager)
 - [AFTVnews](https://www.aftvnews.com/downloader/) — Android and Fire TV News, Guides, Apps, and Deals
-- [aria2](https://aria2.github.io/)
+- [aria2](https://aria2.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aria2/aria2)
 - [belaviyo/download-with](https://github.com/belaviyo/download-with) — A set of extensions to ease the integration with an external download manager
 - [FlexGet](https://flexget.com/)
-- [giantpinkrobots/varia](https://github.com/giantpinkrobots/varia) — Download manager based on aria2
+- [giantpinkrobots/varia](https://giantpinkrobots.github.io/varia/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/giantpinkrobots/varia) — Download manager based on aria2
 - [GitHub](https://github.com/setvisible/DownZemAll) — setvisible/DownZemAll
-- [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) — A modern download manager · GitHub
+- [GopeedLab/gopeed](https://gopeed.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GopeedLab/gopeed) — A modern download manager · GitHub
 - [inbasic/turbo-download-manager-v2](https://github.com/inbasic/turbo-download-manager-v2)
 - [KGet](https://apps.kde.org/kget/)
 - [LFTP](https://lftp.yar.ru/) — sophisticated file transfer program
 - [MateusRodCosta/SaveLocally](https://github.com/MateusRodCosta/SaveLocally) — Save files locally via the share menu
-- [Mister Download Manager](https://misterdownloadmanager.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TheNihal/PureCut) — the download manager you already know, rebuilt to be faster
+- [Mister Download Manager](https://misterdownloadmanager.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anefzaoui/misterdownloadmanager) — the download manager you already know, rebuilt to be faster
 - [NeoDownloader](https://www.neodownloader.com/) — web image downloader
 - [Plexo](https://getplexo.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anmolkapil/plexo) — Combine your networks. Download faster.
 - [pyLoad](https://pyload.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pyload/pyload)
@@ -206,7 +205,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [animetosho/Nyuu · GitHub](https://github.com/animetosho/Nyuu)
 - [Bazarr](https://www.bazarr.media/)
 - [CouchPotato/CouchPotatoServer · GitHub](https://github.com/CouchPotato/CouchPotatoServer/)
-- [lardbit/nefarious · GitHub](https://github.com/lardbit/nefarious)
+- [lardbit/nefarious · GitHub](https://lardbit.github.io/nefarious/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lardbit/nefarious)
 - [LazyLibrarian / LazyLibrarian · GitLab](https://gitlab.com/LazyLibrarian/LazyLibrarian)
 - [mylar3/mylar3 · GitHub](https://github.com/mylar3/mylar3)
 - [Newsbin Pro Software](https://www.newsbin.com/)
@@ -216,7 +215,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Readarr](https://readarr.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Readarr/Readarr)
 - [rembo10/headphones](https://github.com/rembo10/headphones) — music downloader for SABnzbd
 - [SABnzbd](https://sabnzbd.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sabnzbd/sabnzbd)
-- [SchizoDuckie/DuckieTV · GitHub](https://github.com/SchizoDuckie/DuckieTV)
+- [SchizoDuckie/DuckieTV · GitHub](http://schizoduckie.github.io/DuckieTV/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SchizoDuckie/DuckieTV)
 - [SiCKRAGE](https://www.sickrage.ca/) / [🔗](https://git.sickrage.ca/SiCKRAGE/sickrage)
 - [theotherp/nzbhydra2](https://github.com/theotherp/nzbhydra2) — Usenet meta search
 - [Whisparr](https://whisparr.com/)
@@ -240,7 +239,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 #### Image dl
 - ⭐ **[Bulk Image Downloader](https://bulkimagedownloader.com/)**
 - ⭐ **[Instaloader](https://instaloader.github.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/instaloader/instaloader) — Download Instagram Photos and Metadata
-- [belaviyo/save-images](https://github.com/belaviyo/save-images) — Save loaded images in nested iframe pages
+- [belaviyo/save-images](https://webextension.org/listing/save-images.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/belaviyo/save-images) — Save loaded images in nested iframe pages
 - [cobalt](https://co.wukko.me/)
 - [CocoCut](https://cococut.net/)
 - [Dezaimasu/cute-button · GitHub](https://github.com/Dezaimasu/cute-button)
@@ -259,7 +258,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Online Image Downloader](https://goonlinetools.com/online-image-downloader/)
 - [ostrolucky/Simple-Subreddit-Image-Downloader · GitHub](https://github.com/ostrolucky/Simple-Subreddit-Image-Downloader)
 - [Pac interactive](https://pactinteractive.github.io/image-downloader/) — image downloader
-- [pinbackit/pinback](https://github.com/pinbackit/pinback) — Backup and export bookmarklet for Pinterest
+- [pinbackit/pinback](https://pinbackit.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pinbackit/pinback) — Backup and export bookmarklet for Pinterest
 - [RipMeApp/ripme · GitHub](https://github.com/RipMeApp/ripme)
 - [Save images from dev tools network](https://gist.github.com/tobek/a17fa9101d7e28ddad26)
 - [Your Video File](https://www.yourvideofile.org/) — YouTube video downloader
@@ -291,7 +290,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Soundcloud To MP3](https://www.soundcloudme.com/download)
 - [SoundCloud to MP3](https://www.dltracks.com/en)
 - [SoundExplore](https://holdmynuts.github.io/) — Music Charts & Previews
-- [spotDL/spotify-downloader · GitHub](https://github.com/spotDL/spotify-downloader/)
+- [spotDL/spotify-downloader · GitHub](https://spotdl.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spotDL/spotify-downloader/)
 - [Spotify Downloader](https://spotify-downloader.com/)
 - [StreamFox](https://www.streamfox.org/) — Ultimate Lossless Music and Video Converter
 - [Tubidy](https://tubidy.mobi/)
@@ -311,7 +310,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Allavsoft:Download from Spotify, YouTube, Udemy, Vimeo etc 1000+ Websites](https://www.allavsoft.com/)
 - [Any-video-converter.com](https://www.any-video-converter.com/)
 - [By Click Downloader](https://www.byclickdownloader.com/)
-- [chandler-stimson/live-stream-downloader](https://github.com/chandler-stimson/live-stream-downloader) — Download M3U8 live streams to the local disk
+- [chandler-stimson/live-stream-downloader](https://webextension.org/listing/hls-downloader.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/chandler-stimson/live-stream-downloader) — Download M3U8 live streams to the local disk
 - [ClipGrab](https://clipgrab.de/)
 - [DapperCore/reddit-video-downloader · GitHub](https://github.com/DapperCore/reddit-video-downloader)
 - [Download videos from Dailymotion](https://dmvideo.download/)
@@ -324,7 +323,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Free Grab App](https://freegrabapp.com/en/)
 - [Freemake](https://www.freemake.com/)
 - [Getfvid.com](https://www.getfvid.com/)
-- [GitHub](https://github.com/rishabh3354/TUBE2GO) — rishabh3354/TUBE2GO
+- [GitHub](https://rishabh3354.github.io/TUBE2GO/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rishabh3354/TUBE2GO) — rishabh3354/TUBE2GO
 - [HLS Downloader](https://hlsdownloader.thetuhin.com/)
 - [Illegal-Services · GitHub](https://github.com/Illegal-Services/Illegal_Services)
 - [Instagram Video Downloader](https://indown.io/)
@@ -352,7 +351,6 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [SnapDownloader](https://snapdownloader.com/)
 - [SnapTik](https://snaptik.as/) — Download TikTok Videos Without Watermark (TikTok Downloader)
 - [SnapTik](https://snaptik.app/en2) — Tiktok Downloader
-- [soimort/you-get · GItHub](https://github.com/soimort/you-get)
 - [ssstik](https://ssstik.io/en) — TikTok downloader
 - [Stacher7](https://stacher.io/)
 - [thisvideo twitter](https://thisvid.space/)
@@ -377,11 +375,11 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Video DownloadHelper](https://www.downloadhelper.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aclap-dev/vdhcoapp)
 - [Video-downloader · GitHub](https://github.com/Unrud/video-downloader)
 - [VidJuice](https://www.vidjuice.com/)
-- [You-Get](https://you-get.org/)
+- [You-Get](https://you-get.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/soimort/you-get)
 - [Yout.com](https://yout.com/)
 - [Youtube 4k downloader](https://youtube4kdownloader.com/en74/)
 - [Youtube-dl](https://youtube-dl.org/)
-- [Youtube-dl-gui · GitHub](https://github.com/jely2002/youtube-dl-gui)
+- [Youtube-dl-gui · GitHub](https://jely2002.github.io/youtube-dl-gui/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jely2002/youtube-dl-gui)
 - [YT dlc · GitHub](https://github.com/blackjack4494/yt-dlc)
 - [yt-dlp/yt-dlp · GitHub](https://github.com/yt-dlp/yt-dlp)
 - [YTD Video Converter](https://www.ytddownloader.com/)
@@ -457,7 +455,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - ⭐ **[AAndyProgram/SCrawler · GitHub](https://github.com/AAndyProgram/SCrawler)**
 - [cobalt.tools](https://cobalt.tools/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/imputnet/cobalt)
 - [Common Crawl](https://commoncrawl.org/)
-- [Crawl4AI Documentation (v0.5.x)](https://docs.crawl4ai.com/)
+- [Crawl4AI Documentation (v0.5.x)](https://docs.crawl4ai.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/unclecode/crawl4ai)
 - [Firecrawl](https://www.firecrawl.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/firecrawl/firecrawl)
 - [HTTP Archive](https://httparchive.org/)
 - [InterroBot Web Crawler and Analyzer](https://interro.bot/)
@@ -465,7 +463,6 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [NanmiCoder/MediaCrawler · GitHub](https://github.com/NanmiCoder/MediaCrawler)
 - [s0md3v/Photon · GitHub](https://github.com/s0md3v/Photon)
 - [StormCrawler](https://stormcrawler.net/)
-- [unclecode/crawl4ai · GitHub](https://github.com/unclecode/crawl4ai)
 
 ### Website Downloader
 - ⭐ **[HTTrack Website Copier](https://www.httrack.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/xroche/httrack)
@@ -475,19 +472,17 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [AhmadIbrahiim/Website-downloader](https://github.com/AhmadIbrahiim/Website-downloader) — 💡 Download the complete source code of any website (including all assets). \[ Javascripts, Stylesheets, Images \] using Node.js
 - [ArchiveTeam/grab-site · GitHub](https://github.com/ArchiveTeam/grab-site)
 - [ArchiveTeam/wpull · GitHub](https://github.com/ArchiveTeam/wpull)
-- [aria2/aria2 · GItHub](https://github.com/aria2/aria2)
 - [Cyotek WebCopy](https://www.cyotek.com/cyotek-webcopy)
 - [David J Peacock / kurly · GitLab](https://gitlab.com/davidjpeacock/kurly)
 - [dessant/web-archives · GitHub](https://github.com/dessant/web-archives)
 - [ducaale/xh · GItHub](https://github.com/ducaale/xh)
 - [EnderUNIX](http://www.enderunix.org/aget/) — Multithreaded HTTP Download Accelerator
 - [Firefox-scrapbook · GitHub](https://github.com/danny0838/firefox-scrapbook)
-- [gildas-lormeau/SingleFile · GitHub](https://github.com/gildas-lormeau/SingleFile)
 - [Offline Explorer](https://metaproducts.com/products/offline-explorer) — MetaProducts
 - [openzim/zimit](https://github.com/openzim/zimit) — Make a ZIM file from any Web site and surf offline!
 - [SiteOne Crawler](https://crawler.siteone.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/janreges/siteone-crawler-gui) — free website analyzer and exporter (cloner)
 - [Sitepuller](https://sitepuller.com/) — Website Cloner
-- [wabarc/wayback · GitHub](https://github.com/wabarc/wayback)
+- [wabarc/wayback · GitHub](https://docs.wabarc.eu.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wabarc/wayback)
 - [Web2Disk](http://www.web2disk.com/)
 - [Wget](https://www.gnu.org/software/wget/) — GNU Project
 - [WikiTeam/wikiteam · GitHub](https://github.com/WikiTeam/wikiteam)
@@ -496,7 +491,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [PDFMyUrl](https://pdfmyurl.com/) — Convert any URL or Web Page to PDF
 - [Print Edit WE](https://addons.mozilla.org/en-US/firefox/addon/print-edit-we/) — Firefox
 - [Print Friendly PDF](https://www.printfriendly.com/)
-- [SingleFile](https://www.getsinglefile.com/) — Effortlessly Save and Preserve Web Pages
+- [SingleFile](https://www.getsinglefile.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gildas-lormeau/SingleFile) — Effortlessly Save and Preserve Web Pages
 
 ## Email Account
 - [addy.io](https://addy.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anonaddy/anonaddy) — Free, Open-source Anonymous Email Forwarding
@@ -509,7 +504,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [GMass](https://www.gmass.co/)
 - [GMX](https://www.gmx.com/)
 - [Lavabit](https://lavabit.com/)
-- [Mail.com](https://www.mail.com/int)
+- [Mail.com](https://www.mail.com/)
 - [Mail.ru](https://mail.ru/)
 - [Mailinator](https://www.mailinator.com/)
 - [Mailo, the mail service which respects you](https://www.mailo.com/)
@@ -572,7 +567,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - ⭐ **[Thunderbird](https://www.thunderbird.net/en-US/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/thunderbird)
 - [9Folders](https://www.9folders.com/en/index.html)
 - [AquaMail](https://www.aqua-mail.com/)
-- [Astroid Mail · GitHub](https://github.com/astroidmail/astroid)
+- [Astroid Mail · GitHub](http://astroidmail.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/astroidmail/astroid)
 - [Betterbird. Simply better](https://www.betterbird.eu/)
 - [CanaryMail.io](https://canarymail.io/)
 - [Clean Email Inbox](https://clean.email/) — Organize, Unsubscribe, Delete Emails Easily
@@ -680,7 +675,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [GNU social](https://gnusocial.network/)
 - [GNUnet](https://www.gnunet.org/en/)
 - [Guppe Groups](https://a.gup.pe/)
-- [hjiangsu/thunder · GitHub](https://github.com/hjiangsu/thunder)
+- [hjiangsu/thunder · GitHub](https://thunderapp.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hjiangsu/thunder)
 - [Holo.social](https://holos.social/) — Fediverse Relay
 - [Hubzilla](https://hubzilla.org/page/info/discover)
 - [hubzilla / core · GitLab](https://framagit.org/hubzilla/core)
@@ -693,6 +688,8 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Libervia](https://www.goffi.org/)
 - [Littr.me](https://littr.me/)
 - [lotide](https://narwhal.city/) — Federated Forum
+- [Mastodon](https://joinmastodon.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mastodon/mastodon) — Decentralized social media
+- [Mastodon.social](https://mastodon.social/explore)
 - [MediaGoblin](https://mediagoblin.org/)
 - [Meshtastic](https://meshtastic.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/meshtastic)
 - [mikedilger/gossip · GitHub](https://github.com/mikedilger/gossip)
@@ -700,6 +697,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Misskey](https://join.misskey.page/en-US/)
 - [Mobilizon](https://joinmobilizon.org/en/)
 - [Movim](https://movim.eu/)
+- [Network / Tokodon · GitLab](https://invent.kde.org/network/tokodon)
 - [NKN](https://nkn.org/) — Network Infrastructure for Decentralized Internet
 - [Olas](https://olas.network/) — Co-own AI
 - [Open-Mesh](https://www.open-mesh.org/projects/open-mesh/wiki) / [🔗](https://git.open-mesh.org/batman-adv.git)
@@ -709,7 +707,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Plume](https://joinplu.me/)
 - [Potato Meshtastic](https://potatomesh.net/)
 - [Pravica.io](https://pravica.io/)
-- [raikasdev/mastopoet · GitHub](https://github.com/raikasdev/mastopoet)
+- [raikasdev/mastopoet · GitHub](https://mastopoet.raikas.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/raikasdev/mastopoet)
 - [Reticulum Network](https://reticulum.network/)
 - [Retroshare](https://retroshare.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/RetroShare/RetroShare)
 - [Robonomics Network](https://robonomics.network/)
@@ -717,7 +715,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [SkoHub](https://skohub.io/)
 - [Social](https://apps.nextcloud.com/apps/social) — Nextcloud
 - [Stereophonic](https://stereophonic.space/about)
-- [superseriousbusiness/gotosocial · GitHub](https://github.com/superseriousbusiness/gotosocial)
+- [superseriousbusiness/gotosocial · GitHub](https://codeberg.org/superseriousbusiness/gotosocial)
 - [toddsundsted/ktistec](https://github.com/toddsundsted/ktistec) — Single user ActivityPub server · GitHub
 - [twister](http://twister.net.co/)
 - [Zap](https://zotlabs.org/page/zap/zap)
@@ -743,13 +741,6 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Warosu](https://warosu.org/)
 - [Why We Protest](https://www.whyweprotest.net/)
 
-#### Aviation Forum
-- [FlyerTalk.com](https://www.flyertalk.com/)
-
-#### Book Forum
-- [EyBooks.to](https://eybooks.to/)
-- [MobileRead Forums](https://www.mobileread.com/)
-
 #### Community Forum
 - [1Password Community](https://1password.community/)
 - [1point3acres](https://www.1point3acres.com/bbs)
@@ -757,6 +748,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Amino Apps](https://aminoapps.com/)
 - [Art of Memory Forum](https://forum.artofmemory.com/) — Memory Techniques, Brain Training, Mental Calculation, Math
 - [AutoHotkey Community](https://www.autohotkey.com/boards)
+- [Bellazon forum](https://www.bellazon.com/main)
 - [Brave Community](https://community.brave.com/)
 - [Bunq Together](https://together.bunq.com/d/58911-tricount-effortlessly-share-expenses-with-friends)
 - [Coin Talk](https://www.cointalk.com/)
@@ -768,7 +760,11 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [eLengo](https://www.mkulima.co/)
 - [Esri Community](https://community.esri.com/)
 - [ethical.net](https://community.ethical.net/)
+- [EyBooks.to](https://eybooks.to/)
+- [F*ck My Life](https://www.fmylife.com/)
+- [FARK.com](https://www.fark.com/)
 - [FileSharing Talk](https://filesharingtalk.com/forum.php)
+- [FlyerTalk.com](https://www.flyertalk.com/)
 - [freeCodeCamp Forum](https://forum.freecodecamp.org/)
 - [Game Jolt](https://gamejolt.com/) — Share your creations
 - [GameDev.net](https://www.gamedev.net/)
@@ -785,11 +781,15 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Local Guides Connect](https://www.localguidesconnect.com/)
 - [LunaticOutPost Forum](https://lunaticoutpost.com/)
 - [Lunduke](https://lunduke.locals.com/)
+- [MobileRead Forums](https://www.mobileread.com/)
 - [Mycroft Community](https://community.mycroft.ai/)
 - [Nomads.com](https://nomads.com/) — Best Places to Live for Digital Nomads (formerly Nomad List)
 - [Notepad++ Community](https://community.notepad-plus-plus.org/)
 - [Open Diary](https://www.opendiary.com/)
 - [OpenSubtitles forum](https://forum.opensubtitles.org/) — Forum
+- [pnlpal](https://pnlpal.dev/)
+- [QRZ Forums](https://forums.qrz.com/index.php)
+- [RiffTrax Forum](http://forum.rifftrax.com/)
 - [Steam Community](https://steamcommunity.com/)
 - [Sufficient Velocity](https://forums.sufficientvelocity.com/)
 - [Talk TW](https://talk.tiddlywiki.org/) — Community TiddlyWiki
@@ -819,16 +819,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [The Alita Army](https://alitaarmy.org/)
 - [Weverse.io](https://www.weverse.io/)
 
-#### Fashion Forum
-- [Bellazon forum](https://www.bellazon.com/main)
-
-#### Jokes Forum
-- [F*ck My Life](https://www.fmylife.com/)
-- [RiffTrax Forum](http://forum.rifftrax.com/)
-
 #### Language Forum
-
-##### English Forum
 - [CSNbbs](https://csnbbs.com/)
 
 ##### Spanish Forum
@@ -847,10 +838,6 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [LinuxMusicians](https://linuxmusicians.com/)
 - [RollDaBeats Forum](https://www.rolldabeats.com/forum/)
 - [Steve Hoffman Forums](https://forums.stevehoffman.tv/)
-
-#### News Forum
-- [FARK.com](https://www.fark.com/)
-- [pnlpal](https://pnlpal.dev/)
 
 #### Physics Forum
 - [Astrosurf](http://www.astrosurf.com/)
@@ -896,9 +883,6 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Todoexpertos](https://www.todoexpertos.com/)
 - [Yahoo Answers](https://answers.yahoo.com/)
 - [Zhihu](https://www.zhihu.com/signin)
-
-#### Radio Forum
-- [QRZ Forums](https://forums.qrz.com/index.php)
 
 #### Tech Forums
 - [\[H\]ard Forum](https://hardforum.com/)
@@ -1076,7 +1060,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [GitHub](https://github.com/diorwave/cmd-chat) — diorwave/cmd-chat: My ISP tried to block this repo. 🤐 A truly peer-to-peer, end-to-end encrypted CLI chat that leaves NO logs. Perfect for... sensitive discussions. 🔥 Get it before it gets taken down · GitHub
 - [Gitter](https://gitter.im/) — Where developers come to talk
 - [GroupMe](https://groupme.com/) — Group chat app
-- [groupultra/telegram-search](https://github.com/groupultra/telegram-search) — 🔍 一个功能强大的 Telegram 聊天记录搜索客户端，支持聊天记录备份和向量搜索。
+- [groupultra/telegram-search](https://search.lingogram.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/groupultra/telegram-search) — 🔍 一个功能强大的 Telegram 聊天记录搜索客户端，支持聊天记录备份和向量搜索。
 - [Hamsket · GitHub](https://github.com/TheGoddessInari/hamsket)
 - [ICQ](https://icq.com/)
 - [ICQ](https://icq.com/desktop/en?#linux) — stay connected
@@ -1127,7 +1111,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Strafe](https://strafe.chat/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/StrafeChat) — FOSS and Free Speech done right
 - [surespot](https://www.surespot.me/)
 - [TDesktop-x64/tdesktop · GitHub](https://github.com/TDesktop-x64/tdesktop)
-- [telegramdesktop/tdesktop · GitHub](https://github.com/telegramdesktop/tdesktop)
+- [telegramdesktop/tdesktop · GitHub](https://desktop.telegram.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/telegramdesktop/tdesktop)
 - [TelegramMessenger/Telegram-iOS · GitHub](https://github.com/TelegramMessenger/Telegram-iOS)
 - [TextNow](https://www.textnow.com/)
 - [Texts.com](https://texts.com/)
@@ -1158,7 +1142,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Peario.xyz](https://peario.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tymmesyde/peario-client)
 - [pojntfx/multiplex](https://github.com/pojntfx/multiplex/) — Watch torrents with your friends
 - [Prime Video Watch Party](https://www.amazon.com/salp/watchparty)
-- [quotient-im/Quaternion](https://github.com/quotient-im/Quaternion)
+- [quotient-im/Quaternion](https://matrix.org/ecosystem/clients/quaternion/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/quotient-im/Quaternion)
 - [Scener](https://www.scener.com/)
 - [Semro/syncwatch](https://github.com/Semro/syncwatch) — Browser extension to watch videos together
 - [Syncplay](https://syncplay.pl/)
@@ -1272,6 +1256,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - ⭐ **[Facebook](https://www.facebook.com/)**
 - ⭐ **[Reddit](https://www.reddit.com/)** — Dive into anything
 - ⭐ **[X (Twitter)](https://x.com/)**
+- [80 Level](https://80.lv/)
 - [Bluesky](https://bsky.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bluesky-social/social-app)
 - [Bonfire](https://bonfirenetworks.org/)
 - [Bookwyrm](https://joinbookwyrm.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bookwyrm-social/bookwyrm)
@@ -1295,6 +1280,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [OK.RU](https://ok.ru/)
 - [Openvibe](https://openvibe.social/) — Town Square for Open Social Media
 - [Plebstr](https://plebstr.com/) — friendly Nostr client
+- [Plink.gg](https://plink.gg/)
 - [Poal](https://poal.co/hot) — Say
 - [Primal](https://primal.net/home)
 - [QQ Qzone](https://qzone.qq.com/)
@@ -1325,23 +1311,14 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [Polycount Newsfeed](https://polycount.com/)
 - [polywork.com](https://www.polywork.com/) — The Collaborative Network
 
-#### Gaming Social
-- [80 Level](https://80.lv/)
-- [Plink.gg](https://plink.gg/)
-
-#### Mastodon
-- [Mastodon](https://joinmastodon.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mastodon/mastodon) — Decentralized social media
-- [Mastodon.social](https://mastodon.social/explore)
-- [Network / Tokodon · GitLab](https://invent.kde.org/network/tokodon)
-
 #### Photo Social
 - [1x.com](https://1x.com/)
 - [Bere.al](https://bereal.com/)
-- [BeReal](https://bereal.com/en/) — Your Friends for Real.
+- [BeReal](https://bereal.com/) — Your Friends for Real.
 - [Clash app](https://clashapp.co/)
 - [Clos app](https://closapp.space/)
 - [Cosmos.so](https://www.cosmos.so/)
-- [daniebeler/pixelix](https://github.com/daniebeler/pixelix) — Android Client for Pixelfed
+- [daniebeler/pixelix](https://app.pixelix.social/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/daniebeler/pixelix) — Android Client for Pixelfed
 - [Fotki](https://www.fotki.com/us/en)
 - [Foto app](https://fotoapp.co/)
 - [GIPHY](https://giphy.com/) — Be animated
@@ -1380,7 +1357,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [LeoFinance](https://leofinance.io/)
 - [Pocket](https://getpocket.com/explore) — Explore
 - [Remote Stories](https://www.remotestories.com/)
-- [sansan0/TrendRadar · GitHub](https://github.com/sansan0/TrendRadar)
+- [sansan0/TrendRadar · GitHub](https://trendradar.sandev.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sansan0/TrendRadar)
 - [Sopuli](https://sopuli.xyz/) — A general-purpose instance run by a Finn - everyone is welcome here!
 - [Startupy](https://beta.startupy.world/)
 
@@ -1408,7 +1385,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 - [eddrit](https://eddrit.com/)
 - [Feddit](https://feddit.rocks/) — A lemmy instance powered by the kavin.rocks verse
 - [Jason Wood / Headlines · GitLab](https://gitlab.com/caveman250/Headlines)
-- [kaangiray26/geddit-app · GitHub](https://github.com/kaangiray26/geddit-app)
+- [kaangiray26/geddit-app · GitHub](https://kaangiray26.github.io/geddit-app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kaangiray26/geddit-app)
 - [kddit](https://kddit.kalli.st/)
 - [Libreddit](https://libredd.it/)
 - [Libreddit](https://libreddit.spike.codes/)

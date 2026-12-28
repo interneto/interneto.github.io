@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1286
+**Total Bookmarks:** 1283
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -32,7 +32,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Xbox system updates](https://support.xbox.com/en-US/help/hardware-network/settings-updates/whats-new-xbox-one-system-updates) — Xbox Support
 
 #### Playstation OS
-- [aldostools/webMAN-MOD](https://github.com/aldostools/webMAN-MOD) — Extended services for PS3 console (web server, ftp server, netiso, ntfs, ps3mapi, etc.)
+- [aldostools/webMAN-MOD](https://aldostools.github.io/webMAN-MOD/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aldostools/webMAN-MOD) — Extended services for PS3 console (web server, ftp server, netiso, ntfs, ps3mapi, etc.)
 - [aomsin2526/BadWDSD](https://github.com/aomsin2526/BadWDSD) — Modchip for PS3 Slim/Superslim (NOR ONLY) (DO NOT USE YET)
 - [EchoStretch/dump_runner](https://github.com/EchoStretch/dump_runner)
 - [Landing Page](https://www.psdevwiki.com/) — PS3 Developer wiki
@@ -52,7 +52,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [KasperskyOS](https://os.kaspersky.com/) — cyber Immune approach to IT systems security
 - [manjaro-arm/rpi4-images · GitHub](https://github.com/manjaro-arm/rpi4-images)
 - [Micrium OS](https://www.silabs.com/developers/micrium-os) — Silicon Labs
-- [nasa/fprime · GitHub](https://github.com/nasa/fprime)
+- [nasa/fprime · GitHub](https://fprime.jpl.nasa.gov/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nasa/fprime)
 - [OpenWrt](https://openwrt.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/openwrt/openwrt)
 - [OpenWrt Downloads](https://downloads.openwrt.org/)
 - [Real Time Operating System (RTOS)](https://azure.microsoft.com/en-us/products/rtos/) — Microsoft Azure
@@ -60,9 +60,8 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [RoPieee](https://ropieee.org/) — a RoonBridge ready-to-go image for Raspberry Pi
 
 #### RTOS
-- [Azure RTOS Is Now Eclipse ThreadX](https://threadx.io/) — The Eclipse Foundation
+- [Azure RTOS Is Now Eclipse ThreadX](https://threadx.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/eclipse-threadx/threadx/) — The Eclipse Foundation
 - [Cesium RTOS](https://weston-embedded.com/products/cesium) — Weston Embedded Solutions
-- [eclipse-threadx/threadx](https://github.com/eclipse-threadx/threadx/) — Eclipse ThreadX is an advanced real-time operating system (RTOS) designed specifically for deeply embedded applications
 - [FreeRTOS](https://www.freertos.org/)
 - [MannyPeterson/HeliOS · GitHub](https://github.com/MannyPeterson/HeliOS)
 - [PX5 RTOS](https://px5rtos.com/)
@@ -283,7 +282,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 #### Independent OS
 - ⭐ **[Commodore 64 OS](https://c64os.com/)**
 - ⭐ **[TempleOS](https://templeos.org/)**
-- ⭐ **[Zeal-Operating-System/ZealOS · GitHub](https://github.com/Zeal-Operating-System/ZealOS)**
+- ⭐ **[Zeal-Operating-System/ZealOS · GitHub](https://zealos.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Zeal-Operating-System/ZealOS)
 - [9front System](http://9fs.net/)
 - [alexdboxall/Banana-Operating-System · GitHub](https://github.com/alexdboxall/Banana-Operating-System)
 - [AmigaOS](https://www.amigaos.net/)
@@ -390,7 +389,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - ⭐ **[Archcraft.io](https://archcraft.io/)**
 - ⭐ **[ArcoLinux](https://arcolinux.com/)**
 - ⭐ **[Artix Linux](https://artixlinux.org/)**
-- ⭐ **[BlendOS](https://blendos.co/)** — The Ultimate Distro-Blend
+- ⭐ **[BlendOS](https://blendos.co/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/blend-os/blend) — The Ultimate Distro-Blend
 - ⭐ **[CachyOS](https://cachyos.org/)**
 - ⭐ **[EndeavourOS](https://endeavouros.com/)**
 - ⭐ **[Garuda Linux](https://garudalinux.org/)**
@@ -458,7 +457,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Maze Linux](https://mazelinux.berkkucukk.com.tr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/berk-kucuk/Maze-Linux) — Arch, hardened and ready
 - [METIS Linux](https://metislinux.org/)
 - [Nyarch Linux](https://nyarchlinux.moe/)
-- [Obarun](https://web.obarun.org/index.php)
+- [Obarun](https://web.obarun.org/)
 - [Omarchy](https://omarchy.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/basecamp/omarchy)
 - [Parabola GNU](https://www.parabola.nu/)
 - [Parch Linux](https://parchlinux.com/)
@@ -547,7 +546,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Marinux](https://marinux.tuxfamily.org/)
 - [MAX](https://www.educa2.madrid.org/web/max/inicio) — EducaMadrid
 - [MAX](https://www.educa2.madrid.org/web/max/) — EducaMadrid
-- [MiniOS](https://minios.dev/en/) — Fast. Simple. Reliable.
+- [MiniOS](https://minios.dev/) — Fast. Simple. Reliable.
 - [MiniOS](https://minios.dev/#more) — Fast. Simple. Reliable.
 - [MSM757/Titan_Linux · GitHub](https://github.com/MSM757/Titan_Linux)
 - [MX Linux](https://mxlinux.org/)
@@ -688,7 +687,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Linuxfx OS](https://www.linuxfx.org/)
 - [List of Linux distributions](https://en.wikipedia.org/wiki/List_of_Linux_distributions) — Wikipedia
 - [LordOS](https://lordos.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lordbasex/LordOS) — the free, fast and secure Linux desktop
-- [luke8086/gentleos32](https://github.com/luke8086/gentleos32) — Hobby operating system for vintage 32-bit PCs
+- [luke8086/gentleos32](https://luke8086.dev/gentleos/32) / [![GitHub](/img/software/apps/github.svg)](https://github.com/luke8086/gentleos32) — Hobby operating system for vintage 32-bit PCs
 - [NixOS Hydra](https://hydra.nixos.org/)
 - [nuta/kerla · GitHub](https://github.com/nuta/kerla)
 - [NuTyX GNU/Linux](https://www.nutyx.org/en/)
@@ -702,7 +701,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [paldo GNU/Linux](https://www.paldo.org/)
 - [pearOS](https://pearos.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pearOS-archlinux/iso)
 - [Peropesis](https://peropesis.org/) — Linux OS
-- [Photon OS](https://vmware.github.io/photon/)
+- [Photon OS](https://vmware.github.io/photon/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vmware/photon)
 - [Pisi GNU/Linux](https://pisilinux.org/)
 - [Planetwatt](https://www.planetwatt.com/) — wattOS
 - [Plop Linux](https://www.plop.at/)
@@ -732,14 +731,13 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Ufficio Zero Linux OS](https://www.ufficiozero.org/)
 - [UTUTO](http://ututo.org/)
 - [Venom Linux](https://venomlinux.org/)
-- [vmware/photon](https://github.com/vmware/photon) — Minimal Linux container host
 - [VzLinux](https://vzlinux.org/)
 - [Xpenology](https://xpenology.org/)
 - [Yocto Project](https://www.yoctoproject.org/)
 - [Zentyal Linux Server](https://zentyal.com/)
 
 **NixOS-Based**
-- ⭐ **[Nix & NixOS](https://nixos.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/NixOS) — Declarative builds and deployments
+- ⭐ **[Nix & NixOS](https://nixos.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/NixOS), [![GitHub](/img/software/apps/github.svg)](https://github.com/NixOS/nix) — Declarative builds and deployments
 - [Athena OS](https://athenaos.org/)
 - [ExpidusOS](https://expidusos.com/en/)
 - [SnowflakeOS](https://snowflakeos.org/)
@@ -789,7 +787,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Bodhi Linux](https://www.bodhilinux.com/)
 - [CAINE Live](https://www.caine-live.net/) — computer forensics digital forensics
 - [canonical/mini-iso-tools · GitHub](https://github.com/canonical/mini-iso-tools)
-- [canonical/subiquity · GitHub](https://github.com/canonical/subiquity)
+- [canonical/subiquity · GitHub](https://canonical-subiquity.readthedocs-hosted.com/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/canonical/subiquity)
 - [Cloud-int](https://cloud-init.io/)
 - [CutefishOS](https://cutefish-ubuntu.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cutefishos-ubuntu)
 - [Drauger OS](https://draugeros.org/)
@@ -845,7 +843,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Athena OS](https://apps.microsoft.com/detail/9N1M7Q4F1KQF?hl=en-US&gl=US) — Microsoft Apps
 - [Fedora WSL](https://apps.microsoft.com/detail/9NPCP8DRCHSN?hl=en-us&gl=US) — Microsoft Store
 - [Kali WSL](https://www.kali.org/docs/wsl/wsl-preparations/) — Kali Linux Documentation
-- [microsoft/WSL · GitHub](https://github.com/microsoft/WSL)
+- [microsoft/WSL · GitHub](https://wsl.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/WSL)
 - [Ubuntu](https://apps.microsoft.com/detail/9PDXGNCFSCZV?hl=en-us&gl=US) — Microsoft Store
 
 #### Windows NT
@@ -909,7 +907,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [rEFInd](https://sourceforge.net/projects/refind/)
 - [rEFInd Boot Manager](https://www.rodsbooks.com/refind/)
 - [rhboot/nmbl-poc](https://github.com/rhboot/nmbl-poc) — Proof of concept for the nmbl bootloader-less booting scheme
-- [summythq/anathema](https://github.com/summythq/anathema) / [![GitHub](/img/software/apps/github.svg)](https://github.com/summythq/anathema) — Anathema boots Apple's native x86_64 macOS 27.3 kernel on PCs from our own Rust UEFI loader. No OpenCore, no ARM emulation, and no macOS 26 binaries.
+- [summythq/anathema](https://anathema.summyt.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/summythq/anathema) — Anathema boots Apple's native x86_64 macOS 27.3 kernel on PCs from our own Rust UEFI loader. No OpenCore, no ARM emulation, and no macOS 26 binaries.
 - [SYSLINUX](https://www.syslinux.org/old/index.php) — The Easy-to-use Linux Bootloader
 - [Syslinux Wiki](https://wiki.syslinux.org/wiki/index.php?title=The_Syslinux_Project)
 - [u-boot/u-boot · GitHub](https://github.com/u-boot/u-boot)
@@ -919,8 +917,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 ### Desktop Environment
 - ⭐ **[Plasma Bigscreen](https://plasma-bigscreen.org/)**
 - [Archcraft-wayfire](https://github.com/archcraft-os/archcraft-wayfire)
-- [Buddies of Budgie](https://buddiesofbudgie.org/)
-- [BuddiesOfBudgie](https://github.com/BuddiesOfBudgie/budgie-desktop)
+- [Buddies of Budgie](https://buddiesofbudgie.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BuddiesOfBudgie/budgie-desktop)
 - [CDE](https://sourceforge.net/projects/cdesktopenv/) — Common Desktop Environment
 - [Cinnamon Spices](https://cinnamon-spices.linuxmint.com/)
 - [Cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop)
@@ -971,7 +968,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 #### App Launcher
 - [AIO Launcher](https://aiolauncher.app/)
 - [albu-razvan/Stario](https://github.com/albu-razvan/Stario) — Do more with Stario — the minimalist launcher for you.
-- [Alplox/StartpagePlox](https://github.com/Alplox/StartpagePlox) — Quería una página de inicio, así que hice una.
+- [Alplox/StartpagePlox](https://alplox.github.io/StartpagePlox/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Alplox/StartpagePlox) — Quería una página de inicio, así que hice una.
 - [AppGrid](https://appgrid.xarbit.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xarbit/plasma6-applet-appgrid) — Grid Application Launcher for KDE Plasma 6
 - [AT4K Launcher App for Android TV](https://at4klauncher.com/)
 - [ATV Launcher Pro](https://play.google.com/store/apps/details?id=ca.dstudio.atvlauncher.pro) — Apps on Google Play
@@ -981,8 +978,8 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [FLauncher](https://play.google.com/store/apps/details?id=me.efesser.flauncher) — Google Play Store
 - [FLauncher / FLauncher · GitLab](https://gitlab.com/flauncher/flauncher)
 - [GeorgeClensy/Escape-Launcher](https://github.com/GeorgeClensy/Escape-Launcher) — A minimalist android launcher to help you quit your phone addiction
-- [jkuester/unlauncher](https://github.com/jkuester/unlauncher) — Android minimalistic launcher
-- [kando-menu/kando](https://github.com/kando-menu/kando) — The Cross-Platform Pie Menu
+- [jkuester/unlauncher](https://jkuester.github.io/unlauncher/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jkuester/unlauncher) — Android minimalistic launcher
+- [kando-menu/kando](https://kando.menu/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kando-menu/kando) — The Cross-Platform Pie Menu
 - [KISS Launcher](https://kisslauncher.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Neamar/KISS)
 - [Kvaesitso](https://kvaesitso.mm20.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MM2-0/Kvaesitso)
 - [Lawnchair](https://lawnchair.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LawnchairLauncher/lawnchair)
@@ -998,7 +995,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 #### Bar Manager
 - [Ayoub-Yone/Lucent-Obsidian](https://github.com/Ayoub-Yone/Lucent-Obsidian) — Glass bar that replaces the Windows 10/11 taskbar. Native Rust, no WebView.
 - [Bartender](https://www.macbartender.com/)
-- [DarkBar · GitHub](https://github.com/bluesabre/darkbar)
+- [DarkBar · GitHub](https://seand.xyz/projects/darkbar/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bluesabre/darkbar)
 - [DockFix](https://www.dockfix.app/) — Reimagine your macOS Dock
 - [Dockhunt](https://www.dockhunt.com/)
 - [Docking](https://docking.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/edumucelli/docking) — Open Source Linux Dock with Applets, Themes and Desktop Integration
@@ -1007,7 +1004,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Glx-Dock](https://glx-dock.org/)
 - [LemonBoy/bar · GitHub](https://github.com/LemonBoy/bar)
 - [MenubarX](https://menubarx.app/) — Mac menu bar browser
-- [micheleg/dash-to-dock · GitHub](https://github.com/micheleg/dash-to-dock/)
+- [micheleg/dash-to-dock · GitHub](http://ubuntu.github.io/dash-to-dock/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/micheleg/dash-to-dock/)
 - [o9000 / tint2 · GitLab](https://gitlab.com/o9000/tint2)
 - [Plank](https://launchpad.net/plank) — Launchpad
 - [Plasma / Latte Dock · GitLab](https://invent.kde.org/plasma/latte-dock)
@@ -1020,12 +1017,12 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 #### Desktop Customization
 - [ahmtsahin/pc-aquarium](https://github.com/ahmtsahin/pc-aquarium) — Every program running on your PC is a fish. A live wallpaper for Windows, macOS and Linux, written in Rust.
-- [alt-tab-macos · GitHub](https://github.com/lwouis/alt-tab-macos)
+- [alt-tab-macos · GitHub](https://alt-tab.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lwouis/alt-tab-macos)
 - [Anthonyy232/Paperize · GitHub](https://anthonyy232.github.io/Paperize/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Anthonyy232/Paperize)
-- [berkerol/photo-of-the-day · GitHub](https://github.com/berkerol/photo-of-the-day)
+- [berkerol/photo-of-the-day · GitHub](https://berkerol.github.io/photo-of-the-day/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/berkerol/photo-of-the-day)
 - [betterlockscreen/betterlockscreen · GitHub](https://github.com/betterlockscreen/betterlockscreen)
 - [ChrisAnd1998/TaskbarXI](https://github.com/ChrisAnd1998/TaskbarXI) — An application written in C++ to modify the Windows 11 Taskbar.
-- [dracula/gtk · GitHub](https://github.com/dracula/gtk)
+- [dracula/gtk · GitHub](https://draculatheme.com/gtk) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dracula/gtk)
 - [hexive/sunpaper](https://github.com/hexive/sunpaper) — Dynamic wallpaper changes based on the sun
 - [jszczerbinsky/lwp · GitHub](https://github.com/jszczerbinsky/lwp)
 - [lumabar](https://lumabar.xyz/) — Smart Dock for Windows 11: a Taskbar Replacement with Live Widgets
@@ -1089,10 +1086,10 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - ⭐ **[Hyprland](https://hypr.land/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/hyprwm/Hyprland)
 - [~bl4ckb0ne/wxrc](https://git.sr.ht/~bl4ckb0ne/wxrc) — sourcehut git
 - [Arcan](https://arcan-fe.com/)
-- [aspauldingcode/Wawona](https://github.com/aspauldingcode/Wawona) — A native macOS Wayland Compositor
+- [aspauldingcode/Wawona](https://wawona.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aspauldingcode/Wawona) — A native macOS Wayland Compositor
 - [Cagebreak · GitHub](https://github.com/project-repo/cagebreak)
 - [Campbell Jones / waycheck · GitLab](https://gitlab.freedesktop.org/serebit/waycheck)
-- [canonical/mir](https://github.com/canonical/mir) — The Mir compositor
+- [canonical/mir](https://canonical.com/mir) / [![GitHub](/img/software/apps/github.svg)](https://github.com/canonical/mir) — The Mir compositor
 - [Compositors in Wayland](https://www.apertis.org/architecture/wayland_compositors/#wayland-architecture-overview)
 - [ericcurtin/wayoa](https://github.com/ericcurtin/wayoa) — A Wayland compositor for macOS, using Cocoa as its backend
 - [evil0sheep/motorcar · GitHub](https://github.com/evil0sheep/motorcar)
@@ -1107,7 +1104,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [labwc](https://labwc.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/labwc/labwc)
 - [labwc/labwc · GitHub](https://github.com/labwc/labwc)
 - [letoram/arcan · GitHub](https://github.com/letoram/arcan)
-- [mangowm/mango](https://github.com/mangowm/mango) — Practical and Powerful wayland compositor (dwm but wayland)
+- [mangowm/mango](https://mangowm.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mangowm/mango) — Practical and Powerful wayland compositor (dwm but wayland)
 - [niri-wm/niri](https://github.com/niri-wm/niri) — A scrollable-tiling Wayland compositor
 - [Nitrux/maui-shell · GitHub](https://github.com/Nitrux/maui-shell)
 - [nwg-shell · GitHub](https://github.com/nwg-piotr/nwg-shell)
@@ -1128,7 +1125,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [We are Wayland now!](https://wearewaylandnow.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gianklug/wearewaylandnow)
 - [wlroots / wlroots · GitLab](https://gitlab.freedesktop.org/wlroots/wlroots/)
 - [YaLTeR/niri · GitHub](https://github.com/YaLTeR/niri)
-- [zwin-project/zwin · GitHub](https://github.com/zwin-project/zwin)
+- [zwin-project/zwin · GitHub](https://www.zwin.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zwin-project/zwin)
 
 ###### X Server
 - [timon37/xwayland](https://github.com/timon37/xwayland) — xwayland
@@ -1141,8 +1138,8 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 ##### X11 Compositor
 - [compton](https://github.com/chjj/compton/) — A compositor for X11
 - [nwg-piotr/nwg-displays · GitHub](https://github.com/nwg-piotr/nwg-displays)
-- [Picom](https://github.com/yshui/picom) — compositor for X11
-- [Rofi](https://github.com/davatorium/rofi) — A window switcher · GitHub
+- [Picom](https://picom.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/yshui/picom) — compositor for X11
+- [Rofi](https://davatorium.github.io/rofi/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/davatorium/rofi) — A window switcher · GitHub
 - [sminez/penrose](https://github.com/sminez/penrose) — A library for writing an X11 tiling window manager
 - [xrdesktop / xrdesktop · GitLab](https://gitlab.freedesktop.org/xrdesktop/xrdesktop)
 
@@ -1190,13 +1187,13 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 ###### Tiling Window Manager
 - ⭐ **[awesome wm](https://awesomewm.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/awesomeWM/awesome)
-- ⭐ **[Bismuth-Forge/bismuth](https://github.com/Bismuth-Forge/bismuth)** — KDE Plasma TWM add-on
+- ⭐ **[Bismuth-Forge/bismuth](https://bismuth-forge.github.io/bismuth/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Bismuth-Forge/bismuth) — KDE Plasma TWM add-on
 - ⭐ **[forge-ext/forge](https://github.com/forge-ext/forge)** — Tiling and Window Manager for Gnome-Shell
 - ⭐ **[i3](https://i3wm.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/i3/i3) — improved tiling wm
 - ⭐ **[pop-os/shell · GitHub](https://github.com/pop-os/shell)**
-- ⭐ **[zeroxoneafour/polonium](https://github.com/zeroxoneafour/polonium)** — Tiling window manager for KWin 5.27
+- ⭐ **[zeroxoneafour/polonium](https://polonium.vaughanm.xyz/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/zeroxoneafour/polonium) — Tiling window manager for KWin 5.27
 - [AeroSpace Guide](https://nikitabobko.github.io/AeroSpace/guide) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nikitabobko/AeroSpace)
-- [afterstep/afterstep · GitHub](https://github.com/afterstep/afterstep/)
+- [afterstep/afterstep · GitHub](http://www.afterstep.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/afterstep/afterstep/)
 - [anametologin/krohnkite · GitHub](https://github.com/anametologin/krohnkite)
 - [asmvik/yabai](https://github.com/asmvik/yabai) — A tiling window manager for macOS based on binary space partitioning
 - [Autotiling Sway](https://github.com/nwg-piotr/autotiling)
@@ -1214,7 +1211,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [glzr-io/glazewm](https://github.com/glzr-io/glazewm) — GlazeWM is a tiling window manager for Windows inspired by i3 and Polybar
 - [herbstluftwm](https://herbstluftwm.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/herbstluftwm/herbstluftwm)
 - [hyprwm/Hypr · GItHub](https://github.com/hyprwm/Hypr)
-- [ianyh/Amethyst · GitHub](https://github.com/ianyh/Amethyst)
+- [ianyh/Amethyst · GitHub](https://ianyh.com/amethyst/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ianyh/Amethyst)
 - [Ion window manager](https://tuomov.iki.fi/software/ion/)
 - [Jazqa/kwin-quarter-tiling · GitHub](https://github.com/Jazqa/kwin-quarter-tiling)
 - [koekeishiya/yabai](https://github.com/koekeishiya/yabai) — A tiling window manager for macOS
@@ -1226,7 +1223,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Material Shell](https://material-shell.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/material-shell/material-shell) — A new desktop experience
 - [MrKai77/Loop](https://github.com/MrKai77/Loop) — Window management made elegant
 - [nextapps-de/winbox · GitHub](https://github.com/nextapps-de/winbox)
-- [nomcopter/react-mosaic · GitHub](https://github.com/nomcopter/react-mosaic)
+- [nomcopter/react-mosaic · GitHub](https://nomcopter.github.io/react-mosaic/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nomcopter/react-mosaic)
 - [Notion](https://notionwm.net/) — Window Manager
 - [outfoxxed/hy3 · GitHub](https://github.com/outfoxxed/hy3)
 - [paperwm/PaperWM · GItHub](https://github.com/paperwm/PaperWM)
@@ -1327,7 +1324,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Supervisor](http://supervisord.org/)
 - [System V style init programs](https://savannah.nongnu.org/projects/sysvinit)
 - [SystemD](https://systemd.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/systemd/systemd)
-- [troglobit/finit](https://github.com/troglobit/finit) — Fast init for Linux. Cookies included
+- [troglobit/finit](https://finit-project.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/troglobit/finit) — Fast init for Linux. Cookies included
 - [upstart](https://upstart.ubuntu.com/) — event-based init daemon
 
 ### Kernel
@@ -1370,7 +1367,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [LKML.ORG](https://lkml.org/) — the Linux Kernel Mailing List Archive
 - [LWN.net](https://lwn.net/)
 - [MkLinux.org](http://mklinux.org/)
-- [Rust-for-Linux/linux · GitHub](https://github.com/Rust-for-Linux/linux)
+- [Rust-for-Linux/linux · GitHub](https://rust-for-linux.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Rust-for-Linux/linux)
 - [The Linux Kernel documentation](https://docs.kernel.org/)
 - [torvalds/linux • GitHub](https://github.com/torvalds/linux)
 - [unkernel](https://unkernel.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pithings/unkernel)
@@ -1384,7 +1381,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [meshtastic/ATAK-Plugin](https://github.com/meshtastic/ATAK-Plugin) — ATAK Plugin for sending CoT to IMeshService
 - [NawfalMotii79/PLFM_RADAR](https://github.com/NawfalMotii79/PLFM_RADAR) — Open-source, low-cost 10.5 GHz PLFM phased array RADAR system
 - [OpenWebRX web-based software defined radio](https://www.openwebrx.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jketterl/openwebrx)
-- [sm0svx/svxlink · GitHub](https://github.com/sm0svx/svxlink)
+- [sm0svx/svxlink · GitHub](http://www.svxlink.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sm0svx/svxlink)
 
 ## Utility
 - ⭐ **[Hotkey Cheatsheet](https://hotkeycheatsheet.com/)** — Improve Your Productivity with Keyboard Shortcuts

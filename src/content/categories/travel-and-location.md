@@ -5,7 +5,7 @@ description: Maps, weather, travel agencies, and flights
 
 # Travel & Location
 
-**Total Bookmarks:** 823
+**Total Bookmarks:** 824
 
 - [itinio](https://www.itinio.app/) — What to Do in Madrid & Barcelona | Best Local Routes & Food
 - [TREK](https://demo-nomad.pakulat.org/dashboard) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mauriceboe/TREK)
@@ -30,7 +30,7 @@ description: Maps, weather, travel agencies, and flights
 - [GeoGuessr AI](https://nirvan66.github.io/geoguessr.html)
 - [geolocal/StreetCLIP · Hugging Face](https://huggingface.co/geolocal/StreetCLIP)
 - [GeoSpy](https://app.geospy.ai/) — Interactive Map
-- [LukasHaas/PIGEON · GitHub](https://github.com/LukasHaas/PIGEON)
+- [LukasHaas/PIGEON · GitHub](https://lukashaas.github.io/PIGEON-CVPR24/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LukasHaas/PIGEON)
 - [Mapillary](https://www.mapillary.com/)
 - [marcelomoreno26/geoguessr · Datasets at Hugging Face](https://huggingface.co/datasets/marcelomoreno26/geoguessr)
 - [Myzel394/locus · GitHub](https://github.com/Myzel394/locus)
@@ -52,7 +52,7 @@ description: Maps, weather, travel agencies, and flights
 - [JGPSTrackEdit](https://sourceforge.net/projects/jgpstrackedit/)
 - [Memory-Map Outdoor Navigation Apps](https://memory-map.com/) — GPS Mapping App
 - [MTL Explorer](https://mindalyze-com.github.io/mtl-explorer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mindalyze-com/mtl-explorer) — Map Thousands of GPS Tracks
-- [rinigus/pure-maps · GitHub](https://github.com/rinigus/pure-maps)
+- [rinigus/pure-maps · GitHub](https://rinigus.github.io/pure-maps/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rinigus/pure-maps)
 - [Sygic Sygic GPS Navigation](https://www.sygic.com/)
 - [TomTom app](https://www.tomtom.com/en_gb/navigation/mobile-apps/tomtom-app/) — TomTom
 - [TopoGrafix](https://www.topografix.com/) — GPS Software, Waypoints, and Maps for your Garmin, Magellan, or Lowrance GPS
@@ -105,7 +105,10 @@ description: Maps, weather, travel agencies, and flights
 - [Atlas Digital de Tenerife](http://atlastenerife.es/portalweb)
 - [Baidu map](https://map.baidu.com/@0,0,1z)
 - [Calcmaps](https://www.calcmaps.com/)
+- [Callejero.club](https://callejero.club/)
+- [Callejero.net](https://www.callejero.net/)
 - [City Population](https://www.citypopulation.de/) — Population Statistics in Maps and Charts for Cities, Agglomerations and Administrative Divisions of all Countries of the World
+- [City roads (anvaka)](https://anvaka.github.io/city-roads/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anvaka/city-roads)
 - [Copernicus map](https://scihub.copernicus.eu/dhus#/home)
 - [DeepZoom](http://deepzoom.com/)
 - [Ditu](https://ditu.amap.com/) — Map
@@ -113,6 +116,7 @@ description: Maps, weather, travel agencies, and flights
 - [Elevation Finder](https://www.freemaptools.com/elevation-finder.htm)
 - [Esri maps](https://maps.esri.com/rc/sat2/index.html) — satellites
 - [FacilMap](https://facilmap.org/#13/28.4719/-16.2541/Mpnk)
+- [funny places](https://www.google.com/maps/d/viewer?ll=45.408032000000034%2C-123.00780100000001&mid=1NWkytGA00Dc2dCWGFVQI4xBNsiI&z=8) — Google maps
 - [gaeaplus/gaeaplus · GItHub](https://github.com/gaeaplus/gaeaplus)
 - [GEOamongus · Mapa interactivo de ciudades de España](https://geoamongus.lovable.app/)
 - [Global Forest Watch](https://www.globalforestwatch.org/map)
@@ -135,6 +139,7 @@ description: Maps, weather, travel agencies, and flights
 - [Map of Surf Spots](https://www.surfline.com/surf-reports-forecasts-cams-map/@0,0,3z) — Surfline
 - [Mapa Marítimo y Terrestre](https://sig.mapama.gob.es/dpmt/) — mapama
 - [Mapcarta](https://mapcarta.com/)
+- [Mapio.net](https://mapio.net/#gsc.tab=0)
 - [MapQuest](https://www.mapquest.com/)
 - [maps.vlasenko.net](https://maps.vlasenko.net/)
 - [Mapthematics and Geocart](https://www.mapthematics.com/)
@@ -142,6 +147,7 @@ description: Maps, weather, travel agencies, and flights
 - [MoovitApp](https://moovitapp.com/madrid-21/poi/en)
 - [nakarte.me](https://nakarte.me/#m=8/49.73868/33.45886&l=O)
 - [NASAWorldWind/WebWorldWind](https://github.com/NASAWorldWind/WebWorldWind) — The NASA WorldWind Javascript SDK (WebWW) includes the library and examples for creating geo-browser web applications and for embedding a 3D globe in HTML5 web pages.
+- [Nukemap](https://nuclearsecrecy.com/nukemap/)
 - [Ocearch](https://www.ocearch.org/tracker?list=)
 - [OpenRailwayMap](https://www.openrailwaymap.org//mobile.php?availableTranslations=[object%20Object])
 - [OpenSeaMap](https://map.openseamap.org/)
@@ -162,6 +168,7 @@ description: Maps, weather, travel agencies, and flights
 - [Szukacz Polski Map](https://mapa.szukacz.pl/mapnik.html)
 - [VictorCazanave/svg-maps · GitHub](https://github.com/VictorCazanave/svg-maps/tree/master)
 - [What3words](https://what3words.com/flanked.harder.flip)
+- [Wheelmap](https://wheelmap.org/)
 - [Wiki Mini Atlas](https://wma.wmflabs.org/iframe.html?wma=0_0_0_0_en_2)
 - [Wikimapia](https://wikimapia.org/#lang=en&lat=0.000000&lon=0.000000&z=3&m=w)
 - [World Wisdom Map](https://worldwisdommap.com/discover#1/0/0)
@@ -173,9 +180,6 @@ description: Maps, weather, travel agencies, and flights
 - [liveuamap.com](https://liveuamap.com/) — Tracking Conflict Interactive Map
 - [World Monitor](https://world-monitor.com/)
 
-#### Coordinates Map
-- [funny places](https://www.google.com/maps/d/viewer?ll=45.408032000000034%2C-123.00780100000001&mid=1NWkytGA00Dc2dCWGFVQI4xBNsiI&z=8) — Google maps
-
 #### Esri Maps
 - [Esri](https://www.arcgis.com/home/webmap/viewer.html) — ArcGIS map
 - [ESri](https://geoxc-demox.maps.arcgis.com/apps/instant/filtergallery/index.html?appid=2833a9ccc8e648bc9bb8383c00694acf) — Earth Observations
@@ -184,13 +188,6 @@ description: Maps, weather, travel agencies, and flights
 - [ESri](https://apl.esri.com/rc/solar/index.html) — Solar Eclipse Finder
 - [ESri](https://apl.esri.com/jg/TerrainVisualizations/index.html) — Terrain Visualizations
 - [Esri Maps](https://maps.esri.com/portal/WebApps/index.html)
-
-#### Extra Maps
-- [Wheelmap](https://wheelmap.org/)
-
-#### Find Street
-- [Callejero.club](https://callejero.club/)
-- [Callejero.net](https://www.callejero.net/)
 
 #### History Maps
 - [Atlas of World History Animation](https://www.atlasofworldhistory.com/)
@@ -212,11 +209,6 @@ description: Maps, weather, travel agencies, and flights
 - [World ancestry](http://admixturemap.paintmychromosomes.com/)
 - [World Population](https://worldpopulationhistory.org/map/1/orthographic/371.25/16.549890349090447/-19.88019347036522)
 - [WTFisReal](https://www.wtfisreal.space/explore) — Interactive History Map
-
-#### Image Maps
-- [City roads (anvaka)](https://anvaka.github.io/city-roads/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anvaka/city-roads)
-- [Mapio.net](https://mapio.net/#gsc.tab=0)
-- [Nukemap](https://nuclearsecrecy.com/nukemap/)
 
 #### Network Maps
 - ⭐ **[MINETUR](https://geoportal.minetur.gob.es/VCTEL/vcne.do)** — Niveles de Exposición
@@ -251,7 +243,7 @@ description: Maps, weather, travel agencies, and flights
 - [ACME Mapper](https://mapper.acme.com/)
 - [Baidu map 3D](https://map.baidu.com/@0,0,3.73z/maptype%3DB_EARTH_MAP)
 - [BestFreeMaps](https://bestfreemaps.com/map.html?layer=satellite)
-- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.
+- [bilawalsidhu/gods-eye-view](https://godseyeview.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bilawalsidhu/gods-eye-view) — A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.
 - [Blue Marble Navigator](https://blue-marble.de/)
 - [Copernix](https://copernix.io/#?where=0,0,3&?query=&?map_type=hybrid)
 - [Descartes Labs](https://maps.descarteslabs.com/?layer=landsat-8_v3_rgb_2013-2017#lat=0.0000000&lng=0.0000000&zoom=3) — Maps
@@ -309,7 +301,7 @@ description: Maps, weather, travel agencies, and flights
 - [Protomaps](https://protomaps.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/protomaps)
 - [pyproj](https://pyproj4.github.io/pyproj/stable/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pyproj4/pyproj) — cartographic projections and coordinate transformations library
 - [PySAL](https://pysal.org/) — Python Spatial Analysis Library
-- [rasterio/rasterio](https://github.com/rasterio/rasterio) — Rasterio reads and writes geospatial raster datasets
+- [rasterio/rasterio](https://rasterio.readthedocs.io/en/stable/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rasterio/rasterio) — Rasterio reads and writes geospatial raster datasets
 - [SAGA](https://saga-gis.sourceforge.io/en/index.html) — System for Automated Geoscientific Analyses
 - [SAGA GIS Powerful GIS Mapping and Analysis Tool](https://sagagis.com/) / [![SourceForge](/img/source-hosts/sourceforge.svg)](https://sourceforge.net/projects/saga-gis/)
 
@@ -386,6 +378,7 @@ description: Maps, weather, travel agencies, and flights
 - [KDE Marable](https://marble.kde.org/) / [🔗](https://invent.kde.org/education/marble) — find your way and explore the world
 - [Luxcarta](https://www.luxcarta.com/)
 - [Magic Earth](https://www.magicearth.com/)
+- [Map Stack by Stamen](https://mapstack.stamen.com/)
 - [Mapbox](https://apps.mapbox.com/cartogram#1.05/0/0) — Cartogram
 - [Mapbox](https://www.mapbox.com/) — Maps, geocoding, and navigation APIs & SDKs
 - [mapbox/tippecanoe](https://github.com/mapbox/tippecanoe) — Build vector tilesets from large collections of GeoJSON features.
@@ -400,12 +393,12 @@ description: Maps, weather, travel agencies, and flights
 - [MapServer](https://mapserver.org/)
 - [mapshaper](https://mapshaper.org/)
 - [MapTiler](https://www.maptiler.com/)
-- [maptiler/tileserver-gl](https://github.com/maptiler/tileserver-gl) — Vector and raster maps with GL styles. Server side rendering by MapLibre GL Native. Map tile server for MapLibre GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc.
+- [maptiler/tileserver-gl](https://tileserver.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/maptiler/tileserver-gl) — Vector and raster maps with GL styles. Server side rendering by MapLibre GL Native. Map tile server for MapLibre GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc.
 - [Mapton](https://mapton.org/)
 - [Maputnik](https://maputnik.github.io/)
 - [MapXplorer](https://mapxplorer.goldlabtechnology.com/)
 - [Mepo](http://mepo.milesalan.com/) / [![SourceHut](/img/source-hosts/sourcehut.svg)](https://sr.ht/~mil/mepo)
-- [Merkaartor OSM](https://github.com/openstreetmap/merkaartor)
+- [Merkaartor OSM](https://merkaartor.be/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/openstreetmap/merkaartor)
 - [Metro Map Maker](https://metromapmaker.com/)
 - [Moovit](https://moovit.com/) — MaaS Solutions & the #1 Urban Mobility App
 - [Natural Earth](https://www.naturalearthdata.com/)
@@ -416,7 +409,7 @@ description: Maps, weather, travel agencies, and flights
 - [Openglobus Examples](https://sandbox.openglobus.org/examples/baseLayers)
 - [OpenLayers](https://openlayers.org/)
 - [Openmaptiles](https://openmaptiles.org/)
-- [OpenOrienteering/mapper](https://github.com/OpenOrienteering/mapper) — OpenOrienteering Mapper is a software for creating maps for the orienteering sport
+- [OpenOrienteering/mapper](https://www.openorienteering.org/apps/mapper/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/OpenOrienteering/mapper) — OpenOrienteering Mapper is a software for creating maps for the orienteering sport
 - [Openspace](https://www.openspace.ai/)
 - [OruxMaps](https://www.oruxmaps.com/cs/en/)
 - [osm2pgsql](https://osm2pgsql.org/)
@@ -445,7 +438,7 @@ description: Maps, weather, travel agencies, and flights
 - [TravelMap](https://travelmap.net/)
 - [uMap](https://umap.openstreetmap.fr/en/)
 - [Viking GPS](https://sourceforge.net/projects/viking/)
-- [visgl/react-google-maps](https://github.com/visgl/react-google-maps) — React components and hooks for the Google Maps JavaScript API
+- [visgl/react-google-maps](https://visgl.github.io/react-google-maps/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/visgl/react-google-maps) — React components and hooks for the Google Maps JavaScript API
 - [What3words](https://play.google.com/store/apps/details?id=com.what3words.android) — Google Play
 - [Wonderdraft](https://www.wonderdraft.net/)
 - [WorldSat](http://worldsat.ca/)
@@ -488,7 +481,8 @@ description: Maps, weather, travel agencies, and flights
 - [Foreca](https://www.foreca.com/)
 - [GeometricWeather · GitHub](https://github.com/WangDaYeeeeee/GeometricWeather)
 - [Go Weather Forecast](https://goweatherforecast.com/en/current?lat=0.0000&lng=0.0000&search=)
-- [jdemaeyer/brightsky](https://github.com/jdemaeyer/brightsky/) — JSON API for DWD's open weather data.
+- [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/)
+- [jdemaeyer/brightsky](https://brightsky.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jdemaeyer/brightsky/) — JSON API for DWD's open weather data.
 - [Meteo Getafe](https://meteogetafe.com/)
 - [Meteo La Esperanza](http://www.meteolaesperanza.es/)
 - [Meteo La Matanza](https://www.mobile.meteolamatanza.es/)
@@ -507,6 +501,8 @@ description: Maps, weather, travel agencies, and flights
 - [Reanalizador climático](https://climatereanalyzer.org/)
 - [Santgenis Meteo](https://santgenismeteo.org/pws)
 - [SAT24](https://en.sat24.com/en)
+- [Space Dashboard](https://spacedashboard.com/)
+- [SpaceWeather.com](https://spaceweather.com/)
 - [SpaceWeatherLive](https://www.spaceweatherlive.com/)
 - [Teide Obervatory](http://cww.ot-admin.net/) — Weather
 - [Teide Observatory](https://www.iac.es/en/observatorios-de-canarias/teide-observatory/weather) — Weather | IAC
@@ -531,6 +527,7 @@ description: Maps, weather, travel agencies, and flights
 - [Wetterzentrale.de](https://wetterzentrale.de/)
 - [Windfinder](https://www.windfinder.com/#3/0.0000/0.0000/spot)
 - [Windguru](https://www.windguru.cz/1)
+- [Wyoming Weather Web](http://weather.uwyo.edu/)
 - [x-y.es](https://x-y.es/) — Datos meteorológicos
 
 ### Air Quality
@@ -550,20 +547,12 @@ description: Maps, weather, travel agencies, and flights
 - [Tide Times and Tide Charts Worldwide](https://www.tide-forecast.com/)
 - [TIDES4FISHING](https://tides4fishing.com/) — Tides times, tide table & solunar charts for fishing
 
-### Space Weather
-- [Space Dashboard](https://spacedashboard.com/)
-- [SpaceWeather.com](https://spaceweather.com/)
-
-### University Weather
-- [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/)
-- [Wyoming Weather Web](http://weather.uwyo.edu/)
-
 ### Weather Maps
 - ⭐ **[earth](https://earth-ae.github.io/#current/wind/isobaric/250hPa/azimuthal_equidistant=0.00,90.00,117)** — a global map of wind, weather, and ocean conditions
 - ⭐ **[Nullschool Earth](https://earth.nullschool.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/cambecc/earth) — Weather
 - ⭐ **[Windy](https://www.windy.com/?0.000,0.000,3)**
 - ⭐ **[Zoom Earth](https://zoom.earth/)**
-- [amit9838/mousam](https://github.com/amit9838/mousam) — Weather at a glance
+- [amit9838/mousam](https://mousam.aquilox.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/amit9838/mousam) — Weather at a glance
 - [CMEMS MyOcean](https://cmems.lobelia.earth/data?center=0%2C2.28203&crs=epsg%3A4326&initial=1&t=1607299200000&view=viewer&z=0&zoom=11.09)
 - [Earthquakes Today](https://volcanodiscovery.com/earthquakes/today.html)
 - [Eumetnet.eu](https://eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html) — OPERA
@@ -613,12 +602,13 @@ description: Maps, weather, travel agencies, and flights
 - [Rutas Tenerife rural](https://www.rutasteneriferural.com/es)
 - [Rutaviva](https://rutaviva.com/)
 - [Schmiddi on Mobile / Railway · GitLab](https://gitlab.com/schmiddi-on-mobile/railway)
-- [seanmorley15/AdventureLog](https://github.com/seanmorley15/AdventureLog) — Self-hostable travel tracker and trip planner.
+- [seanmorley15/AdventureLog](https://adventurelog.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/seanmorley15/AdventureLog) — Self-hostable travel tracker and trip planner.
 - [Tenerife On](https://www.tenerifeon.es/) — Cabildo de Tenerife
 - [TenMas](https://tenmasmovil.es/)
 - [Thruhikes](https://thruhikes.net/)
 - [TouchTrails](https://www.touchtrails.com/)
 - [Trackbook](https://trackbook.com/?lat=25.165173&lng=-27.158203&z=3.00&basemap=7) — tool for your outdoors
+- [Transit](https://transitapp.com/) — the best app for buses and trains
 - [Travel Scan](https://play.google.com/store/apps/details?id=com.travelscan.app) — Trip Planner - Apps on Google Play
 - [valhalla/valhalla · GitHub](https://valhalla.github.io/valhalla/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/valhalla/valhalla)
 - [ViewRanger](https://www.viewranger.com/en-gb)
@@ -664,15 +654,13 @@ description: Maps, weather, travel agencies, and flights
 
 ### Excursions
 - [Apnea Academy West Europe](https://www.apneaacademywe.com/)
+- [Caminantes de Aguere](https://www.caminantesdeaguere.com/)
+- [Focus On Women](https://focusonwomen.es/)
+- [Huakai](https://huakai.es/) — Viajes en grupo por el mundo, llena tu vida de nuevas aventuras
 - [I Love The Sea](https://ilovethesea.es/)
 - [PADI](https://www.padi.com/)
 - [TheTravel](https://www.thetravel.com/)
 - [Viator](https://www.viator.com/)
-
-#### Group Excursions
-- [Caminantes de Aguere](https://www.caminantesdeaguere.com/)
-- [Focus On Women](https://focusonwomen.es/)
-- [Huakai](https://huakai.es/) — Viajes en grupo por el mundo, llena tu vida de nuevas aventuras
 
 ### Homestays
 - [Agoda](https://www.agoda.com/)
@@ -718,12 +706,9 @@ description: Maps, weather, travel agencies, and flights
 - [Trump Hotels](https://www.trumphotels.com/)
 - [Vanilla Garden Hotel](https://vanillagardenhotel.com/)
 
-#### Parking
+### Parking
 - [ParkVia](https://www.parkvia.com/en-GB)
 - [telpark](https://www.telpark.com/es/) — Parking App para reservar y pagar parquímetros
-
-### Transport
-- [Transit](https://transitapp.com/) — the best app for buses and trains
 
 ### Travel Metasearch
 - ⭐ **[Rome2rio](https://www.rome2rio.com/)**
@@ -826,7 +811,7 @@ description: Maps, weather, travel agencies, and flights
 - [Discover Chine](https://chine.in/)
 - [Discover Czech Republic](https://czechtourism.com/home)
 - [Discover France](http://ee.france.fr/)
-- [Discover Italia](http://www.italia.it/en/home.html)
+- [Discover Italia](https://www.italia.it/es)
 - [Discover Japan](http://www.japan.com/)
 - [Discover Korea](http://www.korea.net/)
 - [Discover Poland](https://poland.pl/)

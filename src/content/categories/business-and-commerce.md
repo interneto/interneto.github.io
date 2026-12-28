@@ -5,7 +5,7 @@ description: Stores, marketplaces, product research, and resale
 
 # Business & Commerce
 
-**Total Bookmarks:** 5142
+**Total Bookmarks:** 5146
 
 
 ## Corporation
@@ -73,7 +73,7 @@ description: Stores, marketplaces, product research, and resale
 - [Googlebook](https://googlebook.google/) — A Laptop Designed for Gemini Intelligence
 - [Grow.Google](https://grow.google/intl/europe)
 - [ITA Software](https://www.itasoftware.com/)
-- [Killed by Google](https://killedbygoogle.com/)
+- [Killed by Google](https://killedbygoogle.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/codyogden/killedbygoogle)
 - [MediaPipe](https://mediapipe.dev/)
 - [OpenSource.Google](https://opensource.google/)
 - [Tilt Brush](https://www.tiltbrush.com/)
@@ -520,7 +520,7 @@ description: Stores, marketplaces, product research, and resale
 - [Alan Becker YouTube Creator & Animator](https://alanbecker.shop/) — Merch
 - [Alan walker Store](https://store.alanwalker.no/)
 - [Astro Shop](https://shop.astro.build/) — Time to suit up
-- [AURON HOUSE](https://www.auronhouse.com/es/)
+- [AURON HOUSE](https://auronhouse.com/)
 - [Barça Store](https://store.fcbarcelona.com/es)
 - [Based.win](https://based.win/)
 - [Batera Brand](https://www.baterabrand.com/)
@@ -1098,6 +1098,7 @@ description: Stores, marketplaces, product research, and resale
 - [Apartments](https://www.apartments.com/)
 - [Arkadia](https://es.arkadia.com/)
 - [Baker Hedges](https://www.barkerhedges.com/)
+- [Barón & Barón](https://www.baronybaron.com/) — Grupo inmobiliario en Palencia y Cantabria
 - [Compass](https://www.compass.com/) — Real Estate, Homes for Sale & Apartments for Rent
 - [Cuna del Alma](https://www.cunadelalma.com/)
 - [Fotocasa](https://www.fotocasa.es/es)
@@ -1242,7 +1243,7 @@ description: Stores, marketplaces, product research, and resale
 - [Grupo Boulevard 21](https://grupoboulevard21.com/es) — Restaurants Tenerife
 - [Grupo Carso](https://www.carso.com.mx/)
 - [Grupo Globo](https://grupoglobo.globo.com/)
-- [IAG](https://www.iairgroup.com/es-es) — International Airlines Group
+- [IAG](https://www.iairgroup.com/) — International Airlines Group
 - [IAG](https://www.iairgroup.com/) — International Airlines Group
 - [IFA](https://ifa-group.com/en/) — automotive supplier for drive shafts & joints
 - [IMA Group](https://ima.it/en)
@@ -1274,14 +1275,14 @@ description: Stores, marketplaces, product research, and resale
 - [Bamboo Underwear](https://www.bamboounderwear.com/)
 - [Bershka](https://www.bershka.com/)
 - [Billabong](https://www.billabong.com/)
-- [Cacharel](https://www.cacharel.fr/fr)
+- [Cacharel](https://cacharel.fr/)
 - [Calvin Klein](https://www.calvinklein.es/)
 - [Carhartt](https://www.carhartt.com/es/es-es)
 - [ChampionStore](https://www.championstore.com/)
 - [Corp ZOZO, Inc.](https://corp.zozo.com/)
 - [Cuts](https://www.cutsclothing.com/) — For the Sport of Business
 - [DIOR](https://www.dior.com/en_us)
-- [Dolce&Gabbana](https://www.dolcegabbana.com/es)
+- [Dolce&Gabbana](https://www.dolcegabbana.com/en-es/)
 - [ES Collection](https://escollection.es/es)
 - [Fila](https://www.fila.de/)
 - [G|Fashion](https://gfashion.com/)
@@ -1345,7 +1346,7 @@ description: Stores, marketplaces, product research, and resale
 - [Crocs](https://www.crocs.com/)
 - [DC Shoes](https://www.dcshoes.com/)
 - [HOKA](https://www.hoka.com/en/us/) — Cushioned Running Shoes & Performance Wear
-- [Lotto](https://lotto.it/es)
+- [Lotto](https://www.lotto.it/)
 - [MIZUNO](https://corp.mizuno.com/en)
 - [New Balance](https://www.newbalance.com/)
 - [New Balance](https://www.newbalance.es/es) — Ropa y Zapatillas New Balance
@@ -1443,6 +1444,7 @@ description: Stores, marketplaces, product research, and resale
 - [Tudor Watches](https://www.tudorwatch.com/en)
 
 #### Consumer Goods Company
+- [The Rocketman](https://the-rocketman.com/)
 - [UPLIFT Desk](https://www.upliftdesk.com/) — Office Furniture that Benefits You
 
 ##### Chair Company
@@ -1487,6 +1489,7 @@ description: Stores, marketplaces, product research, and resale
 - [CleanT](https://get-cleant.com/)
 - [Colgate](https://www.colgate.es/)
 - [Colgate](https://www.colgate.com/en-us)
+- [Conair](https://www.conair.com/)
 - [Gillette](https://gillette.com/)
 - [Henkel](https://www.henkel.com/)
 - [Mistol](https://mistol.es/)
@@ -1494,9 +1497,11 @@ description: Stores, marketplaces, product research, and resale
 - [P&G](https://es.pg.com/)
 - [Productos LEA](https://www.productoslea.com/)
 - [Reckitt](https://www.reckitt.com/)
+- [Remington](https://www.remingtonproducts.com/)
 - [SC Johnson](https://www.scjohnson.com/)
 - [Sensodyne](https://www.sensodyne.com/en-us)
 - [Vanish](https://www.vanish.es/)
+- [Wahl Global](https://eu.wahl.com/)
 
 ##### Instrument Company
 - [Gretsch](https://www.gretsch.com/)
@@ -1534,9 +1539,6 @@ description: Stores, marketplaces, product research, and resale
 - [Schimmel Pianos](https://www.schimmel-pianos.de/)
 - [Steinway & Sons](https://eu.steinway.com/es)
 
-##### Parachute Company
-- [The Rocketman](https://the-rocketman.com/)
-
 ##### Pen Company
 - [A.T. Cross Luxury Pens](https://www.cross.com/)
 - [Aurora Penne](https://www.aurorapen.it/en)
@@ -1550,11 +1552,6 @@ description: Stores, marketplaces, product research, and resale
 - [PILOT](https://www.pilot.co.jp/)
 - [Pilot Corporation of Europe](https://www.pilotpen.eu/)
 - [Reynolds](https://www.reynolds-pens.com/)
-
-##### Shaver Company
-- [Conair](https://www.conair.com/)
-- [Remington](https://www.remingtonproducts.com/)
-- [Wahl Global](https://eu.wahl.com/)
 
 ##### Tobacco Company
 - [Altria Group](https://www.altria.com/)
@@ -1620,28 +1617,25 @@ description: Stores, marketplaces, product research, and resale
 
 ##### Architecture Company
 - [Adamson Associates](http://www.adamson-associates.com/)
+- [ATEacústica](https://ateacustica.com/)
 - [Dattner](https://www.dattner.com/)
 - [Extell](https://extell.com/)
+- [FlyingArchitecture](https://flyingarchitecture.com/)
 - [Geometrica](https://www.geometrica.com/)
 - [Houzz](https://www.houzz.fr/)
 - [LiRo Group](https://www.liro.com/)
+- [Meg Stage Designs](https://megstagedesigns.com/)
 - [Populous](https://populous.com/) — Global Architectural Design – Stadiums, Arenas, Events
 - [The D*Haus Company](https://www.thedhaus.com/)
 
-###### Designing Studios Comp
-- [ATEacústica](https://ateacustica.com/)
-- [FlyingArchitecture](https://flyingarchitecture.com/)
-- [Meg Stage Designs](https://megstagedesigns.com/)
-
-##### Bioconstruction Company
-- [Brizna Bioconstrucción](https://briznabioconstruccion.es/)
-
 ##### Construction Company
+- [4DX by Brigantium](https://www.brigantium.ai/)
 - [ACCIONA](https://www.acciona.com/es)
 - [AF Gruppen](https://afgruppen.com/)
 - [Aker Solutions](https://www.akersolutions.com/)
 - [Al Ghurair Group](https://www.alghurair.com/)
 - [American Industries](https://www.americanindustriesgroup.com/)
+- [Brizna Bioconstrucción](https://briznabioconstruccion.es/)
 - [Capital Group](https://capitalgroup.ru/)
 - [China Communications construction company Ltd](http://en.ccccltd.cn/)
 - [FCC](https://www.fcc.es/es)
@@ -1666,9 +1660,12 @@ description: Stores, marketplaces, product research, and resale
 - [85°C Bakery Cafe](https://www.85cbakerycafe.com/)
 - [Abchina](http://www.abchina.com/cn)
 - [Cargill](https://www.cargill.com/)
+- [Chicles Five](https://chiclesfive.com/)
 - [CHS](https://www.chsinc.com/)
 - [Dean Foods](https://www.deanfoods.com/)
 - [ElPozo](https://www.elpozo.com/)
+- [Galletas Artiach](https://www.artiach.es/)
+- [Galletas Gullón](https://gullon.es/)
 - [Gallina Blanca](https://www.gallinablanca.es/)
 - [Grefusa](https://grefusa.com/) — Snacks y Frutos Secos
 - [Grupo Bimbo](https://grupobimbo.com/es)
@@ -1684,10 +1681,12 @@ description: Stores, marketplaces, product research, and resale
 - [Mondelēz International, Inc.](https://www.mondelezinternational.com/)
 - [Nestlé Global](https://www.nestle.com/)
 - [Nutella](https://www.nutella.com/it/it)
+- [Orbit](https://orbitgum.com/)
 - [Orlando](https://www.orlando.es/)
 - [Panrico](https://www.panpanrico.es/#1)
 - [Pilgrim's Global](https://www.pilgrims.com/)
 - [Pringles](https://www.pringles.com/us/home.html)
+- [Royal Dansk Danish Butter](https://www.royal-dansk.com/)
 - [SalMar ASA](https://www.salmar.no/)
 - [Saputo](https://saputo.com/)
 - [Smithfield](https://www.smithfieldfoods.com/)
@@ -1695,12 +1694,8 @@ description: Stores, marketplaces, product research, and resale
 - [The J.M. Smucker Company](https://www.jmsmucker.com/)
 - [The Kraft Heinz Company](https://www.kraftheinzcompany.com/)
 - [Toblerone](https://toblerone.fr/)
+- [Trident](https://www.tridentgum.com/)
 - [Unilever](https://www.unilever.com/)
-
-##### Biscuits Company
-- [Galletas Artiach](https://www.artiach.es/)
-- [Galletas Gullón](https://gullon.es/)
-- [Royal Dansk Danish Butter](https://www.royal-dansk.com/)
 
 ##### Drinks Company
 - [Ambev](https://www.ambev.com.br/)
@@ -1757,21 +1752,10 @@ description: Stores, marketplaces, product research, and resale
 - [VOSS Water](https://vosswater.com/)
 
 ###### Wine Company
-- [Wine.com](https://www.wine.com/)
-
-###### Winery
 - [Bodegas Málaga Virgen](https://www.bodegasmalagavirgen.com/)
 - [Bodegas Monje](https://bodegasmonje.com/)
 - [Trump Winery](https://www.trumpwinery.com/)
-
-##### Gums Company
-- [Chicles Five](https://chiclesfive.com/)
-- [Orbit](https://orbitgum.com/)
-- [Trident](https://www.tridentgum.com/)
-
-#### Gemological Lab
-- [EGL USA Gemological Laboratory](https://www.eglusa.com/)
-- [Gemological Lab & Appraisal](https://www.gemologicallab.com/)
+- [Wine.com](https://www.wine.com/)
 
 #### Home Appliance
 - [BALLS](https://balls.co/) — The World's Best Balls Trimmer
@@ -1910,7 +1894,7 @@ description: Stores, marketplaces, product research, and resale
 - [Red Ventures](https://redventures.com/)
 - [SDL](https://www.sdl.com/)
 - [SiriusXM Media](https://www.siriusxmmedia.com/) — Music & Podcast Ads
-- [Spike Media](https://www.spikemedia.co/)
+- [Spike Media](https://spikemedia.co/)
 - [Static Media](https://www.static.com/)
 - [TheSoul Publishing](https://www.thesoul-publishing.com/)
 - [VerticalScope Inc.](https://www.verticalscope.com/)
@@ -2068,6 +2052,9 @@ description: Stores, marketplaces, product research, and resale
 - [Al JazeeraMedia](https://network.aljazeera.net/)
 - [Atresmedia Corporacion](https://www.atresmediacorporacion.com/)
 - [Bell Media](https://www.bellmedia.ca/)
+- [Bloomberg Anywhere](https://bba.bloomberg.net/)
+- [Bloomberg Media Group](https://www.bloombergmedia.com/)
+- [Bloomberg Service Center](https://service.bloomberg.com/portal/sessions/new)
 - [Blue Ant Media](https://blueantmedia.com/)
 - [CBS Interactive](https://cbsinteractive.com/)
 - [CCM Benchmark Group](https://www.ccmbenchmark.com/)
@@ -2104,11 +2091,6 @@ description: Stores, marketplaces, product research, and resale
 - [Vox Media](https://www.voxmedia.com/a/vm)
 - [Vox Media](https://corp.voxmedia.com/)
 
-##### Bloomberg
-- [Bloomberg Anywhere](https://bba.bloomberg.net/)
-- [Bloomberg Media Group](https://www.bloombergmedia.com/)
-- [Bloomberg Service Center](https://service.bloomberg.com/portal/sessions/new)
-
 #### Publisher Company
 - [ABC-CLIO](https://www.abc-clio.com/)
 - [Bonnier Books UK](https://www.bonnierbooks.co.uk/)
@@ -2129,6 +2111,7 @@ description: Stores, marketplaces, product research, and resale
 - [Library of America](https://www.loa.org/)
 - [libros.com](https://libros.com/)
 - [LindyPress.net](https://lindypress.net/) — Classical and Medieval Works Reinvigorated
+- [loqueleo](https://www.loqueleo.com/)
 - [McGraw Hill](https://www.mheducation.com/)
 - [Medica Panamericana](https://www.medicapanamericana.com/es)
 - [Mondadori Group](https://www.mondadori.com/)
@@ -2141,7 +2124,10 @@ description: Stores, marketplaces, product research, and resale
 - [Perceval Press](https://percevalpress.com/)
 - [Perseus Books](https://www.perseusbooks.com/)
 - [RBA Libros](https://www.rbalibros.com/)
+- [Richmond](http://www.richmondelt.com/)
 - [Salamandra](https://salamandra.es/)
+- [Santillana](https://www.santillana.com/)
+- [Santillana Compartir](https://santillanacompartir.com/)
 - [Simon & Schuster](https://www.simonandschuster.com/)
 - [Templar Publishing](https://www.templarco.co.uk/)
 - [Tor Publishing Group](https://torpublishinggroup.com/)
@@ -2359,9 +2345,6 @@ description: Stores, marketplaces, product research, and resale
 - [UPS](https://www.ups.com/us/en/Home.page)
 - [Wing](https://wing.com/)
 
-#### Detective Company
-- [Detectives Oliver, Barcelona, privados, infidelidades, empresa](https://www.detectivesoliver.com/)
-
 #### Energy Company
 - [Axpo](https://www.axpo.com/ch/en/about-us.html)
 - [Commonwealth Fusion Systems](https://cfs.energy/)
@@ -2461,7 +2444,7 @@ description: Stores, marketplaces, product research, and resale
 - [Grupo Caja Rural](https://www.grupocajarural.es/es)
 - [HSBC](https://www.hsbc.com/)
 - [INB](https://www.inb.com/)
-- [ING](https://www.ing.com/Home.htm)
+- [ING](https://ing.com/)
 - [KBC](https://www.kbc.com/en.html)
 - [KfW](https://www.kfw.de/kfw.de.html)
 - [M&T Bank](https://www3.mtb.com/)
@@ -2493,7 +2476,7 @@ description: Stores, marketplaces, product research, and resale
 - [Stake Capital](https://www.stake.capital/)
 
 ##### Financial Management
-- [danielbrendel/hortusfox-web · GitHub](https://github.com/danielbrendel/hortusfox-web)
+- [danielbrendel/hortusfox-web · GitHub](https://www.hortusfox.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/danielbrendel/hortusfox-web)
 - [Edmond de Rothschild Group](https://www.edmond-de-rothschild.com/en)
 - [HomeBox](https://homebox.software/en/)
 - [Mediterráneo Vida](https://medvida.es/en/)
@@ -2554,7 +2537,7 @@ description: Stores, marketplaces, product research, and resale
 - [NEOM](https://www.neom.com/index.html)
 - [Oak Investment Partners](https://www.oakvc.com/)
 - [Onex](https://www.onex.com/)
-- [OpCapita](https://www.opcapita.com/)
+- [OpCapita](https://opcapita.com/)
 - [Permira](https://www.permira.com/)
 - [Pictet Group](https://www.group.pictet/)
 - [PIMCO](https://www.pimco.com/en-us)
@@ -2577,7 +2560,6 @@ description: Stores, marketplaces, product research, and resale
 - [VIVES fund](https://www.vivesfund.com/en)
 - [Walton](https://walton.com/en)
 - [Wardenclyffe Chemicals](https://www.wardenchem.com/)
-- [Web Mandelbrot](https://guciek.github.io/web_mandelbrot.html#-0.5;0;2;1000)
 - [Willis Towers Watson](https://www.willistowerswatson.com/en-US)
 - [Witkoff Group](https://www.witkoff.com/)
 
@@ -2589,7 +2571,7 @@ description: Stores, marketplaces, product research, and resale
 - [JAB Holding](https://www.jabholco.com/)
 - [Kingdom Holding](https://kingdom.com.sa/)
 - [kosmos-website](https://www.kosmosholding.com/)
-- [Legends Holding](http://legendholdings.com.cn/)
+- [Legends Holding](http://www.legendholdings.com.cn/)
 - [PDD Holdings](https://investor.pddholdings.com/)
 - [Recruit Holdings](https://recruit-holdings.com/who)
 - [Seiko Holdings Corporation](https://www.seiko.co.jp/en)
@@ -2653,11 +2635,13 @@ description: Stores, marketplaces, product research, and resale
 ##### Chemical Company
 - [AbbVie](https://www.abbvie.com/)
 - [Amplifon Corporate](https://corporate.amplifon.com/en)
+- [Analytical Cannabis](https://www.analyticalcannabis.com/)
 - [B. Braun](https://www.bbraun.com/en.html)
 - [BASF](https://www.basf.com/global/en.html)
 - [Baxter](https://www.baxter.com/)
 - [BD](https://www.bd.com/en-hk)
 - [Boston Scientific](https://www.bostonscientific.com/en-US/Home.html)
+- [Cannabis Tech](https://www.cannabistech.com/)
 - [Cardinal Health](https://www.cardinalhealth.com/en.html)
 - [CEM](https://cem.com/en)
 - [Danaher](https://www.danaher.com/)
@@ -2680,15 +2664,11 @@ description: Stores, marketplaces, product research, and resale
 - [Viatris](https://www.viatris.com/en)
 - [Zimmer Biomet](https://www.zimmerbiomet.com.es/)
 
-###### Cannabis
-- [Analytical Cannabis](https://www.analyticalcannabis.com/)
-- [Cannabis Tech](https://www.cannabistech.com/)
-
-##### Clinic Copmany
+##### Clinic Company
 - [AmerisourceBergen](https://www.amerisourcebergen.com/)
 - [Clinica Dental Plasencia Calvillo](https://clinicaplasenciacalvillo.com/)
 - [Clínica Universidad de Navarra](https://www.cun.es/)
-- [Clínicas Oftalvist](https://www.oftalvist.es/es)
+- [Clínicas Oftalvist](https://www.oftalvist.es/)
 - [Clínicas W](https://clinicasw.com/)
 - [CVS Health](https://cvshealth.com/)
 - [Dasa](https://dasa.com.br/)
@@ -2696,6 +2676,7 @@ description: Stores, marketplaces, product research, and resale
 - [GAES](https://www.gaes.es/)
 - [Grupo Hospitalario HLA](https://www.grupohla.com/es)
 - [HM Hospitales](https://www.hmhospitales.com/)
+- [Hospital Charité](https://www.charite.de/en)
 - [Hospital Universitario La Zarzuela](https://www.hospitallazarzuela.es/es)
 - [Hospitales Universitarios San Roque](https://hospitalessanroque.com/es)
 - [Hospiten](https://hospiten.com/)
@@ -2703,13 +2684,10 @@ description: Stores, marketplaces, product research, and resale
 - [Mayo Clinic](https://www.mayoclinic.org/)
 - [Oncoshot](https://www.oncoshot.com/)
 - [Prisma Health](https://phuscmg.org/)
+- [Prisma Health Children's Hospital](https://palmettohealthchildrens.org/)
 - [Quirónsalud](https://www.quironsalud.es/)
 - [Relearning](https://re-learning.online/) — Tratamiento, recursos y formación en dificultades de aprendizaje
 - [Zorrotzaurre](https://clinicazorrotzaurre.imq.es/sites/Zorrotzaurre)
-
-###### Hospitals
-- [Hospital Charité](https://www.charite.de/en)
-- [Prisma Health Children's Hospital](https://palmettohealthchildrens.org/)
 
 ##### Pharmaceutical Company
 - [Abbott](https://www.abbott.com/)
@@ -2748,7 +2726,7 @@ description: Stores, marketplaces, product research, and resale
 - [Crunchbase](https://www.crunchbase.com/)
 - [Elsevier](https://www.elsevier.com/) — An Information Analytics Business
 - [Grand View Research](https://www.grandviewresearch.com/)
-- [Infoadex](https://www.infoadex.es/home)
+- [Infoadex](https://www.infoadex.es/es)
 - [Kaizten Analytics](https://www.kaizten.com/)
 - [Kajabi](https://kajabi.com/)
 - [Majestic Analytics](https://majesticanalytics.com/)
@@ -2831,9 +2809,6 @@ description: Stores, marketplaces, product research, and resale
 - [Vivirdelared](https://www.vivirdelared.com/)
 - [Widen](https://www.widen.com/)
 
-##### Product Agency
-- [64 Robots](https://www.64robots.com/)
-
 ##### SEO
 - [Ahrefs](https://ahrefs.com/)
 - [BlogSEO](https://www.blogseo.io/)
@@ -2863,10 +2838,13 @@ description: Stores, marketplaces, product research, and resale
 - [Aon](https://www.aon.com/home/index.html)
 - [BDO](https://www.bdo.com/)
 - [Deloitte](https://www2.deloitte.com/es/es.html)
+- [Detectives Oliver, Barcelona, privados, infidelidades, empresa](https://www.detectivesoliver.com/)
 - [Digital Credentials](https://info.credly.com/)
+- [EGL USA Gemological Laboratory](https://www.eglusa.com/)
 - [EY](https://www.ey.com/es_es)
 - [Fiserv](https://www.fiserv.com/)
 - [Gartner](https://www.gartner.com/en)
+- [Gemological Lab & Appraisal](https://www.gemologicallab.com/)
 - [JPMorgan Chase](https://www.jpmorganchase.com/)
 - [KPMG](https://kpmg.com/xx/en/home.html)
 - [Marsh McLennan](https://www.mmc.com/)
@@ -2997,7 +2975,7 @@ description: Stores, marketplaces, product research, and resale
 - [Eintracht Frankfurt](https://www.eintracht.de/)
 - [FC Bayern Munich](https://fcbayern.com/en)
 - [FC Gelsenkirchen-Schalke 04](https://schalke04.de/)
-- [FC Kaiserslautern](https://fck.de/de)
+- [FC Kaiserslautern](https://fck.de/)
 - [Hamburger Sport-Verein](https://www.hsv.de/en/homepage)
 - [SV Werder Bremen](https://www.werder.de/)
 - [VfB Stuttgart](https://www.vfb.de/en)
@@ -3078,6 +3056,7 @@ description: Stores, marketplaces, product research, and resale
 - [Alaska Airlines](https://www.alaskaair.com/)
 - [Binter](https://www.bintercanarias.com/)
 - [Canaryfly.es](https://www.canaryfly.es/) — Canaryfly Web Oficial
+- [Charter A](https://www.charter-a.com/)
 - [Emirates flights](https://www.emirates.com/english)
 - [Emirates SkyCargo](https://www.skycargo.com/)
 - [Ethiopian Airlines](https://www.ethiopianairlines.com/es)
@@ -3089,7 +3068,9 @@ description: Stores, marketplaces, product research, and resale
 - [KLM Airlines](https://www.klm.nl/)
 - [LEVEL airlines](https://www.flylevel.com/)
 - [Lufthansa](https://www.lufthansa.com/es/en/homepage)
+- [MiGFlug.com](https://migflug.com/)
 - [Norwegian](https://www.norwegian.com/es)
+- [NovaJet](https://www.novajet.com/)
 - [Oneworld](https://www.oneworld.com/)
 - [Qantas](https://www.qantas.com/us/en.html)
 - [Qatar Airways](https://www.qatarairways.com/es-es/homepage.html)
@@ -3097,15 +3078,8 @@ description: Stores, marketplaces, product research, and resale
 - [Singapore Airlines](https://www.singaporeair.com/es_ES/es/home#/book/bookflight)
 - [Turkish Airlines](https://www.turkishairlines.com/es-es)
 - [Vueling](https://www.vueling.com/es)
-
-###### Jets
-- [MiGFlug.com](https://migflug.com/)
-- [Zero-G](https://www.gozerog.com/)
-
-###### Private Jet
-- [Charter A](https://www.charter-a.com/)
-- [NovaJet](https://www.novajet.com/)
 - [Wacaf AIR](https://www.wacafair.com/es)
+- [Zero-G](https://www.gozerog.com/)
 
 ##### Automobile
 
@@ -3138,13 +3112,18 @@ description: Stores, marketplaces, product research, and resale
 - [DiDi](https://www.didiglobal.com/)
 - [FREENOW](https://www.free-now.com/es/) — la mejor app de taxis de Europa, presente en 150 ciudades
 - [Lyft](https://www.lyft.com/)
+- [MiTaxi.net](https://www.mitaxi.net/)
+- [Taxi-Calculador](https://www.taxi-calculador.es/)
 - [TRIBBU](https://www.tribbuapp.com/) — La app para compartir coche
 - [Uber](https://www.uber.com/es/en/)
 - [Waymo](https://waymo.com/) — Self-Driving Cars - Autonomous Vehicles - Ride-Hail
 
-###### Taxi
-- [MiTaxi.net](https://www.mitaxi.net/)
-- [Taxi-Calculador](https://www.taxi-calculador.es/)
+##### Bus
+- [Autos LaRegional](https://www.autocareslaregional.com/)
+- [Guaguas GC](https://www.guaguas.com/)
+- [Ten+](https://tenmas.es/)
+- [Ten+ Solictud](https://solicitud.tenmas.es/)
+- [TITSA](https://titsa.com/)
 
 ##### Maritime
 - [CIMC](https://www.cimc.com/)
@@ -3164,13 +3143,6 @@ description: Stores, marketplaces, product research, and resale
 ##### Metro
 - [MetroTenerife](https://metrotenerife.com/)
 - [Renfe](http://www.renfe.com/)
-
-###### Bus
-- [Autos LaRegional](https://www.autocareslaregional.com/)
-- [Guaguas GC](https://www.guaguas.com/)
-- [Ten+](https://tenmas.es/)
-- [Ten+ Solictud](https://solicitud.tenmas.es/)
-- [TITSA](https://titsa.com/)
 
 ##### Ships
 - [Carnival Corp](https://www.carnivalcorp.com/)
@@ -3213,11 +3185,13 @@ description: Stores, marketplaces, product research, and resale
 - [Aaronia AG](https://aaronia.com/) — HF und EMV-Messtechnik, Antennen und Abschirmmaterialien
 - [Arm](https://www.arm.com/)
 - [Aurzen](https://aurzen.com/) — Smart Projectors for Immersive Entertainment
+- [BCN3D Technologies](https://www.bcn3d.com/)
 - [BlackBerry](https://www.blackberry.com/us/en)
 - [Circuit Sprecialist](https://www.circuitspecialists.com/)
 - [CLEVO](https://www.clevo.com.tw/)
 - [Coinkite](https://coinkite.com/)
 - [Dune HD](https://www.dune-hd.com/)
+- [Flashforge](https://www.flashforge.com/)
 - [Frontpage](https://www.nitrokey.com/)
 - [Grass Valley](https://www.grassvalley.com/)
 - [Hokua RF](https://hokua-rf.com/) — Tools, Converters and Calculators for RF Design, IQ signal sample files
@@ -3230,6 +3204,7 @@ description: Stores, marketplaces, product research, and resale
 - [Roku](https://www.roku.com/) — Streaming devices, smart TVs, smart home & audio products
 - [Sony.com](https://www.sony.com/)
 - [The Toro Company](https://www.thetorocompany.com/)
+- [TomTom](https://www.tomtom.com/)
 - [Western Electric](https://www.westernelectric.com/)
 - [Xerox](https://www.xerox.com/en-us)
 
@@ -3242,10 +3217,11 @@ description: Stores, marketplaces, product research, and resale
 - [Nortek Global HVAC](https://www.nortekhvac.com/)
 
 ##### Audio Company
+- [3Dio](https://3diosound.com/) — Professional Binaural Microphones
 - [AKG](https://www.akg.com/)
 - [Antipodes Audio](https://antipodes.audio/)
 - [Antlion Audio](https://antlionaudio.com/)
-- [Aston Mics](https://www.astonmics.com/EN)
+- [Aston Mics](https://www.astonmics.com/)
 - [ASTRO Gaming](https://www.astrogaming.com/en-eu)
 - [Audeze](https://www.audeze.com/)
 - [Audio-Technica](https://eu.audio-technica.com/)
@@ -3286,10 +3262,12 @@ description: Stores, marketplaces, product research, and resale
 - [Positive Grid](https://www.positivegrid.com/)
 - [PS Audio](https://www.psaudio.com/)
 - [Qualcomm aptX](https://www.aptx.com/)
+- [RØDE](https://www.rode.com/)
 - [Samson Technologies](http://www.samsontech.com/)
 - [Schiit Audio](https://www.schiit.com/)
 - [Sennheiser](https://en-de.sennheiser.com/)
 - [Sennheiser](https://www.sennheiser-hearing.com/)
+- [Shure](https://www.shure.com/es-ES)
 - [SoundMAGIC](https://soundmagicheadphones.com/)
 - [SteelSeries](https://steelseries.com/)
 - [SVSound](https://www.svsound.com/)
@@ -3324,11 +3302,6 @@ description: Stores, marketplaces, product research, and resale
 - [THX](https://www.thx.com/)
 - [Turtle Beach](https://www.turtlebeach.com/)
 
-###### Microphone Company
-- [3Dio](https://3diosound.com/) — Professional Binaural Microphones
-- [RØDE](https://www.rode.com/)
-- [Shure](https://www.shure.com/es-ES)
-
 ##### Batteries Company
 - [CSB Energy Technology](https://www.csb-battery.com/)
 - [Duracell](https://www.duracell.es/)
@@ -3359,6 +3332,7 @@ description: Stores, marketplaces, product research, and resale
 - [Nothing (España)](https://es.nothing.tech/)
 - [Oxitec](https://www.oxitec.com/)
 - [Sonova International](https://www.sonova.com/en)
+- [TetraScience](https://www.tetrascience.com/)
 
 ##### Camera Company
 - [Canon Global](https://global.canon/en)
@@ -3385,14 +3359,39 @@ description: Stores, marketplaces, product research, and resale
 
 ##### Computer Company
 
+###### 3D Print Company
+- [3D Systems](https://www.3dsystems.com/)
+- [Bambu Lab](https://bambulab.com/en) — Unleash Your Creativity with Bambu Lab 3D Printers
+- [Carbon 3D](https://www.carbon3d.com/)
+- [CELLINK](https://www.cellink.com/)
+- [Creality](https://www.creality.com/)
+- [Desktop Metal](https://www.desktopmetal.com/)
+- [Fast Radius](https://www.fastradius.com/)
+- [FormLabs](https://formlabs.com/)
+- [Glowforge](https://glowforge.com/)
+- [MakerBot](https://www.makerbot.com/)
+- [Markforged](https://markforged.com/)
+- [Materialise](https://www.materialise.com/en)
+- [Nano DI](https://www.nano-di.com/)
+- [Organovo](https://organovo.com/)
+- [Protolabs](https://www.protolabs.com/)
+- [Rokk3r](https://www.rokk3r.com/)
+- [Shapeways](https://www.shapeways.com/)
+- [Stratasys](https://www.stratasys.com/en)
+- [UltiMaker](https://ultimaker.com/)
+- [Xometry](https://www.xometry.com/)
+
 ###### Computer Hardware
 - [Acer](https://www.acer.com/ac/es/ES/content/home)
+- [AOC Monitors](https://eu.aoc.com/en)
 - [AORUS](https://www.aorus.com/)
 - [ASUS](https://www.asus.com/es)
 - [Asus ROG](https://rog.asus.com/)
+- [BenQ Europe](https://www.benq.eu/en-eu/index.html)
 - [CORSAIR](https://www.corsair.com/es/es)
 - [COUGAR](https://cougargaming.com/)
 - [Dell](https://www.dell.com/en-us)
+- [Flipper Zero](https://flipperzero.one/) — Portable Multi-tool Device for Geeks
 - [Frame.work](https://frame.work/)
 - [Framework Laptop](https://frame.work/es/en/)
 - [GIGABYTE](https://www.gigabyte.com/)
@@ -3407,6 +3406,7 @@ description: Stores, marketplaces, product research, and resale
 - [manjarocomputer.eu](https://www.manjarocomputer.eu/index.php/en/)
 - [minisforum](https://www.minisforum.com/)
 - [MonsterLabo](https://www.monsterlabo.com/)
+- [Nanosys](https://www.nanosysinc.com/)
 - [NovaCustom](https://novacustom.com/)
 - [ORICO](https://oricotechs.com/) — The Best Data Storage for Home, Office and Business
 - [Origin PC](https://www.originpc.com/)
@@ -3456,7 +3456,7 @@ description: Stores, marketplaces, product research, and resale
 - [Deep Gaming](https://deepgaming.es/)
 - [EKWB](https://www.ekwb.com/)
 - [Elgato](https://www.elgato.com/en)
-- [Ewent](https://www.ewent.com/en-us/)
+- [Ewent](https://ewent.com/)
 - [Fanatec](https://fanatec.com/eu-en)
 - [G-Lab](https://the-g-lab.tech/)
 - [Genesis](https://genesis-zone.com/)
@@ -3531,38 +3531,8 @@ description: Stores, marketplaces, product research, and resale
 - [VAXEE](https://vaxee.co/en)
 - [대우세계경영연구회](https://daewoosky.com/html/main/main.php)
 
-###### Monitors
-- [AOC Monitors](https://eu.aoc.com/en)
-- [BenQ Europe](https://www.benq.eu/en-eu/index.html)
-- [Nanosys](https://www.nanosysinc.com/)
-
-###### Multifunctional RF Tool
-- [Flipper Zero](https://flipperzero.one/) — Portable Multi-tool Device for Geeks
-
 ###### Print Company
 - [Moo Design](https://www.moo.com/us/)
-
-**3D Print Company**
-- [3D Systems](https://www.3dsystems.com/)
-- [Bambu Lab](https://bambulab.com/en) — Unleash Your Creativity with Bambu Lab 3D Printers
-- [Carbon 3D](https://www.carbon3d.com/)
-- [CELLINK](https://www.cellink.com/)
-- [Creality](https://www.creality.com/)
-- [Desktop Metal](https://www.desktopmetal.com/)
-- [Fast Radius](https://www.fastradius.com/)
-- [FormLabs](https://formlabs.com/)
-- [Glowforge](https://glowforge.com/)
-- [MakerBot](https://www.makerbot.com/)
-- [Markforged](https://markforged.com/)
-- [Materialise](https://www.materialise.com/en)
-- [Nano DI](https://www.nano-di.com/)
-- [Organovo](https://organovo.com/)
-- [Protolabs](https://www.protolabs.com/)
-- [Rokk3r](https://www.rokk3r.com/)
-- [Shapeways](https://www.shapeways.com/)
-- [Stratasys](https://www.stratasys.com/en)
-- [UltiMaker](https://ultimaker.com/)
-- [Xometry](https://www.xometry.com/)
 
 ###### Semiconductors
 - [AMD](https://www.amd.com/en/)
@@ -3633,6 +3603,17 @@ description: Stores, marketplaces, product research, and resale
 - [Smartmatic](https://www.smartmatic.com/)
 - [Verified Voting](https://verifiedvoting.org/)
 
+##### eReader Company
+- [BOOX ePaper](https://shop.boox.com/)
+- [BOOX Site](https://www.boox.com/)
+- [E Ink](https://www.eink.com/)
+- [jetBook](http://www.jetbook.net/)
+- [Kindle E-readers](https://www.amazon.com/kindle/) — Amazon
+- [ONYX BOOX](https://onyxboox.com/)
+- [Paperlike](https://paperlike.com/)
+- [PocketBook](https://pocketbook.ch/en-ch)
+- [reMarkable](https://remarkable.com/) — The future of paper is here
+
 ##### Firearms Company
 - [Aimlock](https://aim-lock.com/) — Precision targeting weapons systems
 - [Baikal](https://www.baikalinc.ru/)
@@ -3668,9 +3649,6 @@ description: Stores, marketplaces, product research, and resale
 - [Zastava](https://www.zastava-arms.rs/en/home)
 - [Zenith Firearms](https://zenithfirearms.com/)
 - [Zid.ru](https://zid.ru/)
-
-##### GPS Company
-- [TomTom](https://www.tomtom.com/)
 
 ##### Lens Companies
 - [Celestron](https://www.celestron.com/)
@@ -3754,17 +3732,6 @@ description: Stores, marketplaces, product research, and resale
 - [Xiaomi](https://www.mi.com/es/list) — List
 - [ZTE](https://www.ztedevices.com/en)
 
-###### Wereable Company
-- [Amazfit Global](https://www.amazfit.com/) — Official Online Store
-- [Garmin](https://www.garmin.com/es-ES/)
-- [Garmin](https://www.garmin.com/en-US/)
-- [Huami](https://www.huami.com/) — Empowering Health, Inspiring Joy
-- [Suunto](https://www.suunto.com/es-es/) — sports watches, dive products, compasses and accessories
-
-##### Printer Company
-- [BCN3D Technologies](https://www.bcn3d.com/)
-- [Flashforge](https://www.flashforge.com/)
-
 ##### Robotics Company
 - [1X](https://www.1x.tech/) — Home Robots
 - [ABB Group](https://global.abb/)
@@ -3786,6 +3753,7 @@ description: Stores, marketplaces, product research, and resale
 - [Digital Dream Labs](https://www.digitaldreamlabs.com/)
 - [Diligent Robotics](https://diligentrobots.com/)
 - [ENGINEAI-HOME](https://www.engineai.com.cn/)
+- [Engineered Arts](https://www.engineeredarts.co.uk/)
 - [ExRobotics](https://exrobotics.global/)
 - [FarmBot](https://farm.bot/)
 - [Festo](https://www.festo.com/us/en)
@@ -3838,9 +3806,6 @@ description: Stores, marketplaces, product research, and resale
 - [Smart Doll World](https://www.smartdollworld.com/)
 - [Tantaly](https://www.tantaly.com/) — Leading Sex Doll Torso & Realistic Sexdolls
 
-###### Humanoid Company
-- [Engineered Arts](https://www.engineeredarts.co.uk/)
-
 ##### Tablet Company
 - [Blackview](https://www.blackview.hk/) — Cool Rugged Phones & Tablets & Smartphones
 - [Huion tablets](https://huion.com/)
@@ -3848,17 +3813,6 @@ description: Stores, marketplaces, product research, and resale
 - [Looking Glass Factory](https://lookingglassfactory.com/)
 - [Wacom](https://www.wacom.com/es-es)
 - [Wacom](https://www.wacom.com/en-us) — Interactive pen displays
-
-###### eReader Company
-- [BOOX ePaper](https://shop.boox.com/)
-- [BOOX Site](https://www.boox.com/)
-- [E Ink](https://www.eink.com/)
-- [jetBook](http://www.jetbook.net/)
-- [Kindle E-readers](https://www.amazon.com/kindle/) — Amazon
-- [ONYX BOOX](https://onyxboox.com/)
-- [Paperlike](https://paperlike.com/)
-- [PocketBook](https://pocketbook.ch/en-ch)
-- [reMarkable](https://remarkable.com/) — The future of paper is here
 
 ##### TV Box
 - ⭐ **[FORMULER](https://www.formuler.tv/)**
@@ -3884,15 +3838,19 @@ description: Stores, marketplaces, product research, and resale
 - [Bombardier](https://bombardier.com/en)
 - [Cessna](https://cessna.txtav.com/) — Textron Aircraft
 - [Collins Aerospace](https://www.collinsaerospace.com/)
+- [EHang](https://www.ehang.com/)
 - [Embraer](https://www.embraercommercialaviation.com/)
 - [EXOS Aerospace](https://exosaero.com/)
+- [Gravity Industries](https://gravity.co/)
 - [Gulfstream](https://www.gulfstream.com/en/)
 - [KinetX](https://www.kinetx.com/)
+- [Klein Vision](https://www.klein-vision.com/)
 - [Lockheed Martin](https://lockheedmartin.com/en-us/index.html)
 - [Lufthansa Technik](https://www.lufthansa-technik.com/)
 - [Nammo](https://www.nammo.com/)
 - [Raytheon Intelligence & Space](https://www.raytheonintelligenceandspace.com/)
 - [Scaled Composites](https://www.scaled.com/)
+- [SkyDrive](https://en.skydrive2020.com/)
 - [Technology Service Corporation](https://tsc.com/)
 - [Textron Aviation](https://txtav.com/)
 - [Venture Aerospace](https://aerospace.inc/)
@@ -3917,11 +3875,11 @@ description: Stores, marketplaces, product research, and resale
 - [BH bikes](https://www.bhbikes.com/es_ES)
 - [BMC Switzerland AG](https://www.bmc-switzerland.com/)
 - [Cannondale Bikes](https://www.cannondale.com/en-us)
-- [Cervélo Cycles](https://www.cervelo.com/en)
+- [Cervélo Cycles](https://www.cervelo.com/es-es)
 - [Diamondback Bikes](https://www.diamondback.com/)
 - [Felt Bicycles](https://feltbicycles.com/)
 - [Giant Bicycles](https://www.giant-bicycles.com/global)
-- [Gocycle](https://gocycle.com/es)
+- [Gocycle](https://www.gocycle.com/)
 - [Guardian Bikes](https://guardianbikes.com/)
 - [Kreidler](https://www.kreidler.com/)
 - [Pinarello](https://pinarello.com/)
@@ -3930,8 +3888,11 @@ description: Stores, marketplaces, product research, and resale
 
 ###### Boat Company
 - [Discover Boating](https://www.discoverboating.com/)
+- [Marine Service](http://www.marineservice.es/)
 - [Native Watercraft](https://nativewatercraft.com/)
+- [OceanX](https://oceanx.org/)
 - [Quadrofoil](https://quadrofoil.com/)
+- [Triton Submarines](https://tritonsubs.com/)
 
 ###### Car Company
 - [Abarth](https://www.abarth.it/)
@@ -3999,11 +3960,6 @@ description: Stores, marketplaces, product research, and resale
 - [Waymo](https://waymo.com/intl/es/) — Vehículos autónomos
 - [Yamaha Motor](https://global.yamaha-motor.com/)
 
-**Flying Cars**
-- [EHang](https://www.ehang.com/index)
-- [Klein Vision](https://www.klein-vision.com/)
-- [SkyDrive](https://en.skydrive2020.com/)
-
 **Group Cars Companies**
 - [Daimler](https://www.daimler.com/en)
 - [Domingo Alonso Group](https://www.domingoalonsogroup.com/es/) — Automoción
@@ -4063,9 +4019,6 @@ description: Stores, marketplaces, product research, and resale
 - [Volansi](https://volansi.com/)
 - [WiBotic](https://www.wibotic.com/)
 - [YUNEEC](https://shop.yuneec.com/)
-
-###### Jetpacks Company
-- [Gravity Industries](https://gravity.co/)
 
 ###### Motorbike Company
 - [ARCH Motorcycle](https://www.archmotorcycle.com/)
@@ -4127,11 +4080,6 @@ description: Stores, marketplaces, product research, and resale
 - [Stratoflights](https://www.stratoflights.com/)
 - [Zero 2 Infinity](https://www.zero2infinity.space/)
 
-###### Submarine
-- [Marine Service](http://www.marineservice.es/)
-- [OceanX](https://oceanx.org/)
-- [Triton Submarines](https://tritonsubs.com/)
-
 ###### Tractors and Machines
 - [Caseih](https://www.caseih.com/emea/fr-fr)
 - [CLAAS of America](https://www.claasofamerica.com/)
@@ -4150,6 +4098,13 @@ description: Stores, marketplaces, product research, and resale
 - [Valmet](https://www.valmet.com/)
 - [Valtra tractors](https://www.valtra.com/)
 - [ZETOR](https://www.zetor.com/)
+
+##### Wereable Company
+- [Amazfit Global](https://www.amazfit.com/) — Official Online Store
+- [Garmin](https://www.garmin.com/es-ES/)
+- [Garmin](https://www.garmin.com/en-US/)
+- [Huami](https://www.huami.com/) — Empowering Health, Inspiring Joy
+- [Suunto](https://www.suunto.com/es-es/) — sports watches, dive products, compasses and accessories
 
 #### IT Company
 - [Airtificial](https://airtificial.com/)
@@ -4187,7 +4142,7 @@ description: Stores, marketplaces, product research, and resale
 - [Qwant](https://about.qwant.com/en)
 - [Reddit Inc](https://www.redditinc.com/)
 - [Systematic](https://systematic.com/int/) — Software and Systems Provider - CMMI ML5 Certified
-- [Tencent 腾讯](https://www.tencent.com/en-us)
+- [Tencent 腾讯](https://www.tencent.com/)
 - [Twilio](https://www.twilio.com/en-us)
 - [Univention](https://www.univention.com/)
 - [VK / Main](https://vk.company/en/)
@@ -4243,7 +4198,6 @@ description: Stores, marketplaces, product research, and resale
 - [myCloudDoor](https://myclouddoor.com/)
 - [nacos.io](https://nacos.io/zh-cn/)
 - [Nakama](https://heroiclabs.com/) — Heroic Labs
-- [Nerdle game](https://nerdlegame.com/)
 - [NetApp](https://www.netapp.com/)
 - [Netsyms Technologies](https://www.netsyms.com/)
 - [OpenDrives](https://opendrives.com/)
@@ -4281,7 +4235,7 @@ description: Stores, marketplaces, product research, and resale
 - [Deep Infra](https://deepinfra.com/) — Machine Learning Models and Infrastructure
 - [Fal AI](https://www.fal.ai/)
 - [Hyperbolic](https://hyperbolic.xyz/) — The Open-Access AI Cloud
-- [Loudplay](https://www.loudplay.ru/en) — Cloud gaming
+- [Loudplay](https://loudplay.ru/) — Cloud gaming
 - [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)
 - [NWARE](https://www.playnware.com/) — Play Any Game Anywhere
 - [Paperspace](https://www.paperspace.com/) — Cloud GPUs & Hosting for AI
@@ -4298,7 +4252,7 @@ description: Stores, marketplaces, product research, and resale
 - [Foxintelligence](https://www.foxintelligence.io/)
 - [Halo](https://www.halo.run/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/halo-dev/halo) — 强大易用的开源建站工具
 - [Kibi.one](https://www.kibi.one/)
-- [Markbase](https://www.markbase.xyz/)
+- [Markbase](https://www.markbase.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/markbase-obsidian/obsidian-markbase)
 - [Mixa](https://mixasite.com/) — Build, Customize, and Optimize Your Website Effortlessly
 - [Open Weaver](https://openweaver.com/) — Reinventing digital realization
 - [Pipedrive](https://www.pipedrive.com/es-es)
@@ -4409,6 +4363,7 @@ description: Stores, marketplaces, product research, and resale
 - [Oasis Labs](https://www.oasislabs.com/)
 - [OneTrust](https://www.onetrust.com/)
 - [OpenLinksw](https://www.openlinksw.com/)
+- [OSINT Combine](https://www.osintcombine.com/) — Australia
 - [Palantir](https://www.palantir.com/)
 - [PANDA](https://www.pandata.org/)
 - [RapidMiner](https://rapidminer.com/) — Amplify the Impact of Your People, Expertise & Data
@@ -4416,6 +4371,7 @@ description: Stores, marketplaces, product research, and resale
 - [Redis](https://redis.com/) — The Real-time Data Platform
 - [RELX](https://www.relx.com/)
 - [SMOWL](https://smowl.net/en)
+- [Social Links](https://sociallinks.io/) — Social Media Investigations & OSINT Tools
 - [Spire](https://spire.com/) — Global Data and Analytics
 - [Springshare](https://www.springshare.com/)
 - [Stellar Data Recovery](https://www.stellarinfo.com/)
@@ -4466,10 +4422,6 @@ description: Stores, marketplaces, product research, and resale
 - [Vexcel Imaging](https://www.vexcel-imaging.com/)
 - [VITO](https://vito.be/en)
 - [Whitebox Geospatial](https://www.whiteboxgeo.com/)
-
-###### Investigation Company
-- [OSINT Combine](https://www.osintcombine.com/) — Australia
-- [Social Links](https://sociallinks.io/) — Social Media Investigations & OSINT Tools
 
 ###### Maritime Data
 - [ADMIRALTY](https://www.admiralty.co.uk/)
@@ -4797,6 +4749,7 @@ description: Stores, marketplaces, product research, and resale
 - [Atos](https://atos.net/fr)
 - [Autentia](https://www.autentia.com/)
 - [Axway](https://www.axway.com/en)
+- [Bentley](https://www.bentley.com/en)
 - [BinDB](https://www.bindb.com/)
 - [Blind Help Project](https://blindhelp.net/)
 - [Board](https://www.board.com/en)
@@ -4807,6 +4760,7 @@ description: Stores, marketplaces, product research, and resale
 - [DigitalStakeout](https://www.digitalstakeout.com/)
 - [Distrito K](https://www.distritok.com/)
 - [Edosoft](https://edosoft.es/)
+- [Graphisoft](https://www.graphisoft.com/en-us/) — BIM software solutions for AEC experts
 - [Harpo Software](https://harposoftware.com/en/)
 - [ITQ GmbH](https://www.itq.de/)
 - [KAL](https://www.kal.com/en/) — ATM Software for banks
@@ -4819,6 +4773,7 @@ description: Stores, marketplaces, product research, and resale
 - [Montavista](https://www.mvista.com/en/about_whatwedo)
 - [NCH Software](https://www.nchsoftware.com/)
 - [NextUp](https://nextup.com/) — TextAloud
+- [NovaScan3D](https://novascan3d.com/) — Profesionales del escaneado 3D e ingeniería inversa
 - [Octopus Deploy](https://octopus.com/)
 - [Odoo](https://www.odoo.com/es_ES)
 - [OpenText](https://www.opentext.com/)
@@ -4954,11 +4909,6 @@ description: Stores, marketplaces, product research, and resale
 - [Mastermind Manager](https://mastermindbetter.com/)
 - [Opinator](https://web.opinator.com/)
 
-##### Engineering Software
-- [Bentley](https://www.bentley.com/en)
-- [Graphisoft](https://www.graphisoft.com/en-us/) — BIM software solutions for AEC experts
-- [NovaScan3D](https://novascan3d.com/) — Profesionales del escaneado 3D e ingeniería inversa
-
 ##### Human Resources
 - [Adecco Group](https://www.adeccogroup.com/)
 - [ADP](https://www.adp.com/)
@@ -4970,6 +4920,7 @@ description: Stores, marketplaces, product research, and resale
 
 ##### Software Development Company
 - ⭐ **[Qt](https://www.qt.io/)** — Tools for Each Stage of Software Development Lifecycle
+- [64 Robots](https://www.64robots.com/)
 - [acmelabs](https://acmelabs.space/)
 - [AfterLogic Corp.](https://afterlogic.com/) — mail server, webmail client, email components
 - [Algolia](https://www.algolia.com/) — Site Search & Discovery powered by AI
@@ -5175,6 +5126,13 @@ description: Stores, marketplaces, product research, and resale
 - [ZDevs](https://zdevs.ru/en/)
 - [Zipo apps](https://zipoapps.com/)
 
+###### AR Development
+- [Ffface.me](https://ffface.me/)
+- [MAKinteract Lab](https://makinteract.kaist.ac.kr/)
+- [Simlab Soft](https://www.simlab-soft.com/)
+- [WeAR Studio](https://wear-studio.com/)
+- [WEARFITS](https://wearfits.com/)
+
 ###### Desktop App Development
 - ⭐ **[Ableton](https://www.ableton.com/en/)** — Creative tools for music makers
 - [ABBYY](https://www.abbyy.com/)
@@ -5274,15 +5232,8 @@ description: Stores, marketplaces, product research, and resale
 - [Wondershare](https://www.wondershare.com/)
 - [Xiles.app](https://www.xiles.app/)
 
-**AR Development**
-- [Ffface.me](https://ffface.me/)
-- [MAKinteract Lab](https://makinteract.kaist.ac.kr/)
-- [Simlab Soft](https://www.simlab-soft.com/)
-- [WeAR Studio](https://wear-studio.com/)
-- [WEARFITS](https://wearfits.com/)
-
 ###### DevOps
-- [DaKheera47/job-ops](https://github.com/DaKheera47/job-ops) — job-ops: DevOps principles applied to job hunting. A self-hosted pipeline to track, analyze, and assist your application process
+- [DaKheera47/job-ops](https://jobops.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DaKheera47/job-ops) — job-ops: DevOps principles applied to job hunting. A self-hosted pipeline to track, analyze, and assist your application process
 - [emma](https://emma.ms/) — cloud as an application
 - [Helm](https://helm.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/helm/helm)
 - [JFrog](https://www.jfrog.com/)
@@ -5292,7 +5243,6 @@ description: Stores, marketplaces, product research, and resale
 
 ###### Game Development
 - [Aapeli.net](https://aapeli.net/)
-- [ABA English](https://www.abaenglish.com/es#topDiv)
 - [Ciphers Realm](https://ciphersrealm.com/)
 - [DG14 Games](https://dg14games.com/)
 - [Estoty](https://estoty.com/)
@@ -5388,7 +5338,7 @@ description: Stores, marketplaces, product research, and resale
 - [Feral Interactive](https://www.feralinteractive.com/en)
 - [Firaxis.com](https://firaxis.com/)
 - [Flyboys Games](https://www.worldofairports.com/) — Games Studio
-- [FromSoftware](https://www.fromsoftware.jp/ww)
+- [FromSoftware](https://www.fromsoftware.jp/jp/)
 - [FromSoftware](https://www.fromsoftware.jp/jp/index.html)
 - [Gaijin Entertainment](https://gaijin.net/es)
 - [Gala Games](https://gala.games/)

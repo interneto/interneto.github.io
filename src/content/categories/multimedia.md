@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2375
+**Total Bookmarks:** 2357
 
 
 ## Audio & Music
@@ -13,7 +13,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Audio Computing
 - [BetterAudio](https://betteraudio.pro/) — Master your Mac's Audio
 - [Bland AI](https://www.bland.ai/) — Automate Phone Calls with Conversational AI for Enterprises
-- [deezer/spleeter](https://github.com/deezer/spleeter) — Deezer source separation library including pretrained models
+- [deezer/spleeter](https://research.deezer.com/projects/spleeter.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deezer/spleeter) — Deezer source separation library including pretrained models
 - [gaheldev/Millisecond](https://github.com/gaheldev/Millisecond) — Optimize your Linux system for low latency audio
 - [MelogenAI](https://melogenai.com/es) — Convert Sheet Music to Midi Online with Ai
 - [open-mmlab/Amphion](https://github.com/open-mmlab/Amphion) — Amphion (/æmˈfaɪən/) is a toolkit for Audio, Music, and Speech Generation. Its purpose is to support reproducible research and help junior researchers and engineers get started in the field of audio, music, and speech generation research and development.
@@ -111,7 +111,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Speechify](https://speechify.com/)** — Best Free Text To Speech Voice Reader
 - ⭐ **[SpeechNinja](https://speechninja.co/player/)** — Type to Speak
 - ⭐ **[Text to Speech](https://www.text-to-speech.online/)** — TTS Online Converter Tools
-- ⭐ **[Travisvn Edge TTS Voices](https://tts.travisvn.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/travisvn/openai-edge-tts) — Free Text-to-Speech Service
+- ⭐ **[Travisvn Edge TTS Voices](https://tts.travisvn.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/travisvn/openai-edge-tts), [![GitHub](/img/software/apps/github.svg)](https://github.com/travisvn/obsidian-edge-tts) — Free Text-to-Speech Service
 - ⭐ **[TTS Reader](https://ttsreader.com/)**
 - ⭐ **[TTS Tool](https://ttstool.com/)**
 - ⭐ **[TTS-WebUI](https://ttswebui.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/rsxdalv/TTS-WebUI)
@@ -127,11 +127,10 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [EaseText](https://www.easetext.com/index.html) — Text to Speech, Image to Text, Audio to Text
 - [Edge Text to Speech Voice Reader](https://chromewebstore.google.com/detail/edge-text-to-speech-voice/jeenjljjokaobgdbemlplaidbjfliknl) — Chrome Web Store
 - [Edge TTS Demo](https://edge-tts.dayax.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/andresayac/edge-tts), [![GitHub](/img/software/apps/github.svg)](https://github.com/andresayac/edge-tts-php)
-- [Elleo/pied](https://github.com/Elleo/pied) — Pied makes it simple to install and manage text-to-speech Piper voices for use with Speech Dispatcher.
+- [Elleo/pied](https://pied.mikeasoft.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Elleo/pied) — Pied makes it simple to install and manage text-to-speech Piper voices for use with Speech Dispatcher.
 - [eSpeak](https://sourceforge.net/projects/espeak/) — Speech Synthesizer
 - [FakeYou](https://fakeyou.com/) — Your Deep Fake Text to Speech Website
-- [Fish Speech](https://speech.fish.audio/)
-- [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) — Brand new TTS solution
+- [Fish Speech](https://speech.fish.audio/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fishaudio/fish-speech)
 - [Free Voice Reader](https://www.freevoicereader.com/) — 87 Hours TTS for $249/year
 - [Google Cloud](https://cloud.google.com/text-to-speech) — Text-to-Speech AI
 - [huggingface/parler-tts · GitHub](https://github.com/huggingface/parler-tts)
@@ -139,11 +138,11 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [ihuguet/picotts · GitHub](https://github.com/ihuguet/picotts)
 - [KMouth · GitLab](https://invent.kde.org/accessibility/kmouth)
 - [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts) — A TTS that fits in your CPU (and pocket)
-- [LokerL/tts-vue · GitHub](https://github.com/LokerL/tts-vue)
+- [LokerL/tts-vue · GitHub](https://tts-doc.loker.vip/home.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LokerL/tts-vue)
 - [Lovo](https://lovo.ai/) — AI Voice Generator: Realistic Text to Speech & Voice Cloning
 - [Luvvoice](https://luvvoice.com/) — Free Convert Text to Speech Online, No Word Limit
 - [Miso One](https://miso-one.com/) — Realistic AI Text to Speech Generator
-- [muflone/gespeaker · GitHub](https://github.com/muflone/gespeaker)
+- [muflone/gespeaker · GitHub](https://www.muflone.com/gespeaker/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/muflone/gespeaker)
 - [mush42/sonata-nvda · GitHub](https://github.com/mush42/sonata-nvda)
 - [n0spaces/MorshuTalk · GitHub](https://github.com/n0spaces/MorshuTalk)
 - [Narrator for Accessibility](https://www.microsoft.com/en-us/windows/tips/narrator) — Microsoft Windows
@@ -175,7 +174,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Voicery Text-to-Speech](https://voicery.com/)
 
 #### TTS Development
-- ⭐ **[myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice)** — Instant voice cloning by MyShell
+- ⭐ **[myshell-ai/OpenVoice](https://research.myshell.ai/open-voice)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/myshell-ai/OpenVoice) — Instant voice cloning by MyShell
 - ⭐ **[neonbjb/tortoise-tts · GitHub](https://github.com/neonbjb/tortoise-tts)**
 - ⭐ **[rhasspy/piper](https://github.com/rhasspy/piper)** — A fast, local neural text to speech system
 - ⭐ **[Voicebox](https://voicebox.sh/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/jamiepine/voicebox) — Open Source Voice Cloning Desktop App
@@ -190,7 +189,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [hexgrad/Kokoro-82M · Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M)
 - [IBM TTS](https://www.ibm.com/demos/live/tts-demo/self-service/home)
 - [ken107/piper-browser-extension · GitHub](https://github.com/ken107/piper-browser-extension)
-- [marytts/marytts · GitHub](https://github.com/marytts/marytts)
+- [marytts/marytts · GitHub](https://marytts.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marytts/marytts)
 - [Metavoice](https://tts.metavoice.io/) — Conversational Speech Model for Voice AI Agents
 - [Microsoft Azure](https://azure.microsoft.com/en-us/products/ai-services/ai-speech/) — Azure AI Speech
 - [Microsoft Speech SDK 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=10121) — Microsoft Download Center
@@ -206,7 +205,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Otosaku/OtosakuTTS-iOS · GitHub](https://github.com/Otosaku/OtosakuTTS-iOS)
 - [Piper Voice Samples](https://rhasspy.github.io/piper-samples/)
 - [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) — Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.
-- [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) — SoTA open-source TTS
+- [resemble-ai/chatterbox](https://www.resemble.ai/models/chatterbox) / [![GitHub](/img/software/apps/github.svg)](https://github.com/resemble-ai/chatterbox) — SoTA open-source TTS
 - [Resenmble.ai](https://www.resemble.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/resemble-ai) — AI Voice Generator with Text to Speech and Speech to Speech
 - [RHVoice/RHVoice](https://github.com/RHVoice/RHVoice) — a free and open source speech synthesizer for Russian and other languages
 - [Speaking of Voxtral](https://mistral.ai/news/voxtral-tts) / [![Hugging Face](/img/source-hosts/huggingface.svg)](https://huggingface.co/mistralai/models?search=voxtral)
@@ -264,7 +263,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [helio.fm](https://helio.fm/)
 - [Hydrogen music](http://hydrogen-music.org/)
 - [iZotope](https://www.izotope.com/)
-- [kmatheussen/radium](https://github.com/kmatheussen/radium) — A graphical music editor. A next generation tracker.
+- [kmatheussen/radium](https://radium.dog/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kmatheussen/radium) — A graphical music editor. A next generation tracker.
 - [Krisp.ai](https://krisp.ai/)
 - [Live 11](https://www.ableton.com/en/live/) — Ableton
 - [LOOPLABS](https://www.looplabs.com/)
@@ -276,8 +275,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [noisetorch/NoiseTorch · GitHub](https://github.com/noisetorch/NoiseTorch)
 - [NVIDIA RTX Voice](https://www.nvidia.com/en-us/geforce/guides/nvidia-rtx-voice-setup-guide)
 - [ocenaudio](https://www.ocenaudio.com/)
-- [OpenAL](https://www.openal.org/)
-- [OpenUtau](https://github.com/stakira/OpenUtau)
+- [OpenUtau](https://openutau.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/stakira/OpenUtau)
 - [Polyphone Soundfont Editor](https://www.polyphone-soundfonts.com/)
 - [Qtractor](https://qtractor.org/) — Audio/MIDI multi-track sequencer
 - [Radium](http://users.notam02.no/~kjetism/radium/) — music editor
@@ -308,12 +306,11 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Wavosaur](https://www.wavosaur.com/)
 
 #### Audio Analyzer
-- [alexkay/spek](https://github.com/alexkay/spek) — Acoustic spectrum analyser
 - [bananaofhappiness/soundscope](https://github.com/bananaofhappiness/soundscope) — A TUI app for analyzing audio data such as frequencies and loudness (LUFS)
 - [Essentia](https://essentia.upf.edu/)
 - [Friture](https://friture.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tlecomte/friture)
 - [Sonic Visualiser](https://www.sonicvisualiser.org/)
-- [Spek](https://www.spek.cc/) — Acoustic spectrum analyzer
+- [Spek](https://www.spek.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alexkay/spek) — Acoustic spectrum analyzer
 - [Spek](http://help.spek.cc/) — Free Acoustic Spectrum Analyzer / Spectrogram Viewer
 
 #### Audio Equalizer
@@ -321,7 +318,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[FxSound](https://www.fxsound.com/)** — Boost Volume and Sound Quality on Your PC
 - [Audio4Linux/JDSP4Linux · GitHub](https://github.com/Audio4Linux/JDSP4Linux)
 - [EarTrumpet](https://eartrumpet.app/)
-- [Easyeffects · GItHub](https://github.com/wwmm/easyeffects)
+- [Easyeffects · GItHub](https://wwmm.github.io/easyeffects/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wwmm/easyeffects)
 - [Equalizer APO](https://sourceforge.net/projects/equalizerapo/)
 - [fxsound2/fxsound-app · GitHub](https://github.com/fxsound2/fxsound-app)
 - [Peace Equalizer](https://sourceforge.net/projects/peace-equalizer-apo-extension/)
@@ -339,8 +336,8 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [amsynth](https://amsynth.github.io/)
 - [awwbees/BespokeSynth · GitHub](https://github.com/awwbees/BespokeSynth/)
 - [CsoundQt](https://csoundqt.github.io/)
-- [davy7125/polyphone · GitHub](https://github.com/davy7125/polyphone)
-- [DISTRHO/Cardinal](https://github.com/DISTRHO/Cardinal) — Virtual modular synthesizer plugin
+- [davy7125/polyphone · GitHub](https://www.polyphone.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/davy7125/polyphone)
+- [DISTRHO/Cardinal](https://cardinal.kx.studio/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DISTRHO/Cardinal) — Virtual modular synthesizer plugin
 - [drumkv1](https://drumkv1.sourceforge.io/) — an old-school drum-kit sampler
 - [Element](https://kushview.net/element/) — Kushview
 - [FluidSynth](https://www.fluidsynth.org/) — Software synthesizer
@@ -370,7 +367,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Waveform Pro DAW digital audio editing software](https://www.tracktion.com/products/waveform-pro)** — Tracktion Software
 - ⭐ **[Zrythm DAW](https://www.zrythm.org/en/index.html)** / [![SourceHut](/img/source-hosts/sourcehut.svg)](https://git.sr.ht/~alextee/zrythm)
 - [Adobe Audition](https://www.adobe.com/products/audition.html)
-- [ahlstromcj/seq66 · GitHub](https://github.com/ahlstromcj/seq66)
+- [ahlstromcj/seq66 · GitHub](https://ahlstromcj.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ahlstromcj/seq66)
 - [Ardour](https://ardour.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ardour/ardour)
 - [BIAS FX](https://www.positivegrid.com/bias-fx)
 - [Cakewalk Sonar](https://www.cakewalk.com/sonar) — The Classic Powerhouse DAW, Reinvented
@@ -432,7 +429,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Audio Player
 - [Cozy](https://cozy.sh/)
 - [digimezzo/dopamine · GitHub](https://github.com/digimezzo/dopamine)
-- [ravachol/kew](https://github.com/ravachol/kew) — A terminal music player.
+- [ravachol/kew](https://kewplayer.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ravachol/kew) — A terminal music player.
 - [Sublime music](https://sublimemusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sublime-music/sublime-music)
 - [talwat/lowfi](https://github.com/talwat/lowfi) — An extremely simple lofi player.
 - [vixalien/decibels · GitHub](https://github.com/vixalien/decibels)
@@ -453,10 +450,10 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [BitChord](https://bitchord.kushagrasingh.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kushagrasinghx/BitChord) — Aesthetic Music Streaming
 - [Cider](https://cider.sh/) — FOSS Apple Music client
 - [Davidonchik/rustify · GitHub](https://github.com/Davidonchik/rustify)
-- [deep5050/radio-active](https://github.com/deep5050/radio-active)
+- [deep5050/radio-active](https://dpnkrpl.github.io/radio-active/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deep5050/radio-active)
 - [dweymouth/supersonic](https://github.com/dweymouth/supersonic) — A lightweight and full-featured cross-platform desktop client for self-hosted music servers
 - [Ernani1234/musike](https://github.com/Ernani1234/musike)
-- [Feishin](https://github.com/jeffvli/feishin) — Self-hosted music player
+- [Feishin](https://feishin.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jeffvli/feishin) — Self-hosted music player
 - [HemantKArya/BloomeeTunes · GitHub](https://github.com/HemantKArya/BloomeeTunes?tab=readme-ov-file)
 - [hrkfdn/ncspot · GitHub](https://github.com/hrkfdn/ncspot)
 - [jmshrv/finamp](https://github.com/jmshrv/finamp) — A Jellyfin music client for mobile
@@ -480,8 +477,8 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Spicetify CLI](https://spicetify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/spicetify/cli)
 - [SpotCompiled](https://spotc.yodaluca.dev/)
 - [Spotifast](https://spotifast.rocks/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/crmne/spotifast)
-- [Spotifyd/spotifyd](https://github.com/Spotifyd/spotifyd) — A spotify daemon
-- [staniel359/muffon · GitHub](https://github.com/staniel359/muffon)
+- [Spotifyd/spotifyd](https://spotifyd.rs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Spotifyd/spotifyd) — A spotify daemon
+- [staniel359/muffon · GitHub](https://muffon.netlify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/staniel359/muffon)
 - [staniel359/muffon](https://github.com/staniel359/muffon#readme) — Music streaming browser
 - [Symfonium](https://symfonium.app/) — Android Music Player for Local, Plex, Jellyfin, Audiobookshelf & Cloud
 - [Tidal HiFi · GitHub](https://github.com/Mastermindzh/tidal-hifi)
@@ -525,7 +522,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [DeaDBeeF](https://deadbeef.sourceforge.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DeaDBeeF-Player/deadbeef) — SourceForge
 - [Echo Music 🎵](https://echomusic.fun/) — Ad-free Music Streaming with YouTube Music & Spotify
 - [enricocid/Music-Player-GO · GitHub](https://github.com/enricocid/Music-Player-GO)
-- [enteraname74/SoulSearching · GitHub](https://github.com/enteraname74/SoulSearching)
+- [enteraname74/SoulSearching · GitHub](https://soulsearching.enteraname.fr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/enteraname74/SoulSearching)
 - [Euterpe Music](https://listen-to-euterpe.eu/)
 - [Exaile · Music Player for GTK+](https://exaile.org/)
 - [foobar2000](https://www.foobar2000.org/)
@@ -538,21 +535,21 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [HBud](https://swanux.github.io/)
 - [Headset app](https://headsetapp.co/)
 - [Helium](https://www.imploded.com/) — Imploded
-- [hiaaryan/wora](https://github.com/hiaaryan/wora) — 🎧 A beautiful player for audiophiles
+- [hiaaryan/wora](https://github.com/playwora/wora) — 🎧 A beautiful player for audiophiles
 - [hinto-janai/festival](https://github.com/hinto-janai/festival) — Music player
 - [htkhiem/euphonica](https://github.com/htkhiem/euphonica) — An MPD client with delusions of grandeur, made with Rust, GTK and Libadwaita.
 - [iTunes](https://www.apple.com/itunes/)
 - [Jaangle](http://www.jaangle.com/)
 - [Jamulus.io](https://jamulus.io/)
 - [jonsafari/mocp](https://github.com/jonsafari/mocp) — Music On Console Player
-- [KDE Amarok](https://amarok.kde.org/en)
+- [KDE Amarok](https://amarok.kde.org/)
 - [KDE Elisa](https://elisa.kde.org/)
 - [KDE JuK](https://juk.kde.org/)
-- [kushalpandya/Petrichor](https://github.com/kushalpandya/Petrichor) — An offline macOS music player
+- [kushalpandya/Petrichor](https://petrichor.page/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kushalpandya/Petrichor) — An offline macOS music player
 - [Librosa](https://librosa.org/)
 - [Linux Show Player](https://www.linux-show-player.org/)
-- [Losses/rune](https://github.com/Losses/rune) — Experience timeless melodies with a music player that blends classic design with modern technology
-- [martinmimigames/tiny-music-player · GitHub](https://github.com/martinmimigames/tiny-music-player)
+- [Losses/rune](https://rune.not.ci/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Losses/rune) — Experience timeless melodies with a music player that blends classic design with modern technology
+- [martinmimigames/tiny-music-player · GitHub](https://martinmimigames.github.io/projects/tiny-music-player/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/martinmimigames/tiny-music-player)
 - [MediaMonkey](https://www.mediamonkey.com/)
 - [Melody](https://anufrij.org/melody/)
 - [Meridius](https://purplehorrorrus.github.io/meridius/)
@@ -584,7 +581,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Nuclear Music Player](https://nuclearplayer.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nukeop/nuclear)
 - [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) — A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune
 - [OxygenCobalt/Auxio](https://github.com/OxygenCobalt/Auxio) — A simple, rational music player for android
-- [PaulWoitaschek/Voice](https://github.com/PaulWoitaschek/Voice) — Minimalistic audiobook player
 - [Pi Music Player](https://100pilabs.com/)
 - [Plex Labs](https://www.plex.tv/plex-labs/) — Plex
 - [Popamp](https://popamp.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/popamp/popamp)
@@ -592,13 +588,12 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Pragha Music Player](https://pragha-music-player.github.io/)
 - [Pulsar Music Player](https://rhmsoft.com/pulsar)
 - [Qt-based Multimedia Player](https://qmmp.ylsoftware.com/)
-- [Quod Libet](https://quodlibet.readthedocs.io/en/latest/index.html)
-- [Quodlibet · GitHub](https://github.com/quodlibet/quodlibet/)
+- [Quod Libet](https://quodlibet.readthedocs.io/en/latest/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/quodlibet/quodlibet/)
 - [RadioDroid](https://github.com/segler-alex/RadioDroid)
 - [Retro Music Player](https://retromusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/RetroMusicPlayer/RetroMusicPlayer)
 - [Roon](https://roon.app/en/)
 - [Roon Labs](https://roonlabs.com/)
-- [rvarunrathod/HiFidelity](https://github.com/rvarunrathod/HiFidelity) — A native macOS offline audiophile music player build with BASS audio library and Taglib
+- [rvarunrathod/HiFidelity](https://rvarunrathod.github.io/HiFidelity/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rvarunrathod/HiFidelity) — A native macOS offline audiophile music player build with BASS audio library and Taglib
 - [Sayonara Player](https://sayonara-player.com/)
 - [Shuttle Music Player](https://www.shuttlemusicplayer.com/)
 - [Signalyst](https://www.signalyst.com/)
@@ -639,7 +634,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Karaoke
 - ⭐ **[UltraStar Deluxe](https://usdx.eu/)**
 - ⭐ **[UltraStar España](https://ultrastar-es.org/es)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/ultrastares/ultrastar-worldparty)
-- [fabiogra/moseca · GitHub](https://github.com/fabiogra/moseca)
+- [fabiogra/moseca · GitHub](https://fabiogra.com/moseca/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fabiogra/moseca)
 - [Kanto Karaoke](https://www.kantokaraoke.com/) — Free Karaoke Player for Windows and Mac
 - [KaraFun](https://www.karafun.com/) — Online Karaoke with over 59,000 Songs on
 - [Karaoke 5](https://www.karaoke5.com/) — Player e creatore di Karaoke. Karaoke professionale
@@ -685,7 +680,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [orca](https://wiki.xxiivv.com/site/orca.html) / [![SourceHut](/img/source-hosts/sourcehut.svg)](https://git.sr.ht/~rabbits/orca-toy) — livecoding language
 - [Sonic Pi](https://sonic-pi.net/) — The Live Coding Music Synth for Everyone
 - [Sova](https://sova.livecoding.fr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sova-org/Sova) — Polyglot Live Coding Environment
-- [sova-org/Sova](https://github.com/sova-org/Sova) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sova-org/Sova) — Sova: a polyglot sequencer and virtual machine for music live coding. Made with Rust and Love
 - [Tidal Cycles](https://tidalcycles.org/) / [![Codeberg](/img/source-hosts/codeberg.svg)](https://codeberg.org/uzu/tidal) — Live code with Tidal Cycles
 - [Tone.js](https://tonejs.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tonejs/Tone.js)
 - [Topos](https://topos.live/)
@@ -718,7 +712,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Open Sheet Music Display](https://opensheetmusicdisplay.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay)
 - [paulrosen/abcjs](https://github.com/paulrosen/abcjs) — javascript for rendering abc music notation
 - [Perfect Ear](https://www.perfectear.app/)
-- [Perlence/PyGuitarPro](https://github.com/perlence/pyguitarpro) — Read, write and manipulate GP3, GP4 and GP5 files
+- [Perlence/PyGuitarPro](https://pyguitarpro.readthedocs.io/en/stable/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/perlence/pyguitarpro) — Read, write and manipulate GP3, GP4 and GP5 files
 - [Piano Companion](https://www.songtive.com/products/piano-companion)
 - [Power Tab Editor](https://powertab.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/powertab/powertabeditor)
 - [Rosegarden music](https://www.rosegardenmusic.com/)
@@ -841,7 +835,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Madeon's Adventure Machine](https://adventuremachine.4thfloorcreative.co.uk/adventuremachine)
 - [Online Sequencer](https://onlinesequencer.net/)
 - [PatternSketch](https://patternsketch.com/)
-- [Revisto/drum-machine](https://github.com/revisto/drum-machine) — A drum machine application, built with Python, GTK4, libadwaita, and Pygame.
+- [Revisto/drum-machine](https://apps.gnome.org/DrumMachine/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/revisto/drum-machine) — A drum machine application, built with Python, GTK4, libadwaita, and Pygame.
 - [Sampulator](http://sampulator.com/)
 - [Scale Sequencer](https://sequencer.henryfellerhoff.com/)
 - [The Infinite Drum Machine](https://experiments.withgoogle.com/ai/drum-machine/view)
@@ -936,7 +930,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [RoughAnimator](https://www.roughanimator.com/) — animation app
 - [Scribl · GitHub](https://github.com/jneem/scribl)
 - [Scribl!](https://www.scribl.ink/)
-- [Sozi](https://sozi.baierouge.fr/)
+- [Sozi](https://sozi.baierouge.fr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sozi-projects/Sozi)
 - [Stop Motion Studio](https://www.cateater.com/)
 - [Storyboarder](https://wonderunit.com/storyboarder/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wonderunit/storyboarder) — wonder unit
 - [SVGator](https://www.svgator.com/)
@@ -958,6 +952,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 #### EDA
 - [bancika/diy-layout-creator · GitHub](https://github.com/bancika/diy-layout-creator)
+- [Blueprint.am](https://www.blueprint.am/) — AI Hardware Design Tool
 - [CircuitLab](https://www.circuitlab.com/) — Online circuit simulator & schematic editor
 - [Fritzing](https://fritzing.org/)
 - [Horizon EDA](https://horizon-eda.org/)
@@ -1040,7 +1035,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Affinity Photo](https://affinity.serif.com/en-us/photo/)** — photo editing software
 - ⭐ **[Edit.photo](https://edit.photo/)**
 - ⭐ **[GIMP](https://www.gimp.org/)** / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.gnome.org/GNOME/gimp)
-- ⭐ **[Graphite](https://graphite.rs/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/GraphiteEditor/Graphite) — Web-based vector graphics editor and design tool
 - ⭐ **[miniPaint · GitHub](https://viliusle.github.io/miniPaint/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/viliusle/miniPaint)
 - ⭐ **[Photomosh](https://photomosh.com/)**
 - ⭐ **[Photopea](https://www.photopea.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/photopea/photopea) — Online Photo Editor
@@ -1056,7 +1050,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [AirBrush](https://appairbrush.com/)
 - [Alight Creative](https://alightcreative.com/)
 - [Artbreeder](https://www.artbreeder.com/)
-- [Artipic](https://artipic.com/en) — Powerful Photo Editor
+- [Artipic](https://artipic.com/) — Powerful Photo Editor
 - [AutoStakkert](https://www.autostakkert.com/)
 - [Avatoon.me](https://avatoon.me/)
 - [BeFunky](https://www.befunky.com/)
@@ -1085,7 +1079,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [LazPaint](https://lazpaint.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bgrabitmap/lazpaint/)
 - [LightCraft](https://getartcraft.com/apps/lightcraft) / [![GitHub](/img/software/apps/github.svg)](https://github.com/storytold/lightcraft) — Your photos. Your pixels. Your machine.
 - [LunaPic](https://www7.lunapic.com/editor/) — Photo Editor
-- [Map Stack by Stamen](https://mapstack.stamen.com/)
 - [Online Image Editor](https://www.online-image-editor.com/)
 - [Online Image Editor](https://www.kapwing.com/image-editor) — Kapwing
 - [Pablo by Buffer](https://pablo.buffer.com/)
@@ -1153,18 +1146,16 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[FireAlpaca](https://firealpaca.com/)**
 - ⭐ **[Glaxnimate](https://glaxnimate.org/)** / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.com/mattbas/glaxnimate)
 - ⭐ **[Pinta Project](https://www.pinta-project.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/PintaProject/Pinta)
-- [1j01/jspaint · GitHub](https://github.com/1j01/jspaint)
 - [1j01/textual-paint · GitHub](https://github.com/1j01/textual-paint)
 - [Annotator · GitHub](https://github.com/phase1geo/Annotator)
 - [ArtFlow](https://play.google.com/store/apps/details?id=com.bytestorm.artflow) — Google Play
 - [Artweaver](https://www.artweaver.de/en)
-- [Drawing](https://maoschanz.github.io/drawing/) — an alternative to Paint for Linux
+- [Drawing](https://maoschanz.github.io/drawing/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/maoschanz/drawing) — an alternative to Paint for Linux
 - [Drawpile](https://drawpile.net/)
 - [fs-extra](https://www.npmjs.com/package/fs-extra) — npm
 - [Gimel Studio](https://gimelstudio.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GimelStudio/GimelStudio)
 - [Krita](https://krita.org/en/) / [🔗](https://invent.kde.org/graphics/krita), [![GitHub](/img/software/apps/github.svg)](https://github.com/KDE/krita) — Digital Painting
 - [Leonardo](https://www.getleonardo.com/) — The best drawing & painting app for Windows
-- [maoschanz/drawing](https://github.com/maoschanz/drawing) — Simple image editor for Linux
 - [MediBang Paint](https://play.google.com/store/apps/details?id=com.medibang.android.paint.tablet) — Google Play
 - [Microsoft Paint](https://support.microsoft.com/en-us/windows/get-microsoft-paint-a6b9578c-ed1c-5b09-0699-4ed8115f9aa9)
 - [mtPaint](https://mtpaint.sourceforge.net/)
@@ -1181,7 +1172,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html)** — Photo editing and organizing
 - ⭐ **[Adobe Lightroom (online)](https://lightroom.adobe.com/)**
 - ⭐ **[Capture One](https://www.captureone.com/en)**
-- ⭐ **[CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW)** — A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
+- ⭐ **[CyberTimon/RapidRAW](https://getrapidraw.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/CyberTimon/RapidRAW) — A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
 - ⭐ **[Darktable](https://www.darktable.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/darktable-org/darktable)
 - ⭐ **[Raw Photo Editor](https://www.on1.com/products/photo-raw/)** — Buy Raw Photo Editing Software Online - ON1
 - ⭐ **[Siril](https://siril.org/)**
@@ -1209,6 +1200,8 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 #### Vector Graphics Editor
 - ⭐ **[Affinity](https://www.affinity.studio/en)** — Professional Creative Software, Free for Everyone
 - ⭐ **[Figma](https://www.figma.com/)**
+- ⭐ **[Graphite](https://graphite.rs/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/GraphiteEditor/Graphite) — Web-based vector graphics editor and design tool
+- ⭐ **[Graphite.rs editor](https://editor.graphite.rs/)**
 - [Adobe Illustrator](https://www.adobe.com/products/illustrator.html)
 - [Boxy SVG Editor](https://boxy-svg.com/)
 - [Calligra Karbon](https://calligra.org/karbon/)
@@ -1219,7 +1212,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Inspirit](https://www.escapemotions.com/products/inspirit/about) — Escape Motions
 - [Mapivi](http://mapivi.sourceforge.net/mapivi.shtml)
 - [Method Draw Vector Editor](https://editor.method.ac/)
-- [MewPurPur/GodSVG · GitHub](https://github.com/MewPurPur/GodSVG)
+- [MewPurPur/GodSVG · GitHub](https://godsvg.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MewPurPur/GodSVG)
 - [ProtoSketch](https://protosketch.io/) — Simple yet powerful graphic design for iPad
 - [Scissor](https://scissor.studio/) — vector design in your browser
 - [SmoothDraw](http://www.smoothdraw.com/)
@@ -1230,7 +1223,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 ### 3D CG
 - ⭐ **[3D Force-Directed Graph](https://vasturiano.github.io/3d-force-graph/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/vasturiano/3d-force-graph)
-- ⭐ **[SPAR3D](https://spar3d.github.io/)**
+- ⭐ **[SPAR3D](https://spar3d.github.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Stability-AI/stable-point-aware-3d)
 - [3D Cell Forge](https://3dcellforge.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/huangserva/3DCellForge)
 - [AvatarSDK MetaPerson](https://metaperson.avatarsdk.com/) — Realistic Avatars for the Metaverse World
 - [Avaturn](https://hub.avaturn.me/login) — Realistic avatar creator
@@ -1240,11 +1233,11 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [IceSL](https://icesl.loria.fr/)
 - [LightWave3D](https://www.lightwave3d.com/)
 - [Meshy AI](https://www.meshy.ai/) — The #1 AI 3D Model Generator for Creators
+- [PIFuHD](https://shunsukesaito.github.io/PIFuHD/)
 - [Polycam](https://poly.cam/) — LiDAR & 3D Scanner for iPhone & Android
 - [Prusa Slicer 2.9.1](https://theprusaslicer.net/) — Download
 - [Simplify3D Software](https://www.simplify3d.com/)
 - [Sloyd](https://www.sloyd.ai/) — Unlimited AI 3D Model Generator: Text and Image to 3D
-- [Stability-AI/stable-point-aware-3d](https://github.com/Stability-AI/stable-point-aware-3d) — SPAR3D · GitHub
 - [StereoCrafter](https://stereocrafter.github.io/) — Diffusion-based Generation of Long and High-fidelity Stereoscopic 3D from Monocular Videos
 - [Tinkercad](https://www.tinkercad.com/)
 - [Trellis 3d](https://trellis3d.net/) — Next-Gen 3D Asset Generation by Trellis 3d
@@ -1272,9 +1265,8 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Cuberta](https://cuberta.com/)
 - [DAZ 3D](https://www.daz3d.com/home)
 - [Doktor3D](https://doktor3d.tumblr.com/)
-- [Dust3D](https://dust3d.org/)
+- [Dust3D](https://dust3d.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/huxingyi/dust3d)
 - [Flare3D](http://flare3d.com/)
-- [huxingyi/dust3d · GitHub](https://github.com/huxingyi/dust3d)
 - [Kinetix](https://www.kinetix.tech/) — Express yourself across virtual worlds
 - [Landscape Design](https://www.landsdesign.com/)
 - [LPub3D](https://trevorsandy.github.io/lpub3d/)
@@ -1324,8 +1316,8 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Character Creator](https://www.reallusion.com/character-creator/) — 3D Character Design Software
 - [F3D](https://f3d-app.github.io/f3d/)
 - [Flamenco](https://flamenco.blender.org/) / [🔗](https://projects.blender.org/studio/flamenco)
-- [google/filament · GitHub](https://github.com/google/filament)
-- [graphdeco-inria/gaussian-splatting · GitHub](https://github.com/graphdeco-inria/gaussian-splatting)
+- [google/filament · GitHub](https://google.github.io/filament/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/filament)
+- [graphdeco-inria/gaussian-splatting · GitHub](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/graphdeco-inria/gaussian-splatting)
 - [Guerilla Render](http://guerillarender.com/) — Animation and VFX production rendering
 - [Hair Farm™](https://www.cyberradiance.com/hairfarm/) — The Ultimate Hair Plug-in for 3ds Max
 - [KeyShot 3D Rendering Software](https://www.keyshot.com/keyshot-studio-trial/)
@@ -1334,7 +1326,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Marmoset Toolbag 4](https://marmoset.co/toolbag/) — 3D Rendering, Texturing & Baking Tools
 - [MoonRay Production Renderer](https://openmoonray.org/)
 - [naver/dust3r · GitHub](https://github.com/naver/dust3r)
-- [NVIDIAGameWorks/Falcor](https://github.com/NVIDIAGameWorks/Falcor)
+- [NVIDIAGameWorks/Falcor](https://developer.nvidia.com/falcor) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIAGameWorks/Falcor)
 - [Octane Render](https://home.otoy.com/render/octane-render/) — OTOY
 - [Pifuhd](https://master-pifuhd-psi1104.endpoint.ainize.ai/) — Ainize.ai
 - [Pixar's RenderMan](https://renderman.pixar.com/)
@@ -1350,6 +1342,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Autodesk Viewer](https://viewer.autodesk.com/)
 - [F3D](https://f3d.app/)
 - [Free online STL viewer](https://www.viewstl.com/)
+- [Lumen](https://lumen-studio-lighting.williamzxng.chatgpt.site/) — Studio Lighting
 - [Lychee, from digital to reality](https://mango3d.io/)
 - [Nokse22/Exhibit](https://github.com/Nokse22/Exhibit) — 3D model viewer for the GNOME desktop powered by f3d
 - [Online 3D Viewer](https://3dviewer.net/)
@@ -1378,7 +1371,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [dragon.computer](https://dragon.computer/)
 - [FrameVR.io](https://framevr.io/)
 - [GEENEE AR](https://geenee.ar/)
-- [mapmapteam/mapmap](https://github.com/mapmapteam/mapmap) — Open source video mapping software
+- [mapmapteam/mapmap](https://mapmapteam.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mapmapteam/mapmap) — Open source video mapping software
 - [Masterpiece Studio](https://masterpiecestudio.com/)
 - [MootUp](https://mootup.com/)
 - [Mozilla Hubs](https://hubs.mozilla.com/)
@@ -1429,7 +1422,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Fusion 360](https://www.autodesk.com/campaigns/fusion-360)
 - [Graphisoft Archicad](https://www.graphisoft.com/en-us/plans-and-products/archicad/) — BIM Software for Architects
 - [GstarCAD 2022](https://www.gstarcad.net/)
-- [Heeks/heekscad](https://github.com/Heeks/heekscad) — Computer-Aided Design application based on OCE
+- [Heeks/heekscad](https://sites.google.com/site/heekscad/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Heeks/heekscad) — Computer-Aided Design application based on OCE
 - [Hypar](https://hypar.io/)
 - [ImplicitCad.org](https://implicitcad.org/)
 - [IntelliCAD](https://intellicadms.com/)
@@ -1445,7 +1438,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Patchwork 3D](https://www.patchwork3d.com/)
 - [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/prusa3d/PrusaSlicer) — Original Prusa 3D printers directly from Josef Prusa
 - [QCAD](https://www.qcad.org/en/) — 2D CAD
-- [RapCAD](https://github.com/GilesBathgate/RapCAD)
+- [RapCAD](https://rapcad.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GilesBathgate/RapCAD)
 - [Revit](https://www.autodesk.com/products/revit/overview?term=1-YEAR&tab=subscription) — Autodesk
 - [Siemens Software](https://plm.sw.siemens.com/en-US/nx/) — NX software
 - [Slic3r](https://slic3r.org/) — Open source 3D printing toolbox
@@ -1512,7 +1505,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Happy Hues](https://www.happyhues.co/)
 - [Hex colors picker](https://hexcolorspicker.com/)
 - [HTML Color Codes](https://www.hexcolortool.com/)
-- [juxtopposed/realtimecolors · GitHub](https://github.com/juxtopposed/realtimecolors)
 - [Khroma](http://khroma.co/) — AI color
 - [LeonardoColor.io](https://leonardocolor.io/#)
 - [Material UI](https://materialui.co/)
@@ -1523,7 +1515,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Pantone.com](https://www.pantone.com/)
 - [Picular](https://picular.co/)
 - [Pigment by ShapeFactory](https://pigment.shapefactory.co/)
-- [Realtime Colors](https://www.realtimecolors.com/)
+- [Realtime Colors](https://www.realtimecolors.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/juxtopposed/realtimecolors)
 - [RGB Color Code](https://rgbcolorcode.com/)
 - [rgb.to](https://rgb.to/)
 - [SchemeColor.com](https://www.schemecolor.com/)
@@ -1539,7 +1531,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Color Picker Tool](https://0to255.com/) — 0to255
 - [ColorZilla](https://www.colorzilla.com/)
 - [Eye Dropper](https://www.eyedropper.org/) — Pick Colors from Any Webpage - Loved by 1M+ Users.
-- [FineFindus/eyedropper · GitHub](https://github.com/FineFindus/eyedropper)
+- [FineFindus/eyedropper · GitHub](https://apps.gnome.org/Eyedropper) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FineFindus/eyedropper)
 - [Image Color Picker](https://www.imagecolorpicker.com/)
 - [Image-Color-Picker](https://image-color-picker.com/)
 - [RGBA Color Picker](https://rgbacolorpicker.com/)
@@ -1554,7 +1546,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Capacity](https://capacity.so/) — Turn that idea you had in mind into a website
 - [Doory](https://doory.art/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shaongitbd/doory) — Design anything. Free.
 - [Dynamo BIM](https://dynamobim.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DynamoDS)
-- [EasternGraphics](https://www.easterngraphics.com/en/)
+- [EasternGraphics](https://www.easterngraphics.com/)
 - [Jitter · Fast and simple motion design tool](https://jitter.video/)
 - [Keyshot](https://www.keyshot.com/) — Product Design-to-Market, Visualization, & DAM
 - [Kittl](https://www.kittl.com/) — Intuitive Design Platform for Creators
@@ -1580,7 +1572,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[JSON Crack](https://jsoncrack.com/)** — Transform your data into interactive graphs
 - ⭐ **[KiCad EDA](https://www.kicad.org/)** — PCB Design
 - ⭐ **[Kroki!](https://kroki.io/)**
-- ⭐ **[Nomnoml](https://www.nomnoml.com/)**
+- ⭐ **[Nomnoml](https://www.nomnoml.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/skanaar/nomnoml)
 - ⭐ **[OmniGraffle](https://www.omnigroup.com/omnigraffle)** — Omni Group
 - ⭐ **[RAPTOR](https://raptor.martincarlisle.com/)** — Flowchart Interpreter
 - ⭐ **[SmartDraw](https://www.smartdraw.com/)**
@@ -1600,23 +1592,22 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [GNOME / Dia · GitLab](https://gitlab.gnome.org/GNOME/dia)
 - [Graphity for Confluence](https://www.graphity.com/)
 - [graphviz / graphviz · GitLab](https://gitlab.com/graphviz/graphviz)
-- [hikerpig/pintora](https://github.com/hikerpig/pintora) — An extensible text-to-diagrams library that works in both browser and node.js
+- [hikerpig/pintora](https://pintorajs.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hikerpig/pintora) — An extensible text-to-diagrams library that works in both browser and node.js
 - [jgraph/drawio-desktop · GitHub](https://github.com/jgraph/drawio-desktop)
 - [joiningdata/lollipops · GitHub](https://github.com/joiningdata/lollipops)
 - [Jollywatt/typst-fletcher](https://github.com/Jollywatt/typst-fletcher) — Typst package for drawing diagrams with arrows, built on top of CeTZ
 - [Lucidchart](https://www.lucidchart.com/pages/) — Intelligent Diagramming
 - [Luna Modeler](https://www.datensen.com/) — A Powerful Database Design Tool
 - [MapChart](https://mapchart.net/)
-- [Mermaid](https://mermaid.js.org/) — Diagramming and charting tool
+- [Mermaid](https://mermaid.js.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mermaid-js/mermaid) — Diagramming and charting tool
 - [Mermaid js](https://mermaid-js.github.io/mermaid/#/)
 - [Mermaid Live Editor](https://mermaid.live/) — Online FlowChart & Diagrams Editor
-- [mermaid-js/mermaid · GitHub](https://github.com/mermaid-js/mermaid)
 - [Mindmap conversion tools](http://convert.clemens-kraus.de/)
 - [NodeXL](https://nodexl.com/)
 - [NodeXL Graph Gallery](https://nodexlgraphgallery.org/Pages/Default.aspx)
 - [Observablehq](https://observablehq.com/) — Collaborative data platform
 - [paperdraw.dev](https://paperdraw.dev/) — System Design Tool & Distributed Systems Simulator
-- [penrose/penrose](https://github.com/penrose/penrose) — Create beautiful diagrams just by typing notation in plain text
+- [penrose/penrose](https://penrose.cs.cmu.edu/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/penrose/penrose) — Create beautiful diagrams just by typing notation in plain text
 - [Plant UML](https://plantuml.com/)
 - [PlantText UML Editor](https://www.planttext.com/)
 - [plantuml](https://sourceforge.net/projects/plantuml/) — SourceForge
@@ -1626,7 +1617,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [SDK / Umbrello · GitLab](https://invent.kde.org/sdk/umbrello)
 - [SeaDve/Delineate](https://github.com/SeaDve/Delineate) — View and edit graphs
 - [SIERRA](https://phantomhelix.com/) — Phantom Helix Intelligence
-- [skanaar/nomnoml](https://github.com/skanaar/nomnoml) — The sassy UML diagram renderer
 - [StackRender](https://www.stackrender.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/stackrender/stackrender) — Database Schema Diagram Editor & SQL Migration Generator
 - [Star Charts](https://starchart.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/caarlos0/starcharts)
 - [StarUML](https://staruml.io/)
@@ -1746,7 +1736,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Canva](https://www.canva.com/)** — Free Design Tool
 - ⭐ **[Gamma](https://gamma.app/)**
 - ⭐ **[Genial.ly](https://genial.ly/)** — platform for interactive animation content
-- ⭐ **[Graphite.rs editor](https://editor.graphite.rs/)**
 - ⭐ **[Linearity](https://www.linearity.io/)** — Revolutionize your marketing design
 - [99designs](https://en.99designs.es/)
 - [Artify](https://www.artify.co/)
@@ -1771,7 +1760,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Homestyler](https://www.homestyler.com/) — 3D Home Design
 - [IMG.LY](https://img.ly/)
 - [Infogram](https://infogram.com/)
-- [JS Paint](https://jspaint.app/#local:62950943fe32f)
+- [JS Paint](https://jspaint.app/#local:62950943fe32f) / [![GitHub](/img/software/apps/github.svg)](https://github.com/1j01/jspaint)
 - [Jungle](https://jungleai.com/) — Create flashcards in seconds, not hours
 - [Knovio](https://www.knovio.com/)
 - [Konty](https://konty.app/) — Sketch your app ideas without stress
@@ -1814,7 +1803,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Gallery Photo Manager
 - ⭐ **[digiKam](https://www.digikam.org/)** / [🔗](https://invent.kde.org/graphics/digikam)
 - ⭐ **[Immich](https://immich.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/immich-app/immich)
-- ⭐ **[Librephotos](https://docs.librephotos.com/)** — Documentation
+- ⭐ **[Librephotos](https://docs.librephotos.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/LibrePhotos/librephotos) — Documentation
 - ⭐ **[PhotoPrism](https://photoprism.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/photoprism/photoprism)
 - ⭐ **[Piwigo](https://piwigo.org/)**
 - ⭐ **[Tonfotos](https://tonfotos.com/)** — intuitive photo and video archive manager and viewer
@@ -1832,13 +1821,11 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Gallery](https://play.google.com/store/apps/details?id=com.threestar.gallery) — Google Play
 - [HTTPhotos](https://us.digicamsoft.com/softhttphotos.html) — DigiCamSoft
 - [IacobIonut01/Gallery](https://github.com/IacobIonut01/Gallery) — Media Gallery app for Android made with Jetpack Compose
-- [IacobIonut01/ReFra](https://github.com/IacobIonut01/ReFra) — Media Gallery app for Android made with Jetpack Compose
+- [IacobIonut01/ReFra](https://iacobionut01.github.io/ReFra/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/IacobIonut01/ReFra) — Media Gallery app for Android made with Jetpack Compose
 - [Imaginario](https://imaginario.mardy.it/)
 - [Inboard](https://inboardapp.com/)
 - [jAlbum](https://jalbum.net/en)
-- [KDE/kphotoalbum](https://github.com/KDE/kphotoalbum) — Photo Album for easy organization of your images
-- [KPhotoAlbum](https://www.kphotoalbum.org/)
-- [LibrePhotos/librephotos · GitHub](https://github.com/LibrePhotos/librephotos)
+- [KPhotoAlbum](https://www.kphotoalbum.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KDE/kphotoalbum)
 - [Linuxmint/pix](https://github.com/linuxmint/pix)
 - [Lumen](https://lumen-photos.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/subhashhhhhh/Lumen) — the private smart gallery for Android
 - [Lychee](https://lychee.electerious.com/) — Self-hosted photo-management
@@ -1919,7 +1906,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [LX-Image-Qt · GitHub](https://github.com/lxqt/lximage-qt)
 - [mihnea-radulescu/imagefanreloaded · GitHub](https://github.com/mihnea-radulescu/imagefanreloaded)
 - [Mirage Image Viewer](https://mirageiv.sourceforge.net/)
-- [netdcy/FlowVision](https://github.com/netdcy/FlowVision) — Waterfall-style image viewer for macOS, offering a smooth and immersive browsing experience.
+- [netdcy/FlowVision](https://flowvision.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/netdcy/FlowVision) — Waterfall-style image viewer for macOS, offering a smooth and immersive browsing experience.
 - [nomacs](https://nomacs.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nomacs/nomacs) — Image Lounge
 - [nsxiv](https://nsxiv.codeberg.page/) — Neo Simple X Image Viewer
 - [nsxiv/nsxiv](https://codeberg.org/nsxiv/nsxiv) — Codeberg.org
@@ -1929,7 +1916,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [PicView](https://picview.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ruben2776/PicView) — Picture viewer for Windows
 - [Pixyway](https://pixyway.com/)
 - [PureRef](https://www.pureref.com/)
-- [Quick-picture-viewer](https://github.com/ModuleArt/quick-picture-viewer)
+- [Quick-picture-viewer](https://moduleart.github.io/quickpictureviewer) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ModuleArt/quick-picture-viewer)
 - [qView](https://interversehq.com/qview/)
 - [qView · GitHub](https://github.com/jurplel/qView)
 - [RadiAnt DICOM Viewer](https://www.radiantviewer.com/)
@@ -2053,7 +2040,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [DLNA](https://www.dlna.org/)
 - [EZCast](https://www.ezcast.com/) — Universal wireless screen mirroring solution
 - [FCast](https://fcast.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/futo-org/fcast)
-- [GitHub](https://github.com/eerimoq/moblin) — eerimoq/moblin: Moblin, a free iOS app for IRL streaming
+- [GitHub](https://moblin.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/eerimoq/moblin) — eerimoq/moblin: Moblin, a free iOS app for IRL streaming
 - [Go2TV](https://go2tv.app/) — Media Casting Made Easy
 - [InstantBits](https://www.webvideocaster.app/home)
 - [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) — First open-source AirPlay receiver implementation for Android with mirroring, video and audio support
@@ -2066,7 +2053,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 ### Media Center
 - ⭐ **[Kodi](https://kodi.tv/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/xbmc/xbmc) — Open Source Home Theater Software
-- [elgatito/plugin.video.elementum · GitHub](https://github.com/elgatito/plugin.video.elementum)
+- [elgatito/plugin.video.elementum · GitHub](https://elementum.surge.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/elgatito/plugin.video.elementum)
 - [Fusion](https://fusionapp.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/qooode/fusion) — Discover, organize, and browse
 - [Jellyfin demo](https://demo.jellyfin.org/stable/web/index.html#!/home.html)
 - [M7](https://apps.movian.eu/) — Media Center
@@ -2083,7 +2070,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Gerbera](https://gerbera.io/)
 - [Kaleidescape](https://www.kaleidescape.com/) — The Ultimate Movie Platform
 - [Kometa Wiki](https://kometa.wiki/en/latest/#what-can-kometa-do) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Kometa-Team/Kometa)
-- [Morzomb/All-jellyfin-media-server · GitHub](https://github.com/Morzomb/All-jellyfin-media-server)
+- [Morzomb/All-jellyfin-media-server · GitHub](https://morzomb.github.io/All-jellyfin-media-server/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Morzomb/All-jellyfin-media-server)
 - [NextPVR](https://www.nextpvr.com/)
 - [PS3 Media Server](https://www.ps3mediaserver.org/)
 - [PS3 Media Server](https://code.google.com/archive/p/ps3mediaserver/) — Google Code Archive
@@ -2146,7 +2133,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [russelltg/wl-screenrec](https://github.com/russelltg/wl-screenrec) — High performance wlroots screen recording, featuring hardware encoding
 - [Screen Studio](https://screen.studio/) — Professional screen recorder for macOS
 - [Screencast-O-Matic](https://screencast-o-matic.com/)
-- [Screenity](https://screenity.io/en/) — The free and privacy-friendly screen recorder
+- [Screenity](https://screenity.io/) — The free and privacy-friendly screen recorder
 - [Screenize](https://syi0808.github.io/screenize/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/syi0808/screenize) — Open Source Screen Recording for macOS
 - [screenpipe](https://screenpi.pe/)
 - [ScreenToGif](https://www.screentogif.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NickeManarin/ScreenToGif)
@@ -2160,8 +2147,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Video Capture](https://www.nchsoftware.com/capture/index.html)
 - [VideoSolo](https://www.videosolo.com/)
 - [Virtualdub.org](https://virtualdub.org/)
-- [vkohaupt/vokoscreenNG](https://github.com/vkohaupt/vokoscreenNG)
-- [Vokoscreen](https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html) — Screencasts for Windows and Linux
+- [Vokoscreen](https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vkohaupt/vokoscreenNG) — Screencasts for Windows and Linux
 - [Xaymar/obs-StreamFX · GitHub](https://github.com/Xaymar/obs-streamfx)
 - [xlmnxp/blue-recorder · GitHub](https://github.com/xlmnxp/blue-recorder)
 - [Xsplit](https://xsplit.com/)
@@ -2170,7 +2156,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - ⭐ **[Genymobile/scrcpy · GitHub](https://github.com/genymobile/scrcpy/)**
 - ⭐ **[spacedesk](https://www.spacedesk.net/)** — Multi Monitor App | Virtual Display Screen
 - [AnyMirror](https://anymirror.imobie.com/)
-- [Guiscrcpy · GItHub](https://github.com/srevinsaju/guiscrcpy)
+- [Guiscrcpy · GItHub](https://guiscrcpy.srev.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/srevinsaju/guiscrcpy)
 - [iPhone Link v5.1.0](https://kelvindaniyar.github.io/iphone-link/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kelvindaniyar/iphone-link) — Your iPhone screen, native on Windows.
 - [LetsView](https://letsview.com/) — Free Wireless Screen Mirroring App
 - [Macro Deck](https://macrodeck.org/)
@@ -2182,7 +2168,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Stengo/DeskPad](https://github.com/Stengo/DeskPad) — A virtual monitor for screen sharing
 - [Tab Display](https://tab-display.enfpdev.com/en)
 - [Touch Portal](https://www.touch-portal.com/) — Remote macro control deck
-- [tranvuongquocdat/SideScreen](https://github.com/tranvuongquocdat/SideScreen)
+- [tranvuongquocdat/SideScreen](https://www.sidescreen.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tranvuongquocdat/SideScreen)
 - [Unified Remote](https://www.unifiedremote.com/) — Remote Control App for your Computer
 - [Vysor.io](https://www.vysor.io/)
 - [Wormhole](https://er.run/) — Browse & Control phone on PC
@@ -2206,21 +2192,20 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Aegisub/Aegisub · GitHub](https://github.com/Aegisub/Aegisub)
 - [Amara](https://amara.org/) — Award-winning Subtitle Editor and Enterprise Offerings
 - [Gaupol Subtitle Editor](https://otsaloma.io/gaupol/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/otsaloma/gaupol)
-- [kitone/subtitleeditor · GitHub](https://github.com/kitone/subtitleeditor)
+- [kitone/subtitleeditor · GitHub](https://subtitleeditor.github.io/subtitleeditor/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kitone/subtitleeditor)
 - [MKVToolNix](https://mkvtoolnix.download/)
-- [Nikse.dk](https://www.nikse.dk/subtitleedit)
+- [Nikse.dk](https://www.nikse.dk/subtitleedit) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SubtitleEdit/subtitleedit)
 - [Overcaption](https://overcaption.com/) — the free offline subtitle studio for Mac and Windows
 - [QNapi](https://qnapi.github.io/)
 - [SubRip](https://sourceforge.net/projects/subrip/)
 - [Substital](https://substital.com/)
 - [SubtitleBee](https://subtitlebee.com/) — 95% Accurate AI generated Subtitles
 - [SubtitleComposer · GitHub](https://github.com/maxrd2/subtitlecomposer)
-- [SubtitleEdit/subtitleedit · GitHub](https://github.com/SubtitleEdit/subtitleedit)
 - [Zubtitle](https://zubtitle.com/) — Add Subtitles to Videos & Edit Videos Online
 
 #### Subtitles Generator
 - [abb128/LiveCaptions · GitHub](https://github.com/abb128/LiveCaptions)
-- [absadiki/subsai](https://github.com/absadiki/subsai) — 🎞️ Subtitles generation tool (Web-UI + CLI + Python package) powered by OpenAI's Whisper and its variants 🎞️
+- [absadiki/subsai](https://absadiki.github.io/subsai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/absadiki/subsai) — 🎞️ Subtitles generation tool (Web-UI + CLI + Python package) powered by OpenAI's Whisper and its variants 🎞️
 - [AnyDub](https://anydub.pro/) — Real-time Translation for Any Video & Live Meeting
 - [Danily07/Translumo](https://github.com/Danily07/Translumo) — Advanced real-time screen translator
 - [FreeSubtitles.ai](https://freesubtitles.ai/)
@@ -2252,7 +2237,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Wax](https://www.debugmode.com/wax/) — Debugmode
 
 ### Video Client
-- ⭐ **[Alex313031/quark-player](https://github.com/Alex313031/quark-player)** — An Electron based Web Video Services Player, supporting Netflix, Youtube, Twitch, Floatplane, Hulu and More!
+- ⭐ **[Alex313031/quark-player](https://thorium.rocks/quark-player/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Alex313031/quark-player) — An Electron based Web Video Services Player, supporting Netflix, Youtube, Twitch, Floatplane, Hulu and More!
 - ⭐ **[Grayjay](https://grayjay.app/)** / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.futo.org/videostreaming/grayjay) — Follow Creators, Not Platforms
 - [AbleMusic](https://uditkarode.github.io/able/)
 - [Atlas for Windows](https://atlas.hls.lol/)
@@ -2269,7 +2254,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [pystardust/ani-cli](https://github.com/pystardust/ani-cli) — A cli tool to browse and play anime
 - [pystardust/ytfzf · GitHub](https://github.com/pystardust/ytfzf)
 - [ReVanced](https://revancedapp.netlify.app/)
-- [revanced/revanced-manager · GitHub](https://github.com/revanced/revanced-manager)
 - [RiMusic](https://rimusic.xyz/)
 - [SkyTube](https://skytube-app.com/)
 - [SkyTubeTeam/SkyTube](https://github.com/SkyTubeTeam/SkyTube) — Copylefted libre / open source YouTube player for Android
@@ -2279,14 +2263,13 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [uYou+ · GitHub](https://github.com/qnblackcat/uYouPlus)
 - [vfsfitvnm/ViMusic · GitHub](https://github.com/vfsfitvnm/ViMusic)
 - [WiiFin](https://wiifin.zipna.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fabienmillet/WiiFin)
-- [Zenda-Cross/vega-app · GitHub](https://github.com/Zenda-Cross/vega-app)
+- [Zenda-Cross/vega-app · GitHub](https://vega-app.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Zenda-Cross/vega-app)
 
 #### IPTV Player
 - ⭐ **[FORMULER](https://www.formuler.tv/mytvonline-plus)** — MYTVOnline+ IPTV Player
 - ⭐ **[Fredolx/open-tv](https://github.com/fredolx/open-tv)** — Ultra-fast, simple and powerful cross-platform IPTV app
 - ⭐ **[IPTV Expert](https://www.iptv-smarters-expert.app/)** — The Ultimate IPTV Player Experience
 - ⭐ **[IPTV Extreme Playlists Portal](https://iptvextreme.eu/)**
-- ⭐ **[IPTVnator · GitHub](https://github.com/4gray/iptvnator)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/4gray/iptvnator)
 - ⭐ **[linuxmint/hypnotix](https://github.com/linuxmint/hypnotix)** — An M3U IPTV Player
 - ⭐ **[Televizo](https://televizo.net/)**
 - ⭐ **[TiviMate IPTV Player](https://tivimate.com/)**
@@ -2320,7 +2303,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [M3U IPTV](https://m3u-ip.tv/)
 - [MediathekViewWeb](https://mediathekviewweb.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mediathekview/mediathekviewweb)
 - [Megacubo](https://megacubo.tv/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/EdenwareApps/Megacubo) — Watch live TV over Internet
-- [mfat/tvhplayer](https://github.com/mfat/tvhplayer) — Desktop client for Tvheadend. Watch and record live TV on your PC.
+- [mfat/tvhplayer](https://mfat.github.io/tvhplayer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mfat/tvhplayer) — Desktop client for Tvheadend. Watch and record live TV on your PC.
 - [movistartv](https://sourceforge.net/projects/movistartv/) — Sourceforge
 - [Multiviewer.TV](https://mv.iptvx.info/) — Simple Monitoring Solution
 - [MXPlayer](https://apps.mxplayer.in/)
@@ -2378,7 +2361,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [ahloiscreamo/keroro-search](https://github.com/ahloiscreamo/keroro-search) — Terminal-first YouTube client built with bash, fzf, yt-dlp, and mpv — search, browse, and stream with inline thumbnail previews.
 - [Metrolist](https://metrolist.meowery.eu/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MetrolistGroup/Metrolist) — YouTube Music Client
 - [NewPipe](https://newpipe.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TeamNewPipe/NewPipe/) — a free YouTube client
-- [nonbili/NouTube](https://github.com/nonbili/NouTube) — YouTube and YouTube Music in a single app. No ads, plays in the background.
+- [nonbili/NouTube](https://oss.nonbili.jp/noutube/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nonbili/NouTube) — YouTube and YouTube Music in a single app. No ads, plays in the background.
 - [PipePipe](https://pipepipe.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/InfinityLoop1308/PipePipe) — An open-source Android app to let you browse YouTube, NicoNico and BiliBili freely
 - [PlasmaTube](https://apps.kde.org/plasmatube/) / [🔗](https://invent.kde.org/multimedia/plasmatube)
 - [Purehi/wetube_flutter](https://github.com/Purehi/wetube_flutter) — The lightweight YouTube experience client
@@ -2386,7 +2369,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Schmiddi on Mobile / Pipeline · GitLab](https://gitlab.com/schmiddi-on-mobile/pipeline)
 - [SmartTube](https://smarttubeapp.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/yuliskov/SmartTube)
 - [SongTube](https://songtube.github.io/)
-- [sozercan/kaset](https://github.com/sozercan/kaset) — 📻 The missing YouTube Music macOS app
+- [sozercan/kaset](https://sozercan.github.io/kaset/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sozercan/kaset) — 📻 The missing YouTube Music macOS app
 - [TizenTube](https://tizentube.6513006.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/reisxd/TizenTube) — Ad-free experience on your Samsung TV
 - [Tubefeeder/Pipeline · GitHub](https://github.com/Tubefeeder/Pipeline)
 - [VueTubeApp/VueTube · GitHub](https://github.com/VueTubeApp/VueTube)
@@ -2394,13 +2377,13 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [YMusic.io](https://ymusic.io/)
 - [YouTube Vanced](https://vancedapp.com/)
 - [YTLitePlus](https://ytliteplus.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/YTLitePlus/YTLitePlus) — Supercharge Your YouTube Experience
-- [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) — A Desktop App for YouTube Music
+- [ytmdesktop/ytmdesktop](https://ytmdesktop.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ytmdesktop/ytmdesktop) — A Desktop App for YouTube Music
 - [YTVanced/VancedManager · GitHub](https://web.archive.org/web/20220314023807/https://github.com/YTVanced/VancedManager)
 
 ### Video Editor
 - ⭐ **[Concat](https://concatenate.pages.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/jub0t/Concat) — the free, open-source video editor
 - ⭐ **[DaVinci Resolve 16](https://www.blackmagicdesign.com/products/davinciresolve)** — BlackMagicDesign
-- ⭐ **[Kdenlive](https://kdenlive.org/)** — Video editing freedom
+- ⭐ **[Kdenlive](https://kdenlive.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/KDE/kdenlive) — Video editing freedom
 - ⭐ **[Olive Video Editor](https://www.olivevideoeditor.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/olive-editor/olive)
 - ⭐ **[Shotcut](https://www.shotcut.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/mltframework/shotcut)
 - ⭐ **[Wondershare Filmora](https://filmora.wondershare.com/)**
@@ -2422,10 +2405,11 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Descript](https://www.descript.com/) — Edit Videos & Podcasts Like a Doc
 - [devhyper/open-video-editor · GitHub](https://github.com/devhyper/open-video-editor)
 - [Director Suite](https://www.cyberlink.com/products/director-suite/features_en_US.html) — Cyberlink
-- [edenaion/EZ-CorridorKey](https://github.com/edenaion/EZ-CorridorKey) — Perfect Green Screen Keys made EZ!
+- [edenaion/EZ-CorridorKey](https://ezcorridorkey.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/edenaion/EZ-CorridorKey) — Perfect Green Screen Keys made EZ!
 - [Editroom](https://robbietilton.com/editroom) / [![GitHub](/img/software/apps/github.svg)](https://github.com/robbietilton/Editroom) — Fast and powerful video editing for Mac
 - [EDIUS](https://www.edius.net/)
 - [Event-Horizon-desktop-environment/Nova-Canvas-Studio](https://github.com/Event-Horizon-desktop-environment/Nova-Canvas-Studio) — A new Video Editor with a Pro UX and Demon Speed
+- [fifonik/FFMetrics](https://github.com/fifonik/FFMetrics) — Visualizes Video Quality Metrics (PSNR, SSIM & VMAF) calculated by ffmpeg.exe
 - [FilmCraft](https://getartcraft.com/apps/filmcraft) / [![GitHub](/img/software/apps/github.svg)](https://github.com/storytold/filmcraft) — Professional video editing, rebuilt from scratch.
 - [Final Cut Pro](https://www.apple.com/final-cut-pro/) — Apple
 - [Flowblade](https://jliljebl.github.io/flowblade/)
@@ -2438,7 +2422,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [jliljebl/flowblade](https://github.com/jliljebl/flowblade) — Video Editor for Linux
 - [Kamua](https://kamua.com/)
 - [Kapwing](https://www.kapwing.com/)
-- [KDE/kdenlive · GitHub](https://github.com/KDE/kdenlive)
 - [KineMaster](https://www.kinemaster.com/)
 - [Klap](https://klap.app/) — Turn videos into viral shorts
 - [Komodo Technologies](https://komododecks.com/) — Screencasting with ease
@@ -2447,6 +2430,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Lumiera](https://lumiera.org/)
 - [MAGIX Video deluxe](https://www.magix.com/es/video/video-deluxe)
 - [Mastershot](https://mastershot.app/) — Create amazing videos with our online video editor
+- [mbunkus/mkvtoolnix](https://codeberg.org/mbunkus/mkvtoolnix) — Codeberg
 - [mean00/avidemux2 · GitHub](https://github.com/mean00/avidemux2)
 - [Media Composer](https://www.avid.com/media-composer) — Avid
 - [Media.io](https://www.media.io/)
@@ -2502,19 +2486,18 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Video Library Manager
 - ⭐ **[EMDB](https://www.emdb.eu/)** — Eric's Movie Database
 - ⭐ **[Porn-vault · GitLab](https://gitlab.com/porn-vault/porn-vault)**
-- ⭐ **[Stash](https://github.com/stashapp/stash)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/stashapp/stash) — Organizer video
+- ⭐ **[Stash](https://stashapp.cc/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/stashapp/stash) — Organizer video
 - ⭐ **[Tonkatsu Box](https://hacan359.github.io/tonkatsu_box/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/hacan359/tonkatsu_box) — Organize Games, Movies, TV Shows & Anime Collections
 - ⭐ **[VideoHub App](https://videohubapp.com/en/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/whyboris/Video-Hub-App)
 - [All My Movies](https://www.bolidesoft.com/allmymovies.html)
 - [Coollector Movie Database](https://www.coollector.com/)
 - [eXtreme Movie Manager](http://www.binaryworks.it/extrememoviemanager/index.aspx)
 - [Filmotech](http://www.filmotech.info/)
-- [fupdec/mediaChips · GitHub](https://github.com/fupdec/mediachips)
 - [GCstar, personal collections manager](https://gitlab.com/GCstar/GCstar)
 - [Hydrus network](https://hydrusnetwork.github.io/hydrus/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hydrusnetwork/hydrus)
 - [Kino](https://kino.ai/) — The new home for video editors
 - [MeD's Movie Manager](http://xmm.sourceforge.net/)
-- [MediaChips](https://mediachips.app/)
+- [MediaChips](https://mediachips.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fupdec/mediachips)
 - [Movienizer](https://www.movienizer.com/)
 - [Numento 2](https://www.numento.com/en/index.html)
 - [Peach · Your private video library](https://peach.video/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/peach-mitao/peach)
@@ -2526,7 +2509,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 ### Video Player
 - ⭐ **[LordKnish/StreamGrid](https://github.com/LordKnish/StreamGrid)** — Your Streams, Your Layout, Your Way. StreamGrid lets you customize multi-stream layouts with drag-and-drop ease. Perfect for streamers, esports, and multi-angle viewing. Cross-platform support for Windows, macOS, and Linux.
 - ⭐ **[mpv.io](https://mpv.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/mpv-player/mpv)
-- ⭐ **[VideoLAN](https://www.videolan.org/)** / [🔗](https://code.videolan.org/videolan/vlc)
+- ⭐ **[VideoLAN](https://www.videolan.org/)** / [🔗](https://code.videolan.org/videolan/vlc), [![GitHub](/img/software/apps/github.svg)](https://github.com/videolan/vlc)
 - [Baka MPlayer](https://u8sand.github.io/Baka-MPlayer/)
 - [Cinegy Multiviewer](https://www.cinegy.com/products/cinegy-multiviewer/)
 - [DivX files](https://www.divx.com/) — Free video software to play, convert and cast video
@@ -2539,7 +2522,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Infuse 7](https://firecore.com/infuse) — Firecore
 - [Kaffeine Player](https://apps.kde.org/kaffeine/)
 - [KMPlayer](https://www.kmplayer.com/home)
-- [marlboro-advance/mpvEx · GitHub](https://github.com/marlboro-advance/mpvEx)
+- [marlboro-advance/mpvEx · GitHub](https://mpvex.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marlboro-advance/mpvEx)
 - [Material Player](https://play.google.com/store/apps/details?id=com.akira.material) — Apps on Google Play
 - [MBVP](https://mbvp.app/) — Multi-Browser Video Player
 - [MPC-BE](https://sourceforge.net/projects/mpcbe/)
@@ -2563,8 +2546,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Streamlink · GitHub](https://github.com/streamlink/streamlink)
 - [Submarine Player](https://submarineplayer.com/) — Generate and translate subtitles for any video
 - [Tiledmedia Multiview Streaming](https://www.tiledmedia.com/tiledmedia_multiview/) — Tiledmedia
-- [tsl0922/ImPlay · GitHub](https://github.com/tsl0922/ImPlay)
-- [videolan/vlc · GitHub](https://github.com/videolan/vlc)
+- [tsl0922/ImPlay · GitHub](https://tsl0922.github.io/ImPlay/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tsl0922/ImPlay)
 - [VideoPlayer](https://sharkiller.dev/videoplayer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sharkiller/Reproductor-MPD-M3U8) — The Ultimate IPTV, MPD & M3U8 Player for Chrome & Firefox
 - [Videos](https://wiki.gnome.org/Apps/Videos) — GNOME Wiki!
 - [Vidi](https://www.vidiplayer.com/) — Modern Mac Video Player with Pro Audio Suite
@@ -2579,4 +2561,4 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [DPlayer](https://dplayer.js.org/)
 - [mifi/editly · GitHub](https://github.com/mifi/editly)
 - [Pion.ly](https://pion.ly/)
-- [Zulko/moviepy · GitHub](https://github.com/Zulko/moviepy)
+- [Zulko/moviepy · GitHub](https://zulko.github.io/moviepy/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Zulko/moviepy)

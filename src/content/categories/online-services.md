@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5784
+**Total Bookmarks:** 5777
 
 
 ## Biography
@@ -16,8 +16,10 @@ description: Search engines, web directories, software directories, corporations
 - [FameChain](https://www.famechain.com/)
 - [Historia y biografía](https://historia-biografia.com/)
 - [Notable Biographies](https://www.notablebiographies.com/)
+- [On This Day](https://www.onthisday.com/)
 - [Oxford National Biography](https://www.oxforddnb.com/)
 - [s9](https://www.s9.com/) — Biographies
+- [Takemeback.to](https://takemeback.to/)
 - [Web of Stories](https://www.webofstories.com/)
 
 ### Famous Bio
@@ -41,10 +43,6 @@ description: Search engines, web directories, software directories, corporations
 - [Who2](https://www.who2.com/)
 - [Wiki Bio Worth](https://wikibioworth.com/)
 - [WikiFame](https://www.wikifame.org/)
-
-### On This Day
-- [On This Day](https://www.onthisday.com/)
-- [Takemeback.to](https://takemeback.to/)
 
 ## Competitions
 - [Challonge](https://challonge.com/) — Tournament Brackets - Single & Double Elimination, Round Robin, Swiss, Group Stage
@@ -86,7 +84,7 @@ description: Search engines, web directories, software directories, corporations
 - [Royal Ultra Race](https://www.royalmarathon.com/)
 - [Salomon Ultra Pirineu](https://ultrapirineu.com/)
 - [Save The Date](https://www.skylinescotland.com/) — Skyline Scotland 2025
-- [Scenic Trail](https://scenictrail.ch/en/)
+- [Scenic Trail](https://www.scenictrail.ch/)
 - [Skyrunner World Series](https://www.skyrunnerworldseries.com/)
 - [Spartan Race](https://www.spartan.com/) — Obstacle Course Race | Find Your Next Challenge
 - [The 28th Annual Sri Chinmoy Self-Transcendence 3100 Mile Race](https://3100.srichinmoyraces.org/) — 3100 Mile Race
@@ -124,7 +122,7 @@ description: Search engines, web directories, software directories, corporations
 ## Data
 
 ### Data Statistics
-- [AntV](https://antv.vision/en) — Liven Data Lively
+- [AntV](https://antv.vision/) — Liven Data Lively
 - [Barriblog](https://www.barriblog.com/)
 - [Business of Apps](https://www.businessofapps.com/)
 - [contentprophet](https://contentprophet.com/)
@@ -207,6 +205,9 @@ description: Search engines, web directories, software directories, corporations
 - [Wine & Cheese Map](http://www.wineandcheesemap.com/)
 
 ### Hardware Db
+- ⭐ **[DB Cost (server)](https://www.dbcost.com/)**
+- [BSD Hardware Database](https://bsd-hardware.info/)
+- [Linux Hardware Database](https://linux-hardware.org/)
 - [UIUC Airfoil Data Site](https://m-selig.ae.illinois.edu/ads/coord_database.html)
 
 #### Automobile Db
@@ -231,11 +232,6 @@ description: Search engines, web directories, software directories, corporations
 - [Teolida](https://www.teoalida.com/cardatabase/) — The most updated car database
 - [TractorData](https://www.tractordata.com/)
 - [Ultimate Specs Vehicle](https://www.ultimatespecs.com/)
-
-#### Computer Hardware Db
-- ⭐ **[DB Cost (server)](https://www.dbcost.com/)**
-- [BSD Hardware Database](https://bsd-hardware.info/)
-- [Linux Hardware Database](https://linux-hardware.org/)
 
 #### User Manual Db
 - [¿Manual perdido? Descarga el manual que estás buscando.](https://www.manual.pa/)
@@ -321,15 +317,15 @@ description: Search engines, web directories, software directories, corporations
 - [Web Browsers](https://alternativeto.net/category/browsers/) — AlternativeTo
 
 #### Awesome List
-- [521xueweihan/HelloGitHub · GitHub](https://github.com/521xueweihan/HelloGitHub)
+- [521xueweihan/HelloGitHub · GitHub](https://hellogithub.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/521xueweihan/HelloGitHub)
 - [738/awesome-url-shortener · GitHub](https://github.com/738/awesome-url-shortener)
 - [abhisheknaiidu/awesome-github-profile-readme · GitHub](https://github.com/abhisheknaiidu/awesome-github-profile-readme)
-- [AboutRSS/ALL-about-RSS · GitHub](https://github.com/AboutRSS/ALL-about-RSS)
+- [AboutRSS/ALL-about-RSS · GitHub](https://rss.tips/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AboutRSS/ALL-about-RSS)
 - [ad-si/awesome-music-production · GitHub](https://github.com/ad-si/awesome-music-production)
 - [agarrharr/awesome-cli-apps · GitHub](https://github.com/agarrharr/awesome-cli-apps)
 - [akullpp/awesome-java · GitHub](https://github.com/akullpp/awesome-java)
 - [alebcay/awesome-shell · GitHub](https://github.com/alebcay/awesome-shell)
-- [anvaka/npmrank · GitHub](https://github.com/anvaka/npmrank)
+- [anvaka/npmrank · GitHub](https://anvaka.github.io/npmrank/online/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anvaka/npmrank)
 - [ashishps1/awesome-low-level-design · GitHub](https://github.com/ashishps1/awesome-low-level-design)
 - [ashishps1/awesome-system-design-resources · GitHub](https://github.com/ashishps1/awesome-system-design-resources)
 - [Awesome Blender](https://awesome-blender.netlify.app/)
@@ -340,7 +336,6 @@ description: Search engines, web directories, software directories, corporations
 - [awesome-blender](https://github.com/agmmnn/awesome-blender)
 - [awesome-flutter · GitHub](https://github.com/Solido/awesome-flutter)
 - [awesome-generative-ai · GitHub](https://github.com/filipecalegario/awesome-generative-ai)
-- [Awesome-Go · GitHub](https://github.com/avelino/awesome-go)
 - [awesome-python-applications](https://github.com/mahmoud/awesome-python-applications)
 - [awesome-react-components · GitHub](https://github.com/brillout/awesome-react-components)
 - [awesome-selfhosted/awesome-selfhosted · GitHub](https://github.com/awesome-selfhosted/awesome-selfhosted)
@@ -375,7 +370,7 @@ description: Search engines, web directories, software directories, corporations
 - [Free for developers](https://free-for.dev/#/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ripienaar/free-for-dev)
 - [Frontend-feeds](https://github.com/impressivewebs/frontend-feeds) — RSS feed · GitHub
 - [Furthir/awesome-useful-projects · GitHub](https://github.com/Furthir/awesome-useful-projects)
-- [fynks/debrid-services-comparison](https://github.com/fynks/debrid-services-comparison) — Compare leading debrid / multi-hoster services for pricing, host coverage, policies & tools.
+- [fynks/debrid-services-comparison](https://debridcompare.pages.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fynks/debrid-services-comparison) — Compare leading debrid / multi-hoster services for pricing, host coverage, policies & tools.
 - [GameNetworkingResources · GitHub](https://github.com/ThusWroteNomad/GameNetworkingResources)
 - [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) — awesome game security
 - [goabstract/Awesome-Design-Tools · GitHub](https://github.com/goabstract/Awesome-Design-Tools)
@@ -449,7 +444,7 @@ description: Search engines, web directories, software directories, corporations
 - [toplap/awesome-livecoding](https://github.com/toplap/awesome-livecoding) — All things livecoding
 - [Track Awesome List](https://www.trackawesomelist.com/)
 - [trimstray/the-book-of-secret-knowledge · GitHub](https://github.com/trimstray/the-book-of-secret-knowledge)
-- [tycrek/degoogle](https://github.com/tycrek/degoogle) — A huge list of alternatives to Google products
+- [tycrek/degoogle](https://tycrek.github.io/degoogle/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tycrek/degoogle) — A huge list of alternatives to Google products
 - [vinta/awesome-python · GitHub](https://github.com/vinta/awesome-python)
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — A collection of DESIGN.md files inspired by popular brand design systems
 - [vsouza/awesome-ios · GitHub](https://github.com/vsouza/awesome-ios)
@@ -471,7 +466,6 @@ description: Search engines, web directories, software directories, corporations
 - [Drewski2423/DrewLive](https://github.com/Drewski2423/DrewLive) — ⭐️ High Quality IPTV with Over 7000 Live Channels - Sports, Movies, Anime, and More! 🚀
 - [evoactivity/PlutoIPTV](https://github.com/evoactivity/PlutoIPTV) — Grab EPG & M3U from Pluto.tv
 - [Free-TV/IPTV](https://github.com/Free-TV/IPTV) — M3U Playlist for free TV channels
-- [GitHub](https://github.com/LaQuay/TDTChannels) — LaQuay/TDTChannels: Listado de Canales de TV (TDT) en abierto, 100% legal, 100% gratuito // Spanish TV Channels, 100% legal, 100% free
 - [Guovin/iptv-api · GitHub](https://github.com/Guovin/iptv-api?tab=readme-ov-file#%E7%89%B9%E7%82%B9)
 - [hayatiptv/iptv](https://github.com/hayatiptv/iptv) — Canli izle live TV Collection of 1000+ publicly available IPTV channels from all over the world
 - [ibert](https://m3u.ibert.me/) — iptv-sources
@@ -482,7 +476,6 @@ description: Search engines, web directories, software directories, corporations
 - [IPTV m3u Playlists for Swiss Providers](https://iptv-ch.github.io/)
 - [IPTV Playlists](https://rentry.co/IPTV-Playlists) — rentry.co
 - [iptv-org/awesome-iptv](https://github.com/iptv-org/awesome-iptv) — A curated list of resources related to IPTV
-- [iptv-org/iptv · GitHub](https://github.com/iptv-org/iptv)
 - [IPTVEditor](https://iptveditor.com/) — The most advanced M3U and EPG editor for your playlists
 - [IPTVSenpai](https://iptvsenpai.com/)
 - [joevess/IPTV · GitHub](https://github.com/joevess/IPTV)
@@ -740,7 +733,7 @@ description: Search engines, web directories, software directories, corporations
 
 ##### Pokemons Db
 - [dataDex](https://datadex.talzz.com/)
-- [Dev-Aditya-More/PokeVerse](https://github.com/Dev-Aditya-More/PokeVerse) — Made with ❤️ for Pokémon fans. Pokéverse is my tribute to the world of Pokemons. Now on Google Play Store⚡
+- [Dev-Aditya-More/PokeVerse](https://dexverse.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Dev-Aditya-More/PokeVerse) — Made with ❤️ for Pokémon fans. Pokéverse is my tribute to the world of Pokemons. Now on Google Play Store⚡
 - [Pokemon](https://www.smogon.com/dex/champions/pokemon/) — Champions | Smogon Strategy Pokedex
 - [Pokémon Database](https://pokemondb.net/)
 - [Pokepedia](https://thepokepedia.com/)
@@ -896,6 +889,9 @@ description: Search engines, web directories, software directories, corporations
 - [SecondHandSongs](https://secondhandsongs.com/)
 - [SpotifyArt](https://spotify-art.vercel.app/)
 - [TheAudioDB.com](https://www.theaudiodb.com/)
+- [Ultrastar Database](https://usdb.eu/home)
+- [UltraStar España](https://ultrastar-es.org/es/canciones) — Descargar canciones
+- [USDB](https://usdb.animux.de/)
 - [VGMdb](https://vgmdb.net/)
 - [Video Game Music Downloads](https://downloads.khinsider.com/) — Free MP3 OST downloads - Game Soundtracks for download
 - [Vocaloid Database](https://vocadb.net/)
@@ -914,11 +910,6 @@ description: Search engines, web directories, software directories, corporations
 - [SongLyrics](https://www.songlyrics.com/)
 - [Transcript.LOL](https://transcript.lol/) — Summary, Topics, & Ask Questions
 - [Versefy by Jakub Stęplowski](https://versefy.app/)
-
-##### UltraStar Db
-- [Ultrastar Database](https://usdb.eu/home)
-- [UltraStar España](https://ultrastar-es.org/es/canciones) — Descargar canciones
-- [USDB](https://usdb.animux.de/)
 
 ### OpenData
 - [AEMET OpenData](https://opendata.aemet.es/centrodedescargas/inicio)
@@ -1115,7 +1106,7 @@ description: Search engines, web directories, software directories, corporations
 - [EZTV Torrent](https://eztv-torrent.pro/)
 - [FOSS Torrents](https://fosstorrents.com/)
 - [GamesTorrent](https://www.gamestorrents.fm/)
-- [GloDLS.to](https://www.gtdb.to/home.php)
+- [GloDLS.to](https://www.gtdb.to/)
 - [GranTorrent](https://grantorrent.net/)
 - [Hon3yHD](https://hon3yhd.net/)
 - [iDope](https://idope.se/)
@@ -1275,16 +1266,14 @@ description: Search engines, web directories, software directories, corporations
 - [Exploit Database](https://www.exploit-db.com/) — Exploits for Penetration Testers, Researchers, and Ethical Hackers
 - [FelloBoiYuuka/ToxicDatabase](https://github.com/FelloBoiYuuka/ToxicDatabase) — Just another malware database.
 - [LJ9859/Malware-Database](https://github.com/LJ9859/Malware-Database) — Malware Database that I put malware into. NOT RESPONSIBLE FOR DAMAGES!
-- [MalwareDB](https://malwaredb.net/)
-- [malwaredb/malwaredb-rs](https://github.com/malwaredb/malwaredb-rs) — MalwareDB: bookkeeping for malware, goodware, and unknown files with relationship discovery
+- [MalwareDB](https://malwaredb.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/malwaredb/malwaredb-rs)
 - [paranormalactivity22/Malware-DB](https://github.com/paranormalactivity22/Malware-DB) — This repository contains a live malwares for analysis. Password: Infected
 - [Pyran1/MalwareDatabase](https://github.com/Pyran1/MalwareDatabase) — Malware samples for analysis, researchers, anti-virus and system protection testing (1600+ Malware-samples!).
 - [Pyran1/RAT-Collection](https://github.com/Pyran1/RAT-Collection) — Remote Access Trojan collection.(260+ RAT-Builders!)
 - [ShuilongwxZoey/MyMalwareDatabase](https://github.com/ShuilongwxZoey/MyMalwareDatabase) — All of my gdi malwares (with source codes) are here. I made them ONLY for educational and entertainment purposes. I'm NOT responsible for any damages by using my gdi malware.
 - [System32Booster/MalwareDatabase](https://github.com/System32Booster/MalwareDatabase)
 - [theZoo aka Malware DB](https://thezoo.morirt.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ytisf/theZoo)
-- [VirusSign](https://www.virussign.com/)
-- [VirusSign/malware-samples](https://github.com/VirusSign/malware-samples) — Live malware samples and database, daily update.
+- [VirusSign](https://www.virussign.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/VirusSign/malware-samples)
 - [Yedboy33k/MalwareDatabase](https://github.com/Yedboy33k/MalwareDatabase) — This is my Malware Database, for educational purposes only !!
 
 #### Operating Systems Db
@@ -1634,6 +1623,7 @@ description: Search engines, web directories, software directories, corporations
 
 ##### Plugin Marketplace
 - ⭐ **[Obsidian Plugin Stats](https://www.obsidianstats.com/)**
+- [Food4Rhino](https://www.food4rhino.com/en)
 - [Haskell Hoogle](https://hoogle.haskell.org/)
 - [jQuery Script](https://www.jqueryscript.net/)
 - [Obsidian Plugins](https://obsidian.md/plugins) — Obsidian.md
@@ -2007,6 +1997,7 @@ description: Search engines, web directories, software directories, corporations
 - [Canny Link](https://www.cannylink.com/)
 - [Cipinet Web Directory](https://www.cipinet.com/)
 - [Connexions](https://www.connexions.org/)
+- [David & Cecilia Taylor's Web Pages](https://www.satsignal.eu/)
 - [DeeMX Web Directory](http://www.deemx.com/)
 - [Directory-Free](https://www.directory-free.com/)
 - [Directoryworld](https://www.directoryworld.net/)
@@ -2059,6 +2050,7 @@ description: Search engines, web directories, software directories, corporations
 - [Vlib.org](http://www.vlib.org/)
 - [W3 Catalog Web Directory](https://www.w3catalog.com/)
 - [Web Directory at R-TT](http://directory.r-tt.com/)
+- [WHALE.to](http://www.whale.to/)
 - [Wotaku](https://wotaku.wiki/)
 
 ##### DMOZ
@@ -2069,10 +2061,6 @@ description: Search engines, web directories, software directories, corporations
 - [DMOZ RDF](https://archive.org/details/dmoz-rdf-20150327)
 - [DMOZ-odp](https://www.dmoz-odp.org/)
 - [iDOMZ.org](https://idmoz.org/)
-
-##### Personal Web Directory
-- [David & Cecilia Taylor's Web Pages](https://www.satsignal.eu/)
-- [WHALE.to](http://www.whale.to/)
 
 ### World Db
 - [DB cultural heritage](https://ich.unesco.org/en/dive)
@@ -2097,7 +2085,7 @@ description: Search engines, web directories, software directories, corporations
 - [Reportlinker](https://www.reportlinker.com/)
 - [Sec Database](https://research.secdatabase.com/CIK/320193/Company-Name) — Research
 - [SecDatabase](https://www.secdatabase.com/)
-- [SimilarTech](https://www.similartech.com/)
+- [SimilarTech](https://similartech.com/)
 - [Spoke](https://www.spoke.com/)
 - [WIPO&nbsp;Global Brand Database](https://www3.wipo.int/branddb/en)
 - [WIPO&nbsp;Madrid Monitor](https://www3.wipo.int/madrid/monitor/en)
@@ -2240,12 +2228,17 @@ description: Search engines, web directories, software directories, corporations
 ##### Celebs Db
 - [Alchetron*](https://alchetron.com/)
 - [AncientFaces](https://www.ancientfaces.com/)
+- [Beliefnet](https://www.beliefnet.com/celebrity-faith-database.aspx) — Celebrity Faith Database
 - [Celebrity Height Database](http://heightdb.com/)
+- [Celebrity Heights](https://www.celebheights.com/)
 - [Celebrity XYZ](https://celebrityxyz.com/)
 - [Celebs Life reel](https://celebslifereel.com/)
+- [CelebsAges](https://www.celebsages.com/)
 - [CelebsCouples](https://www.celebscouples.com/)
 - [Ecstatictrend](https://ecstatictrend.com/)
 - [Famous People*](https://www.thefamouspeople.com/)
+- [Foroalturas](https://www.foroalturas.com/)
+- [HowOld.co](https://www.howold.co/)
 - [IdolCelebs](https://idolcelebs.org/)
 - [Info Famous Pople](https://infofamouspeople.com/)
 - [Model Fact](https://modelfact.com/)
@@ -2263,15 +2256,6 @@ description: Search engines, web directories, software directories, corporations
 - [StarMap](https://starmap.com/) — celebs home
 - [Velvetropes](https://www.velvetropes.com/) — celebs homes
 
-###### Celebs Age
-- [Beliefnet](https://www.beliefnet.com/celebrity-faith-database.aspx) — Celebrity Faith Database
-- [CelebsAges](https://www.celebsages.com/)
-- [HowOld.co](https://www.howold.co/)
-
-###### Celebs Height
-- [Celebrity Heights](https://www.celebheights.com/)
-- [Foroalturas](https://www.foroalturas.com/)
-
 ##### Names Db
 - [BabyNamesDirect](https://www.babynamesdirect.com/)
 - [INE](https://ine.es/widgets/nombApell/nombApell.shtml) — Apellidos y Nombres
@@ -2283,12 +2267,8 @@ description: Search engines, web directories, software directories, corporations
 - [Nickfinder.com](https://nickfinder.com/)
 - [Nómbrame](https://www.nombra.me/)
 
-##### Phone Numbers Db
-- [No más 900](http://nomas900.info/)
-- [No más 900](https://www.nomas900.org/) — Teléfonos equivalentes 901, 902 - NoMas900.org
-
 ##### Search People
-- ⭐ **[sherlock-project/sherlock · GitHub](https://github.com/sherlock-project/sherlock)**
+- ⭐ **[sherlock-project/sherlock · GitHub](https://sherlockproject.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/sherlock-project/sherlock)
 - [192.com](https://www.192.com/)
 - [Bigbookname](https://bigbookname.com/)
 - [CheckPeople](https://checkpeople.com/)
@@ -2301,6 +2281,8 @@ description: Search engines, web directories, software directories, corporations
 - [How Many of Me](http://howmanyofme.com/)
 - [Instantcheckmate](https://www.instantcheckmate.com/)
 - [Intelius](https://www.intelius.com/) — People Search, Reverse Phone Lookup, Reverse Address Lookup
+- [No más 900](http://nomas900.info/)
+- [No más 900](https://www.nomas900.org/) — Teléfonos equivalentes 901, 902 - NoMas900.org
 - [Notable Names Database](https://www.nndb.com/)
 - [PeekYou](https://www.peekyou.com/)
 - [PeopleFinder](https://www.peoplefinder.com/)
@@ -2516,24 +2498,22 @@ description: Search engines, web directories, software directories, corporations
 - [ZDoom Wiki](https://zdoom.org/wiki/Main_Page)
 
 #### Documentation Wiki
-- ⭐ **[Dendron Wiki](https://wiki.dendron.so/)**
-- ⭐ **[Flowershow](https://flowershow.app/)** — Markdown to website in seconds
-- ⭐ **[Obsidian Developer Documentation](https://docs.obsidian.md/Home)**
+- ⭐ **[Astro Docs](https://docs.astro.build/en/getting-started/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/withastro/docs)
+- ⭐ **[Dendron Wiki](https://wiki.dendron.so/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/dendronhq/dendron-site)
+- ⭐ **[Obsidian Developer Documentation](https://docs.obsidian.md/Home)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/obsidianmd/obsidian-api)
 - ⭐ **[Owen Young](https://demo-wiki.owenyoung.com/)** — Demo PKM
 - [Ace documentation](https://docs.vantage-design.com/ace/)
-- [An Otter Wiki](https://otterwiki.com/)
+- [An Otter Wiki](https://otterwiki.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/redimp/otterwiki)
 - [Anki Manual](https://docs.ankiweb.net/)
 - [APL Wiki](https://aplwiki.com/)
 - [Archcraft Wiki](https://wiki.archcraft.io/docs/intro)
 - [Archiveteam](https://wiki.archiveteam.org/)
 - [Archiveteam wiki](https://wiki.archiveteam.org/index.php/Main_Page)
-- [Archivy Doc](https://archivy.github.io/)
+- [Archivy Doc](https://archivy.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/archivy/archivy/)
 - [ArchWiki](https://wiki.archlinux.org/)
 - [Arduino Documentation](https://docs.arduino.cc/)
-- [Astro Docs](https://docs.astro.build/en/getting-started/)
 - [Audacity Wiki](https://wiki.audacityteam.org/wiki/Audacity_Wiki_Home_Page)
 - [Bash Hackers Wiki](https://wiki.bash-hackers.org/)
-- [Blueprint.am](https://www.blueprint.am/) — AI Hardware Design Tool
 - [CachyOS Wiki](https://wiki.cachyos.org/)
 - [calamares/calamares Wiki · GitHub](https://github.com/calamares/calamares/wiki/)
 - [capo.js](https://rviscomi.github.io/capo.js/) — get your ﹤𝚑𝚎𝚊𝚍﹥ in order
@@ -2547,7 +2527,7 @@ description: Search engines, web directories, software directories, corporations
 - [digiKam Manual](https://docs.digikam.org/en/index.html)
 - [Digital Garden Docs](https://dg-docs.ole.dev/)
 - [Docker Documentation](https://docs.docker.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/docker/docs)
-- [Docpress](https://docpress.github.io/) — GitHub
+- [Docpress](https://docpress.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/docpress/docpress) — GitHub
 - [Documentation](https://developer.chrome.com/docs/) — Chrome Developers
 - [Docusaurus Site Showcase](https://docusaurus.io/showcase) — Docusaurus
 - [DocuWiki](https://docuwiki.net/index.php?title=Main_Page)
@@ -2583,7 +2563,7 @@ description: Search engines, web directories, software directories, corporations
 - [GNOME Wiki!](https://wiki.gnome.org/)
 - [HaskellWiki](https://wiki.haskell.org/Haskell)
 - [HexDocs](https://hexdocs.pm/)
-- [Hugo Theme Bootstrap](https://hbs.razonyang.com/) — HBS
+- [Hugo Theme Bootstrap](https://hbs.razonyang.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/razonyang/hugo-theme-bootstrap) — HBS
 - [HUGO theme techdoc](https://thingsym.github.io/hugo-theme-techdoc/)
 - [Hyprland Wiki](https://wiki.hyprland.org/)
 - [IndieWeb](https://indieweb.org/IndieWeb)
@@ -2605,16 +2585,16 @@ description: Search engines, web directories, software directories, corporations
 - [Manjaro Wiki](https://wiki.manjaro.org/index.php/Main_Page)
 - [Mastodon Documentation](https://docs.joinmastodon.org/)
 - [Mayan EDMS](https://docs.mayan-edms.com/)
-- [mdBook Documentation](https://rust-lang.github.io/mdBook/)
+- [mdBook Documentation](https://rust-lang.github.io/mdBook/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rust-lang/mdBook)
 - [Microsoft Learn](https://learn.microsoft.com/en-us/)
 - [Microsoft Learn](https://learn.microsoft.com/en-us/docs/) — Technical documentation
 - [Microsoft Reference Source](https://referencesource.microsoft.com/)
 - [MicrosoftDocs/windowsserverdocs · GitHub](https://github.com/MicrosoftDocs/windowsserverdocs)
 - [Midjourney Documentation](https://midjourney.gitbook.io/docs/)
-- [Mindstone](https://mindstone.tuancao.me/) — Tuancao
+- [Mindstone](https://mindstone.tuancao.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TuanManhCao/digital-garden) — Tuancao
 - [Minimal Documentation](https://minimal.guide/home)
 - [Mintlify](https://www.mintlify.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mintlify) — The Knowledge Platform Built for Agents
-- [MkDocs Material](https://squidfunk.github.io/mkdocs-material/)
+- [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/squidfunk/mkdocs-material)
 - [Mkdocs Obsidian Wiki](https://obsidian-publisher.netlify.app/)
 - [MozillaWiki](https://wiki.mozilla.org/Main_Page)
 - [MyWikis](https://www.mywikis.com/) — MediaWiki hosting
@@ -2625,7 +2605,7 @@ description: Search engines, web directories, software directories, corporations
 - [obi-sync Wiki · GitHub](https://github.com/acheong08/obi-sync/wiki)
 - [Obsidian Help](https://help.obsidian.md/)
 - [Obsidian Webpage HTML Export Docs](https://docs.obsidianweb.net/)
-- [obsidianmd/obsidian-docs · GitHub](https://github.com/obsidianmd/obsidian-docs)
+- [obsidianmd/obsidian-docs · GitHub](https://obsidian.md/help) / [![GitHub](/img/software/apps/github.svg)](https://github.com/obsidianmd/obsidian-docs)
 - [OMA Wiki](https://wiki.openmandriva.org/en/home)
 - [OpenAI API](https://platform.openai.com/docs/introduction) — Introduction
 - [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
@@ -2942,7 +2922,9 @@ description: Search engines, web directories, software directories, corporations
 - [XOXO Fest](https://xoxofest.com/)
 
 ### Game Events
+- [Canarias Game Show](https://www.canariasgameshow.com/)
 - [CSGO.net](https://csgo.net/)
+- [DreamHack](https://dreamhack.com/)
 - [Gamergy](http://www.gamergy.es/)
 - [gamescom 2020](https://www.gamescom.global/)
 - [HLTV.org](https://www.hltv.org/)
@@ -2952,10 +2934,6 @@ description: Search engines, web directories, software directories, corporations
 - [The Game Awards](https://thegameawards.com/)
 - [TLP Tenerife](https://tlp-tenerife.com/)
 - [Video Game Conventions](https://videogamecons.com/)
-
-### LAN Party
-- [Canarias Game Show](https://www.canariasgameshow.com/)
-- [DreamHack](https://dreamhack.com/)
 
 ### Meetup Conference
 - [Berlin Hack & Tell](https://berlinhackandtell.rocks/)
@@ -3380,7 +3358,7 @@ description: Search engines, web directories, software directories, corporations
 - [MusixHub](https://www.musixhub.com/)
 - [Myspace songs](https://myspace.com/discover/songs)
 - [Napster](https://us.napster.com/) — Music for every angle
-- [Napster](https://www.napster.com/us/) — The Music Service for Music Fans
+- [Napster](https://www.napster.com/) — The Music Service for Music Fans
 - [NCS (NoCopyrightSounds)](https://ncs.io/)
 - [NetEase Cloud Music](https://music.163.com/)
 - [No Copyright Music Studio](https://www.nocopyrightmusic.studio/)
@@ -3422,9 +3400,11 @@ description: Search engines, web directories, software directories, corporations
 - [Loopcloud](https://www.loopcloud.com/cloud)
 - [MotionElements](https://www.motionelements.com/)
 - [Mr Stems](https://www.mrstems.xyz/) — Descubre nuestras pistas multitracks en alta calidad y lleva tus remixes al siguiente nivel
+- [muki.io](https://muki.io/)
 - [Myinstants](https://www.myinstants.com/index/es/)
 - [Pixabay](https://pixabay.com/sound-effects/) — Sound Effects
 - [Save The Sounds](http://savethesounds.info/)
+- [Sound Test](https://sndtst.com/)
 - [SounSnap](https://www.soundsnap.com/)
 - [ZapSplat](https://www.zapsplat.com/)
 
@@ -3455,10 +3435,6 @@ description: Search engines, web directories, software directories, corporations
 - [Sounds For Sleep](https://sounds4sleep.com/)
 - [VirtOcean](https://virtocean.com/)
 - [Work at Dunder Mifflin](https://workatdundermifflin.com/)
-
-###### Sound Player
-- [muki.io](https://muki.io/)
-- [Sound Test](https://sndtst.com/)
 
 #### Music Recognizer
 - [ACRCloud](https://www.acrcloud.com/)
@@ -3506,7 +3482,7 @@ description: Search engines, web directories, software directories, corporations
 - [Podnova](http://podnova.com/)
 - [reel2bits](https://reel2bits.org/)
 - [RSS.com](https://rss.com/) — Podcasting Made Easy
-- [SendToPod](https://sendtopod.com/)
+- [SendToPod](https://www.sendtopod.com/)
 - [Simplecast](https://www.simplecast.com/)
 - [Snipd](https://www.snipd.com/) — Unlock the Knowledge in Podcasts
 - [Stitcher](https://www.stitcher.com/)
@@ -3570,7 +3546,7 @@ description: Search engines, web directories, software directories, corporations
 - [Radio Disney](https://radio.disney.com/)
 - [Radio Garden](https://radio.garden/visit/santa-cruz-de-tenerife/BAybPmHT)
 - [radio.net](https://www.radio.net/)
-- [RCA](https://www.rca.com/us_en)
+- [RCA](https://www.rca.com/)
 - [Rekt FM](https://rekt.network/?station=rekt)
 - [SHOUTcast radios](http://directory.shoutcast.com/)
 - [SiriusXM](https://www.siriusxm.com/) — Everything You Want to Hear Lives Here
@@ -3625,7 +3601,7 @@ description: Search engines, web directories, software directories, corporations
 - [Free3D](https://free3d.com/)
 - [Pinshape](https://pinshape.com/)
 - [Sculpteo](https://www.sculpteo.com/en/)
-- [SoftFever/OrcaSlicer · GitHub](https://github.com/SoftFever/OrcaSlicer)
+- [SoftFever/OrcaSlicer · GitHub](https://www.orcaslicer.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SoftFever/OrcaSlicer)
 - [supermerill/SuperSlicer · GitHub](https://github.com/supermerill/SuperSlicer)
 - [Thingiverse](https://www.thingiverse.com/)
 - [yeggi](https://www.yeggi.com/)
@@ -3685,7 +3661,6 @@ description: Search engines, web directories, software directories, corporations
 - [Envato Elements](https://elements.envato.com/)
 - [EUIPO](https://euipo.europa.eu/eSearch) — eSearch
 - [FGDesigners](https://www.fgdesigners.com/)
-- [Food4Rhino](https://www.food4rhino.com/en)
 - [FOUR Editors](https://foureditors.com/) — Video Editing Assets
 - [Freebie Supply](https://freebiesupply.com/)
 - [Freebiesbug](https://freebiesbug.com/)
@@ -3735,7 +3710,7 @@ description: Search engines, web directories, software directories, corporations
 - [Vecteezy](https://www.vecteezy.com/)
 - [WeGraphics](https://we.graphics/)
 - [Wepik](https://wepik.com/) — Free Graphic Design Editor & Online Templates
-- [Xetera/placewaifu · GitHub](https://github.com/Xetera/placewaifu)
+- [Xetera/placewaifu · GitHub](https://placewaifu.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Xetera/placewaifu)
 - [YouWorkForThem](https://www.youworkforthem.com/)
 
 ##### Background Patterns
@@ -3990,7 +3965,7 @@ description: Search engines, web directories, software directories, corporations
 - [Librestock Photos](https://librestock.com/)
 - [LifeOfPix](https://www.lifeofpix.com/)
 - [Lummi](https://www.lummi.ai/) — Free AI Stock Images, Illustrations & 3D
-- [Masterfile](https://www.masterfile.com/)
+- [Masterfile](https://masterfile.com/)
 - [Megapixl](https://www.megapixl.com/)
 - [Nappy](https://nappy.co/)
 - [New Old Stock](https://nos.twnsnd.co/page/144)
@@ -4299,8 +4274,8 @@ description: Search engines, web directories, software directories, corporations
 - [Bazel](https://bazel.build/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bazelbuild/bazel)
 - [Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor) — .NET
 - [Buck2](https://buck2.build/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/meta/buck2) — Buck2 build system website
-- [casey/just](https://github.com/casey/just) — 🤖 Just a command runner
-- [Cicada-Software/cicada · GitHub](https://github.com/Cicada-Software/cicada)
+- [casey/just](https://just.systems/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/casey/just) — 🤖 Just a command runner
+- [Cicada-Software/cicada · GitHub](https://cicada.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Cicada-Software/cicada)
 - [Gradio](https://gradio.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gradio-app/gradio)
 - [peter-evans/repository-dispatch · GitHub](https://github.com/peter-evans/repository-dispatch)
 - [Pulumi](https://www.pulumi.com/) — Universal Infrastructure as Code
@@ -4339,7 +4314,7 @@ description: Search engines, web directories, software directories, corporations
 - [GitHub Spec Kit](https://github.github.com/spec-kit/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/github/spec-kit) — Spec Kit Documentation
 - [gulp.js](https://gulpjs.com/)
 - [HTML Cheat Sheet](https://htmlcheatsheet.com/)
-- [HTML5 Boilerplate](https://html5boilerplate.com/)
+- [HTML5 Boilerplate](https://html5boilerplate.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/h5bp/html5-boilerplate)
 - [Infinite Scroll](https://infinite-scroll.com/)
 - [Lipsum.com](https://lipsum.com/)
 - [LoremIpsum.io](https://loremipsum.io/)
@@ -4369,21 +4344,21 @@ description: Search engines, web directories, software directories, corporations
 - [DavidAnson/markdownlint · GitHub](https://github.com/DavidAnson/markdownlint)
 - [ESLint](https://eslint.org/) — JavaScript Linter
 - [Knip](https://knip.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/webpro-nl/knip)
-- [PyCQA/pylint · GitHub](https://github.com/PyCQA/pylint)
+- [PyCQA/pylint · GitHub](https://pylint.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/PyCQA/pylint)
 - [RuboCop](https://rubocop.org/)
 - [Ruff](https://docs.astral.sh/ruff/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/astral-sh/ruff)
-- [Rust-clippy · GitHub](https://github.com/rust-lang/rust-clippy)
+- [Rust-clippy · GitHub](https://clippy.rust-lang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rust-lang/rust-clippy)
 - [xojs/xo](https://github.com/xojs/xo) — JavaScript/TypeScript linter
 
 ##### Dev Environment
 - [Amplify Studio](https://sandbox.amplifyapp.com/getting-started)
-- [backstage/backstage · GitHub](https://github.com/backstage/backstage)
+- [backstage/backstage · GitHub](https://backstage.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/backstage/backstage)
 - [Cacher.io](https://www.cacher.io/)
 - [Clockwork](https://underground.works/clockwork/) — Underworks
 - [codi.link](https://codi.link/) — HTML, CSS, JavaScript Live Editor Playground
 - [Dev.java](https://dev.java/)
 - [Envoyer.io](https://envoyer.io/)
-- [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) — Open Source Feature Flagging and Remote Config Service
+- [Flagsmith/flagsmith](https://www.flagsmith.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Flagsmith/flagsmith) — Open Source Feature Flagging and Remote Config Service
 - [GitHub Codespaces](https://github.com/features/codespaces)
 - [GitHub web editor](https://github.dev/github/dev)
 - [Gitpod.io](https://www.gitpod.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gitpod-io/gitpod)
@@ -4392,7 +4367,7 @@ description: Search engines, web directories, software directories, corporations
 - [ScriptPad](https://scriptpad.dev/)
 - [Tinkerwell](https://tinkerwell.app/)
 - [Visual Studio Code](https://vscode.dev/) — Web dev
-- [workbenchdev/Workbench · GitHub](https://github.com/workbenchdev/Workbench)
+- [workbenchdev/Workbench · GitHub](https://apps.gnome.org/Workbench/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/workbenchdev/Workbench)
 
 ##### Hacking Platform
 - [CryptoHack](https://cryptohack.org/)
@@ -4558,7 +4533,7 @@ description: Search engines, web directories, software directories, corporations
 - [Open Source Guides](https://opensource.guide/)
 - [Primer Design System](https://primer.style/)
 - [Restyled.io](https://restyled.io/)
-- [ThirtyDegreesRay/OpenHub · GitHub](https://github.com/ThirtyDegreesRay/OpenHub)
+- [ThirtyDegreesRay/OpenHub · GitHub](https://thirtydegreesray.github.io/OpenHub/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ThirtyDegreesRay/OpenHub)
 
 #### Doc Platform
 - ⭐ **[Scribd](https://www.scribd.com/)**
@@ -4890,7 +4865,7 @@ description: Search engines, web directories, software directories, corporations
 
 #### Video Streaming
 - [Kanopy](https://www.kanopy.com/en) — Stream Classic Cinema, Indie Film and Top Documentaries
-- [VTubers.TV](https://www.vtubers.tv/) — The Future of VTubing
+- [VTubers.TV](https://vtubers.tv/) — The Future of VTubing
 
 ##### Anime Streaming
 - ⭐ **[Crunchyroll](https://www.crunchyroll.com/)** — Watch Popular Anime & Read Manga Online
@@ -5080,7 +5055,7 @@ description: Search engines, web directories, software directories, corporations
 - [Tele Gratis HD](https://www.telegratishd.com/) — Television por internet - TV Gratis HD
 - [Teleonline](https://teleonline.org/) — Ver televisión en directo
 - [TheTVApp.to](https://thetvapp.to/) — Watch Live Sports, Shows, News
-- [Tu plataforma de TV y Radio](https://www.tdtchannels.com/)
+- [Tu plataforma de TV y Radio](https://www.tdtchannels.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LaQuay/TDTChannels)
 - [viendotele.cl](https://www.viendotele.cl/) — Canales de televisión chilena y mundial
 - [Watch TV](https://www.watchtvnow.co.uk/)
 - [WatchIPTV](https://watchiptv.xyz/) — Free IPTV streams from across the world
@@ -5193,7 +5168,7 @@ description: Search engines, web directories, software directories, corporations
 - [Caracol Play](https://play.caracoltv.com/)
 - [DAZN](https://www.dazn.com/es-ES/home)
 - [DIRECTV](https://www.directv.com/)
-- [discovery+](https://www.discoveryplus.com/es)
+- [discovery+](https://www.discoveryplus.com/)
 - [Disney Hotstar](https://www.hotstar.com/in)
 - [Disney+](https://www.disneyplus.com/en-es)
 - [Disneynow](https://disneynow.com/)
@@ -5375,7 +5350,7 @@ description: Search engines, web directories, software directories, corporations
 - [Sohu TV](https://tv.sohu.com/)
 - [Space Showcase](https://videos.space.com/)
 - [SpacePub](https://spacepub.space/)
-- [Stardeos](https://stardeos.com/en)
+- [Stardeos](https://stardeos.com/)
 - [Superocho](https://superocho.org/)
 - [Tgd.kr](https://tgd.kr/)
 - [Trilulilu](https://trilulilu.ro/)
@@ -5384,7 +5359,7 @@ description: Search engines, web directories, software directories, corporations
 - [Ubeat.tv](https://ubeat.tv/)
 - [UGETube](https://ugetube.com/)
 - [Utreon](https://utreon.com/)
-- [Veoh](https://www.veoh.com/)
+- [Veoh](https://veoh.com/)
 - [Veto.social](https://www.veto.social/)
 - [vid.tf](https://vid.tf/)
 - [Videa.hu](https://videa.hu/)
@@ -5500,6 +5475,9 @@ description: Search engines, web directories, software directories, corporations
 - [Verify with SMS](https://uk.verifywithsms.com/)
 
 ### Online App
+- [AddToAny](https://www.addtoany.com/)
+- [Now Now Now](https://nownownow.com/)
+- [PinPlz](https://pinplz.com/) — Save your favorite links
 
 #### Activism & Petitions
 - [Action Network](https://actionnetwork.org/)
@@ -5689,11 +5667,6 @@ description: Search engines, web directories, software directories, corporations
 - [Soundplate Clicks](https://click.soundplate.com/)
 - [ToneDen](https://www.toneden.io/)
 - [Urlgeni app](https://app.urlgeni.us/)
-
-#### Utilities & Misc
-- [AddToAny](https://www.addtoany.com/)
-- [Now Now Now](https://nownownow.com/)
-- [PinPlz](https://pinplz.com/) — Save your favorite links
 
 #### Wallets & Fintech
 - [Alipay](https://www.alipay.com/)
@@ -5898,7 +5871,7 @@ description: Search engines, web directories, software directories, corporations
 - [Cloudflare Radar](https://radar.cloudflare.com/)
 - [CodePunch Solutions](https://codepunch.com/)
 - [data.world](https://data.world/)
-- [GoogleChrome/lighthouse · GitHub](https://github.com/GoogleChrome/lighthouse)
+- [GoogleChrome/lighthouse · GitHub](https://developer.chrome.com/docs/lighthouse/overview) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GoogleChrome/lighthouse)
 - [GoogleChrome/lighthouse-ci · GitHub](https://github.com/GoogleChrome/lighthouse-ci)
 - [GoogleChrome/web-vitals-extension · GitHub](https://github.com/GoogleChrome/web-vitals-extension)
 - [Internet Live Stats](https://www.internetlivestats.com/)
@@ -6002,6 +5975,8 @@ description: Search engines, web directories, software directories, corporations
 - ⭐ **[TasteDive](https://tastedive.com/)** — Recommends music, movies, TV shows, books, games, people, places, brands and podcasts
 - [Angie's List](https://www.angieslist.com/)
 - [lib.reviews](https://lib.reviews/) — Welcome!
+- [Metacritic](https://www.metacritic.com/)
+- [rate.house](https://rate.house/) — Media database
 - [Trustpilot](https://www.trustpilot.com/)
 
 #### Book Review
@@ -6043,10 +6018,6 @@ description: Search engines, web directories, software directories, corporations
 - [Acclaimed Video Games](https://www.acclaimedvideogames.com/)
 - [Games2k19](https://games2k19.com/)
 - [OpenCritic](https://opencritic.com/)
-
-#### Media Reviews
-- [Metacritic](https://www.metacritic.com/)
-- [rate.house](https://rate.house/) — Media database
 
 #### Movie Review
 - [Cinafilm](https://www.cinafilm.com/)
@@ -6347,7 +6318,7 @@ description: Search engines, web directories, software directories, corporations
 - [Searx instances](https://searx.space/)
 - [Searx Party](https://searx.party/)
 - [searx skyn3t](https://search.skyn3t.in/)
-- [searxng/searxng · GitHub](https://github.com/searxng/searxng)
+- [searxng/searxng · GitHub](https://docs.searxng.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/searxng/searxng)
 - [Whoogle Search](https://search.garudalinux.org/)
 
 ### Sogou

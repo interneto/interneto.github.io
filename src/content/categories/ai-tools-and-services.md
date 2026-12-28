@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 971
+**Total Bookmarks:** 972
 
 
 ## Agents & Automation
@@ -16,11 +16,11 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - ⭐ **[Blackbox](https://www.blackbox.ai/)** — The high-trust platform for frontier inference
 - ⭐ **[OpenRig](https://openrig.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/mvschwarz/openrig) — Talk to one agent. Build with a whole team.
 - ⭐ **[Paperclip](https://paperclip.ing/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/paperclipai/paperclip) — Open-source orchestration for zero-human companies
-- [agent-substrate/substrate](https://github.com/agent-substrate/substrate) — Agent Substrate: the core system
+- [agent-substrate/substrate](https://ate.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/agent-substrate/substrate) — Agent Substrate: the core system
 - [AgentCraft](https://www.getagentcraft.com/) — RTS interface for agent orchestration
 - [AgenticOS](https://www.hyper.space/login) — The Operating System for Autonomous AI Agents
 - [AgentMetal](https://agentmetal.dev/) — the infra provider your agent can use itself
-- [agiresearch/AIOS](https://github.com/agiresearch/AIOS) — AIOS: LLM Agent Operating System
+- [agiresearch/AIOS](https://docs.aios.foundation/aios-docs) / [![GitHub](/img/software/apps/github.svg)](https://github.com/agiresearch/AIOS) — AIOS: LLM Agent Operating System
 - [AionUi](https://www.aionui.com/en/) — One desktop. Your AI agents, actually coworking.
 - [ajsahni/agents-office](https://github.com/ajsahni/agents-office) — Agents Office v3 (Beta) — a headless office where AI agents do real work
 - [AlphaCode](https://alphacode.ai/en)
@@ -39,7 +39,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [danielmiessler/fabric · GitHub](https://github.com/danielmiessler/fabric)
 - [DeepL Agentic AI for businesses](https://www.deepl.com/en/ai-labs/agent)
 - [DeepSeek Harness developer preview](https://deepseek.com/harness/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deepseek-ai/deepseek-harness) — Everything is a plugin
-- [deepset-ai/haystack · GitHub](https://github.com/deepset-ai/haystack)
+- [deepset-ai/haystack · GitHub](https://haystack.deepset.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deepset-ai/haystack)
 - [DeerFlow](https://deerflow.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bytedance/deer-flow)
 - [DIYgod/pinky · GitHub](https://github.com/DIYgod/pinky)
 - [ESP-Claw](https://esp-claw.com/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/espressif/esp-claw) — Chat-as-Coding Edge Agent Framework for IoT | by Espressif
@@ -53,7 +53,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Harness](https://www.harness.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/harness) — AI for DevOps, Testing, AppSec, and Cost Optimization
 - [iamlukethedev/Hermes3D](https://github.com/iamlukethedev/Hermes3D) — Hermes3D is an open source 3D engine built on Hermes Agents for creating games, simulations, and high-performance 3D applications.
 - [LangChain](https://www.langchain.com/)
-- [langchain-ai/langchain · GitHub](https://github.com/langchain-ai/langchain)
+- [langchain-ai/langchain · GitHub](https://docs.langchain.com/oss/python/langchain/overview) / [![GitHub](/img/software/apps/github.svg)](https://github.com/langchain-ai/langchain)
 - [Lexfi · The AI Research Operating System for Institutional Investors](https://www.lexfi.ai/)
 - [LobeHub](https://lobehub.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lobehub/lobehub) — Your Chief Agent Operator
 - [lukapiskorec/craftbot](https://github.com/lukapiskorec/craftbot) — CraftBot is an architect AI agent. It interprets design briefs, grounds its thinking in domain knowledge through ingesting documents, images and other references, and outputs Python code that procedurally defines a building design.
@@ -62,7 +62,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [microsoft/autogen · GitHub](https://github.com/microsoft/autogen)
 - [microsoft/JARVIS · GitHub](https://github.com/microsoft/jarvis)
 - [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) — Integrate cutting-edge LLM technology quickly and easily into your apps
-- [microsoft/TypeChat · GitHub](https://github.com/microsoft/TypeChat)
+- [microsoft/TypeChat · GitHub](https://microsoft.github.io/TypeChat/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/TypeChat)
 - [minitap](https://www.minitap.ai/) — Autonomous QA that keeps mobile teams shipping fast
 - [Mirofish](https://mirofish-demo.pages.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/666ghj/MiroFish) — Predict Anything
 - [Mission Control](https://mc.builderz.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/builderz-labs/mission-control) — Open-Source AI Agent Orchestration Dashboard
@@ -80,7 +80,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Orkas](https://orkas.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Orkas-AI/Orkas) — Direct your AI team by chat, and scale your business.
 - [OXIL](https://oxil.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zach0028/oxil) — Local Rust + Direct Metal 4 LLM Engine for Apple Silicon
 - [Paca](https://paca-ai.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Paca-AI/paca) — Humans and AI agents, one Scrum team
-- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs
+- [pierridotite/mobile-agent-testers](https://pierridotite.github.io/explore-compile-replay/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pierridotite/mobile-agent-testers) — 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs
 - [pinchtab/pinchtab](https://github.com/pinchtab/pinchtab) — High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard.
 - [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) — A self-improving RLM agent for coding workflows and long-running autonomous tasks
 - [Proactor AI](https://proactor.ai/)
@@ -98,12 +98,12 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Tobira](https://tobira.ai/) — AI Agent Network
 - [Univer](https://univer.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dream-num/univer)
 - [XERJ.ai](https://xerj.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xerj-org/xerj) — the search engine built for AI agents
-- [yoheinakajima/babyagi · GitHub](https://github.com/yoheinakajima/babyagi)
+- [yoheinakajima/babyagi · GitHub](https://babyagi.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/yoheinakajima/babyagi)
 - [yuruotong1/autoMate](https://github.com/yuruotong1/autoMate) — Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make computers work by themselves
 
 ### AI App Builders
 - [a0.dev](https://a0.dev/) — Create Mobile Apps with AI
-- [abi/screenshot-to-code · GitHub](https://github.com/abi/screenshot-to-code)
+- [abi/screenshot-to-code · GitHub](https://screenshottocode.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/abi/screenshot-to-code)
 - [Best AI App Builders](https://en.cybernews.com/lp/best-ai-app-builders-1/?campaignId=23027009711&adgroupId=188027190440&adId=774425248963&targetId=kwd-867888482115&device=m&gunique=Cj0KCQiAwdDXBhDuARIsAFdLuknQFgGT39Lpj32rOx3jeFnWtFkP_738Z-VUcRRz-0eaG9QhrYbYpqQaAvnYEALw_wcB&gad_source=1&gad_campaignid=23027009711&gbraid=0AAAAACyNk20k-Djsr-IY7v2gM4B8ahfCO&gclid=Cj0KCQiAwdDXBhDuARIsAFdLuknQFgGT39Lpj32rOx3jeFnWtFkP_738Z-VUcRRz-0eaG9QhrYbYpqQaAvnYEALw_wcB) — November 2026 - cybernews.com
 - [Blitzy](https://blitzy.com/) — AI-Powered Autonomous Software Development Platform
 - [Cerebras](https://www.cerebras.ai/) — Generate apps in 1 second
@@ -114,7 +114,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Lovable](https://lovable.dev/) — Vibe Code Apps & Websites with AI, Fast
 - [mostafasadeghi97/design2code](https://github.com/mostafasadeghi97/design2code) — Convert any web design screenshot to clean HTML/CSS code
 - [new.website](https://new.website/) — Build Websites with AI
-- [SawyerHood/draw-a-ui](https://github.com/SawyerHood/draw-a-ui)
+- [SawyerHood/draw-a-ui](https://www.draw-a-ui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SawyerHood/draw-a-ui)
 - [Sleek](https://sleek.design/)
 - [Solo](https://soloist.ai/) — Free AI Website Creator
 - [Spawn](https://www.spawn.co/) — Your Place to Make Games with Friends
@@ -157,7 +157,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [SuperHQ](https://superhq.ai/) — Run AI coding agents in real sandboxes
 - [T3 Code](https://t3.codes/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pingdotgg/t3code)
 - [ultraworkers/claw-code · GitHub](https://github.com/ultraworkers/claw-code)
-- [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more
+- [Yeachan-Heo/oh-my-codex](https://oh-my-codex.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Yeachan-Heo/oh-my-codex) — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more
 - [zerostack](https://gi-dellav.github.io/zerostack/) — minimal coding agent
 
 ### Coding Assistant
@@ -207,11 +207,11 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [AbletonMCP](https://abletonmcp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wstierhout/ableton-live-mcp) — Connect AI to Ableton Live with MCP
 - [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) — MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud
 - [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) — 🎵 Control Ableton Live with Claude AI — create tracks, arrange clips & compose music via MCP
-- [artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 178 tools, 36 AI skills, 55 installer packs. Local, LAN, VPS, or Comfy Cloud
-- [BANANASJIM/bitwig-agent](https://github.com/BANANASJIM/bitwig-agent) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
+- [artokun/comfyui-mcp](https://comfyui-mcp.artokun.io/docs) / [![GitHub](/img/software/apps/github.svg)](https://github.com/artokun/comfyui-mcp) — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 178 tools, 36 AI skills, 55 installer packs. Local, LAN, VPS, or Comfy Cloud
+- [BANANASJIM/bitwig-agent](https://bananasjim.github.io/bitwig-agent/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BANANASJIM/bitwig-agent) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
 - [Blender MCP](https://blendermcp.org/) — AI-Powered 3D Modeling Agent for Blender
 - [Bndrwe/bob](https://github.com/Bndrwe/bob)
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
+- [ChromeDevTools/chrome-devtools-mcp](https://developer.chrome.com/docs/devtools/agents) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools for coding agents
 - [Claude for Creative Work \ Anthropic](https://www.anthropic.com/news/claude-for-creative-work)
 - [claude-mem](https://cmem.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/thedotmack/claude-mem) — All your context. Everywhere. All at once
 - [cloudflare/mcp-server-cloudflare · GitHub](https://github.com/cloudflare/mcp-server-cloudflare)
@@ -228,31 +228,31 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [MCP for Blender](https://www.mcp-for-blender.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ahujasid/mcp-for-blender)
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Playwright MCP server
 - [Model Context Protocol](https://modelcontextprotocol.io/extensions/overview) / [![GitHub](/img/software/apps/github.svg)](https://github.com/modelcontextprotocol/servers) — Extensions Overview
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees
+- [Panniantong/Agent-Reach](https://agent-reach.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Panniantong/Agent-Reach) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees
 - [puran-water/autocad-mcp · GitHub](https://github.com/puran-water/autocad-mcp)
 - [Serena](https://oraios.github.io/serena/01-about/000_intro.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/oraios/serena) — Serena Documentation
 - [shiehn/total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) — Reaper DAW MCP Server with 100% Reascript Coverage
 - [tskovlund/mcp-score](https://github.com/tskovlund/mcp-score) — MCP server for AI-driven music score generation and manipulation. Natural language to notation via MusicXML + live MuseScore integration.
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
-- [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) — MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
-- [zombico/mojulo](https://github.com/zombico/mojulo)
+- [yctimlin/mcp_excalidraw](https://mcp-excalidraw-landing.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/yctimlin/mcp_excalidraw) — MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+- [zombico/mojulo](https://mojulo.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zombico/mojulo)
 
 ### Memory & RAG
 - [ai-memory](https://aimemory.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/akitaonrails/ai-memory) — long-term memory for AI coding agents
 - [bclavie/RAGatouille · GitHub](https://github.com/bclavie/RAGatouille)
 - [cpacker/MemGPT · GitHub](https://github.com/cpacker/MemGPT)
-- [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) — Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.
+- [doobidoo/mcp-memory-service](https://mcpmemory.services/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/doobidoo/mcp-memory-service) — Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.
 - [Future-House/paper-qa](https://github.com/Future-House/paper-qa) — High accuracy RAG for answering questions from scientific documents with citations
 - [Hindsight](https://hindsight.vectorize.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hindsightai/hindsight)
 - [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) — "LightRAG: Simple and Fast Retrieval-Augmented Generation"
-- [labring/FastGPT · GitHub](https://github.com/labring/FastGPT)
+- [labring/FastGPT · GitHub](https://fastgpt.cn/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/labring/FastGPT)
 - [Letta](https://letta.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/letta-ai)
-- [mem0ai/mem0](https://github.com/mem0ai/mem0) — The memory layer for Personalized AI
+- [mem0ai/mem0](https://mem0.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mem0ai/mem0) — The memory layer for Personalized AI
 - [Memori](https://memorilabs.ai/) — The memory fabric for enterprise AI
-- [microsoft/graphrag](https://github.com/microsoft/graphrag) — A modular graph-based Retrieval-Augmented Generation (RAG) system
-- [milla-jovovich/mempalace](https://github.com/milla-jovovich/mempalace) — The highest-scoring AI memory system ever benchmarked. And it's free.
+- [microsoft/graphrag](https://microsoft.github.io/graphrag/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/graphrag) — A modular graph-based Retrieval-Augmented Generation (RAG) system
+- [milla-jovovich/mempalace](http://mempalaceofficial.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/milla-jovovich/mempalace) — The highest-scoring AI memory system ever benchmarked. And it's free.
 - [OpenViking](https://openviking.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/volcengine/OpenViking) — Context File System for AI Agents
-- [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) — 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
+- [VectifyAI/PageIndex](https://pageindex.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/VectifyAI/PageIndex) — 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 - [Vectorize](https://vectorize.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vectorize-io/hindsight) — Agents That Learn From Every Conversation
 
 ### Personal AI Assistants
@@ -274,17 +274,18 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [nanobot](https://nanobot.wiki/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/HKUDS/nanobot) — Ultra-Lightweight Open-Source AI Agent
 - [NanoClaw](https://nanoclaw.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gavrielc/nanoclaw) — Secure AI Agent for WhatsApp, Telegram & More
 - [NVIDIA NemoClaw](https://www.nvidia.com/en-us/ai/nemoclaw/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NVIDIA/NemoClaw) — Deploy Safer AI Assistants with OpenClaw Safety Guardrails
+- [OpenFall](https://anastoyou.github.io/openfall/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anastoyou/openfall)
 - [OpenHuman](https://tinyhumans.ai/openhuman) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tinyhumansai) — open source personal AI, local-first
 - [OpenWorker](https://openworker.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/andrewyng/openworker) — Put AI to work.
 - [Perplexity](https://www.perplexity.ai/personal-computer) — Personal Computer for Mac
 - [PicoClaw](https://picoclaw.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sipeed/picoclaw) — Ultra-Lightweight AI Assistant in Go for Raspberry Pi, Linux & RISC-V
 - [Sana AI](https://sana.ai/) — Meet your AI assistant for work
 - [TinyHumans](https://tinyhumans.ai/) — open source AI agents that work for you
-- [Yasine8710/orbit](https://github.com/Yasine8710/orbit) — Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.
+- [Yasine8710/orbit](https://orbit-sandy-two-36.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Yasine8710/orbit) — Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.
 
 ### Skills & Plugins
 - ⭐ **[REA](https://rea.tools/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/morluto/rea) — Reverse Engineering for Your Coding Agent
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.
+- [addyosmani/agent-skills](https://skills.addy.ie/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.
 - [alonw0/web-asset-generator](https://github.com/alonw0/web-asset-generator) — Claude skill to generate favicons, app icons, and social media images from logos, text, or emojis. Supports emoji suggestions, validation, and framework auto-integration
 - [Anatomy · A skill for Claude Code](https://skills.wheresryan.sh/anatomy) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wheresryan22/anatomy)
 - [android/skills · GitHub](https://github.com/android/skills)
@@ -303,27 +304,27 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Context Mode](https://contextmode.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mksglu/context-mode) — The Control Plane for Coding Agents
 - [Diagram Design](https://diagramdesign.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cathrynlavery/diagram-design) — editorial diagrams your designer won't hate
 - [Elephant-Goldfish Model](https://egm.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/elephant-goldfish-model) — Draft and review with AI
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) / [![GitHub](/img/software/apps/github.svg)](https://github.com/erkamyaman/rust-anything)
-- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- [erkamyaman/rust-anything](https://rustanything.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/erkamyaman/rust-anything)
+- [erkamyaman/unslop-anything](https://unslop-anything.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/erkamyaman/unslop-anything)
 - [foryourhealth111-pixel/Vibe-Skills · GitHub](https://github.com/foryourhealth111-pixel/Vibe-Skills)
 - [Free Claude Code Plugins & Mods](https://betterclaude.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/midudev/better-claude) — better-claude
 - [garrytan/gstack](https://github.com/garrytan/gstack/tree/main) — Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
 - [getdesign.md](https://getdesign.md/) — DESIGN.md Collection for AI Agents
 - [GitHub Copilot Chat Cookbook](https://docs.github.com/copilot/tutorials/copilot-chat-cookbook) — GitHub Docs
 - [Giving external agents access to Xcode](https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode) — Apple Developer Documentation
-- [goodnight000/api-anything](https://github.com/goodnight000/api-anything) — Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes
+- [goodnight000/api-anything](https://apianything.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/goodnight000/api-anything) — Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes
 - [google/skills](https://github.com/google/skills) — Agent Skills for Google products and technologies
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) — Keep your coding agent up to date with the latest web best practices
 - [guanyang/antigravity-skills · GitHub](https://github.com/guanyang/antigravity-skills)
-- [hivecommons/spektacular](https://github.com/hivecommons/spektacular) — Spec-driven development for AI coding agents. Spektacular helps you to generate specifications, the plan, and finally generate the code. Agent-agnostic and pluggable: Claude Code, Bob, Codex
+- [hivecommons/spektacular](https://spektacular.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hivecommons/spektacular) — Spec-driven development for AI coding agents. Spektacular helps you to generate specifications, the plan, and finally generate the code. Agent-agnostic and pluggable: Claude Code, Bob, Codex
 - [Impeccable](https://impeccable.style/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pbakaus/impeccable) — The missing design vocabulary for agents
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) — OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
 - [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) — Agent skills for Obsidian. Teach your agent to use Markdown, Bases, JSON Canvas, and use the CLI
-- [Leonxlnx/taste-skill · GitHub](https://github.com/Leonxlnx/taste-skill)
-- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
-- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .claude directory.
+- [Leonxlnx/taste-skill · GitHub](https://www.tasteskill.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Leonxlnx/taste-skill)
+- [luongnv89/claude-howto](https://luongnv.com/claude-howto/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/luongnv89/claude-howto) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
+- [mattpocock/skills](https://www.aihero.dev/skills) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .claude directory.
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills)
-- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
+- [mjmirza/app-store-compliance](https://mjmirza.github.io/app-store-compliance/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mjmirza/app-store-compliance)
 - [mvanhorn/last30days-skill · GitHub](https://github.com/mvanhorn/last30days-skill)
 - [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A)
 - [oso95/scroll-world](https://github.com/oso95/scroll-world) — Claude Code skill/plugin
@@ -347,13 +348,13 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [FlowHunt](https://www.flowhunt.io/)
 - [Flowise](https://flowiseai.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FlowiseAI/Flowise) — Build AI Agents, Visually
 - [Gumloop](https://www.gumloop.com/) — AI Automation Framework
-- [kestra-io/kestra · GitHub](https://github.com/kestra-io/kestra)
+- [kestra-io/kestra · GitHub](https://go.kestra.io/home) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kestra-io/kestra)
 - [Make](https://www.make.com/en) — Work the way you imagine
 - [n8n-io/self-hosted-ai-starter-kit · GitHub](https://github.com/n8n-io/self-hosted-ai-starter-kit)
 - [Relevance AI](https://relevanceai.com/) — AI Agents for Sales & GTM Teams
 - [Sim](https://www.sim.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/simstudioai/sim) — The AI Workspace | Build, Deploy & Manage AI Agents
 - [viaSocket](https://viasocket.com/) — AI Workflow Automation Tool
-- [web-infra-dev/midscene · GitHub](https://github.com/web-infra-dev/midscene)
+- [web-infra-dev/midscene · GitHub](https://www.midscenejs.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/web-infra-dev/midscene)
 - [Zapier](https://zapier.com/) — Automation that moves you forward
 
 ## Generative Media
@@ -401,7 +402,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Acly/krita-ai-diffusion · GitHub](https://www.interstice.cloud/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Acly/krita-ai-diffusion)
 - [Adobe Firefly](https://firefly.adobe.com/)
 - [ai-forever/Kandinsky-2.0 · GitHub](https://github.com/ai-forever/Kandinsky-2.0)
-- [ali-vilab/AnyDoor · GitHub](https://github.com/ali-vilab/AnyDoor)
+- [ali-vilab/AnyDoor · GitHub](https://ali-vilab.github.io/AnyDoor-Page/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ali-vilab/AnyDoor)
 - [Amazing AI](https://sindresorhus.com/amazing-ai)
 - [AutoSprite](https://www.autosprite.io/) — AI Sprite Sheet Generator | Create Game Animations in Seconds
 - [Black Forest Labs](https://playground.bfl.ai/image/generate) — FLUX Playground
@@ -429,7 +430,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [monster-labs/control_v1p_sd15_qrcode_monster at main](https://huggingface.co/monster-labs/control_v1p_sd15_qrcode_monster/tree/main)
 - [NeRF in the Wild · GitHub](https://nerf-w.github.io/)
 - [niji・journey](https://nijijourney.com/home)
-- [Nutlope/picMenu](https://github.com/Nutlope/picMenu) — Visualize menus in seconds with AI
+- [Nutlope/picMenu](https://www.picmenu.co/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Nutlope/picMenu) — Visualize menus in seconds with AI
 - [NVIDIA Canvas](https://www.nvidia.com/en-us/studio/canvas/)
 - [Omniverse Audio2Face App](https://www.nvidia.com/en-us/omniverse/apps/audio2face/)
 - [PERF-GS](https://electronicarts.github.io/perf-gs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/electronicarts/perf-gs) — 3D Gaussian Splatting in 10 seconds
@@ -448,7 +449,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [TheLastBen/fast-stable-diffusion · GitHub](https://github.com/TheLastBen/fast-stable-diffusion)
 - [timothybrooks/instruct-pix2pix · GitHub](https://github.com/timothybrooks/instruct-pix2pix)
 - [VAST-AI-Research/TripoSR · GitHub](https://github.com/VAST-AI-Research/TripoSR)
-- [ximinng/LLM4SVG](https://github.com/ximinng/LLM4SVG) — \[CVPR 2025\] Official implementation for "Empowering LLMs to Understand and Generate Complex Vector Graphics" https://arxiv.org/abs/2412.11102
+- [ximinng/LLM4SVG](https://ximinng.github.io/LLM4SVGProject/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ximinng/LLM4SVG) — \[CVPR 2025\] Official implementation for "Empowering LLMs to Understand and Generate Complex Vector Graphics" https://arxiv.org/abs/2412.11102
 - [XLabs-AI/flux-controlnet-collections · Hugging Face](https://huggingface.co/XLabs-AI/flux-controlnet-collections)
 - [xxlong0/Wonder3D · GitHub](https://github.com/xxlong0/Wonder3D)
 - [zai-org/GLM-Image · Hugging Face](https://huggingface.co/zai-org/GLM-Image)
@@ -461,7 +462,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [ChangeFaces.com](https://www.changefaces.com/)
 - [Deep Art Effects](https://www.deeparteffects.com/)
 - [Deepfakes Web](https://deepfakesweb.com/)
-- [deepinsight/insightface · GitHub](https://github.com/deepinsight/insightface)
+- [deepinsight/insightface · GitHub](https://www.insightface.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deepinsight/insightface)
 - [DeepLiveCam](https://deeplivecam.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hacksider/Deep-Live-Cam)
 - [dreamtime-v1.ipynb](https://colab.research.google.com/gist/FirstDee/c3a94ff37e0561e597b65160aabbbc07/dreamtime-v1.ipynb#scrollTo=BNnLM_onG819) — Google Colaboratory
 - [dreamtime-v1.ipynb · GitHub](https://gist.github.com/FirstDee/c3a94ff37e0561e597b65160aabbbc07)
@@ -483,8 +484,8 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - ⭐ **[Upscayl](https://www.upscayl.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/upscayl/upscayl) — Free and Open Source AI Image Upscaler
 - [A Sharper Scaling](http://a-sharper-scaling.com/)
 - [AI Image Enlarger](https://imglarger.com/)
-- [Anime4K](https://github.com/bloc97/Anime4K) — Upscaler · GitHub
-- [BasicSR](https://github.com/xinntao/BasicSR)
+- [Anime4K](https://bloc97.github.io/Anime4K/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bloc97/Anime4K) — Upscaler · GitHub
+- [BasicSR](https://basicsr.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xinntao/BasicSR)
 - [Bigjpg](https://bigjpg.com/en)
 - [CupScale · GitHub](https://github.com/n00mkrad/cupscale)
 - [Face Photo Restorer](https://www.restorephotos.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Nutlope/restorePhotos)
@@ -588,12 +589,12 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [AnimateDiff](https://animatediff.github.io/)
 - [AtheneGPT](https://athenegpt.ai/) — Create Your Sentient AI For Free
 - [AutoClip](https://autoclip.tv/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zhouxiaoka/autoclip) — 开源 AI 视频剪辑工具，一个链接一键出片
-- [browser-use/video-use](https://github.com/browser-use/video-use) — Edit videos with coding agents
-- [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) — World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.
+- [browser-use/video-use](https://video-use.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/browser-use/video-use) — Edit videos with coding agents
+- [calesthio/OpenMontage](https://openmontage.video/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/calesthio/OpenMontage) — World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.
 - [ChatGPT Sora](https://sora.chatgpt.com/explore) — OpenAI
 - [DomoAI](https://domoai.app/) — AI Art Generator & Video to Animation Converter
 - [dreamoving/dreamoving-project · GitHub](https://github.com/dreamoving/dreamoving-project)
-- [First-order-model · GitHub](https://github.com/AliaksandrSiarohin/first-order-model)
+- [First-order-model · GitHub](https://aliaksandrsiarohin.github.io/first-order-model-website/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AliaksandrSiarohin/first-order-model)
 - [Flashloop AI](https://www.flashloop.app/) — Generate AI Videos
 - [Fliki](https://fliki.ai/) — Video creation made 10x simpler & faster with AI
 - [Flow TV](https://labs.google/flow/tv/channel/microverse) — Microverse
@@ -610,7 +611,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Hailuoia](https://hailuoai.com/) — MiniMax
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [HeyGen](https://www.heygen.com/) — AI Video Generator
-- [hpcaitech/Open-Sora · GitHub](https://github.com/hpcaitech/Open-Sora)
+- [hpcaitech/Open-Sora · GitHub](https://hpcaitech.github.io/Open-Sora/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hpcaitech/Open-Sora)
 - [HumanAIGC/AnimateAnyone · GitHub](https://github.com/HumanAIGC/AnimateAnyone)
 - [HVision-NKU/StoryDiffusion · GitHub](https://github.com/HVision-NKU/StoryDiffusion)
 - [invideo AI](https://invideo.io/) — AI video creator
@@ -627,7 +628,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Magic Animator](https://magicanimator.com/) — Animate in seconds
 - [Magnific Move](https://be.magnific.com/4swsDa7) — Speak motion graphics
 - [manycore-research/InteriorGS](https://github.com/manycore-research/InteriorGS) — InteriorGS: 3D Gaussian Splatting Dataset of Semantically Labeled Indoor Scenes
-- [MeiGen-AI/MultiTalk](https://github.com/meigen-ai/multitalk) — Let Them Talk: Audio-Driven Multi-Person Conversational Video Generation
+- [MeiGen-AI/MultiTalk](https://meigen-ai.github.io/multi-talk/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/meigen-ai/multitalk) — Let Them Talk: Audio-Driven Multi-Person Conversational Video Generation
 - [Mirage Studio](https://mirage.app/) — Generate videos with lifelike actors
 - [nikopueringer/CorridorKey](https://github.com/nikopueringer/CorridorKey) — Perfect Green Screen Keys
 - [OmniHuman](https://omnihuman.design/) — AI Video Generator with audio, images, and videos
@@ -644,9 +645,9 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [PixVerse](https://app.pixverse.ai/onboard) — Create breath-taking videos with PixVerse AI
 - [PKU-YuanGroup/Open-Sora-Plan · GitHub](https://github.com/PKU-YuanGroup/Open-Sora-Plan)
 - [Pollo AI](https://pollo.ai/) — The Ultimate AI Video & Image Creation Platform
-- [qiuyu96/CoDeF · GitHub](https://github.com/qiuyu96/CoDeF)
+- [qiuyu96/CoDeF · GitHub](https://qiuyu96.github.io/CoDeF/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/qiuyu96/CoDeF)
 - [Rephrase.ai](https://www.rephrase.ai/) — Convert Text into Engaging AI Videos in Minutes
-- [saddam213/AmuseAI · GitHub](https://github.com/saddam213/AmuseAI)
+- [saddam213/AmuseAI · GitHub](https://www.amuse-ai.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/saddam213/AmuseAI)
 - [Sand.ai](https://sand.ai/)
 - [SandAI-org/MAGI-1](https://github.com/SandAI-org/MAGI-1) — MAGI-1: Autoregressive Video Generation at Scale
 - [SCoPE](https://visual-ai.github.io/scope/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TencentARC/SCoPE) — Sightline-Coordinate Positional Encoding for Video Diffusion Transformers
@@ -655,10 +656,10 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [stabilityai/stable-video-diffusion-img2vid · Hugging Face](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid)
 - [stabilityai/sv4d · Hugging Face](https://huggingface.co/stabilityai/sv4d)
 - [Stable Video Diffusion Online](https://stablevideo.work/) — Convert Images and Text into Videos
-- [test-time-training/ttt-video-dit · GitHub](https://github.com/test-time-training/ttt-video-dit)
+- [test-time-training/ttt-video-dit · GitHub](https://test-time-training.github.io/video-dit/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/test-time-training/ttt-video-dit)
 - [THUDM/CogVideo](https://github.com/THUDM/CogVideo) — text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)
 - [TryItOn](https://tryiton.now/) — AI Virtual Try-On for Clothes, Shoes, Hair & More
-- [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) — Wan: Open and Advanced Large-Scale Video Generative Models
+- [Wan-Video/Wan2.1](https://wan.video/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Wan-Video/Wan2.1) — Wan: Open and Advanced Large-Scale Video Generative Models
 - [Wonder Dynamics](https://wonderdynamics.com/)
 - [Wondershare Virbo](https://virbo.wondershare.com/) — Generate Engaging AI Video in Minutes!
 
@@ -731,7 +732,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [google-research-datasets/wit · GitHub](https://github.com/google-research-datasets/wit?tab=readme-ov-file)
 - [harveyai/harvey-labs](https://github.com/harveyai/harvey-labs) — A benchmark built to evaluate and improve agent capabilities for supporting legal work
 - [Hugging Face](https://huggingface.co/tasks) — Tasks
-- [huggingface/datasets · GitHub](https://github.com/huggingface/datasets)
+- [huggingface/datasets · GitHub](https://huggingface.co/docs/datasets/index) / [![GitHub](/img/software/apps/github.svg)](https://github.com/huggingface/datasets)
 - [HumaniBench](https://vectorinstitute.github.io/humanibench/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/VectorInstitute/humaniBench) — A Human-Centric Benchmark for Large Multimodal Models Evaluation
 - [Humanity's Last Exam](https://agi.safe.ai/)
 - [HumRights-Bench](https://humrightsbench.com/) — the first benchmark for human rights reasoning in AI
@@ -807,7 +808,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [google-research/bert · GitHub](https://github.com/google-research/bert)
 - [google/gemma_pytorch · GitHub](https://github.com/google/gemma_pytorch)
 - [google/gemma-3n-E4B-it · Hugging Face](https://huggingface.co/google/gemma-3n-E4B-it)
-- [google/maxtext](https://github.com/google/maxtext) — A simple, performant and scalable Jax LLM!
+- [google/maxtext](https://maxtext.readthedocs.io/en/maxtext-v0.2.7/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/maxtext) — A simple, performant and scalable Jax LLM!
 - [GPT-4](https://openai.com/gpt-4) — OpenAI
 - [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) — Visual Instruction Tuning
 - [Holy 💩! Programmable weights taken to an extreme. The reason why is significant. 👇](https://x.com/TeksEdge/status/2118857211992854892)
@@ -816,12 +817,12 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [karpathy/nanochat](https://github.com/karpathy/nanochat) — The best ChatGPT that $100 can buy
 - [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/) — A Dialogue Model for Academic Research
 - [LAION-AI/Open-Assistant · GitHub](https://github.com/LAION-AI/Open-Assistant)
-- [LargeWorldModel/LWM · GitHub](https://github.com/LargeWorldModel/LWM)
+- [LargeWorldModel/LWM · GitHub](https://largeworldmodel.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LargeWorldModel/LWM)
 - [Liquid AI](https://www.liquid.ai/) — Build efficient general-purpose AI at every scale
 - [LiveKit](https://livekit.io/)
 - [Llama 2](https://ai.meta.com/llama/) — Meta AI
 - [Llama 3.2](https://www.llama.com/)
-- [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup)
+- [MakazhanAlpamys/Soup](https://trysoup.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MakazhanAlpamys/Soup)
 - [Marin AI](https://marin.community/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marin-community/marin)
 - [McGill-NLP/Llama-3-8B-Web · Hugging Face](https://huggingface.co/McGill-NLP/Llama-3-8B-Web)
 - [Meta Llama](https://llama.meta.com/)
@@ -863,7 +864,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [abi/secret-llama · GitHub](https://github.com/abi/secret-llama)
 - [AgenticSeek](https://fosowl.github.io/agenticSeek.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Fosowl/agenticSeek) — Private AI Assistant
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — Hundreds of models & providers. One command to find what runs on your hardware
-- [ayushh0110/ScreenMind](https://github.com/ayushh0110/ScreenMind) — AI-powered screen memory — captures, analyzes, and lets you search/chat your screen history. Powered by Gemma 4 . 100% local, 100% private.
+- [ayushh0110/ScreenMind](https://screenmind.space/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ayushh0110/ScreenMind) — AI-powered screen memory — captures, analyzes, and lets you search/chat your screen history. Powered by Gemma 4 . 100% local, 100% private.
 - [BestLLMfor](https://bestllmfor.com/) — Local LLM: which model runs on your machine?
 - [big-AGI](https://big-agi.com/)
 - [CanIRun.ai](https://www.canirun.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/midudev/canirun.ai) — Can your machine run AI models?
@@ -876,11 +877,10 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [getumbrel/llama-gpt · GitHub](https://github.com/getumbrel/llama-gpt)
 - [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) — A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
 - [h2oai/h2ogpt · GitHub](https://github.com/h2oai/h2ogpt)
-- [imartinez/privateGPT · GitHub](https://github.com/imartinez/privateGPT)
 - [ItzCrazyKns/Perplexica · GitHub](https://github.com/ItzCrazyKns/Perplexica)
 - [Jan](https://jan.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/janhq/jan) — Open-source ChatGPT Alternative
-- [Jeffser/Alpaca · GitHub](https://github.com/Jeffser/Alpaca)
-- [KoboldAI/KoboldAI-Client · GitHub](https://github.com/KoboldAI/KoboldAI-Client)
+- [Jeffser/Alpaca · GitHub](https://jeffser.com/alpaca/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Jeffser/Alpaca)
+- [KoboldAI/KoboldAI-Client · GitHub](https://koboldai.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KoboldAI/KoboldAI-Client)
 - [Layla](https://www.layla-network.ai/) — Experience the Best Offline AI Assistant
 - [Lekh AI](https://lekhai.app/) — Run AI Locally on Mac & iPhone
 - [LibreChat](https://www.librechat.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/danny-avila/LibreChat)
@@ -889,7 +889,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [LocalAI](https://play.google.com/store/apps/details?id=com.ApexCreator.localaiapp) — Offline AI Chat LLM - Apps on Google Play
 - [Locally AI](https://locallyai.app/) — Run AI models locally on your iPhone, iPad, and Mac
 - [mlx-optiq · Run LLMs locally on your Mac](https://mlx-optiq.com/)
-- [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) — Distribute and run LLMs with a single file. · GitHub
+- [mozilla-ai/llamafile](https://docs.mozilla.ai/llamafile) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mozilla-ai/llamafile) — Distribute and run LLMs with a single file. · GitHub
 - [nashsu/FreeAskInternet · GitHub](https://github.com/nashsu/FreeAskInternet)
 - [Odysseus](https://odysseusai.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/odysseus-dev/odysseus) — A Self-Hosted AI Workspace
 - [oMLX](https://omlx.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jundot/omlx) — LLM inference, optimized for your Mac
@@ -898,7 +898,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [PocketPal AI](https://pocketpal.llm-ventures.com/) — Your Privacy-First AI Companion
 - [Private AI for iPhone & Mac](https://enclaveai.app/) — Enclave AI - Private, Local, Offline AI Assistant for MacOS and iOS
 - [Private LLM](https://privatellm.app/en) — Local AI Chatbot
-- [PrivateGPT.dev](https://privategpt.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zylon-ai/private-gpt)
+- [PrivateGPT.dev](https://privategpt.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zylon-ai/private-gpt), [![GitHub](/img/software/apps/github.svg)](https://github.com/imartinez/privateGPT)
 - [PromtEngineer/localGPT · GitHub](https://github.com/PromtEngineer/localGPT)
 - [runonweb](https://runonweb.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/midudev/runonweb.ai) — Free AI models that run in the browser
 - [The Local AI Playground](https://www.localai.app/)
@@ -912,6 +912,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - ⭐ **[Ollaya · Run decision models locally](https://ollaya.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/ollaya-dev/ollaya)
 - ⭐ **[OpenRouter](https://openrouter.ai/)**
 - [9Router](https://9router.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/decolua/9router) — Free AI Router | Smart Fallback for Claude, Codex & More
+- [Agnost AI](https://agnost.ai/) — The Self-Maintaining Evals Platform for AI Agents
 - [AIMLAPI.com](https://aimlapi.com/) — Access 400+ AI Models with a Single AI API
 - [alibaba/MNN · GitHub](https://github.com/alibaba/MNN)
 - [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
@@ -980,7 +981,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [cosmobobak/viridithas](https://github.com/cosmobobak/viridithas) — A superhuman chess engine.
 - [dje-dev/Ceres](https://github.com/dje-dev/Ceres) — Ceres - an MCTS chess engine for research and recreation
 - [Dragon by Komodo Chess](https://komodochess.com/) — World Champion Chess Engine
-- [fairy-stockfish/Fairy-Stockfish](https://github.com/fairy-stockfish/Fairy-Stockfish) — chess variant engine supporting Xiangqi, Shogi, Janggi, Makruk, S-Chess, Crazyhouse, Bughouse, and many more
+- [fairy-stockfish/Fairy-Stockfish](https://fairy-stockfish.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fairy-stockfish/Fairy-Stockfish) — chess variant engine supporting Xiangqi, Shogi, Janggi, Makruk, S-Chess, Crazyhouse, Bughouse, and many more
 - [gab8192/Obsidian](https://github.com/gab8192/Obsidian) — An UCI chess engine
 - [Houdini Chess Engine](https://www.cruxis.com/chess/houdini.htm)
 - [hrimfaxi / jose](https://bitbucket.org/hrimfaxi/jose/src/main/) — Bitbucket
@@ -997,7 +998,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Maia Chess](https://www.maiachess.com/)
 - [maksimKorzh/chess_programming](https://github.com/maksimKorzh/chess_programming) — Chess programming projects' source code from YouTube
 - [Matthies/RubiChess](https://github.com/Matthies/RubiChess) — Another chess engine
-- [niklasf/python-chess](https://github.com/niklasf/python-chess) — A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication
+- [niklasf/python-chess](https://python-chess.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/niklasf/python-chess) — A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication
 - [nmrugg/stockfish.js](https://github.com/nmrugg/stockfish.js) — The Stockfish chess engine in Javascript
 - [PGG106/Alexandria](https://github.com/PGG106/Alexandria) — bitboard chess engine
 - [rooklift/nibbler](https://github.com/rooklift/nibbler) — Chess analysis GUI for UCI engines, with extra features for Leela (Lc0) in particular.
@@ -1012,16 +1013,16 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 ### Recognition & Vision
 - [Amazon Rekognition](https://aws.amazon.com/rekognition/) — AWS
 - [ancaferro/myPhotos](https://github.com/ancaferro/myPhotos) — Face detection and cataloging for photo folders — OpenCV YuNet + SFace, Flask UI, SQLite
-- [dcharatan/flowmap · GitHub](https://github.com/dcharatan/flowmap)
+- [dcharatan/flowmap · GitHub](https://cameronosmith.github.io/flowmap/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dcharatan/flowmap)
 - [DeepFakes, Can You Spot Them?](https://detectfakes.media.mit.edu/)
 - [Face_recognition · GitHub](https://github.com/ageitgey/face_recognition)
 - [facebookresearch/segment-anything · GitHub](https://github.com/facebookresearch/segment-anything)
 - [Fake Image Detector](https://www.fakeimagedetector.com/) — Fake Image Detector Online
 - [fkryan/gazelle](https://github.com/fkryan/gazelle) — Gaze-LLE: Gaze Target Estimation via Large-Scale Learned Encoders
-- [google/magika](https://github.com/google/magika) — Detect file content types with deep learning
+- [google/magika](https://securityresearch.google/magika/introduction/overview) / [![GitHub](/img/software/apps/github.svg)](https://github.com/google/magika) — Detect file content types with deep learning
 - [grayhatdevelopers/vidxp](https://github.com/grayhatdevelopers/vidxp) — VidXP (Video eXPlain) - Video Indexing Engine. Search in videos in natural language. 👀 Connect your Hermes / Claude / OpenClaw agents, allow them to understand videos with low token cost.
 - [Hive Moderation](https://hivemoderation.com/)
-- [LiheYoung/Depth-Anything · GitHub](https://github.com/LiheYoung/Depth-Anything)
+- [LiheYoung/Depth-Anything · GitHub](https://depth-anything.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LiheYoung/Depth-Anything)
 - [Microsoft Cognitive Services](https://westus.dev.cognitive.microsoft.com/docs/services)
 - [Project Splinter · GitHub](https://project-splinter.github.io/)
 - [Robbyant/lingbot-map](https://github.com/robbyant/lingbot-map) — \[ECCV 2026 Best Paper Award Candidate\] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
@@ -1032,9 +1033,9 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 ### Simulation & World Models
 - [deeplethe/utopia](https://github.com/deeplethe/utopia) — World's first open-source enterprise world model.
-- [facebookresearch/habitat-sim · GitHub](https://github.com/facebookresearch/habitat-sim)
+- [facebookresearch/habitat-sim · GitHub](https://aihabitat.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/facebookresearch/habitat-sim)
 - [google-deepmind/weathernext](https://github.com/google-deepmind/weathernext)
-- [MarkFzp/act-plus-plus · GitHub](https://github.com/MarkFzp/act-plus-plus)
+- [MarkFzp/act-plus-plus · GitHub](https://mobile-aloha.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MarkFzp/act-plus-plus)
 - [NVIDIA Omniverse Libraries](https://developer.nvidia.com/omniverse)
 - [PWhiddy/PokemonRedExperiments · GitHub](https://github.com/PWhiddy/PokemonRedExperiments)
 - [TencentARC/GAE-GeometricAutoEncoder](https://github.com/TencentARC/GAE-GeometricAutoEncoder) — \[arxiv'26\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation

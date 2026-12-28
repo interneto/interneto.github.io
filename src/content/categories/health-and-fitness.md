@@ -15,7 +15,7 @@ description: Workouts, wellness, and health tracking
 - [f.lux](https://justgetflux.com/)
 - [Lifty](https://app-lifty.com/)
 - [Migraine Log](https://migrainelog.zerodogg.org/en)
-- [slgobinath/SafeEyes · GitHub](https://github.com/slgobinath/SafeEyes/)
+- [slgobinath/SafeEyes · GitHub](http://slgobinath.github.io/safeeyes/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/slgobinath/SafeEyes/)
 - [Subsurface](https://subsurface-divelog.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/subsurface/subsurface) — An open-source divelog
 - [Workrave](https://workrave.org/)
 
@@ -139,17 +139,17 @@ description: Workouts, wellness, and health tracking
 - [RecipeBox](https://www.recipebox.com/) — Store your favorite recipes in one place for free
 - [Recipes & Cookbooks](https://www.bettycrocker.com/) — Food, Cooking Recipes
 - [Saffron Cooking App](https://www.mysaffronapp.com/)
-- [sbmagar13/recipe-jar · GitHub](https://github.com/sbmagar13/recipe-jar)
+- [sbmagar13/recipe-jar · GitHub](https://recipejar.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sbmagar13/recipe-jar)
 - [Simo-JDev/cookBook · GitHub](https://github.com/Simo-JDev/cookBook)
 - [Stashcook](https://stashcook.com/) — The Simple Meal Planning App
 - [Tamari Recipe Manager](https://tamariapp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alexbates/Tamari)
 - [Umami](https://www.umami.recipes/) — Recipe Manager for iOS and Android
-- [wedesoft/anymeal · GitHub](https://github.com/wedesoft/anymeal/)
+- [wedesoft/anymeal · GitHub](https://wedesoft.github.io/anymeal/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wedesoft/anymeal/)
 - [Whisk](https://www.whiskapp.net/) — Recipes & Meal Planner
 
 ### Recipe Website
 - ⭐ **[Based Cooking](https://based.cooking/)**
-- ⭐ **[Grimgrains](https://grimgrains.com/site/home.html)** — 100R
+- ⭐ **[Grimgrains](https://grimgrains.com/site/home.html)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/hundredrabbits/Grimgrains) — 100R
 - ⭐ **[Recipe Bridge](https://www.recipebridge.com/)**
 - ⭐ **[Supercook](https://www.supercook.com/#/recipes)** — Recipe generator
 - [AllRecipes](https://www.allrecipes.com/)
@@ -169,7 +169,7 @@ description: Workouts, wellness, and health tracking
 - [GialloZafferano Recipes](https://www.giallozafferano.com/)
 - [How To Cook](https://cook.aiurs.co/)
 - [Just the Recipe](https://www.justtherecipe.com/)
-- [Kitchen Stories](https://www.kitchenstories.com/en)
+- [Kitchen Stories](https://www.kitchenstories.com/)
 - [Lebanese Mediterranean Recipes](https://maureenabood.com/) — Maureen Abood
 - [Lee Kum Kee (Professional)](https://www.lkkprofessional.com/recipes.php?cuisine=asian) — Inspiring Recipes - Asian
 - [My recipe collection](https://recipes.deeppass.net/index) — DeepPass
@@ -352,7 +352,7 @@ description: Workouts, wellness, and health tracking
 - [adidas Running](https://www.runtastic.com/) — Running Plans to Get Fit
 - [ASICS Runkeeper](https://runkeeper.com/cms)
 - [baarkerlounger/jogger](https://codeberg.org/baarkerlounger/jogger) — A run tracking app for Gnome Mobile
-- [bailuk/AAT](https://github.com/bailuk/AAT) — Another Activity Tracker for Android
+- [bailuk/AAT](https://bailu.ch/aat/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bailuk/AAT) — Another Activity Tracker for Android
 - [CityStrides](https://citystrides.com/)
 - [Enjoying FOSS / Feeel · GitLab](https://gitlab.com/enjoyingfoss/feeel)
 - [Garmin Connect](https://connect.garmin.com/)
@@ -369,9 +369,9 @@ description: Workouts, wellness, and health tracking
 - [rolandsz/Mi-Fit-and-Zepp-workout-exporter](https://github.com/rolandsz/Mi-Fit-and-Zepp-workout-exporter)
 - [RUNALYZE](https://runalyze.com/?_locale=en) — Data analysis for athletes
 - [Runna](https://www.runna.com/) — #1 rated personalized training plans for running
-- [SamR1/FitTrackee · GitHub](https://github.com/SamR1/FitTrackee)
+- [SamR1/FitTrackee · GitHub](https://docs.fittrackee.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SamR1/FitTrackee)
 - [SportTracks](https://sporttracks.mobi/) — Running, cycling and triathlon training software
-- [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) — A self-hosted data logger for your Tesla 🚘
+- [teslamate-org/teslamate](https://docs.teslamate.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/teslamate-org/teslamate) — A self-hosted data logger for your Tesla 🚘
 - [TrainingPeaks](https://www.trainingpeaks.com/) — A Training App as Versatile as You
 - [withpaceio/pace-app · GitHub](https://github.com/withpaceio/pace-app?tab=readme-ov-file)
 - [WorkOutDoors](http://www.workoutdoors.net/)

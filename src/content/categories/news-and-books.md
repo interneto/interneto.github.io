@@ -5,7 +5,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 # News & Books
 
-**Total Bookmarks:** 2568
+**Total Bookmarks:** 2561
 
 
 ## News
@@ -174,7 +174,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Flat Earth 101](http://flatearth101.com/)
 - [Flat Earth Conspiracy](https://www.flatearthconspiracy.com/)
 - [Flat Earth Research](https://www.flatearthresearch.com/)
-- [Flat Earth Science](https://www.flatearthscience.org/)
+- [Flat Earth Science](https://flatearthscience.org/)
 - [Galileolied](https://www.galileolied.com/)
 - [MyFlat.Earth](http://myflatearthbook.blogspot.com/)
 - [Universal Truth School of Santos Bonacci](https://universaltruthschool.com/)
@@ -264,15 +264,15 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [YouTube Blog](https://blog.youtube/)
 
 #### Digital Garden
-- ⭐ **[Gwern Branwen](https://www.gwern.net/)**
-- ⭐ **[Hundred Rabbits](https://100r.co/site/home.html)** — 100R
+- ⭐ **[Gwern Branwen](https://www.gwern.net/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/gwern/gwern.net)
+- ⭐ **[Hundred Rabbits](https://100r.co/site/home.html)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/hundredrabbits/100r.co) — 100R
 - ⭐ **[nikiv](https://wiki.nikiv.dev/)** — Knowledge Wiki 🌿
 - ⭐ **[Obsidian Hub](https://publish.obsidian.md/hub/00+-+Start+here)** — Obsidian Publish
 - ⭐ **[Ole notes](https://notes.ole.dev/)** — Digital Garden
 - ⭐ **[ProjectBubbleBurst](https://projectbubbleburst.com/000START+HERE)**
 - ⭐ **[TfT Hacker](https://tfthacker.com/Welcome)**
-- ⭐ **[The Threshold](https://hermitage.utsob.me/)**
-- ⭐ **[XXIIVV wiki](https://wiki.xxiivv.com/site/home.html)** — 100R
+- ⭐ **[The Threshold](https://hermitage.utsob.me/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/uroybd/topobon)
+- ⭐ **[XXIIVV wiki](https://wiki.xxiivv.com/site/home.html)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/XXIIVV/Oscean) — 100R
 - [/dan/](https://dan.valeena.dev/)
 - [0x8c notes](https://notes.0x8c.org/)
 - [a2itnotes](https://a2itnotes.github.io/quartz/)
@@ -291,7 +291,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [bakke](https://hwiki.bakke.be/) — hwiki
 - [Bea's Digital Garden](https://beasdigitalgarden.netlify.app/)
 - [beepb00p](https://beepb00p.xyz/)
-- [Ben's Notes](https://notes.bencuan.me/)
+- [Ben's Notes](https://notes.bencuan.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/64bitpandas/notes)
 - [Bianca's Digital Garden 🧠](https://garden.bianca.digital/)
 - [Bible](https://bible.tiddlyhost.com/) — TIddleHost
 - [Bit Garden](https://bit-garden.vercel.app/)
@@ -304,7 +304,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Data Engineering Wiki](https://dataengineering.wiki/Index)
 - [Data Glossary 🧠](https://glossary.airbyte.com/)
 - [Digital 3D Garden](https://stephanlevin.garden/Welcome)
-- [Digital Garden Jekyll](https://digital-garden-jekyll-template.netlify.app/)
+- [Digital Garden Jekyll](https://digital-garden-jekyll-template.netlify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/maximevaillancourt/digital-garden-jekyll-template)
 - [Digital Garden myqntm](https://digital-garden-myqntm.vercel.app/)
 - [Digital Gardenx](https://digital-gardenx.netlify.app/)
 - [edav-garden](https://edav-garden.netlify.app/)
@@ -324,7 +324,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Hananoshika Yomaru](https://yomaru.dev/home)
 - [Hartwell Tome](https://hartwellto.me/A+Curious+Place/The+Tome+Awaits...)
 - [HXHC-Notes](https://notes.hxhc.xyz/) — Digital Garden
-- [Icewind Dale](https://icewind.quest/) — Digital Garden
+- [Icewind Dale](https://icewind.quest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shervinsahba/obsidian-icewind) — Digital Garden
 - [Javalent Plugins](https://plugins.javalent.com/home)
 - [Jenna's Homepage](https://polyrain.dev/Hi!+My+name's+Jenna!)
 - [Joel's digital garden](https://joelhooks.com/)
@@ -333,13 +333,12 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Joschua's Garden](https://joschuasgarden.com/50+Slipbox/Welcome!)
 - [Joschua's Notes](https://notes.joschua.io/)
 - [Joschua’s Notes](https://notes.joschua.io/50+Slipbox/Welcome!) — Obsidian Publish
-- [Justin Walker](https://jpwalkermusic.co/Home)
 - [Jzhao.xyz](https://jzhao.xyz/)
-- [KaaS](https://kaas.jimbrig.com/)
+- [KaaS](https://kaas.jimbrig.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jimbrig/KaaS)
 - [KaaS](https://publish.obsidian.md/kaas-published/README) — Obsidian Publish
 - [Kerim's Digital Garden](https://garden.oxus.net/)
 - [Kevin Slin (Digital Garden)](https://www.kevinslin.com/)
-- [Keyvan Akbary](https://keyvanakbary.github.io/learning-notes/) — learning notes
+- [Keyvan Akbary](https://keyvanakbary.github.io/learning-notes/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/keyvanakbary/learning-notes) — learning notes
 - [Leah Ferguson](https://publish.obsidian.md/leah/Home)
 - [List of Patterns](https://patternlanguage.cc/)
 - [louis030195](https://brain.louis030195.com/README)
@@ -369,7 +368,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Owen Young](https://wiki.owenyoung.com/) — Foam wiki
 - [Pawelel PKM](https://pawelel.netlify.app/)
 - [Perlite](https://perlite.secure77.de/) — Secure77
-- [Peter's Second 🧠](https://peteryuen.netlify.app/)
+- [Peter's Second 🧠](https://peteryuen.netlify.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ppeetteerrs/obsidian-zola)
 - [Pheelwell Garden](https://pheelwell-garden.vercel.app/)
 - [phoenix-blog 一车面包人](https://perch.parasoltree.top/)
 - [Portafolio Deysy -TiddleHost](https://portafolio.tiddlyhost.com/)
@@ -386,7 +385,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Shane's FE Model](https://publish.obsidian.md/shanesql/Shanes+FE+Model) — Obsidian Publish
 - [Shihyu's PKM](https://shihyuho.github.io/pkm/)
 - [SlRvb](https://publish.obsidian.md/slrvb/90+Site/SlRvb+Home) — Obsidian Publish
-- [Socratica](https://toolbox.socratica.info/)
+- [Socratica](https://toolbox.socratica.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Socratica-Org/toolbox)
 - [spaceaudits](https://publish.obsidian.md/spaceaudits) — Obsidian Publish
 - [Spiritual Digital Garden](https://spiritual-garden.com/)
 - [Sspaeti Second Brain 🧠](https://brain.sspaeti.com/)
@@ -394,7 +393,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [TAET (trial an error tech)](https://trialanderror.tech/)
 - [textfiles.com](http://www.textfiles.com/)
 - [Thatother](https://notes.thatother.dev/) — Digital Garden
-- [The Blue Book](https://lyz-code.github.io/blue-book/) — Lyz Code
+- [The Blue Book](https://lyz-code.github.io/blue-book/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lyz-code/blue-book) — Lyz Code
 - [The Book of Concord Online](https://lutheranconfessions.org/)
 - [The Courtyard](https://siyangsun.github.io/courtyard/)
 - [The Golden Forest](https://www.lorien.cloud/docs/docs-intro)
@@ -408,7 +407,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Welcome 🌌](https://notes.johnmavrick.com/Digital+Galaxy/Welcome+%F0%9F%8C%8C) — John's Digital Galaxy 🌌
 - [Wiki Club Aluche](https://club-ciclista-aluche.tiddlyhost.com/) — TiddleHost
 - [WikiTerra](https://wikiterra.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wikiterra/wikiterra.github.io/)
-- [Writing Note by Note](https://writingnotebynote.com/)
+- [Writing Note by Note](https://www.writingnotebynote.com/)
 - [XXIIVV](https://webring.xxiivv.com/) — Webring
 - [Zytomorrow DG](https://zytomorrow.top/)
 
@@ -731,7 +730,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Fulcra](https://fulcra.design/)
 - [Harley Stagner](https://harleystagner.com/)
 - [Keep Productive](https://www.keepproductive.com/)
-- [Klise Theme](https://klise.vercel.app/)
+- [Klise Theme](https://klise.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/piharpi/jekyll-klise)
 - [Leadership by 16Personalities](https://16personalities.substack.com/) — Substack
 - [LivingOS Coaching| Substack](https://livingos.substack.com/)
 - [Mindstone Consulting](https://www.mindstoneconsulting.net/)
@@ -788,7 +787,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 ##### Computing Blog
 - ⭐ **[Dev Notes](https://www.devnotesdaily.com/)** — Crafted for Coders
-- ⭐ **[Jamstack](https://jamstack.org/)** — For fast and secure sites
+- ⭐ **[Jamstack](https://jamstack.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/jamstack/jamstack.org) — For fast and secure sites
 - [& /dev/null](https://www.thirtythreeforty.net/)
 - [3D Game Engine Programming](https://www.3dgep.com/)
 - [100cosas.dev](https://100cosas.dev/) — Mejora en programación, un consejo a la vez
@@ -803,6 +802,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Atareao.es](https://atareao.es/)
 - [Ben Eater](https://eater.net/)
 - [Better Programming](https://betterprogramming.pub/) — Medium
+- [BiteofanApple](https://brianschrader.com/)
 - [Blog Bitix](https://picodotdev.github.io/blog-bitix/)
 - [Brain Baking](https://brainbaking.com/)
 - [Ceos3c](https://www.ceos3c.com/)
@@ -812,6 +812,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Computing Notes](https://notes.yxy.ninja/) — Xinyang YU
 - [Ctrl blog by Daniel Aleksandersen](https://www.ctrl.blog/)
 - [Data Engineering Blog](https://sspaeti.com/)
+- [Data Science Central](https://www.datasciencecentral.com/)
 - [Destroy All Software](https://www.destroyallsoftware.com/screencasts)
 - [devconnected](https://devconnected.com/) — Software Engineering Articles, Guides & Tips
 - [DevGa.me](https://devga.me/)
@@ -839,7 +840,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [JavaScript Weekly Archives](https://javascriptweekly.com/issues)
 - [José Juan Sánchez Hernández Blog](https://josejuansanchez.org/)
 - [KaliTut](https://kalitut.com/) — Linux and pentesting blog
-- [Károly Zsolnai-Fehér](https://users.cg.tuwien.ac.at/zsolnai/) — Research Scientist
 - [LANRAT](https://lanrat.com/)
 - [Latent Space](https://www.latent.space/) — Substack
 - [Light Commands](https://lightcommands.com/)
@@ -894,9 +894,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [z3bra.org](https://blog.z3bra.org/)
 - [z3bradotorg](http://z3bra.org/)
 - [Zeh Fernando](http://zehfernando.com/)
-
-###### Big Data Blog
-- [Data Science Central](https://www.datasciencecentral.com/)
 
 ###### Cybersecurity Blogs
 - [2-spyware](https://www.2-spyware.com/)
@@ -1057,6 +1054,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Before It's News](https://beforeitsnews.com/)
 - [Best News Here](https://bestnewshere.com/)
 - [BIIE](https://biie.org/ultimas-noticias)
+- [Biólogos por la verdad](https://biologosporlaverdad.es/)
 - [Canal TLV1 / Toda La Verdad Primero](https://canaltlv1.com/) — Un medio de difusión independiente y ajeno a intereses que no sean los de el bien común nacional por encima de todo.
 - [CienciaySaludNatural](https://cienciaysaludnatural.com/)
 - [Coercion Code](https://coercioncode.com/)
@@ -1086,6 +1084,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Los Liberales](https://losliberales.org/)
 - [Los misterios de la tierra](https://losmisteriosdelatierra.es/)
 - [Mavi Gazetem](https://www.mavigazetem.com.tr/)
+- [Médicos por la verdad](https://medicosporlaverdad.net/)
 - [mil21](https://www.mil21.es/)
 - [mpr21](https://mpr21.info/)
 - [muelasgaitan](https://muelasgaitan.wordpress.com/)
@@ -1095,6 +1094,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [No+Mentiras](https://nomasmentiras.uy/)
 - [Operation-Nation](https://operation-nation.com/)
 - [Orwell City](https://www.orwell.city/)
+- [Periodistas por la verdad](https://periodistasporlaverdad.com/)
 - [Phi Beta Iota](https://phibetaiota.net/)
 - [Philosophers Stone](https://philosophers-stone.info/)
 - [Plano existencial](https://www.planoexistencial.com/)
@@ -1113,11 +1113,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [What On Earth Is Happening](https://www.whatonearthishappening.com/)
 - [Win War](https://win-war.org/)
 - [Zerohedge](https://www.zerohedge.com/)
-
-##### Por la Verdad
-- [Biólogos por la verdad](https://biologosporlaverdad.es/)
-- [Médicos por la verdad](https://medicosporlaverdad.net/)
-- [Periodistas por la verdad](https://periodistasporlaverdad.com/)
 
 #### Business Mag
 - [American Heritage](https://www.americanheritage.com/)
@@ -1220,6 +1215,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [MuggleNet](https://www.mugglenet.com/)
 - [Nerdist](https://nerdist.com/)
 - [Paste Magazine](https://www.pastemagazine.com/)
+- [SomosKudasai.com](https://somoskudasai.com/)
 - [StageBuddy](https://stagebuddy.com/)
 - [Supercurioso](https://supercurioso.com/)
 - [SYFY WIRE](https://www.syfy.com/)
@@ -1229,9 +1225,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Webat25](https://www.webat25.org/)
 - [WornOnTV](https://wornontv.net/)
 - [Yasss](https://www.yasss.es/)
-
-##### Anime Mag
-- [SomosKudasai.com](https://somoskudasai.com/)
 
 ##### Cinema Mag
 - [A.V. Club Film](https://film.avclub.com/)
@@ -1406,6 +1399,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Chequeado](https://chequeado.com/)
 - [Contrail Science](https://contrailscience.com/)
 - [EFE Verifica](https://verifica.efe.com/)
+- [Exposing the Invisible](https://exposingtheinvisible.org/en)
 - [FactCheck](https://www.factcheck.org/)
 - [Full Fact](https://fullfact.org/)
 - [Maldita](https://maldita.es/)
@@ -1425,11 +1419,13 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 #### Health Mag
 - [AZ Salud](https://azsalud.com/)
+- [Badali](http://badali.umh.es/)
 - [CalorieBee](https://caloriebee.com/)
 - [Children's Health Defense](https://childrenshealthdefense.org/)
 - [Cuerpomente](https://www.cuerpomente.com/)
 - [Dieting Well](https://dietingwell.com/)
 - [Discovery DSalud](https://www.dsalud.com/)
+- [Eater](https://www.eater.com/)
 - [Efe Salud](https://www.efesalud.com/espana)
 - [GoodTherapy](https://www.goodtherapy.org/)
 - [Guía tu cuerpo](https://www.guiatucuerpo.com/)
@@ -1448,16 +1444,14 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Saber Vivir](https://www.sabervivirtv.com/)
 - [Sabiens](https://sabiens.net/)
 - [Salud Cardiovascular](https://fundaciondelcorazon.com/)
+- [Sueños Significados](https://suenosignificado.com/)
 - [Terapia de frío](https://www.terapiadefrio.com/)
+- [TheMindFool](https://themindfool.com/)
+- [Tu Nutricionista Integrativa](https://tunutricionistaintegrativa.com/)
 - [Verywell Health](https://www.verywellhealth.com/)
 - [Vitónica](https://www.vitonica.com/)
 - [Webconsultas](https://www.webconsultas.com/)
 - [WebMD](https://www.webmd.com/)
-
-##### Nutrition Mag
-- [Badali](http://badali.umh.es/)
-- [Eater](https://www.eater.com/)
-- [Tu Nutricionista Integrativa](https://tunutricionistaintegrativa.com/)
 
 ##### Recipes Mag
 - [Afuegolento](https://www.afuegolento.com/recetas)
@@ -1480,9 +1474,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Learn Me A Bitcoin (By Greg Walker)](https://learnmeabitcoin.com/)
 - [Lifehack](https://www.lifehack.org/)
 - [Wonder How To](https://www.wonderhowto.com/)
-
-#### Journalism Mag
-- [Exposing the Invisible](https://exposingtheinvisible.org/en)
 
 #### Juridical News
 - [Ámbito Jurídico](https://www.ambitojuridico.com/)
@@ -1574,15 +1565,9 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [OnTheIssues.org](https://www.ontheissues.org/default.htm)
 - [POLITICO](https://www.politico.com/)
 - [Protocol-com](https://www.protocol.com/)
+- [ReTime.org](https://retime.org/)
 - [Swiss Policy Research](https://swprs.org/)
 - [The New Humanitarian](https://www.thenewhumanitarian.org/)
-
-##### Environment Mag
-- [ReTime.org](https://retime.org/)
-
-#### Psychology Mag
-- [Sueños Significados](https://suenosignificado.com/)
-- [TheMindFool](https://themindfool.com/)
 
 #### Religion Mag
 - [Adoración y Liberación](https://adoracionyliberacion.com/)
@@ -1682,6 +1667,9 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Welt der Physik](https://www.weltderphysik.de/)
 
 #### Popular Science
+- [Big Van Ciencia](http://www.bigvanciencia.com/)
+- [BYU Physics and Astronomy](http://www.physics.byu.edu/)
+- [Conec](https://conec.uv.es/)
 - [Curiosity Daily](https://www.curiositydaily.com/)
 - [HHMI BioInteractive](https://www.biointeractive.org/)
 - [HowStuffWorks](https://www.howstuffworks.com/)
@@ -1695,12 +1683,10 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [RankRed](https://www.rankred.com/)
 - [Serious Science](http://serious-science.org/)
 - [Sinc](https://www.agenciasinc.es/)
-
-#### Science Communication
-- [Big Van Ciencia](http://www.bigvanciencia.com/)
 - [Tested](https://www.tested.com/)
 
 #### Scientific Mag
+- [Chemistry World](https://www.chemistryworld.com/)
 
 ##### Astronomy Mag
 - [Air & Space Magazine](https://www.airspacemag.com/)
@@ -1736,9 +1722,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [UFOHolic](https://ufoholic.com/)
 - [UMMO-Ciencias](https://ummo-ciencias.org/)
 
-##### Chemistry Mag
-- [Chemistry World](https://www.chemistryworld.com/)
-
 ##### Engineering Mag
 - [Arquitectura Viva](http://www.arquitecturaviva.com/)
 - [Engineering](https://www.engineering.com/)
@@ -1746,9 +1729,11 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [IEEE Spectrum](https://spectrum.ieee.org/)
 
 #### Scientific Publication
+- [ACS](https://pubs.acs.org/) — Pubs
 - [American Meteorological Society](https://journals.ametsoc.org/) — Journals
 - [American Scientist](https://www.americanscientist.org/)
 - [Cell Press](https://www.cell.com/)
+- [CERN Courier](https://cerncourier.com/)
 - [iDramaLab](https://idrama.science/)
 - [Investigación y Ciencia](https://www.investigacionyciencia.es/)
 - [IOPscience](https://iopscience.iop.org/)
@@ -1760,8 +1745,11 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Optica Publishing Group](https://opg.optica.org/)
 - [Oxford Academic](https://academic.oup.com/journals)
 - [Phys](https://phys.org/)
+- [Physics Today](https://physicstoday.scitation.org/journal/pto)
 - [Plos One](https://journals.plos.org/plosone)
+- [Plus maths mag](https://plus.maths.org/content)
 - [PNAS](https://www.pnas.org/)
+- [Quanta Magazine](https://www.quantamagazine.org/)
 - [Read by QxMD](https://read.qxmd.com/)
 - [Royal Society](https://royalsociety.org/journals)
 - [Schweizerbart science publishers](https://www.schweizerbart.de/home/start)
@@ -1772,18 +1760,11 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Springer Nature](https://www.springernature.com/gp)
 - [symmetry magazine](https://www.symmetrymagazine.org/)
 - [The BMJ](https://www.bmj.com/)
+- [The Book of Threes](https://www.bookofthrees.com/)
 - [The Daily Research](https://www.thedailyresearch.com/)
 - [The Mathematica Journal](https://www.mathematica-journal.com/)
 - [Wiley Online Library](https://agupubs.onlinelibrary.wiley.com/) — AGU Publications
 - [Zenodo](https://zenodo.org/)
-
-##### Chemistry Pub
-- [ACS](https://pubs.acs.org/) — Pubs
-
-##### Maths Pub
-- [Plus maths mag](https://plus.maths.org/content)
-- [Quanta Magazine](https://www.quantamagazine.org/)
-- [The Book of Threes](https://www.bookofthrees.com/)
 
 ##### Medicine Pub
 - [AHA/ASA Journals](https://www.ahajournals.org/)
@@ -1799,10 +1780,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [The Lancet](https://www.thelancet.com/)
 - [The New England Journal of Medicine](https://www.nejm.org/)
 
-##### Physics Pub
-- [CERN Courier](https://cerncourier.com/)
-- [Physics Today](https://physicstoday.scitation.org/journal/pto)
-
 ##### Pub Repository
 - [arXiv.org](https://arxiv.org/)
 - [bioRxiv.org](https://www.biorxiv.org/)
@@ -1815,10 +1792,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Scitation](https://www.scitation.org/)
 - [Springer link](https://link.springer.com/)
 - [SSRN](https://www.ssrn.com/index.cfm/en/)
-
-#### University Science
-- [BYU Physics and Astronomy](http://www.physics.byu.edu/)
-- [Conec](https://conec.uv.es/)
 
 ### Sports Media
 - [Air Sports Net](https://www.usairnet.com/)
@@ -1955,9 +1928,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Pro Audio Files](https://theproaudiofiles.com/)
 - [Soundphile Review](https://www.soundphilereview.com/)
 
-#### Biotech Mag
-- [Biohackinfo](https://biohackinfo.com/)
-
 #### Camera Magazine
 - [DeCamaras](https://www.decamaras.com/CMS/index.php)
 - [Digital Camera Database](https://www.digicamdb.com/)
@@ -1968,6 +1938,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [A List Apart](https://alistapart.com/)
 - [ADSLZone](https://www.adslzone.net/)
 - [BleepingComputer](https://www.bleepingcomputer.com/)
+- [CodeSource.io](https://codesource.io/)
 - [CompuSoftGames](https://compusoftgames.com/)
 - [Computer Hope](https://www.computerhope.com/)
 - [ComputerHoy](https://computerhoy.com/)
@@ -1988,12 +1959,14 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [iBSD](https://i-bsd.com/) — Proving that BSD is a great alternative to Linux
 - [igor´sLAB](https://www.igorslab.de/en)
 - [MacRumors](https://www.macrumors.com/)
+- [Make a Website Hub](https://makeawebsitehub.com/)
 - [Make Tech Easier](https://www.maketecheasier.com/)
 - [MuyComputer](https://www.muycomputer.com/)
 - [Noticias3D](https://www.noticias3d.com/)
 - [OSData](https://www.osdata.com/) — Server Operating Systems Technical Comparison
 - [PCMag](https://www.pcmag.com/)
 - [PCWorld](https://www.pcworld.com/)
+- [ProgrammableWeb](https://www.programmableweb.com/)
 - [Search Engine Journal](https://www.searchenginejournal.com/)
 - [ServerWatch](https://www.serverwatch.com/)
 - [Soft Zone](https://www.softzone.es/)
@@ -2002,6 +1975,8 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [The Dark Web](https://the-dark-web.com/)
 - [Tom's Hardware](https://www.tomshardware.com/)
 - [VideoCardz](https://videocardz.com/)
+- [Windows Central](https://www.windowscentral.com/)
+- [WindowsClub](https://www.thewindowsclub.com/)
 
 ##### Linux Mag
 - [9to5Linux](https://9to5linux.com/) — Linux news, reviews, tutorials, and more
@@ -2079,10 +2054,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [VITUX](https://vitux.com/)
 - [Xmodulo](https://www.xmodulo.com/)
 
-##### Windows Mag
-- [Windows Central](https://www.windowscentral.com/)
-- [WindowsClub](https://www.thewindowsclub.com/)
-
 #### Gaming Mag
 - [3DJuegos](https://www.3djuegos.com/)
 - [Areajugones](https://areajugones.sport.es/)
@@ -2139,10 +2110,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [LandChad.net](https://landchad.net/)
 - [Solvetic](https://www.solvetic.com/)
 
-#### Internet Mag
-- [Blockonomi](https://blockonomi.com/)
-- [CircleID](https://www.circleid.com/)
-
 #### Phones Mag
 - [Andro4all](https://andro4all.com/)
 - [Android Authority](https://www.androidauthority.com/)
@@ -2196,9 +2163,12 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Adictec](https://adictec.com/)
 - [Analytics India Mag](https://analyticsindiamag.com/)
 - [AppAdvice](https://appadvice.com/appnn)
+- [Biohackinfo](https://biohackinfo.com/)
 - [Bits of Freedom](https://www.bitsoffreedom.nl/)
+- [Blockonomi](https://blockonomi.com/)
 - [Built In](https://builtin.com/)
 - [CCM](https://ccm.net/)
+- [CircleID](https://www.circleid.com/)
 - [Cloudwards](https://www.cloudwards.net/) — Cloud Software & Privacy Tools Reviewed
 - [Dazeinfo](https://dazeinfo.com/)
 - [DRASTIC News](https://drasticnews.com/)
@@ -2306,11 +2276,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Marine Insight](https://www.marineinsight.com/)
 - [Superyachts.com](https://www.superyachts.com/)
 - [The Maritime Executive](https://www.maritime-executive.com/)
-
-#### Web Dev Mag
-- [CodeSource.io](https://codesource.io/)
-- [Make a Website Hub](https://makeawebsitehub.com/)
-- [ProgrammableWeb](https://www.programmableweb.com/)
 
 ### World Newspaper
 - [Africa.com](https://africa.com/)
@@ -2515,7 +2480,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [La vanguardia](https://www.lavanguardia.com/)
 - [La Voz de Galicia](https://www.lavozdegalicia.es/)
 - [Libertad digital](https://www.libertaddigital.com/)
-- [loqueleo](https://www.loqueleo.com/)
 - [LOS40](https://los40.com/)
 - [Menorca](https://www.menorca.info/) — Es diari
 - [Moncloa.com](https://www.moncloa.com/)
@@ -2528,9 +2492,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Radio Continental ar](https://www.continental.com.ar/)
 - [Reason Why](https://www.reasonwhy.es/)
 - [Republica.com](https://www.republica.com/)
-- [Richmond](http://www.richmondelt.com/)
-- [Santillana](https://www.santillana.com/es)
-- [Santillana Compartir](https://santillanacompartir.com/)
 - [Universidad CEU San Pablo](https://www.uspceu.com/)
 - [UNO Internacional](https://unoi.com.mx/)
 - [Vozpópuli](https://www.vozpopuli.com/)
@@ -2659,7 +2620,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Kotatsu](https://kotatsu.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KotatsuApp/Kotatsu)
 - [MangaTime](https://mangatime.net/en/) — The best mobile app to track manga
 - [Mihon](https://mihon.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mihonapp/mihon)
-- [OpenComic · GitHub](https://github.com/ollm/OpenComic)
+- [OpenComic · GitHub](https://opencomic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ollm/OpenComic)
 - [Suwayomi Server](https://github.com/Suwayomi/Suwayomi-Server) — Manga reader server
 - [Tachiyomi](https://tachiyomi.org/)
 - [tachiyomi · GitHub](https://github.com/tachiyomiorg/tachiyomi)
@@ -2668,7 +2629,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - ⭐ **[Amazon Kindle](https://read.amazon.com/landing)** — Web Reader
 - ⭐ **[Calibre](https://calibre-ebook.com/)** — E-book
 - ⭐ **[Foliate —modern eBook viewer](https://johnfactotum.github.io/foliate/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/johnfactotum/foliate)
-- ⭐ **[Koodo Reader](https://koodoreader.com/en)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/koodo-reader/koodo-reader)
+- ⭐ **[Koodo Reader](https://koodoreader.com/en)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/koodo-reader/koodo-reader), [![GitHub](/img/software/apps/github.svg)](https://github.com/troyeguo/koodo-reader)
 - ⭐ **[KOReader](https://koreader.rocks/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/koreader/koreader)
 - [Acclorite/book-story · GitHub](https://github.com/Acclorite/book-story)
 - [Aldiko](https://www.demarque.com/en-aldiko) — Reading App
@@ -2676,7 +2637,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [apprenticeharper/DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) — DeDRM tools for ebooks
 - [Aquile Reader](https://www.aquilereader.in/)
 - [Aquile Reader](https://aquilereader.wordpress.com/)
-- [Artifact](https://artifact.news/)
 - [Aryan-Raj3112/episteme](https://github.com/Aryan-Raj3112/episteme) — A native Android document reader application built with Kotlin and Jetpack Compose.
 - [babluboy/bookworm](https://github.com/babluboy/bookworm) — A simple ebook reader for Elementary OS
 - [ciromattia/kcc](https://github.com/ciromattia/kcc) — KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
@@ -2692,10 +2652,10 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Epubor](https://epubor.com/)
 - [EPUBReader](https://www.epubread.com/en/)
 - [eReader Prestigio](https://play.google.com/store/apps/details?id=com.prestigio.ereader)
-- [every-day-things/citadel · GitHub](https://github.com/every-day-things/citadel)
+- [every-day-things/citadel · GitHub](https://citadel.page/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/every-day-things/citadel)
 - [FBReader](https://fbreader.org/) — Favourite Book Reader
 - [FocusReader](https://play.google.com/store/apps/details?id=allen.town.focus.reader) — Apps on Google Play
-- [foobnix/LibreraReader](https://github.com/foobnix/LibreraReader) — Book Reader for Android
+- [foobnix/LibreraReader](https://librera.app/librera-reader/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/foobnix/LibreraReader) — Book Reader for Android
 - [Freda](https://www.turnipsoft.com/freda/)
 - [Freda](http://www.turnipsoft.co.uk/) — Turnipsoft
 - [gedoor/legado · GitHub](https://github.com/gedoor/legado)
@@ -2717,12 +2677,11 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [ReadEra](https://play.google.com/store/apps/details?id=org.readera) — Google Play
 - [Readest](https://readest.com/) — Where You Read, Digest and Get Insight
 - [Rics-Dev/uRead · GitHub](https://github.com/Rics-Dev/uRead)
-- [rNeomy/reader-view](https://github.com/rNeomy/reader-view) — Access Firefox's built in reader view from right click context menu
+- [rNeomy/reader-view](https://webextension.org/listing/chrome-reader-view.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rNeomy/reader-view) — Access Firefox's built in reader view from right click context menu
 - [Sigil Plugin Index](https://www.mobileread.com/forums/showthread.php?t=247431) — MobileRead
 - [Sigil-Ebook](https://sigil-ebook.com/)
 - [Thorium Reader](https://thorium.edrlab.org/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/edrlab/thorium-reader)
 - [Trackkun](https://trackkun.com/) — Manga reader & tracker for the web
-- [troyeguo/koodo-reader · GitHub](https://github.com/troyeguo/koodo-reader)
 - [YACReader](https://www.yacreader.com/)
 
 ### Library Manager
@@ -2742,6 +2701,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - ⭐ **[t21dev/turbo-reader](https://github.com/t21dev/turbo-reader)** — A modern RSS reader that is actually fast and actually small. 5-6 MB installer, 41 MB of memory, and a feature set no other desktop reader matches. Rust core, Tauri 2.
 - [Aktu.io](https://aktu.io/news/content/dashboard) — RSS
 - [Alligator](https://apps.kde.org/alligator/) — KDE
+- [Artifact](https://artifact.news/)
 - [Ashinch/ReadYou · GitHub](https://github.com/Ashinch/ReadYou)
 - [BazQux Reader](https://bazqux.com/)
 - [brief-rss/brief](https://github.com/brief-rss/brief) — RSS reader extension for Firefox
@@ -2751,7 +2711,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Den for RSS](https://den.io/)
 - [DevHub](https://devhubapp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/devhubapp/devhub) — GitHub Notifications & Activities on your Desktop
 - [DONDURMA / Signal Reader v1.0](https://dondurma.devopen.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DevOpen-io/dondurma-rss-reader)
-- [electh/nextflux](https://github.com/electh/nextflux) — Yet another web-based frontend for Miniflux
+- [electh/nextflux](https://electh.github.io/nextflux-home/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/electh/nextflux) — Yet another web-based frontend for Miniflux
 - [fbarthelery/geekttrss · GitHub](https://github.com/fbarthelery/geekttrss)
 - [Feed Fever](https://feedafever.com/)
 - [Feedbin](https://feedbin.com/)
@@ -2776,23 +2736,22 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [kickscondor/fraidycat · GitHub](https://github.com/kickscondor/fraidycat)
 - [lcomplete/huntly · GitHub](https://github.com/lcomplete/huntly)
 - [lire reader](https://lireapp.com/)
-- [lwindolf / liferea · GitHub](https://github.com/lwindolf/liferea)
+- [lwindolf / liferea · GitHub](https://lzone.de/liferea/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lwindolf/liferea)
 - [Mailbrew](https://mailbrew.com/)
 - [Miniflux](https://miniflux.app/) — Feed Reader
-- [msasikanth/twine · GitHub](https://github.com/msasikanth/twine)
+- [msasikanth/twine · GitHub](https://twine.sasikanth.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/msasikanth/twine)
 - [NetNewsWire](https://netnewswire.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ranchero-Software/NetNewsWire)
 - [Netvibes](https://www.netvibes.com/en)
 - [Network / Alligator · GitLab](https://invent.kde.org/network/alligator)
-- [News](https://apps.nextcloud.com/apps/news) — Nextcloud app
+- [News](https://apps.nextcloud.com/apps/news) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nextcloud/news) — Nextcloud app
 - [Newsboat](https://newsboat.org/) / [🔗](https://newsboat.org/) — RSS reader
 - [Newsify](https://newsify.co/) — Your News, Blog and RSS Feed Reader
-- [nextcloud/news · GitHub](https://github.com/nextcloud/news)
-- [nkanaev/yarr](https://github.com/nkanaev/yarr) — yet another rss reader
+- [nkanaev/yarr](https://nkanaev.github.io/yarr/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nkanaev/yarr) — yet another rss reader
 - [Oku](https://oku.io/) — Your internet without the noise
 - [Ondřej Foltýn / Nunti · GitLab](https://gitlab.com/ondrejfoltyn/nunti)
 - [osmoscraft/osmosfeed](https://github.com/osmoscraft/osmosfeed) — Turn GitHub into an RSS reader
 - [photon](https://sr.ht/~ghost08/photon/) — RSS reader as light as a photon with terminal + sixel
-- [pietheinstrengholt/rssmonster · GitHub](https://github.com/pietheinstrengholt/rssmonster)
+- [pietheinstrengholt/rssmonster · GitHub](https://pietheinstrengholt.github.io/rssmonster/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pietheinstrengholt/rssmonster)
 - [PIM / Akregator · GitLab](https://invent.kde.org/pim/akregator)
 - [Qolors/FeedCord · GitHub](https://github.com/Qolors/FeedCord)
 - [QuiteRSS/quiterss · GitHub](https://github.com/QuiteRSS/quiterss)
@@ -2802,7 +2761,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [ReadYouApp/ReadYou](https://github.com/ReadYouApp/ReadYou) — An Android RSS reader presented in Material You style.
 - [Reedah](https://www.reedah.com/)
 - [Reeder 5](https://reederapp.com/)
-- [Reeywhaar/want-my-rss · GitHub](https://github.com/Reeywhaar/want-my-rss)
+- [Reeywhaar/want-my-rss · GitHub](https://apps.vyrtsev.com/want-my-rss) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Reeywhaar/want-my-rss)
 - [Reinvented Software](https://reinventedsoftware.com/feeder/) — Feeder
 - [RSS Builder](https://rss.applemarketingtools.com/)
 - [RSS Discovery Engine](https://rdengine.herokuapp.com/)
@@ -2814,7 +2773,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Saul-Mirone/homura](https://github.com/Saul-Mirone/homura) — Homura RSS Reader
 - [selfoss](https://selfoss.aditu.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fossar/selfoss) — rss reader and multi source mashup aggregator
 - [shgysk8zer0/awesome-rss · GitHub](https://github.com/shgysk8zer0/awesome-rss)
-- [sismics/reader · GitHub](https://github.com/sismics/reader)
+- [sismics/reader · GitHub](https://www.sismics.com/reader/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sismics/reader)
 - [SmartRSS](https://play.google.com/store/apps/details?id=com.vinsonguo.flutter_rss_reader) — AI RSS Reader - Apps on Google Play
 - [SmartRSS/Smart-RSS · GitHub](https://github.com/SmartRSS/Smart-RSS)
 - [Space Cowboy / Feeder · GitHub](https://github.com/spacecowboy/Feeder)
@@ -2831,7 +2790,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Versionfeeds](https://versionfeeds.com/) — RSS for releases of software
 - [Vienna RSS](https://www.vienna-rss.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ViennaRSS/vienna-rss) — The Free and Open-Source RSS/Atom Reader for macOS
 - [Vivaldi Feed Reader](https://vivaldi.com/features/feed-reader/) — Read feeds from the sources you choose
-- [Voice](https://voice.woitaschek.de/)
+- [Voice](https://voice.woitaschek.de/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/PaulWoitaschek/Voice)
 - [WinNewsWire](https://www.winnewswire.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jcqtech/WinNewsWire) — A fast, native RSS reader for Windows
 - [World / Feeds · GitLab](https://gitlab.gnome.org/World/gfeeds)
 - [Xyrio/RSSOwlnix · GitHub](https://github.com/Xyrio/RSSOwlnix)

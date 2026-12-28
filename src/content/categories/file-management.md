@@ -5,7 +5,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 # File Management
 
-**Total Bookmarks:** 940
+**Total Bookmarks:** 938
 
 
 ## Backup
@@ -21,7 +21,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Backup4all](https://www.backup4all.com/)
 - [BackupPC](https://backuppc.github.io/backuppc/index.html)
 - [Bacula](https://www.bacula.org/)
-- [bit-team/backintime · GitHub](https://github.com/bit-team/backintime)
+- [bit-team/backintime · GitHub](https://backintime.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bit-team/backintime)
 - [Bvckup 2](https://bvckup2.com/) — Simple fast backup
 - [Cloud Backup](https://www.acronis.com/en-us/products/cloud/cyber-protect/backup/) — Acronis
 - [CobianSoft](https://www.cobiansoft.com/)
@@ -132,18 +132,18 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 ### Client Cloud Storage
 - [Brendan-Kirtlan/Video-Encode · GitHub](https://github.com/Brendan-Kirtlan/Video-Encode)
-- [divyam234/teldrive · GitHub](https://github.com/divyam234/teldrive)
-- [dropbox/dbxcli](https://github.com/dropbox/dbxcli) — A command line client for Dropbox built using the Go SDK
+- [divyam234/teldrive · GitHub](https://tgdrive.github.io/teldrive/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/divyam234/teldrive)
+- [dropbox/dbxcli](https://dropbox.github.io/dbxcli/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dropbox/dbxcli) — A command line client for Dropbox built using the Go SDK
 - [dropbox/nautilus-dropbox · GitHub](https://github.com/dropbox/nautilus-dropbox)
 - [DvorakDwarf/Infinite-Storage-Glitch · GitHub](https://github.com/DvorakDwarf/Infinite-Storage-Glitch)
 - [ExpanDrive](https://www.expandrive.com/)
 - [glotlabs/gdrive · GitHub](https://github.com/glotlabs/gdrive)
-- [liberodark/ODrive · GitHub](https://github.com/liberodark/ODrive/)
+- [liberodark/ODrive · GitHub](https://liberodark.github.io/ODrive/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/liberodark/ODrive/)
 - [MEGA CMD](https://mega.io/cmd)
 - [meganz/MEGAcmd· GitHub](https://github.com/meganz/MEGAcmd)
 - [Mountain Duck](https://mountainduck.io/)
 - [Network / KIO GDrive · GitLab](https://invent.kde.org/network/kio-gdrive)
-- [Remotely Save](https://remotelysave.com/)
+- [Remotely Save](https://remotelysave.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/remotely-save/remotely-save)
 - [Sync-in · The open-source platform that keeps your data safe](https://sync-in.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Sync-in)
 
 ## Compressor
@@ -203,10 +203,9 @@ description: File sharing, downloaders, torrents, and cloud storage
 - ⭐ **[Calendar Converter](https://www.azuzan.com/calendar-converter)**
 - [Calendar Converter](https://www.fourmilab.ch/documents/calendar/)
 - [Calendar Converter](https://www.tranquillitybase.jp/CalendarConverter/CalendarConverter_en.html) — App Store
-- [Calendar Converter for Near East Historians](https://www.muqawwim.com/)
+- [Calendar Converter for Near East Historians](https://www.muqawwim.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/theodore-s-beers/muqawwim)
 - [Calndars](https://www.verticalhorizon-software.com/calndars) — Vertical Horizon
 - [Chinese & Lunar Calendar Converter](https://pteo.paranoiaworks.mobi/chinese_calendar/) — Birthday & Zodiac Calculator
-- [theodore-s-beers/muqawwim](https://github.com/theodore-s-beers/muqawwim) — A calendar converter tailored to the needs of Near East historians
 - [‎UniCal](https://apps.apple.com/za/app/unical-calendar-converter/id564858516) — Calendar Converter App - App Store
 - [‎Universal Calendar Converter App](https://apps.apple.com/il/app/universal-calendar-converter/id6756697267) — App Store
 
@@ -237,7 +236,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 ### Encoder
 - ⭐ **[Morse Code Translator](https://morsecodeapp.com/)** — Morse to Text – Text to Morse Code
 - [Adaptive Video Encoder](https://adaptive-encoder.com/)
-- [axiomatic-systems/Bento4 · GitHub](https://github.com/axiomatic-systems/Bento4)
+- [axiomatic-systems/Bento4 · GitHub](https://www.bento4.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/axiomatic-systems/Bento4)
 - [fkinoshita/Telegraph](https://github.com/fkinoshita/Telegraph) — Write and decode morse
 - [KDE Utilities](https://utils.kde.org/)
 - [Universal Encoding Tool](https://unenc.com/)
@@ -250,7 +249,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - ⭐ **[Hat.sh](https://hat.sh/)** — client-side encryption
 - ⭐ **[VeraCrypt](https://veracrypt.io/en/Home.html)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/veracrypt/VeraCrypt)
 - [AES Crypt](https://aescrypt.com/)
-- [AGWA/git-crypt](https://github.com/AGWA/git-crypt) — Transparent file encryption in git
+- [AGWA/git-crypt](https://www.agwa.name/projects/git-crypt/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AGWA/git-crypt) — Transparent file encryption in git
 - [AxCrypt](https://axcrypt.net/) — File Security Made Easy
 - [BitLocker](https://docs.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)
 - [ccrypt](http://ccrypt.sourceforge.net/)
@@ -259,10 +258,10 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [CryFS](https://www.cryfs.org/)
 - [CrypTool Portal](https://www.cryptool.org/en/)
 - [Cryptsetup](https://man.archlinux.org/man/core/cryptsetup/cryptsetup.8.en#BITLK_(Windows_BitLocker-compatible)_EXTENSION_(EXPERIMENTAL)) — AUR
-- [deltazefiro/Amarok-Hider](https://github.com/deltazefiro/Amarok-Hider) — Hide your private files and apps with a single click
+- [deltazefiro/Amarok-Hider](https://deltazefiro.github.io/Amarok-Hider/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deltazefiro/Amarok-Hider) — Hide your private files and apps with a single click
 - [Dislocker](https://github.com/Aorimn/dislocker) — Aorimn
 - [Eck Cologne Applications](https://eck.cologne/)
-- [EncFS](https://github.com/vgough/encfs)
+- [EncFS](https://vgough.github.io/encfs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/vgough/encfs)
 - [Encrypto](https://macpaw.com/encrypto) — MacPaw
 - [Enigma Machine Simulator](https://thezero.org/enigma/)
 - [Eraser](https://sourceforge.net/projects/eraser/)
@@ -270,7 +269,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [GNU PG](https://gnupg.org/)
 - [Jpinsoft/DeepSound](https://github.com/Jpinsoft/DeepSound) — Official DeepSound repository migrated from jpinsoft.net. DeepSound is a freeware steganography tool and audio converter that hides secret data into audio files. The application also enables you to extract secret files directly from audio files or audio CD tracks.
 - [kryptor](https://www.kryptor.co.uk/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/samuel-lucas6/Kryptor)
-- [mhogomchungu/zuluCrypt · GitHub](https://github.com/mhogomchungu/zuluCrypt)
+- [mhogomchungu/zuluCrypt · GitHub](https://mhogomchungu.github.io/zuluCrypt/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mhogomchungu/zuluCrypt)
 - [mpobaschnig/Vaults · GitHub](https://github.com/mpobaschnig/Vaults)
 - [Picocrypt/Picocrypt](https://github.com/Picocrypt/Picocrypt) — A very small, very simple, yet very secure encryption tool.
 - [PIM / Kleopatra · GitLab](https://invent.kde.org/pim/kleopatra)
@@ -317,7 +316,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Doc2Latex](https://www.docx2latex.com/)
 - [docker compose to docker command](https://8gwifi.org/dc2.jsp) — 8gwifi
 - [docker run command to docker compose](https://8gwifi.org/dc1.jsp) — 8gwifi
-- [DS4SD/docling](https://github.com/ds4sd/docling) — Get your documents ready for gen AI
+- [DS4SD/docling](https://docling-project.github.io/docling/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ds4sd/docling) — Get your documents ready for gen AI
 - [File Converter](https://file-converter.org/)
 - [File Converter](https://www.freefileconvert.com/)
 - [File Converter](https://file-converter.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tichau/FileConverter) — Convert & compress everything in 2 clicks!
@@ -401,7 +400,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Word to HTML](https://wordhtml.com/)
 
 ##### MD5 Converter
-- [GeopJr/Collision](https://github.com/GeopJr/Collision) — Check hashes for your files
+- [GeopJr/Collision](https://apps.gnome.org/Collision/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/GeopJr/Collision) — Check hashes for your files
 - [MD5](https://www.md5.cz/) — Online generator md5 hash
 - [MD5 conversion](https://md5.gromweb.com/)
 - [MD5 Hash Generator](https://www.md5hashgenerator.com/)
@@ -424,7 +423,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [RSS feeds URLs extension](https://github.com/shevabam/get-rss-feed-url-extension)
 - [RSS Generator](https://fetchrss.com/) — FetchRSS
 - [RSS Viewer app](https://rssviewer.app/)
-- [RSS-proxy](https://github.com/damoeb/rss-proxy/)
+- [RSS-proxy](https://rssproxy.migor.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/damoeb/rss-proxy/)
 - [RSS.app](https://rss.app/rss-feed) — Feeds from almost any website
 - [siftrss](https://siftrss.com/) — Filter RSS feed
 
@@ -480,7 +479,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Base64.guru](https://base64.guru/)
 - [Ciphey/Ciphey · GitHub](https://github.com/Ciphey/Ciphey)
 - [Gleb Smirnov / Text Pieces · GitLab](https://gitlab.com/liferooter/textpieces)
-- [gpac.io](https://gpac.io/) — Ultramedia Open Source Infrastructure
+- [gpac.io](https://gpac.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gpac/gpac) — Ultramedia Open Source Infrastructure
 - [MainConcept](https://www.mainconcept.com/) — Codecs, Software for Encoding, Decoding and Streaming
 - [mangaconverter.com](https://www.mangaconverter.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NilsLeo/kcc-cloud) — Manga & Comic Converter
 - [Online Base64 Tools](https://onlinebase64tools.com/)
@@ -495,6 +494,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [git.ffmpeg.org Git](https://git.ffmpeg.org/ffmpeg.git)
 - [GStreamer](https://gstreamer.freedesktop.org/)
 - [HandBrake](https://handbrake.fr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/HandBrake/HandBrake) — Video transcoder
+- [justdan96/tsMuxer · GitHub](https://github.com/justdan96/tsMuxer)
 - [NVIDIA Video Codec SDK](https://developer.nvidia.com/video-codec-sdk)
 - [Shutter Encoder](https://www.shutterencoder.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/paulpacifico/shutter-encoder) — Encoder|Converter video FREE PC|Mac
 - [Telestream Switch](https://www.telestream.net/switch/overview.htm) — Multiformat video player, inspection and conversion tool
@@ -638,11 +638,11 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [LinShare](https://www.linshare.org/)
 - [Marmotte](https://marmotte.io/) — OpenSource IT Asset Management Made Simple
 - [MediaElch](https://www.kvibes.de/mediaelch/)
-- [meetqy/rao-pics · GitHub](https://github.com/meetqy/rao-pics)
+- [meetqy/rao-pics · GitHub](https://rao-pics-pages.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/meetqy/rao-pics)
 - [METAPOSTA](https://www.metaposta.com/es) — Recibe, firma y archiva tus documentos
 - [Musebox](https://brushedpixel.com/musebox/)
 - [Mync](https://myncworld.com/en/)
-- [netbox-community/netbox · GitHub](https://github.com/netbox-community/netbox)
+- [netbox-community/netbox · GitHub](https://netboxlabs.com/products/netbox/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/netbox-community/netbox)
 - [ownCloud](https://owncloud.com/)
 - [Paperless-ngx](https://docs.paperless-ngx.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/paperless-ngx/paperless-ngx)
 - [Papra](https://papra.app/)
@@ -660,7 +660,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 ### File Manager GUI
 - ⭐ **[Cryo file manager](https://cryonet.io/)**
-- ⭐ **[Dolphin KDE](https://apps.kde.org/dolphin)** / [🔗](https://invent.kde.org/system/dolphin)
+- ⭐ **[Dolphin KDE](https://apps.kde.org/dolphin)** / [🔗](https://invent.kde.org/system/dolphin), [![GitHub](/img/software/apps/github.svg)](https://github.com/KDE/dolphin)
 - ⭐ **[Eagle](https://en.eagle.cool/)** — Organize design files has never been easier
 - ⭐ **[Eagle Mode](https://eaglemode.sourceforge.net/)** — Zooming interface
 - ⭐ **[Files.community](https://files.community/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/files-community/Files)
@@ -686,7 +686,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Eagle Mode](https://sourceforge.net/projects/eaglemode/)
 - [elliotttate/CoverFlowFinder · GitHub](https://github.com/elliotttate/CoverFlowFinder)
 - [Elokab-file-manager](https://sourceforge.net/projects/elokabfm/)
-- [error311/FileRise · GitHub](https://github.com/error311/FileRise)
+- [error311/FileRise · GitHub](https://filerise.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/error311/FileRise)
 - [exa · a modern replacement for ls](https://the.exa.website/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ogham/exa)
 - [Explorer++](https://explorerplusplus.com/)
 - [File Commander](https://www.mobisystems.com/en-us/file-commander-premium/)
@@ -701,21 +701,19 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Fileside](https://www.fileside.app/)
 - [Filestash](https://www.filestash.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mickael-kerjean/filestash)
 - [FileVoyager](https://www.filevoyager.com/)
-- [Flyspray](https://www.flyspray.org/)
 - [Fman.io](https://fman.io/)
 - [Folder Manifest](https://sourceforge.net/projects/foldermanifest/)
 - [Folders File Manager](https://foldersapp.dev/)
 - [ForkLift 4](https://binarynights.com/)
-- [FossifyOrg/File-Manager · GitHub](https://github.com/FossifyOrg/File-Manager)
+- [FossifyOrg/File-Manager · GitHub](https://www.fossify.org/apps/file-manager/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FossifyOrg/File-Manager)
 - [Free Commander](https://freecommander.com/en/summary/)
 - [Free File Search](https://www.jam-software.com/ultrasearch_free) — JAM Software
 - [Glint, the fast file explorer for Windows](https://glint.rafd.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shadijhade/glint)
 - [HiFile](https://www.hifile.app/) — File Manager for Windows, macOS and Linux
 - [JumpFm](https://jumpfm.org/)
-- [KDE/dolphin](https://github.com/KDE/dolphin) — File manager by KDE
 - [Keka](https://www.keka.io/en)
 - [Krusader](https://krusader.org/)
-- [lgse/strata](https://github.com/lgse/strata) — A fast, keyboard-first file manager for Linux
+- [lgse/strata](https://stratafiles.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lgse/strata) — A fast, keyboard-first file manager for Linux
 - [luleyleo/clapgrep](https://github.com/luleyleo/clapgrep) — A graphical search tool
 - [lxde/pcmanfm](https://github.com/lxde/pcmanfm) — Extremely fast and lightweight file manager
 - [Midnight Commander](https://midnight-commander.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MidnightCommander/mc)
@@ -757,7 +755,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 
 ### File Manager TUI
 - ⭐ **[superfile](https://superfile.dev/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/yorukot/superfile) — Terminal File Manager
-- [alexpasmantier/television](https://github.com/alexpasmantier/television) — A very fast, portable and hackable fuzzy finder for the terminal.
+- [alexpasmantier/television](https://alexpasmantier.github.io/television/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alexpasmantier/television) — A very fast, portable and hackable fuzzy finder for the terminal.
 - [Cfiles](https://github.com/mananapr/cfiles)
 - [Cloud Commander](https://cloudcmd.io/)
 - [DOS Navigator](https://www.dnosp.com/)
@@ -829,7 +827,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [LizardFS](https://lizardfs.com/) — Distributed File System
 - [maharmstone/btrfs](https://github.com/maharmstone/btrfs) — WinBtrfs - an open-source btrfs driver for Windows
 - [OpenZFS](https://openzfs.org/wiki/Main_Page)
-- [openzfs/zfs](https://github.com/openzfs/zfs) — OpenZFS on Linux and FreeBSD · GitHub
+- [openzfs/zfs](https://openzfs.github.io/openzfs-docs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/openzfs/zfs) — OpenZFS on Linux and FreeBSD · GitHub
 - [phatina/simple-mtpfs · GitHub](https://github.com/phatina/simple-mtpfs)
 - [sgan81/apfs-fuse · GitHub](https://github.com/sgan81/apfs-fuse)
 - [tuxera/ntfs-3g · GitHub](https://github.com/tuxera/ntfs-3g)
@@ -850,7 +848,7 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [FileDonkey](https://filedonkey.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/filedonkey/filedonkey) — Important files instantly accessible wherever you need them
 - [Genymobile/scrcpy · GitHub](https://github.com/Genymobile/scrcpy)
 - [grishka/NearDrop](https://github.com/grishka/NearDrop) — An unofficial Google Nearby Share/Quick Share app for macOS
-- [Jacalz/rymdport · GitHub](https://github.com/Jacalz/rymdport)
+- [Jacalz/rymdport · GitHub](https://rymdport.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Jacalz/rymdport)
 - [JuppIt](https://juppit.app/) — Just Upload to PC. Phone to PC file transfer made effortless.
 - [KDE Connect](https://kdeconnect.kde.org/)
 - [KiteSend](https://kitesend.net/) — Peer-to-peer encrypted file transfer
@@ -859,11 +857,11 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [Network / KDE Connect · GitLab](https://invent.kde.org/network/kdeconnect-kde)
 - [Quick Share](https://www.samsung.com/es/apps/quick-share/) — Aplicaciones y servicios | Samsung ES
 - [rajivm1991/DroidDock](https://github.com/rajivm1991/DroidDock) — A sleek macOS desktop application for browsing Android device files via ADB
-- [RobinLinus/snapdrop](https://github.com/RobinLinus/snapdrop) — A Progressive Web App for local file sharing
+- [RobinLinus/snapdrop](https://snapdrop.me/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/RobinLinus/snapdrop) — A Progressive Web App for local file sharing
 - [Send Files to TV](https://www.sendfilestotv.app/) — Fast & Easy File Transfer for Android TV and Smart D
 - [Send To Myself](https://visionwise-nick.github.io/sendtomyself-website/) — Your Information, Always With You
 - [shrimqy/Sefirah](https://github.com/shrimqy/Sefirah) — Phone Link / KDE Connect alternative
-- [thtbee/nectarlink](https://github.com/thtbee/nectarlink) — Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.
+- [thtbee/nectarlink](https://nectarlink.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/thtbee/nectarlink) — Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.
 - [Use AirDrop to send items to nearby Apple devices](https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac)
 - [Valent](https://valent.andyholmes.ca/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/andyholmes/valent)
 - [WeTransfer](https://wetransfer.com/)
@@ -876,29 +874,29 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [GTKWave](https://gtkwave.sourceforge.net/)
 - [NFO Viewer](https://otsaloma.io/nfoview/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/otsaloma/nfoview)
 - [Nyre221/dolphin-quick-view · GitHub](https://github.com/Nyre221/dolphin-quick-view)
-- [pwmt/zathura](https://github.com/pwmt/zathura) — Document viewer
+- [pwmt/zathura](https://pwmt.org/projects/zathura/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pwmt/zathura) — Document viewer
 - [sharkdp/bat · GitHub](https://github.com/sharkdp/bat)
 - [xCHM · GitHub](https://github.com/rzvncj/xCHM)
 
 ### DICOM Viewer
 - [AlizaMedicalImaging/AlizaMS · GitHub](https://github.com/AlizaMedicalImaging/AlizaMS)
-- [Weasis · GitHub](https://github.com/nroduit/Weasis)
+- [Weasis · GitHub](https://weasis.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nroduit/Weasis)
 
 ### Media Player
 - [BS.Player](https://bsplayer.com/) — media player
 - [Celluloid](https://celluloid-player.github.io/)
 - [Clapper](https://rafostar.github.io/clapper/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Rafostar/clapper)
 - [Elmedia Player](https://www.elmedia-video-player.com/)
-- [philn/glide · GitHub](https://github.com/philn/glide)
+- [philn/glide · GitHub](https://philn.github.io/glide/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/philn/glide)
 - [QMPlay2 · GitHub](https://github.com/zaps166/QMPlay2)
-- [wang-bin/QtAV · GitHub](https://github.com/wang-bin/QtAV)
+- [wang-bin/QtAV · GitHub](http://www.qtav.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wang-bin/QtAV)
 - [Zoom Player](https://www.inmatrix.com/) — A versatile media player for Windows
 
 ### Quick Look
 - [Nyre221/Kiview · GitHub](https://github.com/Nyre221/Kiview)
-- [QuickLook](https://github.com/QL-Win/QuickLook)
+- [QuickLook](https://ql-win.github.io/QuickLook-Website/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/QL-Win/QuickLook)
 - [Seer](http://1218.io/) — Quick Look Tool
-- [WinQuickLook](https://github.com/shibayan/WinQuickLook)
+- [WinQuickLook](http://winquicklook.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shibayan/WinQuickLook)
 
 ## Optical Code Transfer
 - [Decimen Optical Transfer](https://decimen.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bashalarmistalt/decimen-optical-transfer) — transfer files with light
@@ -965,17 +963,17 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [hwittenborn/celeste · GitHub](https://github.com/hwittenborn/celeste)
 - [iMazing](https://imazing.com/) — iPhone, iPad & iPod Manager for Mac & PC
 - [Insync](https://insynchq.com/)
-- [Kinto/kinto · GitHub](https://github.com/Kinto/kinto)
+- [Kinto/kinto · GitHub](https://docs.kinto-storage.org/en/stable/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Kinto/kinto)
 - [Kopia](https://kopia.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kopia/kopia) — Backup software
 - [librevault/librevault · GitHub](https://github.com/librevault/librevault)
-- [Martchus/syncthingtray · GitHub](https://github.com/Martchus/syncthingtray)
+- [Martchus/syncthingtray · GitHub](https://martchus.github.io/syncthingtray/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Martchus/syncthingtray)
 - [MetaCtrl](https://metactrl.com/)
 - [odrive](https://www.odrive.com/homepage5b) — access all your cloud storage
 - [PureSync](https://www.puresync.net/)
 - [RaiDrive](https://www.raidrive.com/) — Cloud storage like a USB drive
 - [Resilio File Sync](https://www.resilio.com/)
 - [rsnapshot](https://rsnapshot.org/)
-- [schollz/croc](https://github.com/schollz/croc) — Easily and securely send things from one computer to another :package:
+- [schollz/croc](https://getcroc.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/schollz/croc) — Easily and securely send things from one computer to another :package:
 - [Seafile Sync](https://www.seafile.com/en/home/)
 - [Simperium](https://simperium.com/) — A cross-platform data sync service
 - [Smart Switch](https://www.samsung.com/us/apps/smart-switch/) — Apps & Services | Samsung US
@@ -990,12 +988,12 @@ description: File sharing, downloaders, torrents, and cloud storage
 - [verysync](https://www.verysync.com/)
 - [VFsync](https://vfsync.org/)
 - [Wondershare MobileTrans](https://mobiletrans.wondershare.com/)
-- [x0b/rcx](https://github.com/x0b/rcx) — Rclone for Android
+- [x0b/rcx](https://x0b.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/x0b/rcx) — Rclone for Android
 
 ## Tag Manager
 - [MediaInfo](https://mediaarea.net/en/MediaInfo)
 - [TagStudioDev/TagStudio (tags) · GitHub](https://github.com/TagStudioDev/TagStudio/tags)
-- [tfeldmann/organize](https://github.com/tfeldmann/organize) — The file management automation tool
+- [tfeldmann/organize](https://organize.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tfeldmann/organize) — The file management automation tool
 
 ### Audio Tagger
 - ⭐ **[MusicBrainz Picard](https://picard.musicbrainz.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/metabrainz/picard)

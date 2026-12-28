@@ -5,7 +5,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 # Education & Reference
 
-**Total Bookmarks:** 1384
+**Total Bookmarks:** 1382
 
 - [Academia Lab](https://academia-lab.com/)
 - [DosisPedia](https://dosispedia.com/)
@@ -26,6 +26,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Mandelbrot](https://mandelbrot.ophir.dev/#{%22pos%22:{%22x%22:-0.4705000000000001,%22y%22:-0.2735000000000001},%22zoom%22:250})
 - [Mandelbrot Set Explorer](http://mandel.gart.nz/)
 - [Pixel Play](https://anvaka.github.io/pplay/?tx=0&ty=0&scale=1)
+- [Web Mandelbrot](https://guciek.github.io/web_mandelbrot.html#-0.5;0;2;1000)
 
 ### Gematria
 - [Gematria Calculator](https://gematriacalculator.us/)
@@ -58,8 +59,8 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Graspable Math](https://graspablemath.com/)
 - [Integral Calculator](https://www.integral-calculator.com/)
 - [Jumk.de Webprojects](https://jumk.de/indexengl.html)
-- [Kalker](https://kalker.xyz/) — a modern calculator
-- [KDE/cantor](https://github.com/KDE/cantor) — Front end to powerful mathematics and statistics packages
+- [Kalker](https://kalker.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/PaddiM8/kalker) — a modern calculator
+- [KDE/cantor](https://apps.kde.org/cantor/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KDE/cantor) — Front end to powerful mathematics and statistics packages
 - [LogarithmPlotter](https://apps.ad5001.eu/logarithmplotter/)
 - [Mathstools](https://www.mathstools.com/)
 - [MathStudio](http://mathstud.io/)
@@ -67,8 +68,8 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [MathWorks](https://www.mathworks.com/) — Makers of MATLAB and Simulink
 - [Matrix calculator](https://www.matrixcalc.org/en)
 - [Matrix Multiplication](http://matrixmultiplication.xyz/)
-- [Microsoft Math Solver](https://mathsolver.microsoft.com/en)
-- [Microsoft Math Solver](https://math.microsoft.com/en) — Math Problem Solver & Calculator
+- [Microsoft Math Solver](https://mathsolver.microsoft.com/)
+- [Microsoft Math Solver](https://math.microsoft.com/) — Math Problem Solver & Calculator
 - [Modulo Calculator](https://miniwebtool.com/modulo-calculator)
 - [NumPy](https://numpy.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/numpy/numpy)
 - [Nutpan Terminal Calculator](https://calc.nutpan.com/)
@@ -76,10 +77,8 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Online Calculator](https://www.online-calculator.com/)
 - [Online Number Tools](https://onlinenumbertools.com/)
 - [OriginLab](https://www.originlab.com/)
-- [PaddiM8/kalker · GitHub](https://github.com/PaddiM8/kalker)
 - [Photomath](https://photomath.com/)
 - [Qalculate!](https://qalculate.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Qalculate)
-- [RKWard](https://rkward.kde.org/)
 - [SageMath](https://www.sagemath.org/)
 - [Scilab](https://www.scilab.org/)
 - [SpeedCrunch](https://heldercorreia.bitbucket.io/speedcrunch/#) — BitBucket
@@ -118,8 +117,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Calculators, Equations and other Stuff](https://walter.bislins.ch/bloge/index.asp?page=Calculators%2C+Equations+and+other+Stuff) — WaBis
 - [Earth Curvature Calculator](https://earthcurvature.com/)
 - [Earth Curvature Calculator](https://www.omnicalculator.com/physics/earth-curvature) — Omnicalculator
-- [Earth Curve Calculator](https://dizzib.github.io/earth/curve-calc/?d0=140&h0=0.2&unit=metric)
-- [Earthcalc · GitHub](https://github.com/dizzib/earthcalc)
+- [Earth Curve Calculator](https://dizzib.github.io/earth/curve-calc/?d0=140&h0=0.2&unit=metric) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dizzib/earthcalc)
 - [Firmamenttrackers](https://firmamenttrackers.com/)
 - [Flataverse](https://flataverse.com/)
 - [Fresnel Zone Calculator](https://afar.net/fresnel-zone-calculator/)
@@ -166,14 +164,19 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Quizfreely](https://quizfreely.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/quizfreely/quizfreely) — Free & Open Source Studying Tool
 - [Studying](https://scholarsome.com/) — done the correct way
 - [studylib.net](https://www.studylib.net/) — Essays, homework help, flashcards, research papers, book reports, and others
-- [wbernard/Memorado](https://github.com/wbernard/Memorado) — Memorize anything
+- [wbernard/Memorado](https://bernard.im/memorado/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wbernard/Memorado) — Memorize anything
 
 ## Human Test
 - [123test](https://www.123test.com/)
 - [A Real Me](https://www.arealme.com/)
+- [Click Speed Test](https://www.clickspeedtester.com/)
+- [Click Speed Test](https://clickspeeder.com/)
 - [Color Blind Test](https://www.colorblindnesstest.org/)
 - [Daypo](https://www.daypo.com/) — Tests Online
 - [Hacertest.com](https://www.hacertest.com/)
+- [Human Benchmark](https://www.humanbenchmark.com/)
+- [IQ Test Prep](https://iqtestprep.com/)
+- [My IQ Tested](https://www.myiqtested.com/)
 - [Portal del Permiso de Armas](https://yurkap.com/es-ES) — Test Teórico y Recursos de Preparación 2025
 - [Quizack](https://quizack.com/) — Skill Assessment (Online Tests)
 - [Test de orientación vocacional](https://www.psicotecnicostest.com/testdepersonalidad/testdeorientacionvocacional.asp)
@@ -182,15 +185,6 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Wheel of life](https://wheeloflife.noomii.com/) — Online test
 - [Wheel of Life](https://wheeloflife.io/) — Take the Assessment
 
-### Reaction Test
-- [Click Speed Test](https://www.clickspeedtester.com/)
-- [Click Speed Test](https://clickspeeder.com/)
-- [Human Benchmark](https://www.humanbenchmark.com/)
-
-### Test IQ
-- [IQ Test Prep](https://iqtestprep.com/)
-- [My IQ Tested](https://www.myiqtested.com/)
-
 ## Language Tools
 
 ### Dictionary
@@ -198,7 +192,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Archive / gnome-dictionary · GitLab](https://gitlab.gnome.org/Archive/gnome-dictionary)
 - [Artha ~ The Open Thesaurus](https://sourceforge.net/projects/artha/)
 - [cli-dictionary/cli-dictionary · GitHub](https://github.com/cli-dictionary/cli-dictionary)
-- [Crissium/SilverDict · GitHub](https://github.com/Crissium/SilverDict)
+- [Crissium/SilverDict · GitHub](https://silverdict.lecoteauverdoyant.co.uk/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Crissium/SilverDict)
 - [Diccionario Chemnitz](https://dict.tu-chemnitz.de/)
 - [DICT Development Group](https://sourceforge.net/projects/dict/)
 - [Dictionaries for Mac](https://dictionaries.io/)
@@ -231,8 +225,11 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [nerijus/opendict · GitHub](https://github.com/nerijus/opendict)
 - [OpenDict](https://opendict.sourceforge.net/)
 - [Pagina d'entrata](https://accademiadellacrusca.it/) — Accademia della Crusca
-- [pot-app/pot-desktop · GitHub](https://github.com/pot-app/pot-desktop)
+- [Palabras con](https://www.palabrascon.com/)
+- [Palabras Help](https://palabras.help/)
+- [pot-app/pot-desktop · GitHub](https://pot-app.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pot-app/pot-desktop)
 - [Pressmon](https://pressmon.com/)
+- [Reverso Synonyms](https://synonyms.reverso.net/synonym)
 - [Samanya Angreji Hindi Shabdkosh](https://archive.org/details/in.ernet.dli.2015.400755/page/23/mode/2up) — Singh, Rammurti : Free Download, Borrow, and Streaming : Internet Archive
 - [SpreadTheSign](https://spreadthesign.com/en.us/search/) — Sign language dictionary
 - [StarDict](https://stardict-4.sourceforge.net/index_en.php) — The best dictionary program in linux and windows
@@ -355,10 +352,6 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Wordnet List](https://cygnet.maudslay.eu/#/wordnets) — Cygnet — A Network of Signs
 - [WordType.org](https://wordtype.org/)
 
-#### Words
-- [Palabras con](https://www.palabrascon.com/)
-- [Palabras Help](https://palabras.help/)
-
 ### Languages
 - [8Belts](https://w.8belts.com/)
 - [Chino Simplificado](https://www.chinosimplificado.com/)
@@ -434,6 +427,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Test english](https://www.esl-idiomas.com/es/pruebas-en-linea-ingles.htm)
 
 #### Languages App
+- [ABA English](https://www.abaenglish.com/es#topDiv)
 - [Andy English Bot](https://andychatbot.com/)
 - [Babbel](https://www.babbel.com/)
 - [BoldVoice](https://www.boldvoice.com/?ref=producthunt)
@@ -462,7 +456,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [LinguaLift](https://www.lingualift.com/)
 - [Lingvist](https://lingvist.com/)
 - [Lupa.app](https://www.lupa.app/)
-- [LuteOrg/lute-v3](https://github.com/LuteOrg/lute-v3) — LUTE = Learning Using Texts: learn languages through reading
+- [LuteOrg/lute-v3](https://luteorg.github.io/lute-manual/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/LuteOrg/lute-v3) — LUTE = Learning Using Texts: learn languages through reading
 - [Memrise](https://www.memrise.com/)
 - [Migaku.io](https://www.migaku.io/)
 - [Mondly](https://app.mondly.com/home)
@@ -531,7 +525,6 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Reverso Documents](https://documents.reverso.net/Default.aspx?lang=en)
 - [Reverso Expressio](https://www.expressio.fr/)
 - [Reverso Grammar](https://grammar.reverso.net/)
-- [Reverso Synonyms](https://synonyms.reverso.net/synonym)
 - [Reverso Translation](https://www.reverso.net/text_translation.aspx?lang=EN)
 - [S3.Translator](https://www.s3blog.org/s3translator.html)
 - [So Fanyi](https://fanyi.so.com/)
@@ -628,8 +621,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [FalconMasters](https://www.falconmasters.com/)
 - [Fazt web](https://faztweb.com/)
 - [Fireship.io](https://fireship.io/)
-- [Free Code Camp](https://www.freecodecamp.org/) — Learn to Code
-- [freeCodeCamp/freeCodeCamp · GitHub](https://github.com/freeCodeCamp/freeCodeCamp)
+- [Free Code Camp](https://www.freecodecamp.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/freeCodeCamp/freeCodeCamp) — Learn to Code
 - [Frontend Masters](https://frontendmasters.com/) — Learn JavaScript, React, Vue & Angular from Masters of Front-End Development!
 - [Full Stack Open](https://fullstackopen.com/en/)
 - [Fullstack Academy](https://www.fullstackacademy.com/)
@@ -701,9 +693,9 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Easyclass](https://www.easyclass.com/)
 - [GoConqr](https://www.goconqr.com/es)
 - [Instructure](https://www.instructure.com/) — Educational Software Development
-- [ixahmedxi/noodle](https://github.com/ixahmedxi/noodle) — Open Source Education Platform
+- [ixahmedxi/noodle](https://github.com/noodle-run/noodle) — Open Source Education Platform
 - [Kami](https://www.kamiapp.com/)
-- [learningequality/kolibri · GitHub](https://github.com/learningequality/kolibri)
+- [learningequality/kolibri · GitHub](https://learningequality.org/kolibri/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/learningequality/kolibri)
 - [Plom / plom · GitLab](https://gitlab.com/plom/plom)
 - [QuizBean](https://www.quizbean.com/home)
 - [Schoology](https://www.schoology.com/)
@@ -903,7 +895,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Bibledit](https://bibledit.org/) — Bible Translation Software
 - [BibleGateway](https://www.biblegateway.com/)
 - [BibleGateway-to-Markdown](https://github.com/jgclark/BibleGateway-to-Markdown)
-- [bibletime/bibletime · GitHub](https://github.com/bibletime/bibletime)
+- [bibletime/bibletime · GitHub](https://bibletime.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bibletime/bibletime)
 - [Biblia Paralela](https://bibliaparalela.com/)
 - [BibliaTodo](https://www.bibliatodo.com/es)
 - [Blue Letter Bible](https://www.blueletterbible.org/)
@@ -918,12 +910,14 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 ## Science
 
 ### Alter Science
+- [Alchemy Web Site](https://www.alchemywebsite.com/)
+- [Aleister Crowley Tarot](https://www.aleistercrowleytarot.com/)
+- [Arquetipos Raúl Durán](https://www.arquetiposraulduran.com/)
+- [Las líneas de la mano](https://lineasdelamano.net/)
 - [Lost Age Secrets](https://www.lostagesecrets.com/)
+- [Numerologist.com](https://numerologist.com/)
 - [Occult Mysteries](http://www.occult-mysteries.org/)
 - [Occult Sciences](http://www.occultsciences.org/)
-
-#### Alchemy
-- [Alchemy Web Site](https://www.alchemywebsite.com/)
 
 #### Astrology
 - [Astro.com](https://www.astro.com/horoscope)
@@ -947,18 +941,6 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Starla App](https://www.askstarla.com/) — Astrology & Soulmate Drawing
 - [Vedic Astrology (Jyotish) Software From GeoVision Software Inc.](http://www.parashara.com/)
 
-#### Chiromancy
-- [Las líneas de la mano](https://lineasdelamano.net/)
-
-#### Kabbalah
-- [Arquetipos Raúl Durán](https://www.arquetiposraulduran.com/)
-
-#### Numerology
-- [Numerologist.com](https://numerologist.com/)
-
-#### Tarot
-- [Aleister Crowley Tarot](https://www.aleistercrowleytarot.com/)
-
 ### Applied Science
 
 #### Astronomy
@@ -980,7 +962,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [JHelioviewer](https://www.jhelioviewer.org/)
 - [Lanzamientos espaciales](https://lanzamientosespaciales.com/)
 - [Lunar Reconnaissance Orbiter Camera](http://lroc.sese.asu.edu/)
-- [nasa/openmct · GitHub](https://github.com/nasa/openmct)
+- [nasa/openmct · GitHub](https://nasa.github.io/openmct/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nasa/openmct)
 - [New Horizons](http://pluto.jhuapl.edu/)
 - [Planetario de Madrid](http://www.planetmad.es/)
 - [Redshift-Live](https://www.redshift-live.com/ext/en)
@@ -1036,7 +1018,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Desarrollo Web Tutorial](https://desarrollowebtutorial.com/)
 - [Design+Code](https://designcode.io/)
 - [Dot Net Perls](https://www.dotnetperls.com/)
-- [EbookFoundation/free-programming-books · GitHub](https://github.com/EbookFoundation/free-programming-books)
+- [EbookFoundation/free-programming-books · GitHub](https://ebookfoundation.github.io/free-programming-books/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/EbookFoundation/free-programming-books)
 - [El Pythonista](https://elpythonista.com/)
 - [Entre Llaves](https://entrellaves.com/)
 - [Floating Point Math](https://0.30000000000000004.com/)
@@ -1051,8 +1033,8 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [HTML-online](https://html-online.com/)
 - [HTML5 Doctor](https://html5doctor.com/)
 - [Interactive Vim tutorial](https://openvim.com/)
-- [JavaScript Kit](http://www.javascriptkit.com/)
-- [JavaScript Tutorial](https://javascript.info/)
+- [JavaScript Kit](https://javascriptkit.com/)
+- [JavaScript Tutorial](https://javascript.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/javascript-tutorial/en.javascript.info)
 - [Javatpoint Tutorials](https://www.javatpoint.com/)
 - [Jquery AZ](https://www.jquery-az.com/)
 - [KeyCombiner](https://keycombiner.com/) — Master Keyboard Shortcuts
@@ -1072,7 +1054,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [LenguajeCSS](https://lenguajecss.com/)
 - [LogicBig](https://www.logicbig.com/)
 - [Material Curricular Libre](https://www.mclibre.org/)
-- [MDN Web Docs](https://developer.mozilla.org/en-US)
+- [MDN Web Docs](https://developer.mozilla.org/en-US) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mdn/content)
 - [Microsoft/Web-Dev-For-Beginners · GitHub](https://github.com/microsoft/Web-Dev-For-Beginners)
 - [Modern CSS Solutions](https://moderncss.dev/)
 - [Nacho Cabanes](https://www.nachocabanes.com/) — Cursos
@@ -1156,13 +1138,13 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 
 ##### Programming Documentation
 - [BartolomeSintes/mclibre-xml · GitHub](https://github.com/BartolomeSintes/mclibre-xml)
-- [doocs/source-code-hunter · GitHub](https://github.com/doocs/source-code-hunter)
+- [doocs/source-code-hunter · GitHub](https://schunter.doocs.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/doocs/source-code-hunter)
 - [dotnet/docs · GitHub](https://github.com/dotnet/docs)
 - [florinpop17/app-ideas](https://github.com/florinpop17/app-ideas) — A Collection of application ideas which can be used to improve your coding skills
 - [github/docs · Network Graph](https://github.com/github/docs/network)
 - [github/docs · Stargazers](https://github.com/github/docs/stargazers)
 - [goldbergyoni/nodebestpractices · GitHub](https://github.com/goldbergyoni/nodebestpractices)
-- [ionic-team/ionic-docs · GitHub](https://github.com/ionic-team/ionic-docs)
+- [ionic-team/ionic-docs · GitHub](https://ionicframework.com/docs) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ionic-team/ionic-docs)
 - [kyclark/command-line-rust](https://github.com/kyclark/command-line-rust) — Code for Command-Line Rust (O'Reilly, 2024, ISBN 9781098109417)
 - [Learn X in Y Minutes](https://learnxinyminutes.com/)
 - [man-db / man-db · GitLab](https://gitlab.com/man-db/man-db)
@@ -1427,7 +1409,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - [Conceptos Jurídicos](https://www.conceptosjuridicos.com/)
 - [Derechos Humanos](https://www.derechoshumanos.net/)
 - [github/dmca](https://github.com/github/dmca) — Repository with text of DMCA takedown notices as received
-- [legalize-dev/legalize-es](https://github.com/legalize-dev/legalize-es) — Spanish legislation as a Git repo — every law is a Markdown file, every reform a commit. 8,600+ laws
+- [legalize-dev/legalize-es](https://legalize.dev/es) / [![GitHub](/img/software/apps/github.svg)](https://github.com/legalize-dev/legalize-es) — Spanish legislation as a Git repo — every law is a Markdown file, every reform a commit. 8,600+ laws
 
 ##### Political Test
 - [8values](https://8values.github.io/)
@@ -1541,7 +1523,7 @@ description: Courses, tutorials, dictionaries, encyclopedias, research papers, a
 - ⭐ **[ZType](https://zty.pe/)** — Typing Game
 - [10FastFingers](https://10fastfingers.com/)
 - [AgileFingers](https://agilefingers.com/es)
-- [bragefuglseth/keypunch](https://github.com/bragefuglseth/keypunch) — Practice your typing skills
+- [bragefuglseth/keypunch](https://apps.gnome.org/Keypunch/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bragefuglseth/keypunch) — Practice your typing skills
 - [EduTec](https://www.edutec.com/)
 - [How to Type](https://www.wikihow.com/Type) — WikiHow
 - [Keybr](https://www.keybr.com/) — Typing

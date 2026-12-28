@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1562
+**Total Bookmarks:** 1549
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -15,7 +15,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 ## App Patcher
 - [Morphe](https://morphe.software/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MorpheApp) — App for YouTube and Reddit
 - [mrpond/BlockTheSpot](https://github.com/mrpond/BlockTheSpot) — Video, audio & banner adblock/skip for Spotify
-- [ReVanced.app](https://revanced.app/)
+- [ReVanced.app](https://revanced.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/revanced/revanced-manager)
 - [SpotX-Official/SpotX · GitHub](https://github.com/SpotX-Official/SpotX)
 - [whoeevee/EeveeSpotify](https://github.com/whoeevee/EeveeSpotify) — A tweak to get Spotify Premium for free, just like Spotilife
 
@@ -31,7 +31,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Expect](https://sourceforge.net/projects/expect/) — SourceForge
 - [Flow Launcher](https://www.flowlauncher.com/)
 - [folivora.ai](https://folivora.ai/)
-- [Glue42](https://glue42.com/)
+- [Glue42](https://interop.io/)
 - [IFTTT](https://ifttt.com/) — Automate business & home
 - [Jenkins](https://www.jenkins.io/)
 - [jordansissel/xdotool · GitHub](https://github.com/jordansissel/xdotool)
@@ -90,7 +90,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - ⭐ **[Rufus](https://rufus.ie/en/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/pbatard/rufus)
 - [AIO Boot](https://www.aioboot.com/en)
 - [Arch Linux / archiso · GitLab](https://gitlab.archlinux.org/archlinux/archiso/)
-- [balena-io/etcher · GitHub](https://github.com/balena-io/etcher)
+- [balena-io/etcher · GitHub](https://etcher.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/balena-io/etcher)
 - [balenaEtcher](https://www.balena.io/etcher)
 - [Blue build](https://blue-build.org/) — The easiest way to build Fedora ISOs
 - [Cubic in Launchpad](https://launchpad.net/cubic)
@@ -106,9 +106,9 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Khaleel Al-Adhami / Impression · GitLab](https://gitlab.com/adhami3310/Impression)
 - [kirodubes/kiro-iso · GitHub](https://github.com/kirodubes/kiro-iso)
 - [Knopper](https://www.knopper.net/)
-- [Kruszoneq/macUSB](https://github.com/Kruszoneq/macUSB) — The easiest way to create legacy macOS bootable drives on modern Macs. Revive old Intel Macs using your Apple Silicon machine - no Terminal knowledge required.
+- [Kruszoneq/macUSB](https://www.macusb.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Kruszoneq/macUSB) — The easiest way to create legacy macOS bootable drives on modern Macs. Revive old Intel Macs using your Apple Silicon machine - no Terminal knowledge required.
 - [LinArcX/kindd · GitHub](https://github.com/LinArcX/Kindd)
-- [Linux Live Kit](https://www.linux-live.org/)
+- [Linux Live Kit](https://www.linux-live.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Tomas-M/linux-live)
 - [LinuxLive USB Creator](http://www.linuxliveusb.com/)
 - [linuxmint/mintstick · GitHub](https://github.com/linuxmint/mintstick)
 - [MX-Linux/mx-snapshot · GitHub](https://github.com/MX-Linux/mx-snapshot)
@@ -116,14 +116,12 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [raspberrypi/rpi-imager · GitHub](https://github.com/raspberrypi/rpi-imager)
 - [sbeaugrand/debinst](https://github.com/sbeaugrand/debinst) — Create, install, and configure a debian semi-automatically
 - [TechUnRestricted/windiskwriter · GitHub](https://github.com/TechUnRestricted/windiskwriter)
-- [Tomas-M/linux-live · GitHub](https://github.com/Tomas-M/linux-live)
 - [UNetbootin](https://unetbootin.github.io/)
 - [UNetbootin](https://unetbootin.org/)
 - [Utilities / ISO Image Writer · GitLab](https://invent.kde.org/utilities/isoimagewriter)
-- [Ventoy](https://www.ventoy.net/en/index.html)
-- [ventoy/ventoy · GitHub](https://github.com/ventoy/Ventoy)
+- [Ventoy](https://www.ventoy.net/en/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ventoy/Ventoy)
 - [WinSetupFromUSB](http://www.winsetupfromusb.com/)
-- [WoeUSB/WoeUSB · GitHub](https://github.com/WoeUSB/WoeUSB)
+- [WoeUSB/WoeUSB · GitHub](https://woeusb.github.io/WoeUSB/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/WoeUSB/WoeUSB)
 - [WoeUSB/WoeUSB-ng · GitHub](https://github.com/WoeUSB/WoeUSB-ng)
 - [World / gnome-firmware · GitLab](https://gitlab.gnome.org/World/gnome-firmware)
 - [YUMI](https://www.pendrivelinux.com/yumi-multiboot-usb-creator/) — Bootable Pen Drive Linux
@@ -133,9 +131,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Alberto Salvia Novella / vDisc · GitLab](https://gitlab.com/es20490446e/vDisc)
 - [Antynea/grub-btrfs · GitHub](https://github.com/Antynea/grub-btrfs)
 - [AOMEI Partition Assistant](https://www.diskpart.com/)
-- [ashaduri/gsmartcontrol · GitHub](https://github.com/ashaduri/gsmartcontrol/)
 - [Btrfs Assistant / Btrfs Assistant · GitLab](https://gitlab.com/btrfs-assistant/btrfs-assistant)
-- [Canop/dysk](https://github.com/Canop/dysk) — A linux utility to get information on filesystems, like df but better
+- [Canop/dysk](https://dystroy.org/dysk/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Canop/dysk) — A linux utility to get information on filesystems, like df but better
 - [Clonezilla](https://clonezilla.org/)
 - [DaisyDisk](https://daisydiskapp.com/)
 - [DVDStyler](https://www.dvdstyler.org/en/)
@@ -143,7 +140,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [FileBricks](https://www.tkosoft.com/products/filebricks) — Free Visual Disk Space Analyzer & Duplicate File Finder for Windows
 - [GNOME / gnome-disk-utility · GitLab](https://gitlab.gnome.org/GNOME/gnome-disk-utility)
 - [GParted](https://gparted.org/)
-- [GSmartControl · Hard disk drive and SSD health inspection tool](https://gsmartcontrol.shaduri.dev/)
+- [GSmartControl · Hard disk drive and SSD health inspection tool](https://gsmartcontrol.shaduri.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ashaduri/gsmartcontrol/)
 - [ISO Image Writer](https://apps.kde.org/isoimagewriter/)
 - [jimsalterjrs/sanoid · GItHub](https://github.com/jimsalterjrs/sanoid)
 - [KDE Partition Manager](https://apps.kde.org/partitionmanager/)
@@ -164,7 +161,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [TreeSieze](https://appnee.com/treesize/) — Visual Disk
 - [TreeSize](https://www.jam-software.com/treesize) — JAM Software
 - [TreeSize Free](https://www.jam-software.com/treesize_free) — JAM Software
-- [tw93/Mole · GitHub](https://github.com/tw93/Mole)
+- [tw93/Mole · GitHub](https://mole.fit/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tw93/Mole)
 - [Utilities / Filelight · GitLab](https://invent.kde.org/utilities/filelight)
 - [WinCatalog 2021](https://www.wincatalog.com/)
 - [WinDirStat](https://windirstat.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/windirstat/windirstat)
@@ -219,7 +216,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [DSSI](http://dssi.sourceforge.net/)
 - [GeorgeFilipkin/pulsemixer · GitHub](https://github.com/GeorgeFilipkin/pulsemixer)
 - [JACK Audio Connection](https://jackaudio.org/)
-- [jacktrip/jacktrip · GitHub](https://github.com/jacktrip/jacktrip)
+- [jacktrip/jacktrip · GitHub](https://jacktrip.github.io/jacktrip/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jacktrip/jacktrip)
 - [JamesDSP (Audio Effect)](https://james34602.github.io/JamesDSPManager/)
 - [jpcima/adljack · GitHub](https://github.com/jpcima/adljack)
 - [kmatheussen/jack_capture · GItHub](https://github.com/kmatheussen/jack_capture)
@@ -262,9 +259,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Piper Computer Kit](https://www.playpiper.in/)
 - [ronitsingh10/FineTune · GitHub](https://github.com/ronitsingh10/FineTune)
 - [sc-controller · GitHub](https://github.com/kozec/sc-controller)
-- [ShadowBlip/InputPlumbe · GitHub](https://github.com/ShadowBlip/InputPlumber)
-- [Solaar](https://pwr-solaar.github.io/Solaar/)
-- [Solaar · GitHub](https://github.com/pwr-Solaar/Solaar)
+- [ShadowBlip/InputPlumbe · GitHub](https://inputplumber.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ShadowBlip/InputPlumber)
+- [Solaar](https://pwr-solaar.github.io/Solaar/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pwr-Solaar/Solaar)
 
 ### GPU Driver
 - [amoghmunikote/cmpunlocker](https://github.com/amoghmunikote/cmpunlocker)
@@ -397,8 +393,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Portable-VirtualBox](https://www.vbox.me/)
 - [proxmox/qemu-server · GitHub](https://github.com/proxmox/qemu-server)
 - [QEMU](https://www.qemu.org/) / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.com/qemu-project/qemu)
-- [Qt Virtual manager](https://github.com/F1ash/qt-virt-manager)
-- [Quickemu](https://github.com/quickemu-project/quickemu) — Quickly create and run virtual machines
+- [Qt Virtual manager](https://f1ash.github.io/qt-virt-manager/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/F1ash/qt-virt-manager)
+- [Quickemu](https://quickemu.wimpys.world/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/quickemu-project/quickemu) — Quickly create and run virtual machines
 - [Sandboxie-Plus](https://sandboxie-plus.com/) — sandbox-based isolation software
 - [sandboxie-plus/Sandboxie](https://github.com/sandboxie-plus/Sandboxie) — Sandboxie Plus & Classic
 - [SmartOS container](https://www.joyent.com/smartos)
@@ -435,18 +431,17 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [JSLinux](https://bellard.org/jslinux/index.html)
 - [Karton](https://karton.github.io/)
 - [mxhm11cr/LinuxRunner](https://github.com/mxhm11cr/LinuxRunner) — Run ARM64 Linux userspace and desktop applications on iPhone and iPad
-- [ptitSeb/box64 · GitHub](https://github.com/ptitSeb/box64)
 - [Userland](https://userland.tech/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CypherpunkArmory/UserLAnd) — Use Linux Anywhere
 - [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about)
 
 #### macOS Translation Layer
 - ⭐ **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
 - [Darling](https://www.darlinghq.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/darlinghq/darling) — macOS translation layer for Linux
-- [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk) — Mac.apk: Run Android apps natively on Apple Silicon Macs
+- [kksimp/Mac.apk](https://projects.voltare.us/macapk) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kksimp/Mac.apk) — Mac.apk: Run Android apps natively on Apple Silicon Macs
 - [MaPC](https://mapc.games/index.html) — Your PC games, on your Mac
 
 #### PS5 Translation Layer
-- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — Tool for automatic PS5 executables porting to Linux and Windows
+- [boykopovar/AnyPS5](https://anyps5.gg/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/boykopovar/AnyPS5) — Tool for automatic PS5 executables porting to Linux and Windows
 
 #### Windows Translation Layer
 - ⭐ **[WineHQ](https://www.winehq.org/)** / [![GitLab](/img/source-hosts/gitlab.svg)](https://gitlab.winehq.org/wine/wine) — Run Windows applications on Linux, BSD, Solaris and macOS
@@ -468,7 +463,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 ##### WINE Prefixer
 - ⭐ **[Bottles](https://usebottles.com/)** — Run Windows on Linux
-- ⭐ **[DavidoTek/ProtonUp-Qt · GitHub](https://github.com/davidotek/protonup-qt/)**
+- ⭐ **[DavidoTek/ProtonUp-Qt · GitHub](https://davidotek.github.io/protonup-qt/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/davidotek/protonup-qt/)
 - [BrinkerVII / Grapejuice · GitLab](https://gitlab.com/brinkervii/grapejuice)
 - [fastrizwaan/WineZGUI · GitHub](https://github.com/fastrizwaan/WineZGUI)
 - [Fmstrat/winapps · GitHub](https://github.com/Fmstrat/winapps)
@@ -476,7 +471,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) — Fork of VKD3D. Development branches for Proton's Direct3D 12 implementation.
 - [James McDonnell / wine · GitLab](https://gitlab.winehq.org/ElementalWarrior/wine)
 - [Matoking/protontricks · GitHub](https://github.com/Matoking/protontricks)
-- [noahc3/AffinityPluginLoader · GitHub](https://github.com/noahc3/AffinityPluginLoader)
+- [noahc3/AffinityPluginLoader · GitHub](https://apl.ncuroe.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/noahc3/AffinityPluginLoader)
 - [PhialsBasement/wine-adobe-installers](https://github.com/PhialsBasement/wine-adobe-installers) — Wine with a bit of extra spice
 - [PyWinery · GitHub](https://github.com/ergoithz/pywinery)
 - [q4wine](https://sourceforge.net/projects/q4wine/)
@@ -484,7 +479,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [ValveSoftware/Proton · GitHub](https://github.com/ValveSoftware/Proton)
 - [ValveSoftware/wine · GitHub](https://github.com/ValveSoftware/wine)
 - [Vineyard Project](http://vineyardproject.org/)
-- [Vysp3r/ProtonPlus](https://github.com/Vysp3r/protonplus) — A modern compatibility tools manager
+- [Vysp3r/ProtonPlus](https://protonplus.vysp3r.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Vysp3r/protonplus) — A modern compatibility tools manager
 - [Whisky](https://getwhisky.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Whisky-App/Whisky) — A modern Wine wrapper for macOS built with SwiftUI
 - [WineBottler](https://winebottler.kronenberg.org/)
 - [Winetricks/winetricks · GitHub](https://github.com/Winetricks/winetricks)
@@ -514,7 +509,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [pragyaangaur/VIctory-macOS](https://github.com/pragyaangaur/VIctory-macOS) — Attempting to run GTA VI on macOS.
 - [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) — Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.
 - [realblastex/flamingo](https://github.com/realblastex/flamingo) — VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA
-- [rpatty-dev/PercyScarlett](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
+- [rpatty-dev/PercyScarlett](https://rpatty-dev.github.io/PercyScarlett/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
 - [sammwyy/xvalkyrie](https://github.com/sammwyy/xvalkyrie) — Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows
 - [sh4rron/vcrr](https://github.com/sh4rron/vcrr) — VCRR (Velocity Core Render Runtime): an Xbox Series title running natively on Windows, from your own copy. Built for speed.
 - [skuza-oss/vodka](https://github.com/skuza-oss/vodka) — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza
@@ -522,12 +517,12 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) / [🔗](https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 - [uiliannn/VItoriaBr](https://github.com/uiliannn/VItoriaBr) — VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)
 - [VictoryX-dev/Revive](https://github.com/VictoryX-dev/Revive) — An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.
-- [WinDurango/WinDurango](https://github.com/WinDurango/WinDurango)
+- [WinDurango/WinDurango](https://windurango.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/WinDurango/WinDurango)
 - [xcl-dev/xcl](https://github.com/xcl-dev/xcl) — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
 - [zortos293/XSEmu](https://github.com/zortos293/XSEmu/) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
 
 ### OS-Emulator
-- [Box86](https://box86.org/) — Linux Userspace x86 Emulator with a Twist
+- [Box86](https://box86.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ptitSeb/box64) — Linux Userspace x86 Emulator with a Twist
 - [CraftOS-PC](https://www.craftos-pc.cc/)
 - [FEX-Emu](https://fex-emu.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/FEX-Emu/FEX) — A fast linux usermode x86 and x86-64 emulator
 - [Retro Virtual Machine](https://retrovirtualmachine.org/)
@@ -555,8 +550,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Abd-007/Switch-Emulators-Guide · GitHub](https://github.com/Abd-007/Switch-Emulators-Guide)
 - [allkern/psxe](https://github.com/allkern/psxe) — Multi-platform Sony PlayStation emulator written in C
 - [antonioginer/GroovyMAME](https://github.com/antonioginer/GroovyMAME)
-- [ares](https://ares-emu.net/)
-- [ares-emulator/ares](https://github.com/ares-emulator/ares) — ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation.
+- [ares](https://ares-emu.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ares-emulator/ares)
 - [billbudge/PCS_Atari800 · GitHub](https://github.com/billbudge/PCS_Atari800)
 - [BlueMaxima's Flashpoint](https://bluemaxima.org/flashpoint)
 - [BluestormDNA/ProjectPSX](https://github.com/BluestormDNA/ProjectPSX) — Experimental C# Playstation Emulator
@@ -574,8 +568,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [ePSXe](http://www.epsxe.com/)
 - [FCEUX](https://fceux.com/web/home.html)
 - [flyinghead/flycast](https://github.com/flyinghead/flycast#readme) — Sega emulator
-- [flyinghead/flycast](https://github.com/flyinghead/flycast) — Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
-- [GitHub](https://github.com/arianrhodsandlot/nostalgist) — arianrhodsandlot/nostalgist: A JavaScript library used for running emulators of retro consoles inside browsers.
+- [flyinghead/flycast](https://www.flyca.st/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/flyinghead/flycast) — Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator
+- [GitHub](https://nostalgist.js.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/arianrhodsandlot/nostalgist) — arianrhodsandlot/nostalgist: A JavaScript library used for running emulators of retro consoles inside browsers.
 - [grumpycoders/pcsx-redux](https://github.com/grumpycoders/pcsx-redux#where) — The PCSX-Redux project is a collection of tools, research, hardware design, and libraries aiming at development and reverse engineering on the PlayStation 1. The core product itself, PCSX-Redux, is yet another fork of the Playstation emulator, PCSX.
 - [js-dos v7](https://js-dos.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/caiiiycuk/js-dos)
 - [kelpsyberry/dust](https://github.com/kelpsyberry/dust) — A Nintendo DS emulator written in Rust for desktop devices and the web, with debugging features and a focus on accuracy
@@ -613,8 +607,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [SameBoy](https://sameboy.github.io/)
 - [ScummVM](https://www.scummvm.org/)
 - [seedds/nxnative](https://github.com/seedds/nxnative) — Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)
-- [ShadPS4](https://shadps4.net/) — PS4 emulator for PC
-- [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) — PlayStation 4 emulator for Windows, Linux and macOS written in C++
+- [ShadPS4](https://shadps4.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shadps4-emu/shadPS4) — PS4 emulator for PC
 - [SharpEmu](https://sharpemu.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sharpemu/sharpemu) — experimental PS5 and PS4 emulator
 - [shiiion/dolphin](https://github.com/shiiion/dolphin) — Dolphin Emu fork for various Metroid Prime mods
 - [simias/rustation](https://github.com/simias/rustation) — Playstation emulator in the Rust programing language
@@ -648,15 +641,15 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [anbox/anbox · GitHub](https://github.com/anbox/anbox)
 - [apple/container · GitHub](https://apple.github.io/container/documentation/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/apple/container)
 - [Arcane](https://arcane.ofkm.dev/) — Simple and Elegant Docker Management UI
-- [astro/microvm.nix](https://github.com/astro/microvm.nix) — NixOS MicroVMs
+- [astro/microvm.nix](https://microvm-nix.github.io/microvm.nix/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/astro/microvm.nix) — NixOS MicroVMs
 - [Bird's-eye view for Kubernetes](https://getseabird.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/getseabird/seabird)
 - [Colima](https://colima.run/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/abiosoft/colima) — Container runtimes on macOS and Linux
 - [container toolbx](https://containertoolbx.org/)
 - [containerd](https://containerd.io/)
 - [Crane](https://michaelsauter.github.io/crane/)
 - [docker/compose · GitHub](https://docs.docker.com/compose/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/docker/compose)
-- [Dockge](https://dockge.kuma.pet/)
-- [dokku/dokku](https://github.com/dokku/dokku) — A docker-powered PaaS that helps you build and manage the lifecycle of applications
+- [Dockge](https://dockge.kuma.pet/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/louislam/dockge)
+- [dokku/dokku](https://dokku.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dokku/dokku) — A docker-powered PaaS that helps you build and manage the lifecycle of applications
 - [Dvlv/BoxBuddyRS](https://github.com/Dvlv/BoxBuddyRS) — A Graphical Interface for Distrobox
 - [Flux](https://fluxcd.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fluxcd/flux2) — the GitOps family of projects
 - [Headlamp](https://headlamp.dev/)
@@ -664,14 +657,13 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Island](https://play.google.com/store/apps/details?id=com.oasisfeng.island) / [![GitHub](/img/software/apps/github.svg)](https://github.com/oasisfeng/island) — Apps on Google Play
 - [K3s](https://k3s.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/k3s-io/k3s) — Lightway Kubernetes
 - [K9s](https://k9scli.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/derailed/k9s) — Manage Your Kubernetes Clusters In Style
-- [Kestra, Open Source Declarative Data Orchestration](https://kestra.io/)
+- [Kestra, Open Source Declarative Data Orchestration](https://kestra.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kestra-io/kestra)
 - [Kiri](https://runkiri.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/libracoder/kiri/) — a fast Docker Desktop alternative for Mac, Windows and Linux
 - [Kubernetes](https://kubernetes.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kubernetes/kubernetes)
 - [Kubevious](https://kubevious.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kubevious/kubevious) — Kubernetes Assured
 - [Lens](https://k8slens.dev/) — The Kubernetes IDE
 - [linuxkit/linuxkit · GitHub](https://github.com/linuxkit/linuxkit)
 - [Looking Glass](https://looking-glass.io/)
-- [louislam/dockge · GitHub](https://github.com/louislam/dockge)
 - [marhkb/pods](https://github.com/marhkb/pods) — Keep track of your podman containers
 - [Meshery](https://meshery.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/meshery/meshery) — The Kubernetes and Cloud Native Manager
 - [Minikube](https://minikube.sigs.k8s.io/docs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kubernetes/minikube)
@@ -697,7 +689,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [OpenCL](https://www.khronos.org/opencl/) — The Open Standard for Parallel Programming of Heterogeneous Systems
 - [OpenGL](https://www.opengl.org/) — The Industry Standard for High Performance Graphics
 - [Syphon](https://syphon.info/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/syphon)
-- [Vulkan API](https://www.vulkan.org/)
+- [Vulkan](https://www.vulkan.org/) — Cross platform 3D Graphics
 - [WbGL](https://get.webgl.org/)
 - [webgpu.org](https://webgpu.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gpuweb/gpuweb)
 
@@ -725,7 +717,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 ## Networking
 - [NetExec](https://www.netexec.wiki/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Pennyw0rth/NetExec)
-- [shell-dot/tuoni · GitHub](https://github.com/shell-dot/tuoni)
+- [shell-dot/tuoni · GitHub](https://docs.tuoni.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shell-dot/tuoni)
 
 ### Anti-Bot Systems
 - [Anubis](https://anubis.techaro.lol/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TecharoHQ/anubis) — Web AI Firewall Utility
@@ -741,7 +733,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 #### Ad Blocker
 - ⭐ **[SponsorBlock](https://sponsor.ajay.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/ajayyy/SponsorBlock)
 - ⭐ **[uBlock Origin](https://www.ublockorigin.com/)**
-- [0xCUB3/wBlock](https://github.com/0xCUB3/wBlock) — The next-generation ad blocker for Safari.
+- [0xCUB3/wBlock](https://skula.me/project/wblock/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/0xCUB3/wBlock) — The next-generation ad blocker for Safari.
 - [Ablock Origin](https://adblockorigin.com/)
 - [ACK-J/Port_Authority](https://github.com/ACK-J/Port_Authority) — Blocks websites from using javascript to port scan your computer/network and dynamically blocks all LexisNexis endpoints from running their invasive data collection scripts.
 - [AdBlitz](https://ad-blitz.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dikshantrajput/adBlitz) — Turbocharge Your YouTube Experience
@@ -750,7 +742,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [AdBlocker Ultimate](https://adblockultimate.net/)
 - [AdGuard DNS](https://adguard-dns.io/en/welcome.html) — ad-blocking DNS server
 - [AdNauseam](https://adnauseam.io/) — Clicking Ads So You Don't Have To
-- [anfragment/zen](https://github.com/anfragment/zen) — Simple, free and efficient ad-blocker
+- [anfragment/zen](https://irbis.sh/zen/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anfragment/zen) — Simple, free and efficient ad-blocker
 - [BlockAdblock](https://blockadblock.com/)
 - [Blokada](https://blokada.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/blokadaorg/blokada)
 - [Domain Blocker](https://chrome.google.com/webstore/detail/domain-blocker/ggdcjplapccgoinblmidpkoocfafajfa)
@@ -777,13 +769,13 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Xynngh / YetAnotherCallBlocker_data · GitLab](https://gitlab.com/xynngh/YetAnotherCallBlocker_data)
 
 ### Client-Server App
-- [astrada/google-drive-ocamlfuse · GitHub](https://github.com/astrada/google-drive-ocamlfuse)
+- [astrada/google-drive-ocamlfuse · GitHub](https://astrada.github.io/google-drive-ocamlfuse/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/astrada/google-drive-ocamlfuse)
 - [Cloudflare WARP client](https://developers.cloudflare.com/warp-client/)
 - [cURL](https://curl.se/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/curl/curl) — CLI and library
 - [DHCPd](https://roy.marples.name/projects/dhcpcd)
 - [Maestral](https://maestral.app/)
 - [meganz/MEGAsync · GitHub](https://github.com/meganz/MEGAsync)
-- [mozilla-services/syncstorage-rs · GitHub](https://github.com/mozilla-services/syncstorage-rs)
+- [mozilla-services/syncstorage-rs · GitHub](https://mozilla-services.github.io/syncstorage-rs/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mozilla-services/syncstorage-rs)
 - [noVNC](https://novnc.com/info.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/novnc/noVNC)
 
 #### API Client
@@ -798,7 +790,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [GrenderG/uDRAE-sdk · GitHub](https://github.com/GrenderG/uDRAE-sdk)
 - [Gym Documentation](https://www.gymlibrary.dev/)
 - [Hanko](https://www.hanko.io/) — Open source authentication beyond passwords
-- [HexmosTech/Lama2 · GItHub](https://github.com/HexmosTech/Lama2)
+- [HexmosTech/Lama2 · GItHub](https://hexmos.com/lama2/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/HexmosTech/Lama2)
 - [Hoppscotch API](https://hoppscotch.io/)
 - [Http sms](https://httpsms.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/NdoleStudio/httpsms) — Convert your android phone into an SMS gateway
 - [Humlix](https://www.humlix.com/)
@@ -832,7 +824,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Tweepy](https://www.tweepy.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tweepy/tweepy)
 - [Unsplash Image API](https://unsplash.com/developers)
 - [VidSrc](https://vidsrc.me/) — Video Streaming API
-- [warmuuh/milkman · GItHub](https://github.com/warmuuh/milkman)
+- [warmuuh/milkman · GItHub](https://milkman.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/warmuuh/milkman)
 - [WebMCP](https://webmcp.dev/)
 - [YouTube Data API](https://developers.google.com/youtube/v3/docs)
 
@@ -865,10 +857,10 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [moparisthebest/static-curl · GitHub](https://github.com/moparisthebest/static-curl)
 - [NeoMutt](https://neomutt.org/) — command line mail reader
 - [ntfy.sh](https://ntfy.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/binwiederhier/ntfy) — Send push notifications to your phone via PUT/POST
-- [profanity-im/profanity](https://github.com/profanity-im/profanity) — Ncurses based XMPP client
+- [profanity-im/profanity](https://profanity-im.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/profanity-im/profanity) — Ncurses based XMPP client
 - [Pushy](https://pushy.me/) — Lightning-Fast & Highly-Reliable Push Notifications
 - [roster · GitLab](https://git.bugsy.cz/beval/roster)
-- [rs/curlie · GitHub](https://github.com/rs/curlie)
+- [rs/curlie · GitHub](https://rs.github.io/curlie/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rs/curlie)
 - [Tweeten, a powerful Twitter client](https://tweetenapp.com/)
 - [UnifiedPush](https://unifiedpush.org/)
 
@@ -918,17 +910,16 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [aaronjwood/PortAuthority · GitHub](https://github.com/aaronjwood/PortAuthority)
 - [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN) — Lightweight network IP scanner. Can be used to notify about new hosts and monitor host online/offline history
 - [Androidutils.io](https://androidutils.io/)
-- [Angry IP Scanner](https://angryip.org/)
-- [angryip/ipscan](https://github.com/angryip/ipscan) — Angry IP Scanner - fast and friendly network scanner
+- [Angry IP Scanner](https://angryip.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/angryip/ipscan)
 - [Apache JMeter](https://jmeter.apache.org/)
 - [avahi](http://www.avahi.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/avahi/avahi) — mDNS/DNS-SD
 - [Bytezz/IPLookup-gtk · GitHub](https://github.com/Bytezz/IPLookup-gtk)
 - [Domotz](https://www.domotz.com/) — Network Monitoring Software
-- [emanuele-f/PCAPdroid](https://github.com/emanuele-f/PCAPdroid) — No-root network monitor, firewall and PCAP dumper for Android
+- [emanuele-f/PCAPdroid](https://emanuele-f.github.io/PCAPdroid/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/emanuele-f/PCAPdroid) — No-root network monitor, firewall and PCAP dumper for Android
 - [GlassWire](https://www.glasswire.com/) — Personal Firewall & Network Monitor
 - [GoAccess](https://goaccess.io/) — Visual Web Log Analyzer
 - [Graphical Network Monitoring and Troubleshooting](https://www.pingplotter.com/) — PingPlotter
-- [infinition/Bjorn](https://github.com/infinition/Bjorn) — Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT
+- [infinition/Bjorn](https://infinition.github.io/Bjorn/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/infinition/Bjorn) — Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT
 - [Insecure.org](https://insecure.org/) — Nmap Free Security Scanner, Tools & Hacking resources
 - [Kilobat](https://kilobat.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/seifip/kilobat-cli) — Mac network monitor, Wi-Fi and hotspot controls
 - [Leaf Node](https://www.leafnode.nl/) — Leaf Node Monitoring
@@ -953,7 +944,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [TraceBar](https://tracebar.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tracebar-app/tracebar) — Live Traceroute in Your Menubar
 - [Traceroute for Linux](https://traceroute.sourceforge.net/)
 - [Wazuh](https://wazuh.com/) — Open Source XDR. Open Source SIEM
-- [Yeraze/meshmonitor](https://github.com/Yeraze/meshmonitor) — Web tool for monitoring a Meshtastic Node Deployment over TCP/HTTP
+- [Yeraze/meshmonitor](https://meshmonitor.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Yeraze/meshmonitor) — Web tool for monitoring a Meshtastic Node Deployment over TCP/HTTP
 - [Zabbix](https://www.zabbix.com/) — Open Source Network Monitoring Solution
 
 ### Online Networking Tools
@@ -984,7 +975,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction) / [![GitHub](/img/software/apps/github.svg)](https://github.com/agentclientprotocol)
 - [coturn/coturn · GitHub](https://github.com/coturn/coturn)
 - [IETF HTTP Working Group](https://httpwg.org/)
-- [magic-wormhole/magic-wormhole (protocol) · GitHub](https://github.com/magic-wormhole/magic-wormhole)
+- [magic-wormhole/magic-wormhole (protocol) · GitHub](https://magic-wormhole.readthedocs.io/en/latest/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/magic-wormhole/magic-wormhole)
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) / [![GitHub](/img/software/apps/github.svg)](https://github.com/modelcontextprotocol)
 - [MQTT](https://mqtt.org/) — The Standard for IoT Messaging
 - [OpenSSH](https://www.openssh.org/)
@@ -1179,7 +1170,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [T.LY](https://t.ly/home)
 - [T.LY](https://t.ly/) — URL Shortener, Branded Links & Click Tracking URL Shortener, Custom Domain & Short Link Management
 - [t.me shortner](https://t.me/)
-- [thedevs-network/kutt](https://github.com/thedevs-network/kutt) — Free Modern URL Shortener
+- [thedevs-network/kutt](https://kutt.to/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/thedevs-network/kutt) — Free Modern URL Shortener
 - [Tiny URL](https://tiny.cc/)
 - [TinyURL](https://tinyurl.com/app)
 - [u.to](https://u.to/) — URL Shortening Service
@@ -1199,7 +1190,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 #### Web Status
 - [¿Está Fallando?](https://estafallando.ec/)
-- [dgtlmoon/changedetection.io · GitHub](https://github.com/dgtlmoon/changedetection.io)
+- [dgtlmoon/changedetection.io · GitHub](https://changedetection.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dgtlmoon/changedetection.io)
 - [Downdetector](https://downdetector.com/)
 - [downforeveryonejustme](https://downforeveryoneorjustme.com/)
 - [Is It Down Right Now?](https://www.isitdownrightnow.com/)
@@ -1220,7 +1211,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Ettercap](https://www.ettercap-project.org/)
 - [evilsocket/opensnitch · GitHub](https://github.com/evilsocket/opensnitch)
 - [Fiddler](https://www.telerik.com/fiddler) — Web Debugging Proxy and Troubleshooting Tools
-- [gojue/ecapture · GitHub](https://github.com/gojue/ecapture)
+- [gojue/ecapture · GitHub](https://ecapture.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gojue/ecapture)
 - [jpr5/ngrep](https://github.com/jpr5/ngrep) — ngrep is like GNU grep applied to the network layer. It's a PCAP-based tool that allows you to specify an extended regular or hexadecimal expression to match against data payloads of packets. It understands many kinds of protocols, including IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw, across a wide variety of interface types, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop.
 - [Kismet](https://www.kismetwireless.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kismetwireless/kismet) — Wi-Fi, Bluetooth, RF, and more
 - [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html)
@@ -1237,7 +1228,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 ### Remote Control
 - [Beamer](https://beamerapp.co.uk/) — free software KVM for Mac, Windows and Linux
 - [input-leap/input-leap](https://github.com/input-leap/input-leap) — Open-source KVM software
-- [ismartcoding/plain-app · GitHub](https://github.com/ismartcoding/plain-app)
+- [ismartcoding/plain-app · GitHub](https://plainapp.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ismartcoding/plain-app)
 - [JPersson77/LGTVCompanion · GitHub](https://github.com/JPersson77/LGTVCompanion)
 - [KDE Connect](https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp) — Apps on Google Play
 - [Universal TV Remote-ZaZa Remot](https://play.google.com/store/apps/details?id=com.tiqiaa.remote) — Apps on Google Play
@@ -1289,8 +1280,8 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Ameliorated.io](https://amelabs.net/)
 - [awesome-windows11/windows11 · GitHub](https://github.com/awesome-windows11/windows11)
 - [ChrisTitusTech/macutil](https://github.com/ChrisTitusTech/macutil) — Fix macOS crazy defaults to be functional and remove animations and other apple b.s.
-- [ChrisTitusTech/winutil · GitHub](https://github.com/ChrisTitusTech/winutil)
-- [iDescriptor/iDescriptor](https://github.com/iDescriptor/iDescriptor) — A free, open-source, and cross-platform iDevice management tool
+- [ChrisTitusTech/winutil · GitHub](https://winutil.christitus.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ChrisTitusTech/winutil)
+- [iDescriptor/iDescriptor](https://idescriptor.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/iDescriptor/iDescriptor) — A free, open-source, and cross-platform iDevice management tool
 - [O&O ShutUp10](https://www.oo-software.com/en/shutup10) — Free antispy tool
 - [privacy.sexy](https://privacy.sexy/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/undergroundwires/privacy.sexy) — Maximize Your Privacy and Security
 - [Quitty](https://quitty.iad1tya.cyou/) — macOS System Optimization and Cleanup Utility
@@ -1300,7 +1291,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 ### Android & iOS Tools
 - ⭐ **[DevCheck](https://devcheck.app/)** — device info & benchmark apps, hardware database
 - ⭐ **[Gadgetbridge](https://gadgetbridge.org/)** / [![Codeberg](/img/source-hosts/codeberg.svg)](https://codeberg.org/Freeyourgadget/Gadgetbridge)
-- [sameerasw/essentials](https://github.com/sameerasw/essentials) — Essential tools and mods for Android nerds
+- [sameerasw/essentials](https://sameerasw.com/essentials) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sameerasw/essentials) — Essential tools and mods for Android nerds
 
 #### Flashing & Firmware
 - [Android Flash Tool](https://flash.android.com/welcome)
@@ -1318,7 +1309,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 #### Jailbreak iOS
 - [checkra1n](https://checkra.in/)
 - [Cydia](https://cydia-app.com/)
-- [hacks-guide/Guide_3DS · GitHub](https://github.com/hacks-guide/Guide_3DS)
+- [hacks-guide/Guide_3DS · GitHub](https://3ds.hacks.guide/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hacks-guide/Guide_3DS)
 - [LumaTeam/Luma3DS](https://github.com/LumaTeam/Luma3DS) — Nintendo 3DS "Custom Firmware"
 - [opa334/Dopamine](https://github.com/opa334/Dopamine) — Dopamine is a semi-untethered jailbreak for iOS 15 and 16
 - [opa334/TrollStore](https://github.com/opa334/TrollStore) — Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple
@@ -1334,7 +1325,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Android MTK](https://androidmtk.com/)
 - [Andronix App](https://andronix.app/)
 - [Apktool](https://apktool.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/iBotPeaches/Apktool)
-- [francescotescari/XiaoMiToolV2 · GitHub](https://github.com/francescotescari/XiaoMiToolV2/)
+- [francescotescari/XiaoMiToolV2 · GitHub](https://www.xiaomitool.com/V2/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/francescotescari/XiaoMiToolV2/)
 - [KernelSU Next](https://kernelsu-next.github.io/webpage/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KernelSU-Next/KernelSU-Next)
 - [Kingroot](https://kingrootapp.net/)
 - [Kingroot Official](https://kingrootofficial.com/)
@@ -1376,7 +1367,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - ⭐ **[BleachBit](https://www.bleachbit.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/bleachbit/bleachbit)
 - ⭐ **[Kudu](https://usekudu.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/AdventDevInc/kudu) — Free System Maintenance Suite
 - ⭐ **[Microsoft PC Manager](https://pcmanager.microsoft.com/en-us)** — Cleanup PC, protection for your computer
-- ⭐ **[Raphire/Win11Debloat · GitHub](https://github.com/Raphire/Win11Debloat)**
+- ⭐ **[Raphire/Win11Debloat · GitHub](https://win11debloat.raphi.re/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Raphire/Win11Debloat)
 - [amar97march/sweep](https://github.com/amar97march/sweep) — Clean, protect and understand your Mac. Free and open source
 - [Auslogics](https://www.auslogics.com/en)
 - [builtbybel/Winslop · GitHub](https://github.com/builtbybel/Winslop)
@@ -1395,7 +1386,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [iolo](https://www.iolo.com/)
 - [KDE Utilities](https://utils.kde.org/projects/sweeper/) — Sweeper
 - [MacOSCleaner](https://alextkdev.github.io/MacOSCleaner/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/AlexTkDev/MacOSCleaner) — Free macOS Cleaner & App Uninstaller
-- [momenbasel/PureMac](https://github.com/momenbasel/PureMac) — Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
+- [momenbasel/PureMac](https://www.moamenbasel.com/PureMac/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/momenbasel/PureMac) — Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 - [PC Booster](https://www.pcbooster.com/)
 - [PC Cleaner](http://pccleaner.com/)
 - [Platinum+ Optimizer](https://platinum.optimizer.workers.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Aledect/Platinum-Optimizer) — Real Optimization
@@ -1420,7 +1411,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Bitsum. Real-time CPU Optimization and Automation](https://bitsum.com/)
 - [Bpytop](https://github.com/aristocratos/bpytop) — Aristocratos
 - [CodexBar](https://codexbar.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/steipete/CodexBar)
-- [Conky · GitHub](https://github.com/brndnmtthws/conky)
+- [Conky · GitHub](https://conky.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/brndnmtthws/conky)
 - [ctop](https://ctop.sh/)
 - [EtherApe, a graphical network monitor](https://etherape.sourceforge.io/)
 - [flightlessmango/MangoHud · GitHub](https://github.com/flightlessmango/MangoHud)
@@ -1455,7 +1446,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Übersicht](https://tracesof.net/uebersicht/)
 - [Usage](https://usage.pro/) — System Activity Monitor for iOS and macOS
 - [WinDbg](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/) — Windows drivers
-- [winsiderss/systeminformer · GitHub](https://github.com/winsiderss/systeminformer)
+- [winsiderss/systeminformer · GitHub](https://systeminformer.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/winsiderss/systeminformer)
 - [xaitax/TotalRecall · GitHub](https://github.com/xaitax/TotalRecall)
 - [XMeters](https://entropy6.com/xmeters/)
 
@@ -1473,10 +1464,10 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [ublue-os/yafti · GitHub](https://github.com/ublue-os/yafti)
 
 #### Dependency Manager
-- [astral-sh/uv](https://github.com/astral-sh/uv) — An extremely fast Python package installer
+- [astral-sh/uv](https://docs.astral.sh/uv/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/astral-sh/uv) — An extremely fast Python package installer
 - [Automated dependency updates with pull requests](https://www.dependencies.io/) — Deps
 - [Composer PHP](https://getcomposer.org/)
-- [coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows) — A node.js version management utility for Windows. Ironically written in Go.
+- [coreybutler/nvm-windows](https://nvm-windows.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/coreybutler/nvm-windows) — A node.js version management utility for Windows. Ironically written in Go.
 - [dependabot/dependabot-core · GitHub](https://github.com/dependabot/dependabot-core)
 - [dnvm](https://dnvm.net/) — the dotnet version manager
 - [mise-en-place](https://mise.jdx.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jdx/mise) — Development tools, environments, and tasks
@@ -1485,20 +1476,20 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [RVM](https://rvm.io/) — Ruby Version Manager - RVM Ruby Version Manager
 - [Schniz/fnm · GitHub](https://github.com/Schniz/fnm)
 - [SDKMAN! the Software Development Kit Manager](https://sdkman.io/)
-- [ust-lang/cargo · GitHub](https://github.com/rust-lang/cargo)
 - [Yarn](https://classic.yarnpkg.com/en/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/yarnpkg/yarn)
 
 #### GUI Package Manager
 - ⭐ **[Bauh](https://github.com/vinifmor/bauh)** — Graphical user interface for managing your Linux applications
-- [aarnt/octopi](https://github.com/aarnt/octopi) — A powerful Pacman (Package Manager) front end using Qt libs
+- [aarnt/octopi](https://tintaescura.inf95.org/projects/octopi) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aarnt/octopi) — A powerful Pacman (Package Manager) front end using Qt libs
 - [Anaconda](https://fedoraproject.org/wiki/Anaconda) — Fedora
 - [AppImageCommunity/AppImageUpdate · GitHub](https://github.com/AppImageCommunity/AppImageUpdate)
 - [CaskHub](https://caskhub.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alielsokary/CaskHub) — a native Mac app store for Homebrew casks
+- [Caskly](https://caskly.app/)
 - [DanStore](https://danstore-ms.vercel.app/) — The Ultimate Store Explorer
 - [gavinlyonsrepo/cylon · GitHub](https://github.com/gavinlyonsrepo/cylon)
 - [GNOME / gnome-software · GitLab](https://gitlab.gnome.org/GNOME/gnome-software)
 - [imikado/dupotEasyFlatpak · GitHub](https://github.com/imikado/dupotEasyFlatpak)
-- [kolunmi/bazaar](https://github.com/kolunmi/bazaar) — New App Store for GNOME
+- [kolunmi/bazaar](https://usebazaar.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kolunmi/bazaar) — New App Store for GNOME
 - [Manjaro/pamac · GitLab](https://gitlab.manjaro.org/applications/pamac)
 - [marticliment/UniGetUI · GitHub](https://devolutions.net/unigetui/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/marticliment/UniGetUI)
 - [marticliment/WingetUI · GitHub](https://github.com/marticliment/WingetUI)
@@ -1528,17 +1519,15 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Anaconda Distribution](https://www.anaconda.com/download)
 - [Anaconda.com](https://www.anaconda.com/)
 - [APT Developers / apt · GitLab](https://salsa.debian.org/apt-team/apt)
-- [archlinux-downgrade/downgrade · GitHub](https://github.com/archlinux-downgrade/downgrade)
+- [archlinux-downgrade/downgrade · GitHub](https://archlinux-downgrade.github.io/downgrade/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/archlinux-downgrade/downgrade)
 - [asdf](https://asdf-vm.com/)
 - [Astral](https://astral.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/astral-sh) — Next-gen Python tooling
-- [Aura](https://github.com/fosskers/aura) — AUR package manager
+- [Aura](https://fosskers.github.io/aura/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fosskers/aura) — AUR package manager
 - [basher](https://www.basher.it/) — package manager for bash
 - [Bitnami](https://bitnami.com/)
-- [blend-os/blend](https://github.com/blend-os/blend) — Package manager for blendOS
 - [Bower](https://bower.io/) — Package manager for the web
 - [bpkg](https://bpkg.sh/)
 - [BusyBox.net](https://www.busybox.net/)
-- [Caskly](https://caskly.app/)
 - [chezmoi](https://www.chezmoi.io/) — dotfile
 - [Chocolatey](https://chocolatey.org/) — The package manager for Windows
 - [Chromebrew](https://chromebrew.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/chromebrew/chromebrew) — the software source you missed so much
@@ -1550,7 +1539,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Flatpak](https://www.flatpak.org/)
 - [Fleek](https://getfleek.dev/) — Own Your $HOME
 - [freshrpms.net](https://freshrpms.net/)
-- [fsprojects/Paket · GitHub](https://github.com/fsprojects/Paket)
+- [fsprojects/Paket · GitHub](https://fsprojects.github.io/Paket/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fsprojects/Paket)
 - [Gdebi Download (DEB)](https://pkgs.org/download/gdebi)
 - [Go app package](https://go-app.dev/)
 - [hanzala123/arch2appimage · GitHub](https://github.com/hanzala123/arch2appimage)
@@ -1558,14 +1547,12 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Homebrew](https://brew.sh/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Homebrew/brew), [![GitHub](/img/software/apps/github.svg)](https://github.com/Homebrew/homebrew-core)
 - [Keryx Project](https://launchpad.net/keryxproject) — Launchpad
 - [List of software package management systems](https://en.wikipedia.org/wiki/List_of_software_package_management_systems) — Wikipedia
-- [MacPorts Project](https://www.macports.org/)
-- [macports/macports-ports · GitHub](https://github.com/macports/macports-ports)
+- [MacPorts Project](https://www.macports.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/macports/macports-ports)
 - [matlink/gplaycli](https://github.com/matlink/gplaycli) — Google Play Downloader via Command line
 - [microsoft/winget-pkgs · GitHub](https://github.com/microsoft/winget-pkgs)
-- [microsoft/wingetcli · GitHub](https://github.com/microsoft/winget-cli)
-- [MuntashirAkon/AppManager · GitHub](https://github.com/MuntashirAkon/AppManager/)
+- [microsoft/wingetcli · GitHub](https://learn.microsoft.com/windows/package-manager/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/winget-cli)
+- [MuntashirAkon/AppManager · GitHub](https://muntashir.dev/AppManager/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MuntashirAkon/AppManager)
 - [Ninite](https://ninite.com/) — Install or Update Multiple Apps at Once
-- [nix (package manager) · GitHub](https://github.com/NixOS/nix)
 - [Npackd](https://www.npackd.org/)
 - [npm/cli](https://github.com/npm/cli) — the package manager for JavaScript
 - [NuGet](https://www.nuget.org/) — package manager
@@ -1594,7 +1581,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Soar docs](https://soar.qaidvoid.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pkgforge/soar) — Package manager
 - [Synaptic (DEB, RPM)](https://pkgs.org/download/synaptic) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mvo5/synaptic)
 - [Synaptic Package Manager](https://www.nongnu.org/synaptic/)
-- [The Cargo Book](https://doc.rust-lang.org/stable/cargo/) — Rust package manager
+- [The Cargo Book](https://doc.rust-lang.org/stable/cargo/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rust-lang/cargo) — Rust package manager
 - [Timoni](https://timoni.sh/)
 - [topgrade-rs/topgrade](https://github.com/topgrade-rs/topgrade) — Upgrade all the things
 - [UPM](https://github.com/replit/upm) — Replit
@@ -1602,11 +1589,11 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [vcpkg](https://vcpkg.io/en/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/microsoft/vcpkg) — Open source C/C++ dependency manager from Microsoft
 - [volitank/nala · GitHub](https://github.com/volitank/nala)
 - [Wapitiii/WSAppBak](https://github.com/Wapitiii/WSAppBak) — APPX Backupper and Repacker
-- [wimpysworld/deb-get · GitHub](https://github.com/wimpysworld/deb-get)
+- [wimpysworld/deb-get · GitHub](https://deb-get.wimpys.world/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wimpysworld/deb-get)
 - [XBPS Package Manager](https://docs.voidlinux.org/xbps/index.html) — Void Linux
 - [Yarn](https://classic.yarnpkg.com/lang/en/)
 - [Yarn](https://yarnpkg.com/) — Package Manager
-- [yay · GitHub](https://github.com/Jguer/yay)
+- [yay · GitHub](https://jguer.github.io/yay/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Jguer/yay)
 - [yum (yellowdog updater modified)](http://yum.baseurl.org/)
 - [Zap](https://zapx.vercel.app/)
 - [Zero Install](https://0install.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/0install)
@@ -1617,7 +1604,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [alibaba/arthas · GitHub](https://arthas.aliyun.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/alibaba/arthas)
 - [blueman-project/blueman · GitHub](https://github.com/blueman-project/blueman)
 - [ChrisTitusTech/linutil · GitHub](https://linutil.christitus.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ChrisTitusTech/linutil)
-- [CodingWonders/DISMTools · GitHub](https://github.com/CodingWonders/DISMTools)
+- [CodingWonders/DISMTools · GitHub](https://codingwonders.github.io/DISMTools/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/CodingWonders/DISMTools)
 - [coreutils/coreutils · GitHub](https://github.com/coreutils/coreutils)
 - [Duncaen/OpenDoas · GitHub](https://github.com/Duncaen/OpenDoas)
 - [EbonJaeger/bluejay](https://github.com/EbonJaeger/bluejay) — Bluetooth manager written in Qt
@@ -1626,7 +1613,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [microsoft/WindowsDeveloperConfig](https://github.com/microsoft/WindowsDeveloperConfig) — Automate the setup and configuration of your Windows development environment.
 - [SDK / Heaptrack · GitLab](https://invent.kde.org/sdk/heaptrack)
 - [Sudo](https://www.sudo.ws/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sudo-project/sudo)
-- [uutils/coreutils · GitHub](https://github.com/uutils/coreutils)
+- [uutils/coreutils · GitHub](https://uutils.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/uutils/coreutils)
 
 ### System Tweaker
 - [AdnanHodzic/auto-cpufreq · GitHub](https://github.com/AdnanHodzic/auto-cpufreq)
@@ -1671,7 +1658,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [zoicware/RemoveWindowsAI](https://github.com/zoicware/RemoveWindowsAI) — Force Remove Copilot, Recall and More in Windows 11
 
 ## Web Server Panel
-- [0xJacky/nginx-ui](https://github.com/0xJacky/nginx-ui) — Yet another WebUI for Nginx
+- [0xJacky/nginx-ui](https://nginxui.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/0xJacky/nginx-ui) — Yet another WebUI for Nginx
 - [1Panel](https://1panel.pro/) — Top-Rated Web-based Linux Server Management Tool
 - [3CX](https://www.3cx.com/) — Business Communication Solutions & Software
 - [Basedash](https://www.basedash.com/) — Connect your database. Get an admin panel
@@ -1731,7 +1718,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Palette](https://palette.dev/)
 
 ### Server Monitoring
-- [bluewave-labs/checkmate](https://github.com/bluewave-labs/checkmate) — Checkmate is an open-source, self-hosted tool designed to track and monitor server hardware, uptime, response times, and incidents in real-time with beautiful visualizations
+- [bluewave-labs/checkmate](https://checkmate.so/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bluewave-labs/checkmate) — Checkmate is an open-source, self-hosted tool designed to track and monitor server hardware, uptime, response times, and incidents in real-time with beautiful visualizations
 - [Calibre app](https://calibreapp.com/)
 - [Collective](https://www.collective.com/)
 - [Cronitor.io](https://cronitor.io/)
@@ -1740,7 +1727,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Dozzle](https://dozzle.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/amir20/dozzle)
 - [GitLab.org / grafana-dashboards · GitLab](https://gitlab.com/gitlab-org/grafana-dashboards)
 - [Grafana](https://grafana.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/grafana/grafana) — The open observability platform
-- [grafana/loki](https://github.com/grafana/loki) — Like Prometheus, but for logs
+- [grafana/loki](https://grafana.com/oss/loki/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/grafana/loki) — Like Prometheus, but for logs
 - [Graylog](https://graylog.org/) — Industry Leading Log Management & SIEM
 - [Homarr](https://homarr.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/homarr-labs/homarr) — Dashboard of apps
 - [influxdata/telegraf](https://github.com/influxdata/telegraf) — Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data.
@@ -1752,6 +1739,6 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [SpeedCurve](https://www.speedcurve.com/)
 - [StackScout.io](https://stackscout.io/)
 - [The StoryGraph](https://thestorygraph.com/)
-- [upptime/upptime](https://github.com/upptime/upptime) — ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
+- [upptime/upptime](https://upptime.js.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/upptime/upptime) — ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 - [UptimeRobot](https://uptimerobot.com/)
-- [wolfpld/tracy](https://github.com/wolfpld/tracy) — Frame profiler
+- [wolfpld/tracy](https://tracy.nereid.pl/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wolfpld/tracy) — Frame profiler

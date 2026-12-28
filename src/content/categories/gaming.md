@@ -39,6 +39,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Moritz Zwerger / Minosoft · GitLab](https://gitlab.bixilon.de/bixilon/minosoft)
 - [Noita](https://noitagame.com/) — A roguelite where everything can be destroyed.
 - [OpenArena](https://openarena.ws/smfnews.php)
+- [OpenGOAL](https://opengoal.dev/)
 - [OpenRW](https://openrw.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rwengine/openrw) — Open Source GTA III engine re-implementation
 - [Overwatch 2](https://overwatch.blizzard.com/en-us/)
 - [Red Eclipse](https://www.redeclipse.net/) — A free arena shooter featuring parkour
@@ -134,12 +135,12 @@ description: Games, launchers, emulators, and gaming utilities
 - [HIARCS Chess Software for Mac and PC](https://www.hiarcs.com/)
 - [Learn Chess with Dr. Wolf](https://www.learnchesswithdrwolf.com/)
 - [lichess](https://lichess.org/) — Free online chess
-- [ml-research/liground](https://github.com/ml-research/liground) — A free, open-source and modern Chess Variant Analysis GUI for the 21st century
+- [ml-research/liground](https://ml-research.github.io/liground.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ml-research/liground) — A free, open-source and modern Chess Variant Analysis GUI for the 21st century
 - [OffChess](https://offchess.com/) — Offline Chess Puzzles App
 - [OnlineGo](https://online-go.com/)
 - [Play 247 Checkers Online](https://www.247checkers.com/) — Fun and Free Games Available 24/7
 - [Print Paper Chess](https://www.printchess.com/)
-- [pychess/pychess](https://github.com/pychess/pychess/) — PyChess - a chess client for Linux/Windows
+- [pychess/pychess](https://pychess.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pychess/pychess/) — PyChess - a chess client for Linux/Windows
 - [Roll a Die](https://rolladie.net/)
 - [Roll20](https://roll20.net/)
 - [Scid vs. PC](https://scidvspc.sourceforge.net/)
@@ -225,7 +226,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Click 😅 👇 〰️](https://clickclickclick.click/#4e88c11068bf05c5225d574092451d96)
 - [Color](https://color.method.ac/)
 - [Cookie Clicker](https://orteil.dashnet.org/cookieclicker/)
-- [copy/life](https://github.com/copy/life) — Conway's Game of Life in JS
+- [copy/life](https://copy.sh/life/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/copy/life) — Conway's Game of Life in JS
 - [Dialed.gg Color Game](https://dialed.gg/) — How Well Can You Remember Colors?
 - [Dialed.gg Sound](https://dialed.gg/sound) — How Good Is Your Ear?
 - [Fake Update Prank](https://fakeupdate.net/)
@@ -263,7 +264,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Librerama](https://librerama.codeberg.page/play.html)
 - [Mental Math](https://mental-math.codeberg.page/)
 - [Play John Conway’s Game of Life](https://playgameoflife.com/)
-- [Ralex91/Rahoot](https://github.com/Ralex91/Rahoot) — Rahoot is a self-hosted and open-source Kahoot! clone platform, designed for smaller events.
+- [Ralex91/Rahoot](https://razzia.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ralex91/Rahoot) — Rahoot is a self-hosted and open-source Kahoot! clone platform, designed for smaller events.
 - [Shape Type](https://shape.method.ac/)
 - [The Bézier Game](https://bezier.method.ac/) — Method.ac
 
@@ -365,6 +366,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Meditations.games](https://meditations.games/)
 - [Miegakure \[Hide and Reveal\]](https://miegakure.com/) — A 4D puzzle-platforming game.
 - [NandGame](https://nandgame.com/) — Build a computer from scratch.
+- [Nerdle game](https://nerdlegame.com/)
 - [Neumorphic knot](https://knots.netlify.app/)
 - [One Million Checkboxes](https://onemillioncheckboxes.com/)
 - [Pingus](https://pingus.seul.org/)
@@ -453,6 +455,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Comuniate.com](https://www.comuniate.com/)
 - [Construction Simulator](https://www.construction-simulator.com/en/)
 - [Conway's Game of Life](https://play.google.com/store/apps/details?id=com.jobik.gameoflife) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Efimj/GameOfLife) — Google Play Store
+- [CorsixTH](https://corsixth.com/)
 - [Creativerse](https://creativersegame.com/)
 - [CROSSTOWN](https://nyc.somethingbig.ai/)
 - [Cryptovoxels](https://www.cryptovoxels.com/)
@@ -505,7 +508,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Parking Simulator Guide](https://parking-simulator.com/guide/) — How to Park a Car: the Reference-Point Method
 - [Parkitect](https://www.themeparkitect.com/) — Texel Raptor
 - [PC Building Simulator 2](https://www.pcbuildingsim.com/) — Out now on Epic Games Store
-- [plbrault/youre-the-os · GitHub](https://github.com/plbrault/youre-the-os)
+- [plbrault/youre-the-os · GitHub](https://plbrault.github.io/youre-the-os/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/plbrault/youre-the-os)
 - [Prepar3D](https://www.prepar3d.com/)
 - [Prisma D](https://prismad.psi.uni-bamberg.de/library) — Uni Bamberg
 - [Random-eyes · a digital eye configurator](https://random-eyes.vercel.app/)
@@ -553,7 +556,6 @@ description: Games, launchers, emulators, and gaming utilities
 ### Strategy
 - ⭐ **[0 A.D.](https://play0ad.com/)** / [![Gitea](/img/source-hosts/gitea.svg)](https://gitea.wildfiregames.com/0ad/0ad) — Empires Ascendant
 - [Age of Empires Franchise](https://www.ageofempires.com/)
-- [Anuken/Mindustry](https://github.com/Anuken/Mindustry) — The automation tower defense RTS
 - [Axie Infinity](https://axieinfinity.com/)
 - [Axie Players](https://axieplayers.com/)
 - [Castles.cc](https://castles.cc/) — Build, trade, farm, mine, and craft!
@@ -569,7 +571,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Legends of Runeterra](https://playruneterra.com/en-us/)
 - [Longturn](https://longturn.net/)
 - [Mafia Game](https://mafiagame.com/)
-- [Mindustry](https://mindustrygame.github.io/)
+- [Mindustry](https://mindustrygame.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Anuken/Mindustry)
 - [MiniGiants.io](https://minigiants.io/?v=1.6.53&play=game)
 - [NationStates](https://www.nationstates.net/)
 - [OpenClonk](https://www.openclonk.org/)
@@ -606,15 +608,15 @@ description: Games, launchers, emulators, and gaming utilities
 ### Word
 - [00xFE/Hangman · GitHub](https://github.com/00xFE/Hangman)
 - [abdoutech19/hangman-game · GitHub](https://github.com/abdoutech19/hangman-game)
-- [bkfan1/hangman-game](https://github.com/bkfan1/hangman-game) — Hangman game implementation created with React and SASS
+- [bkfan1/hangman-game](https://hangman-game-bk.vercel.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/bkfan1/hangman-game) — Hangman game implementation created with React and SASS
 - [chriscourses/fighting-game · GitHub](https://github.com/chriscourses/fighting-game)
-- [getreu/ascii-hangman · GitHub](https://github.com/getreu/ascii-hangman)
+- [getreu/ascii-hangman · GitHub](https://blog.getreu.net/projects/ascii-hangman/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/getreu/ascii-hangman)
 - [ipeternella/hangman · GitHub](https://github.com/ipeternella/hangman)
 - [Jonathan Blandford / Crosswords · GitLab](https://gitlab.gnome.org/jrb/crosswords)
 - [Juego de Basta!](https://bastaonline.net/)
 - [Jugar Scattergories](https://www.jugarscattergories.com/)
 - [Manussakis/react-pokemon-hangman-game · GitHub](https://github.com/Manussakis/react-pokemon-hangman-game)
-- [matatk/agrip · GitHub](https://github.com/matatk/agrip)
+- [matatk/agrip · GitHub](http://agrip.org.uk/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/matatk/agrip)
 - [Three Letters Game](https://threelettersgame.com/)
 - [Wordle Game](https://wordlegame.org/)
 - [Wordle Play](https://wordleplay.com/)
@@ -661,8 +663,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [SecureCheats](https://securecheats.com/) — The Best Call of Duty Hacks For PC Games
 - [SKYCheats](https://www.skycheats.com/) — The Best enhancements for PC Games (Cheats, Hacks)
 - [UnKnoWnCheaTs](https://www.unknowncheats.me/forum/index.php) — Game Hacking, Game Hacks & Game Cheats
-- [Valthrun](https://wiki.valth.run/)
-- [Valthrun/Valthrun](https://github.com/Valthrun/Valthrun) — Valthrun an open source external CS2 read only kernel gameplay enhancer.
+- [Valthrun](https://wiki.valth.run/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Valthrun/Valthrun)
 - [Wallhax](https://wallhax.com/) — Download 20+ Feature-Loaded Private Hacks & Cheats
 
 ### Game Launcher
@@ -744,8 +745,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Minecraft Servers](https://www.planetminecraft.com/servers/) — Planet Minecraft Community
 - [Minestom](https://minestom.net/) — Fast and open source Minecraft server
 - [NamelessMC](https://namelessmc.com/)
-- [PaperMC](https://papermc.io/)
-- [PaperMC/Paper · GitHub](https://github.com/PaperMC/Paper)
+- [PaperMC](https://papermc.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/PaperMC/Paper)
 - [PocketMine-MP](https://pmmp.io/)
 - [PrismarineJS](https://prismarine.js.org/)
 - [ServerBuddy](https://serverbuddy.net/) — Find Active Minecraft Servers
@@ -809,7 +809,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [All mods](https://thunderstore.io/) — Thunderstore - The Risk of Rain 2 Mod Database
 - [B1ays/BHub](https://github.com/B1ays/BHub?tab=readme-ov-file) — Download, Install and Share mods easily
 - [chasmlol/2010-rust-rewrite-mashup](https://github.com/chasmlol/2010-rust-rewrite-mashup) — MW2, Skate 3 and Minecraft in one Rust game: IW4L's MW2 rewrite with Skate 3 mode and a real Minecraft world map
-- [Cheat Engine](https://www.cheatengine.org/)
+- [Cheat Engine](https://www.cheatengine.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/cheat-engine/cheat-engine)
 - [Cubitect/cubiomes-viewer](https://github.com/cubitect/cubiomes-viewer) — An efficient graphical Minecraft seed finder and map viewer.
 - [CurseForge](https://www.curseforge.com/)
 - [CurseForge](https://www.curseforge.com/minecraft) — Minecraft Mods & Modpacks
@@ -830,7 +830,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Nexus-Mods/Vortex](https://github.com/Nexus-Mods/Vortex) — Vortex Development
 - [OpenIV](https://openiv.com/) — The ultimate modding tool for GTA
 - [Platinmods.com](https://platinmods.com/) — Android & iOS MODs, Mobile Games & Apps
-- [qbcore-framework/qb-cor · GitHub](https://github.com/qbcore-framework/qb-core)
+- [qbcore-framework/qb-cor · GitHub](https://qbcore.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/qbcore-framework/qb-core)
 - [RedM](https://redm.gg/)
 - [RedM](https://redm.net/)
 - [Redmodding](https://redmodding.org/)

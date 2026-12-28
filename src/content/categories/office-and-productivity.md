@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1270
+**Total Bookmarks:** 1265
 
 
 ## Academic Research Tools
@@ -39,7 +39,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Paper Sowl](https://papersowl.com/)
 - [Papers With Code](https://paperswithcode.com/)
 - [ReadCube](https://www.readcube.com/home)
-- [WDscholia/scholia · GitHub](https://github.com/WDscholia/scholia)
+- [WDscholia/scholia · GitHub](https://qlever.scholia.wiki/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/WDscholia/scholia)
 
 ## Business Software
 - [aktive](https://www.aktive.cloud/)
@@ -111,7 +111,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Conecta Software](https://conectasoftware.com/)
 - [ConvertKit](https://convertkit.com/)
 - [DirectIQ](https://www.directiq.com/) — Email marketing automation
-- [gitroomhq/postiz-app · GitHub](https://github.com/gitroomhq/postiz-app)
+- [gitroomhq/postiz-app · GitHub](https://postiz.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gitroomhq/postiz-app)
 - [Kolsquare](https://www.kolsquare.com/en)
 - [MailerLite](https://www.mailerlite.com/)
 - [MobileAction](https://www.mobileaction.co/) — Growth partner of apps and games
@@ -163,6 +163,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - ⭐ **[Wandora app](http://wandora.org/www/)**
 - ⭐ **[yWorks](https://www.yworks.com/)**
 - [AlphaPlot](https://alphaplot.sourceforge.io/)
+- [amCharts](https://www.amcharts.com/)
 - [Bloodhound_linux](https://github.com/gquere/bloodhound_linux)
 - [Cambridge Intelligence](https://cambridge-intelligence.com/)
 - [ChartBlocks](https://www.chartblocks.com/en)
@@ -191,7 +192,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Profex](https://www.profex-xrd.org/)
 - [Profiling Viewer](https://profilingviewer.com/) — Open callgrind files on macOS
 - [PyVista](https://docs.pyvista.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pyvista/pyvista)
-- [rawgraphs/rawgraphs-app · GitHub](https://github.com/rawgraphs/rawgraphs-app)
+- [rawgraphs/rawgraphs-app · GitHub](https://rawgraphs.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rawgraphs/rawgraphs-app)
 - [rictic/code_swarm · GitHub](https://github.com/rictic/code_swarm/tree/master)
 - [Sayari](https://sayari.com/)
 - [SciDAVis](https://scidavis.sourceforge.net/)
@@ -268,7 +269,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Databricks IQ](https://www.databricks.com/product/data-intelligence-platform) — AI-Driven Analytics for Faster Data Insights
 - [DeepSource](https://deepsource.io/)
 - [Fathom Analytics](https://usefathom.com/)
-- [fifonik/FFMetrics](https://github.com/fifonik/FFMetrics) — Visualizes Video Quality Metrics (PSNR, SSIM & VMAF) calculated by ffmpeg.exe
 - [Foudroyer](https://www.foudroyer.com/) — the seo tool of the future
 - [GoatCounter](https://www.goatcounter.com/)
 - [Google Analytics](https://marketingplatform.google.com/about/analytics)
@@ -291,7 +291,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Metabase](https://www.metabase.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/metabase/metabase) — Business Intelligence, Dashboards, and Data Visualization
 - [Metricool](https://metricool.com/)
 - [Mimoto](https://www.baxnettechnologies.com/mimoto)
-- [msgbyte/tianji · GitHub](https://github.com/msgbyte/tianji)
+- [msgbyte/tianji · GitHub](https://tianji.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/msgbyte/tianji)
 - [Murmel.social](https://murmel.social/)
 - [NeuronWriter](https://neuronwriter.com/) — Content optimization with #semanticSEO
 - [Notionlytics](https://notionlytics.com/)
@@ -320,7 +320,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Swiftype](https://swiftype.com/)
 - [Tableau](https://www.tableau.com/)
 - [Telegram Stats](https://tgstat.ru/)
-- [theOehrly/Fast-F1](https://github.com/theOehrly/Fast-F1) — FastF1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry
+- [theOehrly/Fast-F1](https://docs.fastf1.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/theOehrly/Fast-F1) — FastF1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry
 - [Tianji = Website Analytics + Uptime Monitor + Server Status](https://tianji.msgbyte.com/)
 - [Tiger Data](https://www.tigerdata.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/timescale/timescaledb) — PostgreSQL++ for Time Series, Analytics & AI | Creators of TimescaleDB
 - [Typefully](https://typefully.com/) — Twitter Thread Maker & Analytics
@@ -389,7 +389,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Pearltrees](https://www.pearltrees.com/)
 - [Polite](https://www.polite.one/) — Polite is a personal space to organize your content and your culture
 - [Saved.io](https://saved.io/)
-- [shaarli/Shaarli](https://github.com/shaarli/Shaarli) — The personal, minimalist, super-fast, database free, bookmarking service · GitHub
+- [shaarli/Shaarli](https://shaarli.readthedocs.io/en/master/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shaarli/Shaarli) — The personal, minimalist, super-fast, database free, bookmarking service · GitHub
 - [Sofa](https://www.sofahq.com/) — Downtime Organizer
 - [Stash.ai](https://stash.ai/)
 - [Tagpacker](https://tagpacker.com/)
@@ -423,7 +423,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Speed Dial 2](https://www.speeddial2.com/) — New tab page extension for Google Chrome
 - [Tizmos](https://tizmos.com/)
 - [uStart.org](https://www.ustart.org/) — Your customisable start page!
-- [Virgile-fr/Raindrop-HomePage · GitHub](https://github.com/Virgile-fr/Raindrop-HomePage)
+- [Virgile-fr/Raindrop-HomePage · GitHub](https://virgile-fr.github.io/Raindrop-HomePage/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Virgile-fr/Raindrop-HomePage)
 - [WebOas.is](https://weboasis.su/) — The Ultimate Startpage, Homepage, Web Portal!
 - [WebOas.is](https://ndsamuelson.github.io/weboas-is/) — WebOasis | The Ultimate Startpage, Homepage, Web Portal!
 
@@ -451,7 +451,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Readwise Reader](https://readwise.io/read) — The first read-it-later app built for power readers
 - [Readwise.io](https://readwise.io/)
 - [Save It Later](https://save-it-later.vercel.app/) — Never lose an interesting link again
-- [skyline-apps/curio](https://github.com/skyline-apps/curio) — Feed your curiosity. Save your articles now and read them later.
+- [skyline-apps/curio](https://curi.ooo/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/skyline-apps/curio) — Feed your curiosity. Save your articles now and read them later.
 - [The Old Reader](https://theoldreader.com/)
 - [Wallbag](https://www.wallabag.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wallabag)
 
@@ -512,7 +512,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - ⭐ **[Crossnote](https://crossnote.app/)**
 - ⭐ **[Dendron.so](https://www.dendron.so/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/dendronhq/dendron)
 - ⭐ **[Etherpad](https://etherpad.org/)**
-- ⭐ **[foambubble/foam · GItHub](https://github.com/foambubble/foam)**
+- ⭐ **[foambubble/foam · GItHub](https://foam.md/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/foambubble/foam)
 - ⭐ **[Heptabase](https://heptabase.com/)**
 - ⭐ **[LimanDoc](https://limandoc.com/)**
 - ⭐ **[Logseq](https://logseq.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/logseq/logseq) — open-source knowledge base
@@ -532,7 +532,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Anarlog](https://anarlog.so/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fastrepl/anarlog) — AI notepad for private meetings
 - [Are.na](https://www.are.na/)
 - [Athens Research](https://www.athensresearch.org/)
-- [athensresearch/athens · GitHub](https://github.com/athensresearch/athens/)
+- [athensresearch/athens · GitHub](https://athensresearch.github.io/athens/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/athensresearch/athens/)
 - [Bamboo Paper](https://www.wacom.com/en-us/products/apps-services/bamboo-paper) — Wacom
 - [Bear App](https://bear.app/)
 - [Best Notes App](https://getupnote.com/) — Write and Organize with UpNote
@@ -544,7 +544,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Cerveau.app](https://www.cerveau.app/)
 - [Checkvist](https://checkvist.com/)
 - [cherrytree](https://www.giuspen.com/cherrytree/) — Guispen
-- [Cherrytree · GitHub](https://github.com/giuspen/cherrytree)
+- [Cherrytree · GitHub](https://www.giuspen.net/cherrytree/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/giuspen/cherrytree)
 - [cidrblock/home_journal · GitHub](https://github.com/cidrblock/home_journal)
 - [CintaNotes](https://cintanotes.com/)
 - [Clover](https://www.cloverapp.com/)
@@ -583,10 +583,9 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Jira](https://www.atlassian.com/software/jira) — Atlassian
 - [Joplin](https://joplinapp.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/laurent22/joplin)
 - [JotterPad.app](https://jotterpad.app/)
-- [jsgrrchg/NeverWrite](https://github.com/jsgrrchg/NeverWrite) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jsgrrchg/NeverWrite) — The bastard son between Cursor and Obsidian
 - [Kanopi.io](https://kanopi.io/)
 - [KDE Marknote](https://apps.kde.org/marknote/) / [🔗](https://invent.kde.org/office/marknote)
-- [Keepmark](https://keepmark.io/en/) — Documents Manager
+- [Keepmark](https://keepmark.io/) — Documents Manager
 - [Keypoints.app](https://keypoints.app/)
 - [Kin69/EasyNotes · GitHub](https://github.com/Kin69/EasyNotes)
 - [Kinopio](https://kinopio.club/)
@@ -641,7 +640,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Orgmode.nvim](https://nvim-orgmode.github.io/)
 - [Orgzly](http://www.orgzly.com/)
 - [Otter Voice](https://otter.ai/)
-- [outline/outline · GitHub](https://github.com/outline/outline)
 - [OwnSync Notes](https://ownsyncnote.com/)
 - [Passfindr](https://passfindr.com/) — The Swiss Army Knife of Note-Taking
 - [phonetonote](https://phonetonote.com/)
@@ -698,7 +696,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [WorkFlowy](https://workflowy.com/) — A simpler way to organize your work
 - [World / Iotas · GitLab](https://gitlab.gnome.org/World/iotas)
 - [Writer](https://ia.net/writer) — iA
-- [zadam/Trilium · GitHub](https://github.com/zadam/trilium/)
+- [zadam/Trilium · GitHub](https://triliumnotes.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zadam/trilium/)
 - [Zettel Notes](https://znotes.thedoc.eu.org/)
 - [Zettel Notes](https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes) — Google Play
 - [ZhFahim/anchor](https://github.com/zhfahim/anchor?tab=readme-ov-file) — Offline first, self hostable note taking application
@@ -711,7 +709,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 ### Barcode Scanner
 - [BinaryEye · GitHub](https://github.com/markusfisch/BinaryEye)
-- [CoBang · GitHub](https://github.com/hongquan/CoBang)
+- [CoBang · GitHub](https://cobang.quan.hoabinh.vn/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hongquan/CoBang)
 - [Decoder · GitLab](https://gitlab.gnome.org/World/decoder/)
 - [QR Code & Barcode Scanner](https://play.google.com/store/apps/details?id=com.camvision.qrcode.barcode.reader)
 - [QR Code Scanner](https://play.google.com/store/apps/details?id=utility.qr.scanner.reader) — Google Play Store
@@ -743,7 +741,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Capture2Text](https://sourceforge.net/projects/capture2text/) — SourceForge
 - [Easy Screen OCR](https://easyscreenocr.com/)
 - [eSearch](https://esearch-app.netlify.app/) — screen recognition · search
-- [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) — Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions
+- [firecrawl/pdf-inspector](https://firecrawl.github.io/pdf-inspector/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/firecrawl/pdf-inspector) — Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions
 - [Free OCR](http://www.freeocr.net/)
 - [GetFrog.app](https://getfrog.app/)
 - [gImageReader · GitHub](https://github.com/manisandro/gImageReader)
@@ -752,7 +750,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [High-Precision Document Intelligence](https://www.datalab.to/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/datalab-to/surya)
 - [hiroi-sora/Umi-OCR · GitHub](https://github.com/hiroi-sora/Umi-OCR)
 - [i2OCR](https://www.i2ocr.com/)
-- [lukas-blecher/LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR) — pix2tex: Using a ViT to convert images of equations into LaTeX code.
+- [lukas-blecher/LaTeX-OCR](https://lukas-blecher.github.io/LaTeX-OCR/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lukas-blecher/LaTeX-OCR) — pix2tex: Using a ViT to convert images of equations into LaTeX code.
 - [Nanonets](https://nanonets.com/) — Intelligent Automation AI for Business Processes
 - [newOCR](https://www.newocr.com/)
 - [NormCap](https://dynobo.github.io/normcap/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dynobo/normcap)
@@ -777,12 +775,11 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [TextSniper](https://textsniper.app/)
 
 ### OMR
-- ⭐ **[Audiveris/audiveris](https://github.com/Audiveris/audiveris)** — Latest generation of Audiveris OMR engine
 - ⭐ **[Sheet Music Manager](https://www.sheetmusictranscriber.com/)** — Convert Music to MusicXML
 - ⭐ **[Sheet Music Scanner](https://scan-score.com/en/)** — SCANSCORE Sheet Music Scanning Software
 - [aashrafh/Mozart](https://github.com/aashrafh/Mozart) — An optical music recognition (OMR) system. Converts sheet music to a machine-readable version.
 - [Audiveris Pages](https://audiveris.github.io/audiveris/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/audiveris/audiveris)
-- [BreezeWhite/oemer](https://github.com/BreezeWhite/oemer) — End-to-end Optical Music Recognition (OMR) system. Transcribe phone-taken music sheet image into MusicXML, which can be edited and converted to MIDI.
+- [BreezeWhite/oemer](https://breezewhite.github.io/oemer/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BreezeWhite/oemer) — End-to-end Optical Music Recognition (OMR) system. Transcribe phone-taken music sheet image into MusicXML, which can be edited and converted to MIDI.
 - [MUSITEK](https://www.musitek.com/) — Music Scanning Software
 - [Newzik](https://newzik.com/en/) — Beyond Sheet Music
 - [PhotoScore Music Scanning Software from Neuratron](https://www.neuratron.com/photoscore.htm)
@@ -826,7 +823,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [GroupnWork](https://groupnwork.com/)
 - [Hive](https://hive.com/) — Manage projects faster & collaborate better
 - [Instant](https://www.instantdb.com/)
-- [IsmaelMartinez/teams-for-linux · GitHub](https://github.com/IsmaelMartinez/teams-for-linux)
+- [IsmaelMartinez/teams-for-linux · GitHub](https://ismaelmartinez.github.io/teams-for-linux/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/IsmaelMartinez/teams-for-linux)
 - [Kanban Tool](https://kanbantool.com/es)
 - [Kludd](https://kludd.co/)
 - [Kolide](https://www.kolide.com/home)
@@ -840,7 +837,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Niice](https://niice.co/)
 - [Nimbus Web](https://nimbusweb.me/)
 - [Nolt.io](https://nolt.io/)
-- [Outline](https://www.getoutline.com/) — Team knowledge base & wiki
+- [Outline](https://www.getoutline.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/outline/outline) — Team knowledge base & wiki
 - [Padlet](https://padlet.com/)
 - [PandaDoc](https://www.pandadoc.com/)
 - [Planable.io](https://planable.io/)
@@ -892,9 +889,10 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Easy Redmine](https://easyredmine.com/)
 - [eXo](https://www.exoplatform.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/exoplatform/) — Digital Workplace Software
 - [Flipsnack](https://www.flipsnack.com/)
+- [Flyspray](https://www.flyspray.org/)
 - [GanttPRO](https://ganttpro.com/es/) — Diagrama de Gantt online
 - [GanttProject](https://www.ganttproject.biz/) — free project management tool
-- [GitHub](https://github.com/trobonox/kanri) — trobonox/kanri: 🪐 Modern offline Kanban board app for Windows, MacOS and Linux. Built with simplicity and user experience in mind.
+- [GitHub](https://www.kanriapp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/trobonox/kanri) — trobonox/kanri: 🪐 Modern offline Kanban board app for Windows, MacOS and Linux. Built with simplicity and user experience in mind.
 - [GOALTON](https://goalton.com/)
 - [Habitify](https://www.habitify.me/)
 - [Height](https://height.app/)
@@ -917,7 +915,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Projectlibre](https://www.projectlibre.com/) — Alternative to MS Project
 - [ProjectLibre](https://sourceforge.net/projects/projectlibre/) — Project Management
 - [Quip](https://quip.com/)
-- [Quizlet](https://quizlet.com/en-gb)
 - [RaidPlan.io](https://raidplan.io/) — World of Warcraft Boss Planner
 - [Readable](https://readable.com/)
 - [Redmine](https://www.redmine.org/)
@@ -960,7 +957,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Sketch Toy](https://sketchtoy.com/)
 - [Sketchpad](https://sketchpad.app/en)
 - [Stormboard](https://www.stormboard.com/)
-- [tldraw/tldraw](https://github.com/tldraw/tldraw) — a very good whiteboard
+- [tldraw/tldraw](https://tldraw.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/tldraw/tldraw) — a very good whiteboard
 - [TruScribe](https://truscribe.com/)
 - [TTS Sketch Maker](https://ttssketchmaker.com/)
 - [WBO](https://wbo.ophir.dev/) — Collaborative whiteboard
@@ -1052,12 +1049,11 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Akiflow](https://akiflow.com/)
 - [Any.do](https://www.any.do/)
 - [Bento](https://www.bentomethod.com/) — The Do Less To-do List
-- [BiteofanApple](https://brianschrader.com/)
 - [bjesus/wren](https://github.com/bjesus/wren) — The simplest task management system
 - [Catalyst](https://catalyst.bontal.net/) — AI-Powered To-Do App | Eisenhower Matrix
 - [Co-molib](https://www.co-molib.com/en) — Maximize Your Focus
 - [dooit-org/dooit](https://github.com/dooit-org/dooit?tab=readme-ov-file) — An awesome TUI todo manager
-- [dotnet/dotnet-console-games](https://github.com/dotnet/dotnet-console-games) — Game examples implemented as .NET console applications primarily for providing education and inspiration. :)
+- [dotnet/dotnet-console-games](https://dotnet.github.io/dotnet-console-games/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dotnet/dotnet-console-games) — Game examples implemented as .NET console applications primarily for providing education and inspiration. :)
 - [Dreamfora](https://www.dreamfora.com/)
 - [Dynalist.io](https://dynalist.io/)
 - [Errands](https://apps.gnome.org/List/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mrvladus/Errands) — Apps for GNOME
@@ -1165,10 +1161,10 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Gnome Pomodoro](https://gnomepomodoro.org/)
 - [Harvest](https://www.getharvest.com/) — Time Tracking Software With Invoicing
 - [Hours](https://hourstimetracking.com/) — Time Tracking
-- [hovancik/stretchly · GitHub](https://github.com/hovancik/stretchly)
+- [hovancik/stretchly · GitHub](https://hovancik.net/stretchly/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/hovancik/stretchly)
 - [Hubstaff](https://hubstaff.com/)
 - [Insightful.io](https://www.insightful.io/) — Employee Monitoring Software with Time Tracking
-- [jolars/tomat](https://github.com/jolars/tomat) — A Pomodoro timer for status bars
+- [jolars/tomat](https://tomat.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jolars/tomat) — A Pomodoro timer for status bars
 - [Kimai](https://www.kimai.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kimai/kimai) — Open Source time-tracker
 - [Kiwi monitor](https://kiwimonitor.com/)
 - [lainsce/khronos · GitHub](https://github.com/lainsce/khronos)
@@ -1230,7 +1226,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Analyze Any Font](https://font-analyzer-six.vercel.app/)
 - [Birdfont](https://birdfont.org/)
 - [draw-your-font](https://danilo-znamerovszkij.github.io/draw-your-font/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/danilo-znamerovszkij/draw-your-font)
-- [FontForge](https://fontforge.org/en-US/)
+- [FontForge](https://fontforge.org/en-US/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/fontforge/fontforge)
 - [fontforge/fontforge · GitHub](https://github.com/fontforge/fontforge)
 - [jpakkane/glyphtracer · GitHub](https://github.com/jpakkane/glyphtracer)
 - [TruFont](https://trufont.github.io/)
@@ -1277,7 +1273,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [Microsoft 365 Setup](https://setup.office.com/)
 - [Microsoft Office](https://www.microsoft.com/en-us/microsoft-365/microsoft-office)
 - [Microsoft office (MS 365)](https://www.office.com/)
-- [MicrosoftDocs/OfficeDocs-DeployOffice](https://github.com/MicrosoftDocs/OfficeDocs-DeployOffice) — Office client deployment documentation
+- [MicrosoftDocs/OfficeDocs-DeployOffice](https://learn.microsoft.com/en-us/microsoft-365-apps/deploy/deployment-guide-microsoft-365-apps) — Office client deployment documentation
 - [MSOffice 2021x 64](https://archive.org/details/msoffice-2021x-64-pre-activated) — Internet Archive
 - [NeoOffice](https://www.neooffice.org/neojava/en/index.php)
 - [neooffice/NeoOffice · GitHub](https://github.com/neooffice/NeoOffice)
@@ -1306,13 +1302,12 @@ description: Note-taking, task management, bookmarking, calculators, translators
 ### PDF Tools
 
 #### PDF Editor
-- ⭐ **[Stirling PDF](https://www.stirlingpdf.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Stirling-Tools/Stirling-PDF)
+- ⭐ **[Stirling PDF](https://www.stirlingpdf.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Stirling-Tools/Stirling-PDF), [![GitHub](/img/software/apps/github.svg)](https://github.com/Frooodle/Stirling-PDF)
 - [Adobe Acrobat Pro DC](https://www.adobe.com/acrobat/acrobat-pro.html)
 - [Best PDF Editor](https://breezepdf.com/) — Edit, Sign, Merge & Secure
 - [Copyleaks](https://copyleaks.com/es)
 - [DocHub](https://dochub.com/)
 - [Draftable](https://draftable.com/)
-- [Frooodle/Stirling-PDF · GitHub](https://github.com/Frooodle/Stirling-PDF)
 - [iLovePDF](https://www.ilovepdf.com/)
 - [JOPDF](https://www.jopdf.com/) — Free & Fast PDF Editor for Windows, Mac & Linux
 - [Kdan PDF Reader](https://www.kdanmobile.com/pdf-reader)
@@ -1371,7 +1366,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [uniFLOW](https://www.uniflow.global/en/home/)
 
 ### TelePrompter
-- [jpomykala/NotchPrompter](https://github.com/jpomykala/NotchPrompter) — A very basic, always-on-top floating text prompter for macOS. Perfect for quick videos, or keeping important text visible while you work
+- [jpomykala/NotchPrompter](https://notchprompter.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jpomykala/NotchPrompter) — A very basic, always-on-top floating text prompter for macOS. Perfect for quick videos, or keeping important text visible while you work
 - [Nokse22/teleprompter](https://github.com/Nokse22/teleprompter) — Stay on track during speeches
 
 ### Word Processor
