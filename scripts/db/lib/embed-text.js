@@ -1,4 +1,4 @@
-// The text embedded for one bookmark (see docs/superpowers/specs/2026-11-29-semantic-search-classifier-design.md).
+// The text embedded for one bookmark.
 // Never the folder path: Unsorted bookmarks have none, and db:eval must not see the answer.
 
 import { createHash } from 'node:crypto'

@@ -279,8 +279,7 @@ still in `raw`; read them with `json_extract(raw, '$.field')`.
 
 ## Semantic search and Unsorted classifier (db:embed, db:search, db:classify, db:eval)
 
-Local only: GitHub runners have no Ollama or GPU. Design:
-[`docs/superpowers/specs/2026-11-29-semantic-search-classifier-design.md`](../docs/superpowers/specs/2026-11-29-semantic-search-classifier-design.md).
+Local only: GitHub runners have no Ollama or GPU.
 
 **Prerequisites**
 
