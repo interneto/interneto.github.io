@@ -10,6 +10,9 @@ that contributing and everyday use need.
 - **Suggest a link:** open an issue with the URL, the category it fits and why. Say so if you are
   affiliated with it. Category pages are generated from a bookmark database, so please do not
   edit `src/content/categories/` or `public/generated/`: the next sync overwrites them.
+  It is accepted when it adds something the category does not already have; open source, or free
+  without an account, counts in its favour. Declaring your affiliation is required and does not
+  guarantee inclusion, and neither does a suggestion that goes unanswered. One link per issue.
 - **Add or fix a Toolbox package:** a pull request on `public/pkgs/`.
 - **Fix code, styles, texts or a translation:** a pull request. Open an issue first if it is large.
 

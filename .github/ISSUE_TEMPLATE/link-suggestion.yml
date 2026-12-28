@@ -1,0 +1,47 @@
+name: Suggest a link
+description: Propose one website, app or library for a category.
+title: "Link suggestion: "
+body:
+  - type: markdown
+    attributes:
+      value: >
+        One link per issue. Read [CONTRIBUTING.md](https://github.com/interneto/interneto.github.io/blob/main/CONTRIBUTING.md)
+        and [MANIFESTO.md](https://github.com/interneto/interneto.github.io/blob/main/MANIFESTO.md) first.
+  - type: input
+    attributes:
+      label: URL
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Category
+      placeholder: Development / JS Library
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What does it add that the category does not already have?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Source code
+      description: Leave empty if it is not open source.
+  - type: dropdown
+    attributes:
+      label: Price and account
+      options:
+        - Free, no account
+        - Free, account required
+        - Free tier and paid plans
+        - Paid
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Are you affiliated with it?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
