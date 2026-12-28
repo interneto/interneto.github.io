@@ -1,3 +1,8 @@
 allowBuilds:
   esbuild: false
   sharp: false
+
+# Dependabot 2026-12-26: svgo 4.1.0 still asks for css-select 6 (vulnerable css-what 7 and domutils 3).
+overrides:
+  "svgo>css-select": ^7.0.0
+  "svgo>css-what": ^8.1.0
