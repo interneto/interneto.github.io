@@ -47,7 +47,7 @@
       "category": "security-and-privacy",
       "subcategory": "Ad Blocker",
       "package_manager": {
-        "linux_arch_aur": null,
+        "linux_arch_aur": "adguard-cli-bin",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -206,7 +206,7 @@
         "linux_snap": "apache2",
         "freebsd_pkg": "apache24",
         "macos_brew": "httpd",
-        "unix_nix_env": "apache-httpd",
+        "unix_nix_env": "nixos.apacheHttpd",
         "windows_winget": "ApacheLounge.httpd"
       }
     },
@@ -226,7 +226,7 @@
         "linux_flatpak": "org.ardour.Ardour",
         "linux_snap": "ardour",
         "freebsd_pkg": "ardour",
-        "macos_brew": "ardour",
+        "macos_brew": null,
         "unix_nix_env": "nixos.ardour",
         "windows_winget": null
       }
@@ -257,7 +257,7 @@
       "category": "audio-and-music",
       "subcategory": "Audio Recorder",
       "package_manager": {
-        "linux_arch_aur": "audacity",
+        "linux_arch_aur": null,
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": "audacity",
@@ -307,12 +307,12 @@
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
         "linux_void_xbps": null,
-        "linux_flatpak": null,
+        "linux_flatpak": "org.audiveris.audiveris",
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": null,
-        "unix_nix_env": "nixos.audiveris",
-        "windows_winget": null
+        "unix_nix_env": null,
+        "windows_winget": "audiveris.org.Audiveris"
       }
     },
     "autocad": {
@@ -415,7 +415,7 @@
         "linux_flatpak": "io.balena.Etcher",
         "linux_snap": "etcher",
         "freebsd_pkg": null,
-        "macos_brew": "balenaetcher",
+        "macos_brew": "etcher",
         "unix_nix_env": "etcher",
         "windows_winget": "Balena.Etcher"
       }
@@ -458,7 +458,7 @@
         "linux_snap": "bitwarden",
         "freebsd_pkg": null,
         "macos_brew": "bitwarden",
-        "unix_nix_env": "bitwarden",
+        "unix_nix_env": "nixos.bitwarden-desktop",
         "windows_winget": "Bitwarden.Bitwarden"
       }
     },
@@ -499,7 +499,7 @@
         "linux_flatpak": "org.bleachbit.BleachBit",
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "bleachbit",
+        "macos_brew": null,
         "unix_nix_env": null,
         "windows_winget": "BleachBit.BleachBit"
       }
@@ -542,7 +542,7 @@
         "linux_snap": "borgbackup",
         "freebsd_pkg": "py37-borgbackup",
         "macos_brew": "borgbackup",
-        "unix_nix_env": "nixos.borgBackup",
+        "unix_nix_env": "nixos.borgbackup",
         "windows_winget": null
       }
     },
@@ -735,7 +735,7 @@
         "linux_flatpak": null,
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "comfyui",
+        "macos_brew": "comfy",
         "unix_nix_env": null,
         "windows_winget": "Comfy.ComfyUI-Desktop"
       }
@@ -787,7 +787,7 @@
       "category": "photos-and-graphics",
       "subcategory": "Raw Photo Editor",
       "package_manager": {
-        "linux_arch_aur": "darktable",
+        "linux_arch_aur": null,
         "linux_arch_pacman": "darktable",
         "linux_debian_apt": "darktable",
         "linux_fedora_rpm": "darktable",
@@ -800,7 +800,7 @@
         "freebsd_pkg": "darktable",
         "macos_brew": "darktable",
         "unix_nix_env": "nixos.darktable",
-        "windows_winget": "Darktable.Darktable"
+        "windows_winget": "darktable.darktable"
       }
     },
     "davinci-resolve": {
@@ -842,7 +842,7 @@
         "freebsd_pkg": null,
         "macos_brew": "dbeaver-community",
         "unix_nix_env": "nixos.dbeaver-bin",
-        "windows_winget": "dbeaver.dbeaver"
+        "windows_winget": "DBeaver.DBeaver"
       }
     },
     "deepl": {
@@ -850,7 +850,7 @@
       "category": "office-and-productivity",
       "subcategory": "Translation",
       "package_manager": {
-        "linux_arch_aur": "deepl",
+        "linux_arch_aur": null,
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -989,7 +989,7 @@
         "linux_snap": "dolphin",
         "freebsd_pkg": "dolphin",
         "macos_brew": null,
-        "unix_nix_env": "nixos.dolphin",
+        "unix_nix_env": "nixos.kdePackages.dolphin",
         "windows_winget": "KDE.Dolphin"
       }
     },
@@ -1010,7 +1010,7 @@
         "linux_snap": "dolphin-emulator",
         "freebsd_pkg": "dolphin-emu",
         "macos_brew": "dolphin",
-        "unix_nix_env": "dolphinEmu",
+        "unix_nix_env": "nixos.dolphin-emu",
         "windows_winget": "DolphinEmulator.Dolphin"
       }
     },
@@ -1135,7 +1135,7 @@
         "linux_flatpak": "org.duckstation.DuckStation",
         "linux_snap": "duckstation-gpl",
         "freebsd_pkg": null,
-        "macos_brew": "duckstation",
+        "macos_brew": null,
         "unix_nix_env": "duckstation",
         "windows_winget": "Stenzek.DuckStation"
       }
@@ -1178,7 +1178,7 @@
         "linux_snap": null,
         "freebsd_pkg": "eaglemode",
         "macos_brew": null,
-        "unix_nix_env": "eagle-nixos.eagle-mode",
+        "unix_nix_env": "nixos.eaglemode",
         "windows_winget": null
       }
     },
@@ -1216,7 +1216,7 @@
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": "electrum",
         "linux_void_xbps": "electrum",
-        "linux_flatpak": null,
+        "linux_flatpak": "org.electrum.electrum",
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": "electrum",
@@ -1262,7 +1262,7 @@
         "linux_snap": "elisa",
         "freebsd_pkg": "elisa",
         "macos_brew": null,
-        "unix_nix_env": "nixos.elisa",
+        "unix_nix_env": "nixos.kdePackages.elisa",
         "windows_winget": "KDE.Elisa"
       }
     },
@@ -1451,9 +1451,9 @@
         "linux_flatpak": "org.filezillaproject.Filezilla",
         "linux_snap": null,
         "freebsd_pkg": "filezilla",
-        "macos_brew": "filezilla",
+        "macos_brew": null,
         "unix_nix_env": "nixos.filezilla",
-        "windows_winget": "TimKosse.FileZilla.Client"
+        "windows_winget": null
       }
     },
     "firefox": {
@@ -1469,7 +1469,7 @@
         "linux_opensuse_zypper": "MozillaFirefox",
         "linux_alpine_apk": "firefox",
         "linux_void_xbps": "firefox",
-        "linux_flatpak": "org.mozilla.Firefox",
+        "linux_flatpak": "org.mozilla.firefox",
         "linux_snap": "firefox",
         "freebsd_pkg": "firefox",
         "macos_brew": "firefox",
@@ -1493,7 +1493,7 @@
         "linux_flatpak": null,
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": null,
+        "macos_brew": "fl-studio",
         "unix_nix_env": null,
         "windows_winget": null
       }
@@ -1556,7 +1556,7 @@
         "linux_flatpak": "com.github.johnfactotum.Foliate",
         "linux_snap": "foliate",
         "freebsd_pkg": "foliate",
-        "macos_brew": "foliate",
+        "macos_brew": null,
         "unix_nix_env": "nixos.foliate",
         "windows_winget": null
       }
@@ -1566,7 +1566,7 @@
       "category": "news-and-books",
       "subcategory": "RSS Reader",
       "package_manager": {
-        "linux_arch_aur": null,
+        "linux_arch_aur": "folo-appimage",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -1616,7 +1616,7 @@
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
         "linux_void_xbps": null,
-        "linux_flatpak": null,
+        "linux_flatpak": "org.freefilesync.FreeFileSync",
         "linux_snap": null,
         "freebsd_pkg": "freefilesync",
         "macos_brew": "freefilesync",
@@ -1734,7 +1734,7 @@
       "category": "education-and-reference",
       "subcategory": "Mathematics",
       "package_manager": {
-        "linux_arch_aur": "geogebra",
+        "linux_arch_aur": "geogebra-6-bin",
         "linux_arch_pacman": null,
         "linux_debian_apt": "geogebra",
         "linux_fedora_rpm": null,
@@ -1850,7 +1850,7 @@
         "linux_flatpak": "org.gnome.Boxes",
         "linux_snap": "gnome-boxes",
         "freebsd_pkg": "gnome-boxes",
-        "macos_brew": "gnome-boxes",
+        "macos_brew": null,
         "unix_nix_env": "gnome-nixos.gnome-boxes",
         "windows_winget": null
       }
@@ -2104,7 +2104,7 @@
         "linux_snap": "gwenview",
         "freebsd_pkg": "gwenview",
         "macos_brew": null,
-        "unix_nix_env": "nixos.gwenview",
+        "unix_nix_env": "nixos.kdePackages.gwenview",
         "windows_winget": null
       }
     },
@@ -2209,7 +2209,7 @@
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": "heroic",
-        "unix_nix_env": "heroic-games-nixos.heroic-games-launcher",
+        "unix_nix_env": "nixos.heroic",
         "windows_winget": "HeroicGamesLauncher.HeroicGamesLauncher"
       }
     },
@@ -2420,7 +2420,7 @@
         "freebsd_pkg": null,
         "macos_brew": "instaloader",
         "unix_nix_env": null,
-        "windows_winget": "Instaloader.Instaloader"
+        "windows_winget": "instaloader.instaloader"
       }
     },
     "intellij-idea": {
@@ -2460,7 +2460,7 @@
         "linux_flatpak": null,
         "linux_snap": "iptvnator",
         "freebsd_pkg": null,
-        "macos_brew": null,
+        "macos_brew": "iptvnator",
         "unix_nix_env": null,
         "windows_winget": "4gray.iptvnator"
       }
@@ -2482,7 +2482,7 @@
         "linux_snap": "itrue-jellyfin",
         "freebsd_pkg": "jellyfin-web",
         "macos_brew": null,
-        "unix_nix_env": "jellyfin-media-nixos.jellyfin-media-player",
+        "unix_nix_env": "nixos.jellyfin-desktop",
         "windows_winget": "Jellyfin.JellyfinMediaPlayer"
       }
     },
@@ -2629,7 +2629,7 @@
         "linux_snap": "kate",
         "freebsd_pkg": "kate",
         "macos_brew": "kate",
-        "unix_nix_env": "nixos.kate",
+        "unix_nix_env": "nixos.kdePackages.kate",
         "windows_winget": "KDE.Kate"
       }
     },
@@ -2649,8 +2649,8 @@
         "linux_flatpak": "org.kde.kdeconnect.kde",
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "kdeconnect",
-        "unix_nix_env": "nixos.kdeconnect",
+        "macos_brew": "kde-connect",
+        "unix_nix_env": "nixos.kdePackages.kdeconnect-kde",
         "windows_winget": "KDE.KDEConnect"
       }
     },
@@ -2671,7 +2671,7 @@
         "linux_snap": "kdenlive",
         "freebsd_pkg": "kdenlive",
         "macos_brew": "kdenlive",
-        "unix_nix_env": "nixos.kdenlive",
+        "unix_nix_env": "nixos.kdePackages.kdenlive",
         "windows_winget": "KDE.Kdenlive"
       }
     },
@@ -2743,7 +2743,7 @@
       "category": "news-and-books",
       "subcategory": "Offline Reader",
       "package_manager": {
-        "linux_arch_aur": "kiwix-desktop-bin",
+        "linux_arch_aur": "kiwix-desktop",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -2797,7 +2797,7 @@
         "linux_snap": "konsole",
         "freebsd_pkg": "konsole",
         "macos_brew": null,
-        "unix_nix_env": "nixos.konsole",
+        "unix_nix_env": "nixos.kdePackages.konsole",
         "windows_winget": "KDE.Konsole"
       }
     },
@@ -2806,7 +2806,7 @@
       "category": "news-and-books",
       "subcategory": "Ebook Reader",
       "package_manager": {
-        "linux_arch_aur": "koodoreader",
+        "linux_arch_aur": "koodo-reader-bin",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -2814,7 +2814,7 @@
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
         "linux_void_xbps": null,
-        "linux_flatpak": null,
+        "linux_flatpak": "io.github.troyeguo.koodo-reader",
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": null,
@@ -2882,7 +2882,7 @@
         "freebsd_pkg": "kstars",
         "macos_brew": "kstars",
         "unix_nix_env": "nixos.kstars",
-        "windows_winget": "KDE.Kstars"
+        "windows_winget": "KDE.KStars"
       }
     },
     "kubectl": {
@@ -2911,7 +2911,7 @@
       "category": "development",
       "subcategory": "Deployment",
       "package_manager": {
-        "linux_arch_aur": null,
+        "linux_arch_aur": "kudu-app-bin",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -2985,7 +2985,7 @@
         "linux_flatpak": null,
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "ledger-live",
+        "macos_brew": "ledger-wallet",
         "unix_nix_env": null,
         "windows_winget": "LedgerHQ.LedgerLive"
       }
@@ -3040,7 +3040,7 @@
         "linux_arch_aur": "llama.cpp",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
-        "linux_fedora_rpm": null,
+        "linux_fedora_rpm": "llama-cpp",
         "linux_gentoo_emerge": null,
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
@@ -3121,7 +3121,7 @@
       "category": "gaming",
       "subcategory": "Chess",
       "package_manager": {
-        "linux_arch_aur": "lucaschess",
+        "linux_arch_aur": "lucaschess-git",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -3226,7 +3226,7 @@
       "category": "development",
       "subcategory": "CMS",
       "package_manager": {
-        "linux_arch_aur": "mediawiki",
+        "linux_arch_aur": null,
         "linux_arch_pacman": null,
         "linux_debian_apt": "mediawiki",
         "linux_fedora_rpm": "mediawiki",
@@ -3258,7 +3258,7 @@
         "linux_flatpak": "nz.mega.MEGAsync",
         "linux_snap": null,
         "freebsd_pkg": "megasync",
-        "macos_brew": null,
+        "macos_brew": "megasync",
         "unix_nix_env": "nixos.megasync",
         "windows_winget": "Mega.MEGASync"
       }
@@ -3276,7 +3276,7 @@
         "linux_opensuse_zypper": "meld",
         "linux_alpine_apk": "meld",
         "linux_void_xbps": "meld",
-        "linux_flatpak": null,
+        "linux_flatpak": "org.gnome.meld",
         "linux_snap": null,
         "freebsd_pkg": "meld",
         "macos_brew": "meld",
@@ -3310,7 +3310,7 @@
       "category": "development",
       "subcategory": "Network Debugger",
       "package_manager": {
-        "linux_arch_aur": "mitmproxy",
+        "linux_arch_aur": null,
         "linux_arch_pacman": "mitmproxy",
         "linux_debian_apt": "mitmproxy",
         "linux_fedora_rpm": "mitmproxy",
@@ -3331,7 +3331,7 @@
       "category": "money-and-finance",
       "subcategory": "Cryptocurrency Wallet",
       "package_manager": {
-        "linux_arch_aur": "monero-gui",
+        "linux_arch_aur": null,
         "linux_arch_pacman": "monero-gui",
         "linux_debian_apt": "monero-gui",
         "linux_fedora_rpm": "monero-gui",
@@ -3363,7 +3363,7 @@
         "linux_flatpak": null,
         "linux_snap": "mongodb",
         "freebsd_pkg": "mongodb42",
-        "macos_brew": "mongodb-community",
+        "macos_brew": "mongodb/brew/mongodb-community",
         "unix_nix_env": "mongodb",
         "windows_winget": "MongoDB.Server"
       }
@@ -3373,7 +3373,7 @@
       "category": "video-and-movies",
       "subcategory": "Media Player",
       "package_manager": {
-        "linux_arch_aur": "mpc-hc",
+        "linux_arch_aur": null,
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -3426,7 +3426,7 @@
         "linux_flatpak": null,
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "mullvadvpn",
+        "macos_brew": "mullvad-vpn",
         "unix_nix_env": "nixos.mullvad-vpn",
         "windows_winget": "MullvadVPN.MullvadVPN"
       }
@@ -3510,7 +3510,7 @@
         "linux_flatpak": "org.musicbrainz.Picard",
         "linux_snap": "picard",
         "freebsd_pkg": "picard",
-        "macos_brew": "picard",
+        "macos_brew": "musicbrainz-picard",
         "unix_nix_env": "nixos.picard",
         "windows_winget": "MusicBrainz.Picard"
       }
@@ -3531,7 +3531,7 @@
         "linux_flatpak": "org.mypaint.MyPaint",
         "linux_snap": null,
         "freebsd_pkg": "mypaint",
-        "macos_brew": "mypaint",
+        "macos_brew": null,
         "unix_nix_env": "nixos.mypaint",
         "windows_winget": "MyPaint.MyPaint"
       }
@@ -3784,8 +3784,8 @@
         "linux_flatpak": "org.kde.okular",
         "linux_snap": "okular",
         "freebsd_pkg": "okular",
-        "macos_brew": "okular",
-        "unix_nix_env": "nixos.okular",
+        "macos_brew": null,
+        "unix_nix_env": "nixos.kdePackages.okular",
         "windows_winget": "KDE.Okular"
       }
     },
@@ -3798,7 +3798,7 @@
         "linux_arch_aur": "ollama",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
-        "linux_fedora_rpm": null,
+        "linux_fedora_rpm": "ollama",
         "linux_gentoo_emerge": null,
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
@@ -3849,7 +3849,7 @@
         "linux_snap": "onlyoffice-desktopeditors",
         "freebsd_pkg": null,
         "macos_brew": "onlyoffice",
-        "unix_nix_env": "onlyoffice-nixos.onlyoffice-bin",
+        "unix_nix_env": "nixos.onlyoffice-desktopeditors",
         "windows_winget": "ONLYOFFICE.DesktopEditors"
       }
     },
@@ -3872,7 +3872,7 @@
         "freebsd_pkg": null,
         "macos_brew": "sst/tap/opencode",
         "unix_nix_env": "nixos.opencode",
-        "windows_winget": "SST.opencode"
+        "windows_winget": "Anomaly.OpenCode"
       }
     },
     "openjdk": {
@@ -3935,7 +3935,7 @@
         "freebsd_pkg": null,
         "macos_brew": null,
         "unix_nix_env": null,
-        "windows_winget": "SiddharthVaddem.OpenScreen"
+        "windows_winget": "OpenScreen.OpenScreen"
       }
     },
     "openshot": {
@@ -3954,7 +3954,7 @@
         "linux_flatpak": "org.openshot.OpenShot",
         "linux_snap": "openshot",
         "freebsd_pkg": "openshot",
-        "macos_brew": "openshot",
+        "macos_brew": "openshot-video-editor",
         "unix_nix_env": "nixos.openshot",
         "windows_winget": "OpenShot"
       }
@@ -4019,7 +4019,7 @@
         "freebsd_pkg": "pcsx2",
         "macos_brew": "pcsx2",
         "unix_nix_env": "pcsx2",
-        "windows_winget": null
+        "windows_winget": "PCSX2Team.PCSX2"
       }
     },
     "pear-desktop": {
@@ -4127,7 +4127,7 @@
         "linux_flatpak": "org.phoenicis.playonlinux",
         "linux_snap": null,
         "freebsd_pkg": "playonlinux",
-        "macos_brew": "playonlinux",
+        "macos_brew": null,
         "unix_nix_env": "nixos.playonlinux",
         "windows_winget": null
       }
@@ -4276,7 +4276,7 @@
         "freebsd_pkg": null,
         "macos_brew": null,
         "unix_nix_env": "nixos.protonup-qt",
-        "windows_winget": "DavidoTek.ProtonUp-Qt"
+        "windows_winget": null
       }
     },
     "proton-vpn": {
@@ -4296,7 +4296,7 @@
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": "protonvpn",
-        "unix_nix_env": "nixos.protonvpn-gui",
+        "unix_nix_env": "nixos.proton-vpn",
         "windows_winget": "Proton.ProtonVPN"
       }
     },
@@ -4347,7 +4347,7 @@
       "category": "office-and-productivity",
       "subcategory": "Calculator",
       "package_manager": {
-        "linux_arch_aur": "qalculate-gtk",
+        "linux_arch_aur": null,
         "linux_arch_pacman": "qalculate-gtk",
         "linux_debian_apt": "qalculate-gtk",
         "linux_fedora_rpm": "qalculate",
@@ -4460,8 +4460,8 @@
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
         "linux_void_xbps": null,
-        "linux_flatpak": "io.raindrop.Raindrop",
-        "linux_snap": null,
+        "linux_flatpak": null,
+        "linux_snap": "raindrop",
         "freebsd_pkg": null,
         "macos_brew": "raindropio",
         "unix_nix_env": null,
@@ -4481,7 +4481,7 @@
         "linux_opensuse_zypper": null,
         "linux_alpine_apk": null,
         "linux_void_xbps": null,
-        "linux_flatpak": null,
+        "linux_flatpak": "io.github.CyberTimon.RapidRAW",
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": null,
@@ -4578,7 +4578,7 @@
       "category": "os-and-utilities",
       "subcategory": "Display Utility",
       "package_manager": {
-        "linux_arch_aur": "redshift",
+        "linux_arch_aur": null,
         "linux_arch_pacman": "redshift",
         "linux_debian_apt": "redshift",
         "linux_fedora_rpm": "redshift",
@@ -4599,7 +4599,7 @@
       "category": "development",
       "subcategory": "Responsive Design Testing",
       "package_manager": {
-        "linux_arch_aur": "responsively-app-bin",
+        "linux_arch_aur": "responsively-bin",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -4612,7 +4612,7 @@
         "freebsd_pkg": null,
         "macos_brew": "responsively",
         "unix_nix_env": null,
-        "windows_winget": "ResponsivelyApp.ResponsivelyApp"
+        "windows_winget": "Responsively.ResponsivelyApp"
       }
     },
     "retroarch": {
@@ -4739,7 +4739,7 @@
         "freebsd_pkg": null,
         "macos_brew": "rustdesk",
         "unix_nix_env": "rustdesk",
-        "windows_winget": "RustDesk.RustDesk"
+        "windows_winget": null
       }
     },
     "scrapy": {
@@ -4789,7 +4789,7 @@
       "category": "file-management",
       "subcategory": "File Manager",
       "package_manager": {
-        "linux_arch_aur": null,
+        "linux_arch_aur": "sefirah-bin",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -5409,7 +5409,7 @@
         "linux_flatpak": "org.tenacityaudio.Tenacity",
         "linux_snap": null,
         "freebsd_pkg": "tenacity",
-        "macos_brew": "tenacity",
+        "macos_brew": null,
         "unix_nix_env": "nixos.tenacity",
         "windows_winget": "TenacityTeam.Tenacity"
       }
@@ -5430,7 +5430,7 @@
         "linux_flatpak": null,
         "linux_snap": "terraform",
         "freebsd_pkg": "terraform",
-        "macos_brew": "terraform",
+        "macos_brew": "hashicorp/tap/terraform",
         "unix_nix_env": "nixos.terraform",
         "windows_winget": "Hashicorp.Terraform"
       }
@@ -5515,7 +5515,7 @@
         "linux_snap": "tor-browser",
         "freebsd_pkg": null,
         "macos_brew": "tor-browser",
-        "unix_nix_env": "tor-browser-bundle-bin",
+        "unix_nix_env": "nixos.tor-browser",
         "windows_winget": "TorProject.TorBrowser"
       }
     },
@@ -5524,7 +5524,7 @@
       "category": "file-management",
       "subcategory": "Torrent Client",
       "package_manager": {
-        "linux_arch_aur": "transmission-gtk",
+        "linux_arch_aur": null,
         "linux_arch_pacman": null,
         "linux_debian_apt": "transmission",
         "linux_fedora_rpm": "transmission",
@@ -5767,7 +5767,7 @@
         "linux_snap": null,
         "freebsd_pkg": null,
         "macos_brew": null,
-        "unix_nix_env": "nixos.virtManager",
+        "unix_nix_env": "nixos.virt-manager",
         "windows_winget": null
       }
     },
@@ -5808,7 +5808,7 @@
         "linux_flatpak": null,
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "visual-studio",
+        "macos_brew": null,
         "unix_nix_env": null,
         "windows_winget": "Microsoft.VisualStudio.2022.Community"
       }
@@ -5830,7 +5830,7 @@
         "linux_snap": null,
         "freebsd_pkg": "vscode",
         "macos_brew": "visual-studio-code",
-        "unix_nix_env": "visual-studio-nixos.visual-studio-code",
+        "unix_nix_env": "nixos.vscode",
         "windows_winget": "Microsoft.VisualStudioCode"
       }
     },
@@ -5944,7 +5944,7 @@
       "category": "os-and-utilities",
       "subcategory": "Terminal Emulator",
       "package_manager": {
-        "linux_arch_aur": "wezterm",
+        "linux_arch_aur": null,
         "linux_arch_pacman": "wezterm",
         "linux_debian_apt": null,
         "linux_fedora_rpm": "wezterm",
@@ -5986,7 +5986,7 @@
       "category": "audio-and-music",
       "subcategory": "Speech Recognition",
       "package_manager": {
-        "linux_arch_aur": "whisper-cpp",
+        "linux_arch_aur": "whisper.cpp",
         "linux_arch_pacman": null,
         "linux_debian_apt": null,
         "linux_fedora_rpm": null,
@@ -5997,7 +5997,7 @@
         "linux_flatpak": null,
         "linux_snap": null,
         "freebsd_pkg": null,
-        "macos_brew": "whisper-cpp",
+        "macos_brew": "whisper.cpp",
         "unix_nix_env": null,
         "windows_winget": null
       }
@@ -6039,7 +6039,7 @@
         "linux_flatpak": "org.winehq.Platform",
         "linux_snap": null,
         "freebsd_pkg": "wine",
-        "macos_brew": "wine",
+        "macos_brew": null,
         "unix_nix_env": "nixos.wine",
         "windows_winget": null
       }
@@ -6049,7 +6049,7 @@
       "category": "security-and-privacy",
       "subcategory": "VPN",
       "package_manager": {
-        "linux_arch_aur": "wireguard-tools",
+        "linux_arch_aur": null,
         "linux_arch_pacman": null,
         "linux_debian_apt": "wireguard",
         "linux_fedora_rpm": "wireguard-tools",
@@ -6229,7 +6229,7 @@
         "linux_flatpak": null,
         "linux_snap": "ytdownloader",
         "freebsd_pkg": null,
-        "macos_brew": "youtube-dl",
+        "macos_brew": null,
         "unix_nix_env": null,
         "windows_winget": "aandrew-me.ytDownloader"
       }
