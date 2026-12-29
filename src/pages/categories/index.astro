@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import VPLayout from '../../layouts/VPLayout.astro';
 import ContentCard from '../../components/ContentCard.astro';
 import Icon from '../../components/Icon.astro';
+import CategoriesHeader from '../../components/CategoriesHeader.astro';
 import bookmarks from '../../../public/generated/bookmarks.json';
 import taxonomy from '../../../public/pkgs/taxonomy.json';
 import { formatCount } from '../../lib/format-count';
@@ -69,17 +70,9 @@ const docs = allDocs
   .sort((a, b) => customOrder.indexOf(cleanSlug(a.id)) - customOrder.indexOf(cleanSlug(b.id)));
 ---
 
-<VPLayout title="Categories" hasSidebar={true} extraStyles={['styles/content-shared.css', 'styles/categories-index.css']}>
-  <div class="vp-content-wrapper">
-    <header class="vp-content-header">
-      <h1>Categories</h1>
-      <p class="vp-content-subtitle">Comprehensive web directory organized by category with curated resources and tools.</p>
-      <nav class="views" aria-label="View">
-        <a href={`${BASE}categories/`} aria-current="page">List</a>
-        <a href={`${BASE}categories/map/`}>Map</a>
-      </nav>
-    </header>
-
+<VPLayout title="Categories" hasSidebar={false} extraStyles={['styles/content-shared.css', 'styles/categories-index.css']}>
+  <CategoriesHeader view="list" total={bookmarks.length} />
+  <div class="vp-content-wrapper cat-list">
     <button type="button" id="siteLinkSearchTrigger" class="vp-site-search-trigger">
       <Icon name="search" class="vp-site-search-trigger-icon" />
       <span>Search all links…</span>
@@ -140,7 +133,5 @@ const docs = allDocs
 </VPLayout>
 
 <style>
-  .views { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 999px; overflow: hidden; }
-  .views a { padding: 0.3rem 1.2rem; color: var(--vp-c-text-2); text-decoration: none; }
-  .views a[aria-current] { background: var(--vp-c-brand-2); color: var(--vp-c-bg); font-weight: 600; }
+  .cat-list { max-width: none; padding-top: 1.5rem; }
 </style>

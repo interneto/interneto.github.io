@@ -2,6 +2,7 @@
 // Sketch: Interneto drawn as a biocomputational entity. Layers are systems, organs are
 // categories, the repeated parts of each organ's geometry are its subcategories. All text and counts come from the data.
 import VPLayout from '../../layouts/VPLayout.astro';
+import CategoriesHeader from '../../components/CategoriesHeader.astro';
 import bookmarks from '../../../public/generated/bookmarks.json';
 import anchors from '../../../public/generated/category-anchors.json';
 import taxonomy from '../../../public/pkgs/taxonomy.json';
@@ -155,11 +156,20 @@ const LAYERS = [
 ];
 
 const stats = new Map<string, { total: number; tissues: Map<string, number> }>();
+// One level deeper: `category/subcategory` to its own subcategories.
+const deeper = new Map<string, Map<string, number>>();
 for (const b of bookmarks as { category: string; subcategory: string[] }[]) {
   const s = stats.get(b.category) ?? { total: 0, tissues: new Map<string, number>() };
   s.total++;
   const sub = b.subcategory?.[0];
   if (sub) s.tissues.set(sub, (s.tissues.get(sub) ?? 0) + 1);
+  const child = b.subcategory?.[1];
+  if (child) {
+    const key = `${b.category}/${sub}`;
+    const kids = deeper.get(key) ?? new Map<string, number>();
+    kids.set(child, (kids.get(child) ?? 0) + 1);
+    deeper.set(key, kids);
+  }
   stats.set(b.category, s);
 }
 const nameOf = Object.fromEntries(taxonomy.categories.map((c) => [c.id, c.name]));
@@ -266,21 +276,19 @@ const organs = LAYERS.flatMap((layer, li) => {
   });
 });
 
+// Anchor keys join the levels with U+0001.
+const link = (id: string, ...levels: string[]) => {
+  const slug = anchorMap[id]?.[levels.join('\u0001')];
+  return `${BASE}categories/${id}/${slug ? `#${slug}` : ''}`;
+};
+
 const total = organs.reduce((n, o) => n + o.total, 0);
 const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communications', 'Social').replace('System Administration', 'SysAdmin');
 ---
 
 <VPLayout title="Categories map" hasSidebar={false}>
+  <CategoriesHeader view="map" total={total} />
   <div class="atlas">
-    <header>
-      <h1>Categories</h1>
-      <p>{fmt.format(total)} links in {organs.length} territories. Nearer the centre is what thinks; further out, what protects.</p>
-      <nav class="views" aria-label="View">
-        <a href={`${BASE}categories/`}>List</a>
-        <a href={`${BASE}categories/map/`} aria-current="page">Map</a>
-      </nav>
-    </header>
-
     <div class="plate">
       <div class="stage">
       <svg class="map" viewBox="0 0 1320 1320" role="group" aria-label="Interneto drawn as a layered entity">
@@ -313,9 +321,8 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
         <g class="names">
           {organs.flatMap((o) => o.towns.map((t, i) => {
             const [name, n] = o.tissues[i];
-            const slug = anchorMap[o.id]?.[name];
             return (
-              <a href={`${BASE}categories/${o.id}/${slug ? `#${slug}` : ''}`} class="place" data-x={t.x.toFixed(1)} data-y={(t.y + t.size).toFixed(1)} data-n={n}>
+              <a href={link(o.id, name)} target="_blank" rel="noopener" class="place" data-x={t.x.toFixed(1)} data-y={(t.y + t.size).toFixed(1)} data-n={n}>
                 <text x={t.x.toFixed(1)} y={(t.y + t.size).toFixed(1)}>{name} · {fmt.format(n)}</text>
               </a>
             );
@@ -327,53 +334,35 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
         <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
         <button type="button" data-zoom="reset" aria-label="Whole map" title="Whole map">⤢</button>
       </div>
-      </div>
-      <p class="hint">Click a territory to fly there, Esc to come back. Drag to move, Ctrl + wheel to zoom.</p>
-
       <ol class="legend">
         {LAYERS.map((l) => (
           <li><b>{l.code}</b> {l.name} <span>{l.role}</span></li>
         ))}
       </ol>
-    </div>
-
-    {organs.map((o) => {
-      const h = Math.max(540, o.tissues.length * 30 + 60);
-      const R = 230, cx = 270, cy = h / 2;
-      const step = (h - 40) / Math.max(1, o.tissues.length);
-      // Labels follow the height of their part, so leader lines do not cross.
-      const rows = o.tissues
-        .map(([name, n], i) => ({ name, n, x: cx + o.glyph.a[i][0] * R, y: cy + o.glyph.a[i][1] * R }))
-        .sort((p, q) => p.y - q.y);
-      return (
-        <section class="detail" id={`organ-${o.id}`} data-detail={o.id} hidden>
-          <h2>{o.layer.code} · {o.name} <span>{fmt.format(o.total)} links</span></h2>
-          <svg viewBox={`0 0 900 ${h}`} role="group" aria-label={`Parts of ${o.name}`}>
-            <g class="geo big" transform={`translate(${cx} ${cy}) scale(${R})`}>
-              {o.glyph.d.map((d) => <path d={d} />)}
-            </g>
-            {rows.map((r, i) => {
-              const y = 20 + step * (i + 0.5);
-              const slug = anchorMap[o.id]?.[r.name];
-              return (
-                <a href={`${BASE}categories/${o.id}/${slug ? `#${slug}` : ''}`}>
-                  <path class="lead" d={`M${r.x} ${r.y} L560 ${y} H600`} />
-                  <circle class="node" cx={r.x} cy={r.y} r="4" />
-                  <text class="tissue" x="608" y={y + 5}>{r.name}</text>
-                  <text class="tissue count" x="892" y={y + 5}>{fmt.format(r.n)}</text>
-                </a>
-              );
-            })}
+      {organs.map((o) => (
+        <aside class="detail" id={`organ-${o.id}`} data-detail={o.id} hidden>
+          <button type="button" class="close" aria-label="Close">✕</button>
+          <svg class="figure geo" viewBox="-1.15 -1.15 2.3 2.3" aria-hidden="true">
+            {o.glyph.d.map((d) => <path d={d} />)}
           </svg>
+          <h2><a href={`${BASE}categories/${o.id}/`} target="_blank" rel="noopener">{o.name} ↗</a></h2>
+          <p class="meta">{fmt.format(o.total)} links · {o.layer.name}</p>
           <ul class="parts">
             {o.tissues.map(([name, n]) => (
-              <li><a href={`${BASE}categories/${o.id}/${anchorMap[o.id]?.[name] ? `#${anchorMap[o.id][name]}` : ''}`}>{name}</a> <span>{fmt.format(n)}</span></li>
+              <li>
+                <a href={link(o.id, name)} target="_blank" rel="noopener"><span>{name}</span><b>{fmt.format(n)}</b></a>
+                <ul>
+                  {[...(deeper.get(`${o.id}/${name}`) ?? [])].sort((x, y) => y[1] - x[1]).map(([child, m]) => (
+                    <li><a href={link(o.id, name, child)} target="_blank" rel="noopener">{child}</a> <b>{fmt.format(m)}</b></li>
+                  ))}
+                </ul>
+              </li>
             ))}
           </ul>
-          <a class="open" href={`${BASE}categories/${o.id}/`}>Open {o.name} →</a>
-        </section>
-      );
-    })}
+        </aside>
+      ))}
+      </div>
+  </div>
   </div>
 
   <script>
@@ -387,25 +376,32 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
 
     const map = document.querySelector<SVGSVGElement>('svg.map')!;
     const SIZE = 1320;
-    const view = { x: 0, y: 0, k: 1 };
+    // Centre of the view in map units, and zoom. The view takes the shape of the stage.
+    const view = { x: SIZE / 2, y: SIZE / 2, k: 1 };
+    const box = () => {
+      const a = map.clientWidth / map.clientHeight;
+      const w = (SIZE / view.k) * Math.max(1, a), h = (SIZE / view.k) * Math.max(1, 1 / a);
+      return { x: view.x - w / 2, y: view.y - h / 2, w, h };
+    };
     const places = [...map.querySelectorAll<SVGElement>('.place')].sort((a, b) => Number(b.dataset.n) - Number(a.dataset.n));
     let frame = 0;
 
     const draw = () => {
-      const w = SIZE / view.k;
-      view.x = Math.min(SIZE - w, Math.max(0, view.x));
-      view.y = Math.min(SIZE - w, Math.max(0, view.y));
-      map.setAttribute('viewBox', `${view.x} ${view.y} ${w} ${w}`);
-      const px = (map.clientWidth / SIZE) * view.k; // screen pixels per map unit
+      view.x = view.k === 1 ? SIZE / 2 : Math.min(SIZE, Math.max(0, view.x));
+      view.y = view.k === 1 ? SIZE / 2 : Math.min(SIZE, Math.max(0, view.y));
+      const v = box();
+      map.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`);
+      const px = map.clientWidth / v.w; // screen pixels per map unit
       map.style.setProperty('--u', String(1 / px));
       map.classList.toggle('crowded', map.clientWidth < 520 && view.k < 1.8);
+      map.parentElement!.classList.toggle('zoomed', view.k > 1);
       map.style.touchAction = view.k > 1 ? 'none' : 'pan-y';
       // Names appear when there is room for them: biggest first, no overlaps.
       const taken: number[][] = [];
       for (const el of places) {
-        const x = (Number(el.dataset.x) - view.x) * px, y = (Number(el.dataset.y) - view.y) * px + 12;
+        const x = (Number(el.dataset.x) - v.x) * px, y = (Number(el.dataset.y) - v.y) * px + 12;
         const half = el.textContent!.trim().length * 3.4;
-        const fits = view.k >= 1.8 && x > half && x < map.clientWidth - half && y > 0 && y < map.clientWidth
+        const fits = view.k >= 1.8 && x > half && x < map.clientWidth - half && y > 0 && y < map.clientHeight
           && taken.every(([a, b, c]) => Math.abs(x - a) > half + c || Math.abs(y - b) > 15);
         el.classList.toggle('shown', fits);
         if (fits) taken.push([x, y, half]);
@@ -413,7 +409,7 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
     };
 
     // Keep the map point (mx, my) where it is on screen while changing zoom.
-    const zoomAt = (k: number, mx = view.x + SIZE / view.k / 2, my = view.y + SIZE / view.k / 2) => {
+    const zoomAt = (k: number, mx = view.x, my = view.y) => {
       const next = Math.min(7, Math.max(1, k));
       view.x = mx - ((mx - view.x) * view.k) / next;
       view.y = my - ((my - view.y) * view.k) / next;
@@ -422,7 +418,7 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
     };
 
     const flyTo = (x: number, y: number, k: number) => {
-      const from = { ...view }, to = { x: x - SIZE / k / 2, y: y - SIZE / k / 2 };
+      const from = { ...view }, to = { x, y };
       const start = performance.now();
       const ms = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450;
       cancelAnimationFrame(frame);
@@ -438,8 +434,8 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
     };
 
     const toMap = (e: MouseEvent) => {
-      const box = map.getBoundingClientRect(), w = SIZE / view.k;
-      return [view.x + ((e.clientX - box.left) / box.width) * w, view.y + ((e.clientY - box.top) / box.height) * w];
+      const r = map.getBoundingClientRect(), v = box();
+      return [v.x + ((e.clientX - r.left) / r.width) * v.w, v.y + ((e.clientY - r.top) / r.height) * v.h];
     };
 
     let drag: { x: number; y: number } | null = null, moved = 0;
@@ -448,7 +444,7 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
     addEventListener('pointercancel', () => (drag = null));
     addEventListener('pointermove', (e) => {
       if (!drag || view.k === 1) return;
-      const unit = SIZE / view.k / map.clientWidth;
+      const unit = box().w / map.clientWidth;
       view.x -= (e.clientX - drag.x) * unit;
       view.y -= (e.clientY - drag.y) * unit;
       moved += Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y);
@@ -462,7 +458,11 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
       e.preventDefault();
       history.replaceState(null, '', `#organ-${land.dataset.organ}`);
       show();
-      flyTo(Number(land.dataset.x), Number(land.dataset.y), 3);
+      // Leave room for the panel: centre the territory in what stays uncovered.
+      const panel = document.querySelector<HTMLElement>('[data-detail]:not([hidden])');
+      const cover = panel && getComputedStyle(panel).position === 'absolute' ? panel.offsetWidth : 0;
+      const w3 = (SIZE / 3) * Math.max(1, map.clientWidth / map.clientHeight);
+      flyTo(Number(land.dataset.x) + (cover / 2) * (w3 / map.clientWidth), Number(land.dataset.y), 3);
     });
     map.addEventListener('wheel', (e) => {
       if (!e.ctrlKey) return;
@@ -470,10 +470,16 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
       zoomAt(view.k * Math.exp(-e.deltaY / 300), ...(toMap(e) as [number, number]));
     }, { passive: false });
     document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
-      if (b.dataset.zoom === 'reset') flyTo(SIZE / 2, SIZE / 2, 1);
+      if (b.dataset.zoom === 'reset') back();
       else zoomAt(view.k * (b.dataset.zoom === 'in' ? 1.5 : 1 / 1.5));
     }));
-    addEventListener('keydown', (e) => e.key === 'Escape' && flyTo(SIZE / 2, SIZE / 2, 1));
+    const back = () => {
+      history.replaceState(null, '', location.pathname);
+      show();
+      flyTo(SIZE / 2, SIZE / 2, 1);
+    };
+    document.querySelectorAll('.close').forEach((b) => b.addEventListener('click', back));
+    addEventListener('keydown', (e) => e.key === 'Escape' && back());
     addEventListener('resize', draw);
     draw();
   </script>
@@ -486,31 +492,15 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
     --line: color-mix(in srgb, var(--ink) 55%, transparent);
     --faint: color-mix(in srgb, var(--ink) 18%, transparent);
     --accent: var(--vp-c-brand-2);
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 1rem 1rem 3rem;
     color: var(--ink);
   }
-  .atlas h1, .atlas h2 { color: var(--ink); }
-  .views { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 999px; overflow: hidden; }
-  .views a { padding: 0.3rem 1.2rem; color: var(--vp-c-text-2); text-decoration: none; }
-  .views a[aria-current] { background: var(--accent); color: var(--vp-c-bg); font-weight: 600; }
-  header { text-align: center; }
-  header h1 { margin: 0; }
-  header p { margin: 0.25rem 0 0.75rem; }
   svg { width: 100%; height: auto; display: block; }
   .axis { stroke: var(--faint); stroke-dasharray: 14 4 3 4; }
   .rim { fill: none; stroke: var(--line); }
   .tick { stroke: var(--faint); }
   .organ .body { fill: transparent; stroke: var(--ink); stroke-width: 1.1; stroke-dasharray: 9 5; transition: fill 0.15s; }
   .organ:hover .body, .organ:focus-visible .body, .organ.active .body { fill: color-mix(in srgb, var(--accent) 22%, transparent); }
-  .stage { position: relative; isolation: isolate; width: min(100%, max(360px, calc(100dvh - 260px))); margin: 0.75rem auto 0; }
-  .map { width: 100%; background: var(--paper); border: 1px solid var(--vp-c-divider); cursor: grab; border-radius: 8px; user-select: none; }
   .map path, .map circle, .map line { vector-effect: non-scaling-stroke; }
-  .zoom { position: absolute; right: 0.5rem; bottom: 0.5rem; display: flex; flex-direction: column; gap: 0.3rem; }
-  .zoom button { padding: 0; line-height: 1; width: 2.2rem; height: 2.2rem; color: var(--ink); background: var(--vp-c-bg); border: 1px solid var(--vp-c-divider); border-radius: 4px; font: inherit; cursor: pointer; }
-  .zoom button:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); }
-  .hint { text-align: center; font-size: 0.8rem; opacity: 0.65; }
   .map.crowded .label { display: none; }
   .place { display: none; }
   .place.shown { display: inline; }
@@ -530,25 +520,35 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
   .town .clear { fill: color-mix(in srgb, var(--paper) 85%, transparent); stroke: none; }
   .geo path { fill: none; stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; pointer-events: none; }
   .geo.big path { stroke-width: 1.5; }
-  .lead { fill: none; stroke: var(--faint); }
-  .count { text-anchor: end; opacity: 0.65; }
   .node { fill: var(--ink); opacity: 0.75; }
   .label { fill: var(--ink); font-size: max(8px, calc(13px * var(--u, 1))); letter-spacing: 0.04em; text-anchor: middle; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
   .nucleus { fill: color-mix(in srgb, var(--accent) 35%, var(--paper)); stroke: var(--ink); stroke-width: 2; }
-  .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.4rem; list-style: none; padding: 0; font-size: 0.85rem; }
-  .legend span { opacity: 0.65; }
-  .detail { margin-top: 2rem; border-top: 1px solid var(--faint); }
-  .detail h2 span { opacity: 0.65; font-size: 0.7em; }
-  .tissue { fill: var(--ink); font-size: 14px; }
-  .detail a:hover .tissue { text-decoration: underline; }
-  .detail a:hover .lead { stroke: var(--ink); stroke-width: 2; }
-  .open { color: var(--ink); text-decoration: underline; }
-  .parts { display: none; }
-  @media (max-width: 600px) {
-    .detail svg { display: none; }
-    .detail .lead, .detail .tissue, .detail .node { display: none; }
-    .parts { display: block; list-style: none; padding: 0; }
-    .parts li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; border-bottom: 1px solid var(--vp-c-divider); }
-    .parts span { opacity: 0.65; }
+  .stage { position: relative; isolation: isolate; height: max(480px, calc(100dvh - 165px)); overflow: hidden; }
+  .map { display: block; width: 100%; height: 100%; background: var(--paper); cursor: grab; user-select: none; }
+  .zoom { position: absolute; left: 1rem; top: 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+  .zoom button, .close { width: 2.2rem; height: 2.2rem; padding: 0; line-height: 1; color: var(--ink); background: var(--vp-c-bg); border: 1px solid var(--vp-c-divider); border-radius: 4px; font: inherit; cursor: pointer; }
+  .zoom button:hover, .close:hover { border-color: var(--accent); }
+  .legend { position: absolute; left: 1rem; bottom: 1rem; margin: 0; padding: 0; list-style: none; font-size: 0.8rem; line-height: 1.6; pointer-events: none; }
+  .legend span { opacity: 0.6; }
+  .stage.zoomed .legend { visibility: hidden; }
+  .detail { position: absolute; top: 0; right: 0; bottom: 0; width: min(23rem, 100%); overflow-y: auto; padding: 1rem 1.25rem; background: var(--vp-c-bg); border-left: 1px solid var(--vp-c-divider); }
+  .detail[hidden] { display: none; }
+  .close { float: right; }
+  .figure { width: 5rem; height: 5rem; }
+  .detail h2 { margin: 0.5rem 0 0; font-size: 1.3rem; border: 0; padding: 0; }
+  .detail a { color: var(--ink); text-decoration: none; }
+  .detail a:hover { color: var(--accent); text-decoration: underline; }
+  .meta { margin: 0.2rem 0 0.8rem; opacity: 0.65; font-size: 0.85rem; }
+  .parts, .parts ul { list-style: none; margin: 0; padding: 0; }
+  .parts > li { padding: 0.5rem 0; border-top: 1px solid var(--vp-c-divider); }
+  .parts > li > a { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; }
+  .parts ul { display: flex; flex-wrap: wrap; gap: 0 0.8rem; font-size: 0.82rem; }
+  .parts b { font-weight: 400; opacity: 0.55; font-size: 0.8rem; }
+  @media (max-width: 48rem) {
+    .stage { height: auto; overflow: visible; }
+    .map { height: auto; aspect-ratio: 1; }
+    .legend { position: static; padding: 0.75rem 1rem; }
+    .stage.zoomed .legend { visibility: visible; }
+    .detail { position: static; width: auto; border-left: 0; }
   }
 </style>

@@ -1,0 +1,31 @@
+---
+// Shared by the list and the map of categories, so switching view only changes what is below.
+interface Props {
+  view: 'list' | 'map';
+  total: number;
+}
+const { view, total } = Astro.props;
+const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<header class="cat-header">
+  <div>
+    <h1>Categories</h1>
+    <p>{new Intl.NumberFormat('en-US').format(total)} curated links, as a list or as a map.</p>
+  </div>
+  <nav aria-label="View">
+    <a href={`${BASE}categories/`} aria-current={view === 'list' ? 'page' : undefined}>List</a>
+    <a href={`${BASE}categories/map/`} aria-current={view === 'map' ? 'page' : undefined}>Map</a>
+  </nav>
+</header>
+
+<style is:global>
+  html { scrollbar-gutter: stable; }
+  .cat-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding: 1.25rem 2rem; border-bottom: 1px solid var(--vp-c-divider); }
+  .cat-header h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; color: var(--vp-c-text-1); }
+  .cat-header p { margin: 0.2rem 0 0; color: var(--vp-c-text-2); }
+  .cat-header nav { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 999px; overflow: hidden; }
+  .cat-header nav a { padding: 0.3rem 1.2rem; color: var(--vp-c-text-2); text-decoration: none; }
+  .cat-header nav a[aria-current] { background: var(--vp-c-brand-2); color: var(--vp-c-bg); font-weight: 600; }
+  @media (max-width: 48rem) { .cat-header { padding: 1rem; } }
+</style>
