@@ -74,6 +74,10 @@ const docs = allDocs
     <header class="vp-content-header">
       <h1>Categories</h1>
       <p class="vp-content-subtitle">Comprehensive web directory organized by category with curated resources and tools.</p>
+      <nav class="views" aria-label="View">
+        <a href={`${BASE}categories/`} aria-current="page">List</a>
+        <a href={`${BASE}categories/map/`}>Map</a>
+      </nav>
     </header>
 
     <button type="button" id="siteLinkSearchTrigger" class="vp-site-search-trigger">
@@ -134,3 +138,9 @@ const docs = allDocs
   )} />
   <script>import '../../scripts/categories/link-search';</script>
 </VPLayout>
+
+<style>
+  .views { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 999px; overflow: hidden; }
+  .views a { padding: 0.3rem 1.2rem; color: var(--vp-c-text-2); text-decoration: none; }
+  .views a[aria-current] { background: var(--vp-c-brand-2); color: var(--vp-c-bg); font-weight: 600; }
+</style>

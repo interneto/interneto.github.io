@@ -1,0 +1,554 @@
+---
+// Sketch: Interneto drawn as a biocomputational entity. Layers are systems, organs are
+// categories, the repeated parts of each organ's geometry are its subcategories. All text and counts come from the data.
+import VPLayout from '../../layouts/VPLayout.astro';
+import bookmarks from '../../../public/generated/bookmarks.json';
+import anchors from '../../../public/generated/category-anchors.json';
+import taxonomy from '../../../public/pkgs/taxonomy.json';
+
+// One geometry per organ, expressing its function. Unit radius 1, centred on 0,0.
+// `n` repeated parts = subcategories; `a` holds one anchor point per part.
+type Pt = [number, number];
+type Glyph = { d: string[]; a: Pt[] };
+const TAU = Math.PI * 2;
+const at = (r: number, t: number): Pt => [r * Math.cos(t), r * Math.sin(t)];
+const seq = (k: number, f: (t: number) => Pt) => Array.from({ length: k + 1 }, (_, i) => f(i / k));
+const rep = (k: number) => Array.from({ length: k }, (_, i) => i);
+const line = (...p: Pt[]) => p.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(3)} ${y.toFixed(3)}`).join(' ');
+const ring = (rx: number, ry = rx, cx = 0, cy = 0, rot = 0) => line(...seq(48, (t) => {
+  const x = rx * Math.cos(t * TAU), y = ry * Math.sin(t * TAU);
+  return [cx + x * Math.cos(rot) - y * Math.sin(rot), cy + x * Math.sin(rot) + y * Math.cos(rot)];
+}));
+const hexAt = (cx: number, cy: number, r: number) => line(...seq(6, (t) => { const [x, y] = at(r, t * TAU + Math.PI / 6); return [cx + x, cy + y]; }));
+const spread = (n: number, i: number) => (n > 1 ? i / (n - 1) : 0.5);
+
+const GLYPHS: Record<string, (n: number) => Glyph> = {
+  // Eye: lids, iris and a diaphragm with one blade per part.
+  'security-and-privacy': (n) => ({
+    d: [line(...seq(40, (t) => [-1 + 2 * t, -0.68 * Math.sin(Math.PI * t)])), line(...seq(40, (t) => [-1 + 2 * t, 0.68 * Math.sin(Math.PI * t)])),
+      ring(0.6), ring(0.2), ...rep(n).map((i) => line(...seq(8, (t) => at(0.2 + 0.4 * t, (i / n) * TAU + 1.1 * t))))],
+    a: rep(n).map((i) => at(0.45, ((i + 0.5) / n) * TAU + 0.7)),
+  }),
+  // Liver: a lobed filter.
+  'health-and-fitness': (n) => ({
+    d: [line(...seq(120, (t) => at(0.82 + 0.16 * Math.abs(Math.sin((t * TAU * n) / 2)), t * TAU))), ring(0.42),
+      ...rep(n).map((i) => line(at(0.42, (i / n) * TAU), at(0.82, (i / n) * TAU)))],
+    a: rep(n).map((i) => at(0.64, ((i + 0.5) / n) * TAU)),
+  }),
+  // Kidneys: two nested capsules.
+  'home-and-family': (n) => ({
+    d: [-1, 1].flatMap((s) => [1, 0.68, 0.36].map((k) => line(...seq(48, (t) => {
+      const a = t * TAU, x = 0.4 * Math.cos(a) * (1 - 0.35 * Math.max(0, -s * Math.cos(a)) * Math.cos(a) ** 2);
+      return [s * 0.5 + x * k, 0.82 * Math.sin(a) * k];
+    })))),
+    a: rep(n).map((i) => [(i % 2 ? 0.5 : -0.5), -0.6 + 1.2 * spread(Math.ceil(n / 2), Math.floor(i / 2))]),
+  }),
+  // Lens: parallel rays bent to one focus.
+  'web-browsers': (n) => ({
+    d: [line(...seq(30, (t) => [-0.28 * Math.sin(Math.PI * t), -0.95 + 1.9 * t])), line(...seq(30, (t) => [0.28 * Math.sin(Math.PI * t), -0.95 + 1.9 * t])),
+      ...rep(n).map((i) => line([-1, -0.7 + 1.4 * spread(n, i)], [0, -0.7 + 1.4 * spread(n, i)], [0.95, 0]))],
+    a: rep(n).map((i) => [-0.62, -0.7 + 1.4 * spread(n, i)]),
+  }),
+  // Cochlea: a tapering spiral tube with membranes.
+  'multimedia': (n) => {
+    const out = (t: number) => at(1 - 0.75 * t, t * TAU * 2.25), inn = (t: number) => at(0.74 - 0.66 * t, t * TAU * 2.25);
+    return { d: [line(...seq(120, out)), line(...seq(120, inn)), ...rep(n + 1).map((i) => line(out(i / (n + 1)), inn(i / (n + 1))))], a: rep(n).map((i) => at(0.87 - 0.7 * ((i + 0.5) / n), ((i + 0.5) / n) * TAU * 2.25)) };
+  },
+  // Torus with springs: motion and response.
+  'gaming': (n) => ({
+    d: [ring(1), ring(0.45), line(...seq(400, (t) => at(0.725 + 0.27 * Math.sin(t * TAU * 24), t * TAU + 0.05 * Math.cos(t * TAU * 24))))],
+    a: rep(n).map((i) => at(0.72, (i / n) * TAU)),
+  }),
+  // Two facing dishes exchanging waves.
+  'social-and-communications': (n) => ({
+    d: [-1, 1].flatMap((s) => [line(...seq(30, (t) => { const y = -0.8 + 1.6 * t; return [s * (0.95 - 0.42 * y * y), y]; })),
+      ...[0.14, 0.28, 0.42].map((r) => line(...seq(16, (t) => at(r, (s > 0 ? 0 : Math.PI) - 0.8 + 1.6 * t))))]),
+    a: rep(n).map((i) => [(i % 2 ? 0.66 : -0.66), -0.55 + 1.1 * spread(Math.ceil(n / 2), Math.floor(i / 2))]),
+  }),
+  // Pump: an impeller, one vane per part.
+  'online-services': (n) => ({
+    d: [ring(1), ring(0.9), ring(0.22), ...rep(n).map((i) => line(...seq(10, (t) => at(0.22 + 0.68 * t, (i / n) * TAU + 1.3 * t * t))))],
+    a: rep(n).map((i) => at(0.66, ((i + 0.5) / n) * TAU + 0.6)),
+  }),
+  // Discs flowing through a vessel.
+  'money-and-finance': (n) => ({
+    d: [line([-0.62, -1], [-0.62, 1]), line([0.62, -1], [0.62, 1]), ...rep(n).flatMap((i) => { const y = -0.82 + 1.64 * spread(n, i); return [ring(0.48, 0.13, 0, y), ring(0.18, 0.045, 0, y)]; })],
+    a: rep(n).map((i) => [0.34, -0.82 + 1.64 * spread(n, i)]),
+  }),
+  // Gyroscope.
+  'travel-and-location': (n) => ({
+    d: [ring(1), ring(0.82, 0.3), ring(0.3, 0.82), ring(0.62, 0.22, 0, 0, Math.PI / 4), line([0, -1], [0, 1]), ring(0.1)],
+    a: rep(n).map((i) => at(1, (i / n) * TAU - 1)),
+  }),
+  // Gear train.
+  'development': (n) => ({
+    d: [[-0.3, -0.2, 0.62, 12], [0.48, 0.42, 0.38, 8], [0.52, -0.48, 0.28, 6]].flatMap(([cx, cy, r, teeth]) => [
+      line(...seq(teeth * 4, (t) => { const k = Math.round(t * teeth * 4) % 4; const [x, y] = at(k < 2 ? r : r * 0.82, t * TAU); return [cx + x, cy + y]; })),
+      ring(r * 0.3, r * 0.3, cx, cy)]),
+    a: rep(n).map((i) => { const [x, y] = at(0.45, (i / n) * TAU); return [x - 0.3, y - 0.2]; }),
+  }),
+  // Pantograph: an arm that copies.
+  'office-and-productivity': (n) => ({
+    d: [-1, 1].map((s) => line(...seq(6, (t) => [-0.95 + 1.9 * t, s * (Math.round(t * 6) % 2 ? 0.45 : -0.45)])))
+      .concat([0, 1, 2, 3, 4, 5, 6].map((i) => ring(0.06, 0.06, -0.95 + (1.9 * i) / 6, i % 2 ? 0.45 : -0.45)), [line([0.95, -0.45], [0.95, 0.85])]),
+    a: rep(n).map((i) => [-0.85 + 1.7 * spread(n, i), i % 2 ? 0.2 : -0.2]),
+  }),
+  // Columns and arches: what holds the weight.
+  'business-and-commerce': (n) => ({
+    d: [line([-1, 0.85], [1, 0.85]), line([-1, -0.75], [1, -0.75]), line([-1, -0.75], [0, -1], [1, -0.75]),
+      ...[-0.9, -0.3, 0.3, 0.9].map((x) => line([x - 0.07, 0.85], [x - 0.07, -0.2], [x + 0.07, -0.2], [x + 0.07, 0.85])),
+      ...[-0.6, 0, 0.6].map((x) => line(...seq(16, (t) => [x - 0.3 * Math.cos(Math.PI * t), -0.2 - 0.45 * Math.sin(Math.PI * t)])))],
+    a: rep(n).map((i) => [-0.85 + 1.7 * spread(n, i), i % 2 ? 0.6 : 0.15]),
+  }),
+  // Vertebrae: stacked hexagonal plates.
+  'os-and-utilities': (n) => ({
+    d: [line([0, -1], [0, 1]), ...rep(6).map((i) => { const y = -0.78 + i * 0.31, w = 0.42 + i * 0.09; return line([-w, y], [-w * 0.6, y - 0.11], [w * 0.6, y - 0.11], [w, y], [w * 0.6, y + 0.11], [-w * 0.6, y + 0.11], [-w, y]); })],
+    a: rep(n).map((i) => [(i % 2 ? 0.3 : -0.3), -0.78 + 1.55 * spread(n, i)]),
+  }),
+  // Lattice: triangulated frame.
+  'system-administration': (n) => {
+    const v = [0, 1, 2, 3].flatMap((row) => rep(row + 1).map((k): Pt => [-0.3 * row + 0.6 * k, -0.85 + 0.55 * row]));
+    const d: string[] = [];
+    v.forEach((p, i) => v.slice(i + 1).forEach((q) => { if (Math.hypot(p[0] - q[0], p[1] - q[1]) < 0.68) d.push(line(p, q)); }));
+    return { d: d.concat(v.map(([x, y]) => ring(0.07, 0.07, x, y))), a: rep(n).map((i) => v[i % v.length]) };
+  },
+  // Honeycomb: one cell per part.
+  'file-management': (n) => {
+    const cells: Pt[] = [];
+    for (let q = -3; q <= 3; q++) for (let r = -3; r <= 3; r++) cells.push([Math.sqrt(3) * (q + r / 2), 1.5 * r]);
+    cells.sort((p, q) => Math.hypot(...p) - Math.hypot(...q) || Math.atan2(p[1], p[0]) - Math.atan2(q[1], q[0]));
+    const use = cells.slice(0, n), s = 1 / (Math.max(...use.map((c) => Math.hypot(...c))) + 1);
+    return { d: use.map(([x, y]) => hexAt(x * s, y * s, s * 0.94)), a: use.map(([x, y]) => [x * s, y * s]) };
+  },
+  // Brain: two triangulated hemispheres.
+  'ai-tools-and-services': (n) => ({
+    d: [-1, 1].flatMap((s) => {
+      const o = rep(9).map((i): Pt => [s * (0.08 + 0.86 * Math.sin((Math.PI * i) / 8) ** 0.7), -0.9 * Math.cos((Math.PI * i) / 8)]);
+      const c: Pt = [s * 0.42, 0];
+      return [line(...o, o[0]), ...o.map((p) => line(c, p)), ...rep(7).map((i) => line(o[i], o[i + 2]))];
+    }),
+    a: rep(n).map((i) => [(i % 2 ? 0.55 : -0.55), -0.65 + 1.3 * spread(Math.ceil(n / 2), Math.floor(i / 2))]),
+  }),
+  // Logarithmic spiral: memory that keeps growing.
+  'education-and-reference': (n) => {
+    const s = (t: number) => at(0.08 * Math.exp(Math.log(12.5) * t), t * TAU * 2.5);
+    return { d: [line(...seq(160, s)), ...rep(24).map((i) => line(s(i / 24), s(Math.max(0, i / 24 - 0.4))))], a: rep(n).map((i) => s(0.3 + 0.7 * spread(n, i))) };
+  },
+  // Fan antenna: nerves that pick up signals.
+  'news-and-books': (n) => {
+    const tip = (i: number): Pt => { const [x, y] = at(1.3, -Math.PI * 0.82 + Math.PI * 0.64 * spread(n, i)); return [x, y + 0.65]; };
+    return { d: [...rep(n).flatMap((i) => [line([0, 0.65], tip(i)), ring(0.05, 0.05, ...tip(i))]), ...[0.45, 0.85].map((r) => line(...seq(24, (t) => { const [x, y] = at(r, -Math.PI * 0.82 + Math.PI * 0.64 * t); return [x, y + 0.65]; })))], a: rep(n).map(tip) };
+  },
+};
+
+const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const fmt = new Intl.NumberFormat('en-US');
+
+// Outer membrane first, core last.
+const LAYERS = [
+  { code: 'L1', name: 'Clouds', role: 'protect', organs: ['security-and-privacy', 'health-and-fitness', 'home-and-family'] },
+  { code: 'L2', name: 'Atmosphere', role: 'perceive and express', organs: ['web-browsers', 'multimedia', 'gaming', 'social-and-communications'] },
+  { code: 'L3', name: 'Country', role: 'exchange', organs: ['online-services', 'money-and-finance', 'travel-and-location'] },
+  { code: 'L4', name: 'Fields', role: 'build and produce', organs: ['development', 'office-and-productivity', 'business-and-commerce'] },
+  { code: 'L5', name: 'Outskirts', role: 'support', organs: ['os-and-utilities', 'system-administration', 'file-management'] },
+  { code: 'L6', name: 'City', role: 'think', organs: ['ai-tools-and-services', 'education-and-reference', 'news-and-books'] },
+];
+
+const stats = new Map<string, { total: number; tissues: Map<string, number> }>();
+for (const b of bookmarks as { category: string; subcategory: string[] }[]) {
+  const s = stats.get(b.category) ?? { total: 0, tissues: new Map<string, number>() };
+  s.total++;
+  const sub = b.subcategory?.[0];
+  if (sub) s.tissues.set(sub, (s.tissues.get(sub) ?? 0) + 1);
+  stats.set(b.category, s);
+}
+const nameOf = Object.fromEntries(taxonomy.categories.map((c) => [c.id, c.name]));
+const anchorMap = anchors as Record<string, Record<string, string>>;
+
+const CX = 660, CY = 660;
+const CORE = 205, BAND = 86;
+const polar = (r: number, a: number) => [CX + r * Math.cos(a), CY + r * Math.sin(a)];
+const P = (r: number, a: number) => polar(r, a).map((n) => n.toFixed(1)).join(' ');
+const seeded = (seed: number) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const xy = (r: number, a: number) => P(r, a);
+const path = (pts: string[], close = false) => `M${pts.join(' L')}${close ? ' Z' : ''}`;
+const steps = (k: number, f: (t: number) => string) => Array.from({ length: k + 1 }, (_, i) => f(i / k));
+
+// Ring borders wobble like coastlines. Ring 0 is the city, ring 5 the clouds.
+const edge = (ring: number, a: number) => CORE + ring * BAND + (ring < 0 ? 0 : 4 * Math.sin(a * (5 + ring) + ring) + 2.5 * Math.sin(a * (13 + ring * 3)));
+const inner = (depth: number, a: number) => (depth === 0 ? 34 : edge(depth - 1, a));
+
+// Ground of each ring, seen from above.
+const rnd = seeded(20261229);
+const TAU_ = Math.PI * 2;
+const terrain: { d: string; k: string }[] = [];
+// City: ring streets, avenues and blocks.
+for (const r of [62, 92, 122, 152, 182]) terrain.push({ k: 'road', d: path(steps(90, (t) => xy(r, t * TAU_)), true) });
+for (let i = 0; i < 36; i++) terrain.push({ k: 'road', d: path([xy(i % 3 ? 92 : 34, (i / 36) * TAU_), xy(CORE - 2, (i / 36) * TAU_)]) });
+[34, 62, 92, 122, 152, 182, CORE - 4].reduce((from, to) => {
+  for (let a = 0; a < TAU_; ) {
+    const w = (7 + rnd() * 11) / from, gap = 3.5 / from;
+    for (let r = from + 3; r < to - 8; r += 11) if (rnd() > 0.18) terrain.push({ k: 'block', d: path([xy(r, a), xy(r, a + w), xy(r + 8, a + w), xy(r + 8, a)], true) });
+    a += w + gap;
+  }
+  return to;
+});
+// Outskirts: loose houses.
+for (let h = 0; h < 58; h++) {
+  const a = (h / 58) * TAU_ + rnd() * 0.08, r = edge(0, a) + 10 + rnd() * (BAND - 26);
+  terrain.push({ k: 'road', d: path([xy(edge(0, a), a), xy(r, a + 0.02), xy(edge(1, a), a + 0.01)]) });
+  for (let i = 0; i < 11; i++) {
+    const rr = r + (rnd() - 0.5) * 26, aa = a + (rnd() - 0.5) * (44 / r), w = 5 / rr;
+    terrain.push({ k: 'block', d: path([xy(rr, aa), xy(rr, aa + w), xy(rr + 5, aa + w), xy(rr + 5, aa)], true) });
+  }
+}
+// Fields: ploughed parcels.
+for (let i = 0; i < 170; i++) {
+  const a = (i / 170) * TAU_, r = edge(1, a) + 5 + rnd() * (BAND * 0.45), len = BAND * (0.25 + rnd() * 0.3), w = (16 + rnd() * 14) / r;
+  terrain.push({ k: 'land', d: path([xy(r, a), xy(r, a + w), xy(r + len, a + w), xy(r + len, a)], true) });
+  for (let f = 1; f < 4; f++) terrain.push({ k: 'land', d: path([xy(r, a + (w * f) / 4), xy(r + len, a + (w * f) / 4)]) });
+}
+// Country: relief contours and rivers flowing out of the city.
+for (let c = 1; c < 5; c++) terrain.push({ k: 'land', d: path(steps(240, (t) => xy(edge(2, t * TAU_) + (BAND * c) / 5 + 7 * Math.sin(t * TAU_ * (9 + c) + c * 2), t * TAU_)), true) });
+for (const a0 of [0.4, 2.3, 4.4]) terrain.push({ k: 'river', d: path(steps(120, (t) => xy(36 + t * (edge(3, a0) - 36), a0 + 0.09 * Math.sin(t * 17 + a0) * t + 0.3 * t * t))) });
+// Atmosphere: thin streams of air.
+for (let i = 0; i < 90; i++) {
+  const a = rnd() * TAU_, r = edge(3, a) + 8 + rnd() * (BAND - 16), w = (50 + rnd() * 90) / r;
+  terrain.push({ k: 'air', d: path(steps(16, (t) => xy(r + 3 * Math.sin(t * TAU_), a + w * t))) });
+}
+// Clouds.
+for (let i = 0; i < 30; i++) {
+  const a = (i / 30) * TAU_ + rnd() * 0.12, r = edge(4, a) + 26 + rnd() * (BAND - 52);
+  const long = (36 + rnd() * 46) / r, thick = 10 + rnd() * 12, phase = rnd() * 9;
+  for (const k of [1, 0.68, 0.38]) terrain.push({ k: 'cloud', d: path(steps(44, (t) => {
+    const q = t * TAU_, bump = 1 + 0.22 * Math.sin(q * 5 + phase) + 0.12 * Math.sin(q * 9 + phase);
+    return xy(r + thick * k * bump * Math.sin(q), a + long * k * bump * Math.cos(q));
+  }), true) });
+}
+
+const organs = LAYERS.flatMap((layer, li) => {
+  const depth = LAYERS.length - 1 - li; // 0 = city
+  const step = (Math.PI * 2) / layer.organs.length;
+  const offset = -Math.PI / 2 + li * 0.37;
+  return layer.organs.map((id, i) => {
+    const a0 = offset + i * step, a1 = a0 + step, mid = (a0 + a1) / 2;
+    const s = stats.get(id) ?? { total: 0, tissues: new Map() };
+    const tissues = [...s.tissues].sort((x, y) => y[1] - x[1]);
+    const d = path([...steps(60, (t) => { const a = a0 + t * step; return xy(edge(depth, a), a); }),
+      ...steps(60, (t) => { const a = a1 - t * step; return xy(inner(depth, a), a); })], true);
+    const flip = Math.sin(mid) > 0;
+    const rt = CORE + depth * BAND - (flip ? 9 : 19);
+    const label = flip
+      ? `M${P(rt, a1 - 0.01)} A${rt} ${rt} 0 0 0 ${P(rt, a0 + 0.01)}`
+      : `M${P(rt, a0 + 0.01)} A${rt} ${rt} 0 0 1 ${P(rt, a1 - 0.01)}`;
+
+    // One settlement per subcategory, sized by its links; the largest is the capital.
+    const r0 = depth === 0 ? 46 : CORE + (depth - 1) * BAND + 6;
+    const r1 = CORE + depth * BAND - 24;
+    const glyph = GLYPHS[id](Math.max(1, tissues.length));
+    const small = GLYPHS[id](6);
+    const place = seeded(id.length * 7919 + li * 131 + i + 1);
+    const towns: { x: number; y: number; size: number }[] = [];
+    const max = tissues[0]?.[1] ?? 1;
+    tissues.forEach(([, n], k) => {
+      let size = Math.min((r1 - r0) / 2, k === 0 ? 34 : 7 + 17 * Math.sqrt(n / max));
+      for (let tries = 0; tries < 600; tries++) {
+        if (tries % 100 === 99) size *= 0.82;
+        const r = r0 + size + place() * Math.max(0, r1 - r0 - 2 * size);
+        const pad = (size + 4) / r;
+        const a = k === 0 && tries < 100 ? mid : a0 + pad + place() * Math.max(0, step - 2 * pad);
+        const [x, y] = polar(r, a);
+        if (towns.every((t) => Math.hypot(t.x - x, t.y - y) > t.size + size + 3)) { towns.push({ x, y, size }); break; }
+      }
+    });
+    const [cx, cy] = polar(depth === 0 ? 118 : CORE + (depth - 0.5) * BAND, mid);
+    return { id, layer, cx, cy, name: nameOf[id] ?? id, total: s.total, tissues, glyph, small, towns, d, label };
+  });
+});
+
+const total = organs.reduce((n, o) => n + o.total, 0);
+const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communications', 'Social').replace('System Administration', 'SysAdmin');
+---
+
+<VPLayout title="Categories map" hasSidebar={false}>
+  <div class="atlas">
+    <header>
+      <h1>Categories</h1>
+      <p>{fmt.format(total)} links in {organs.length} territories. Nearer the centre is what thinks; further out, what protects.</p>
+      <nav class="views" aria-label="View">
+        <a href={`${BASE}categories/`}>List</a>
+        <a href={`${BASE}categories/map/`} aria-current="page">Map</a>
+      </nav>
+    </header>
+
+    <div class="plate">
+      <div class="stage">
+      <svg class="map" viewBox="0 0 1320 1320" role="group" aria-label="Interneto drawn as a layered entity">
+        <line class="axis" x1="0" y1={CY} x2="1320" y2={CY} />
+        <line class="axis" x1={CX} y1="0" x2={CX} y2="1320" />
+        <circle class="rim" cx={CX} cy={CY} r={CORE + 5 * BAND + 12} />
+        {[5, 4, 3, 2, 1, 0].map((depth) => (
+          <path class={`ground g${depth}`} d={path(steps(180, (t) => xy(edge(depth, t * TAU_), t * TAU_)), true)} />
+        ))}
+        {terrain.map((t) => <path class={`terrain ${t.k}`} d={t.d} />)}
+        {Array.from({ length: 90 }, (_, i) => (
+          <line class="tick" x1={polar(CORE + 5 * BAND + 4, (i / 90) * Math.PI * 2)[0]} y1={polar(CORE + 5 * BAND + 4, (i / 90) * Math.PI * 2)[1]}
+            x2={polar(CORE + 5 * BAND + 12, (i / 90) * Math.PI * 2)[0]} y2={polar(CORE + 5 * BAND + 12, (i / 90) * Math.PI * 2)[1]} />
+        ))}
+        {organs.map((o) => (
+          <a href={`#organ-${o.id}`} class="organ" data-organ={o.id} data-x={o.cx.toFixed(0)} data-y={o.cy.toFixed(0)} aria-label={`${o.name}, ${o.total} links`}>
+            <title>{`${o.name} · ${fmt.format(o.total)} links · ${o.layer.name}`}</title>
+            <path class="body" d={o.d} />
+            <path id={`t-${o.id}`} d={o.label} fill="none" />
+            {o.towns.map((t, i) => (
+              <g class="geo town" transform={`translate(${t.x.toFixed(1)} ${t.y.toFixed(1)}) scale(${t.size.toFixed(1)})`}>
+                <circle class="clear" r="1.12" />
+                {(i === 0 ? o.glyph : o.small).d.map((d) => <path d={d} />)}
+              </g>
+            ))}
+            <text class="label"><textPath href={`#t-${o.id}`} startOffset="50%">{short(o.name)}</textPath></text>
+          </a>
+        ))}
+        <circle class="nucleus" cx={CX} cy={CY} r="30" />
+        <g class="names">
+          {organs.flatMap((o) => o.towns.map((t, i) => {
+            const [name, n] = o.tissues[i];
+            const slug = anchorMap[o.id]?.[name];
+            return (
+              <a href={`${BASE}categories/${o.id}/${slug ? `#${slug}` : ''}`} class="place" data-x={t.x.toFixed(1)} data-y={(t.y + t.size).toFixed(1)} data-n={n}>
+                <text x={t.x.toFixed(1)} y={(t.y + t.size).toFixed(1)}>{name} · {fmt.format(n)}</text>
+              </a>
+            );
+          }))}
+        </g>
+      </svg>
+      <div class="zoom">
+        <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+        <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+        <button type="button" data-zoom="reset" aria-label="Whole map" title="Whole map">⤢</button>
+      </div>
+      </div>
+      <p class="hint">Click a territory to fly there, Esc to come back. Drag to move, Ctrl + wheel to zoom.</p>
+
+      <ol class="legend">
+        {LAYERS.map((l) => (
+          <li><b>{l.code}</b> {l.name} <span>{l.role}</span></li>
+        ))}
+      </ol>
+    </div>
+
+    {organs.map((o) => {
+      const h = Math.max(540, o.tissues.length * 30 + 60);
+      const R = 230, cx = 270, cy = h / 2;
+      const step = (h - 40) / Math.max(1, o.tissues.length);
+      // Labels follow the height of their part, so leader lines do not cross.
+      const rows = o.tissues
+        .map(([name, n], i) => ({ name, n, x: cx + o.glyph.a[i][0] * R, y: cy + o.glyph.a[i][1] * R }))
+        .sort((p, q) => p.y - q.y);
+      return (
+        <section class="detail" id={`organ-${o.id}`} data-detail={o.id} hidden>
+          <h2>{o.layer.code} · {o.name} <span>{fmt.format(o.total)} links</span></h2>
+          <svg viewBox={`0 0 900 ${h}`} role="group" aria-label={`Parts of ${o.name}`}>
+            <g class="geo big" transform={`translate(${cx} ${cy}) scale(${R})`}>
+              {o.glyph.d.map((d) => <path d={d} />)}
+            </g>
+            {rows.map((r, i) => {
+              const y = 20 + step * (i + 0.5);
+              const slug = anchorMap[o.id]?.[r.name];
+              return (
+                <a href={`${BASE}categories/${o.id}/${slug ? `#${slug}` : ''}`}>
+                  <path class="lead" d={`M${r.x} ${r.y} L560 ${y} H600`} />
+                  <circle class="node" cx={r.x} cy={r.y} r="4" />
+                  <text class="tissue" x="608" y={y + 5}>{r.name}</text>
+                  <text class="tissue count" x="892" y={y + 5}>{fmt.format(r.n)}</text>
+                </a>
+              );
+            })}
+          </svg>
+          <ul class="parts">
+            {o.tissues.map(([name, n]) => (
+              <li><a href={`${BASE}categories/${o.id}/${anchorMap[o.id]?.[name] ? `#${anchorMap[o.id][name]}` : ''}`}>{name}</a> <span>{fmt.format(n)}</span></li>
+            ))}
+          </ul>
+          <a class="open" href={`${BASE}categories/${o.id}/`}>Open {o.name} →</a>
+        </section>
+      );
+    })}
+  </div>
+
+  <script>
+    const show = () => {
+      const id = location.hash.replace('#organ-', '');
+      document.querySelectorAll<HTMLElement>('[data-detail]').forEach((el) => (el.hidden = el.dataset.detail !== id));
+      document.querySelectorAll<SVGElement>('[data-organ]').forEach((el) => el.classList.toggle('active', el.dataset.organ === id));
+    };
+    addEventListener('hashchange', show);
+    show();
+
+    const map = document.querySelector<SVGSVGElement>('svg.map')!;
+    const SIZE = 1320;
+    const view = { x: 0, y: 0, k: 1 };
+    const places = [...map.querySelectorAll<SVGElement>('.place')].sort((a, b) => Number(b.dataset.n) - Number(a.dataset.n));
+    let frame = 0;
+
+    const draw = () => {
+      const w = SIZE / view.k;
+      view.x = Math.min(SIZE - w, Math.max(0, view.x));
+      view.y = Math.min(SIZE - w, Math.max(0, view.y));
+      map.setAttribute('viewBox', `${view.x} ${view.y} ${w} ${w}`);
+      const px = (map.clientWidth / SIZE) * view.k; // screen pixels per map unit
+      map.style.setProperty('--u', String(1 / px));
+      map.classList.toggle('crowded', map.clientWidth < 520 && view.k < 1.8);
+      map.style.touchAction = view.k > 1 ? 'none' : 'pan-y';
+      // Names appear when there is room for them: biggest first, no overlaps.
+      const taken: number[][] = [];
+      for (const el of places) {
+        const x = (Number(el.dataset.x) - view.x) * px, y = (Number(el.dataset.y) - view.y) * px + 12;
+        const half = el.textContent!.trim().length * 3.4;
+        const fits = view.k >= 1.8 && x > half && x < map.clientWidth - half && y > 0 && y < map.clientWidth
+          && taken.every(([a, b, c]) => Math.abs(x - a) > half + c || Math.abs(y - b) > 15);
+        el.classList.toggle('shown', fits);
+        if (fits) taken.push([x, y, half]);
+      }
+    };
+
+    // Keep the map point (mx, my) where it is on screen while changing zoom.
+    const zoomAt = (k: number, mx = view.x + SIZE / view.k / 2, my = view.y + SIZE / view.k / 2) => {
+      const next = Math.min(7, Math.max(1, k));
+      view.x = mx - ((mx - view.x) * view.k) / next;
+      view.y = my - ((my - view.y) * view.k) / next;
+      view.k = next;
+      draw();
+    };
+
+    const flyTo = (x: number, y: number, k: number) => {
+      const from = { ...view }, to = { x: x - SIZE / k / 2, y: y - SIZE / k / 2 };
+      const start = performance.now();
+      const ms = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450;
+      cancelAnimationFrame(frame);
+      const tick = (now: number) => {
+        const t = ms ? Math.min(1, (now - start) / ms) : 1, e = t * t * (3 - 2 * t);
+        view.k = from.k + (k - from.k) * e;
+        view.x = from.x + (to.x - from.x) * e;
+        view.y = from.y + (to.y - from.y) * e;
+        draw();
+        if (t < 1) frame = requestAnimationFrame(tick);
+      };
+      frame = requestAnimationFrame(tick);
+    };
+
+    const toMap = (e: MouseEvent) => {
+      const box = map.getBoundingClientRect(), w = SIZE / view.k;
+      return [view.x + ((e.clientX - box.left) / box.width) * w, view.y + ((e.clientY - box.top) / box.height) * w];
+    };
+
+    let drag: { x: number; y: number } | null = null, moved = 0;
+    map.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY }; moved = 0; });
+    addEventListener('pointerup', () => (drag = null));
+    addEventListener('pointercancel', () => (drag = null));
+    addEventListener('pointermove', (e) => {
+      if (!drag || view.k === 1) return;
+      const unit = SIZE / view.k / map.clientWidth;
+      view.x -= (e.clientX - drag.x) * unit;
+      view.y -= (e.clientY - drag.y) * unit;
+      moved += Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y);
+      drag = { x: e.clientX, y: e.clientY };
+      draw();
+    });
+    map.addEventListener('click', (e) => {
+      if (moved > 5) return e.preventDefault();
+      const land = (e.target as Element).closest<SVGElement>('.organ');
+      if (!land) return;
+      e.preventDefault();
+      history.replaceState(null, '', `#organ-${land.dataset.organ}`);
+      show();
+      flyTo(Number(land.dataset.x), Number(land.dataset.y), 3);
+    });
+    map.addEventListener('wheel', (e) => {
+      if (!e.ctrlKey) return;
+      e.preventDefault();
+      zoomAt(view.k * Math.exp(-e.deltaY / 300), ...(toMap(e) as [number, number]));
+    }, { passive: false });
+    document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.zoom === 'reset') flyTo(SIZE / 2, SIZE / 2, 1);
+      else zoomAt(view.k * (b.dataset.zoom === 'in' ? 1.5 : 1 / 1.5));
+    }));
+    addEventListener('keydown', (e) => e.key === 'Escape' && flyTo(SIZE / 2, SIZE / 2, 1));
+    addEventListener('resize', draw);
+    draw();
+  </script>
+</VPLayout>
+
+<style>
+  .atlas {
+    --paper: var(--vp-c-bg-alt);
+    --ink: var(--vp-c-text-1);
+    --line: color-mix(in srgb, var(--ink) 55%, transparent);
+    --faint: color-mix(in srgb, var(--ink) 18%, transparent);
+    --accent: var(--vp-c-brand-2);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1rem 3rem;
+    color: var(--ink);
+  }
+  .atlas h1, .atlas h2 { color: var(--ink); }
+  .views { display: inline-flex; border: 1px solid var(--vp-c-divider); border-radius: 999px; overflow: hidden; }
+  .views a { padding: 0.3rem 1.2rem; color: var(--vp-c-text-2); text-decoration: none; }
+  .views a[aria-current] { background: var(--accent); color: var(--vp-c-bg); font-weight: 600; }
+  header { text-align: center; }
+  header h1 { margin: 0; }
+  header p { margin: 0.25rem 0 0.75rem; }
+  svg { width: 100%; height: auto; display: block; }
+  .axis { stroke: var(--faint); stroke-dasharray: 14 4 3 4; }
+  .rim { fill: none; stroke: var(--line); }
+  .tick { stroke: var(--faint); }
+  .organ .body { fill: transparent; stroke: var(--ink); stroke-width: 1.1; stroke-dasharray: 9 5; transition: fill 0.15s; }
+  .organ:hover .body, .organ:focus-visible .body, .organ.active .body { fill: color-mix(in srgb, var(--accent) 22%, transparent); }
+  .stage { position: relative; isolation: isolate; width: min(100%, max(360px, calc(100dvh - 260px))); margin: 0.75rem auto 0; }
+  .map { width: 100%; background: var(--paper); border: 1px solid var(--vp-c-divider); cursor: grab; border-radius: 8px; user-select: none; }
+  .map path, .map circle, .map line { vector-effect: non-scaling-stroke; }
+  .zoom { position: absolute; right: 0.5rem; bottom: 0.5rem; display: flex; flex-direction: column; gap: 0.3rem; }
+  .zoom button { padding: 0; line-height: 1; width: 2.2rem; height: 2.2rem; color: var(--ink); background: var(--vp-c-bg); border: 1px solid var(--vp-c-divider); border-radius: 4px; font: inherit; cursor: pointer; }
+  .zoom button:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+  .hint { text-align: center; font-size: 0.8rem; opacity: 0.65; }
+  .map.crowded .label { display: none; }
+  .place { display: none; }
+  .place.shown { display: inline; }
+  .place text { fill: var(--ink); font-size: calc(11px * var(--u, 1)); text-anchor: middle; dominant-baseline: hanging; paint-order: stroke; stroke: var(--paper); stroke-width: calc(4px * var(--u, 1)); }
+  .place:hover text { text-decoration: underline; }
+  .ground { stroke: none; pointer-events: none; fill: color-mix(in srgb, var(--accent) 3%, var(--paper)); }
+  .ground.g4 { fill: color-mix(in srgb, var(--accent) 6%, var(--paper)); }
+  .ground.g3 { fill: color-mix(in srgb, var(--accent) 3%, var(--paper)); }
+  .ground.g2 { fill: color-mix(in srgb, var(--accent) 9%, var(--paper)); }
+  .ground.g1 { fill: color-mix(in srgb, var(--accent) 6%, var(--paper)); }
+  .ground.g0 { fill: color-mix(in srgb, var(--accent) 13%, var(--paper)); }
+  .terrain { fill: none; stroke: color-mix(in srgb, var(--ink) 20%, transparent); pointer-events: none; }
+  .terrain.block { fill: color-mix(in srgb, var(--ink) 26%, transparent); stroke: none; }
+  .terrain.river { stroke: var(--accent); stroke-width: 2.5; opacity: 0.8; }
+  .terrain.air { stroke-dasharray: 2 4; stroke: color-mix(in srgb, var(--ink) 35%, transparent); }
+  .terrain.cloud { fill: color-mix(in srgb, var(--ink) 4%, transparent); stroke: color-mix(in srgb, var(--ink) 30%, transparent); }
+  .town .clear { fill: color-mix(in srgb, var(--paper) 85%, transparent); stroke: none; }
+  .geo path { fill: none; stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; pointer-events: none; }
+  .geo.big path { stroke-width: 1.5; }
+  .lead { fill: none; stroke: var(--faint); }
+  .count { text-anchor: end; opacity: 0.65; }
+  .node { fill: var(--ink); opacity: 0.75; }
+  .label { fill: var(--ink); font-size: max(8px, calc(13px * var(--u, 1))); letter-spacing: 0.04em; text-anchor: middle; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+  .nucleus { fill: color-mix(in srgb, var(--accent) 35%, var(--paper)); stroke: var(--ink); stroke-width: 2; }
+  .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.4rem; list-style: none; padding: 0; font-size: 0.85rem; }
+  .legend span { opacity: 0.65; }
+  .detail { margin-top: 2rem; border-top: 1px solid var(--faint); }
+  .detail h2 span { opacity: 0.65; font-size: 0.7em; }
+  .tissue { fill: var(--ink); font-size: 14px; }
+  .detail a:hover .tissue { text-decoration: underline; }
+  .detail a:hover .lead { stroke: var(--ink); stroke-width: 2; }
+  .open { color: var(--ink); text-decoration: underline; }
+  .parts { display: none; }
+  @media (max-width: 600px) {
+    .detail svg { display: none; }
+    .detail .lead, .detail .tissue, .detail .node { display: none; }
+    .parts { display: block; list-style: none; padding: 0; }
+    .parts li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; border-bottom: 1px solid var(--vp-c-divider); }
+    .parts span { opacity: 0.65; }
+  }
+</style>
