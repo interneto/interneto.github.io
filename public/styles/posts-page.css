@@ -547,3 +547,11 @@
     justify-self: end;
   }
 }
+
+/* Black logos disappear on a dark background: give them a light plate. */
+.vp-prose td img:is([src$='/github-copilot.svg'], [src$='/aws.svg'], [src$='/cursor.svg'], [src$='/windsurf.svg'], [src$='/elevenlabs.svg'], [src$='/nousresearch-hermes.svg'], [src$='/cline.svg'], [src$='/opencode.svg']) {
+  box-sizing: border-box;
+  padding: 0.12em;
+  background: #fff;
+  border-radius: 0.25em;
+}

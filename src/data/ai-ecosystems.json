@@ -238,7 +238,7 @@
       { "country": "🇨🇳", "countryCode": "CN", "company": "Alibaba", "icon": "/img/assets/gen-ai-tools/qwen.svg", "family": "Qwen — 3 family" },
       { "country": "🇨🇳", "countryCode": "CN", "company": "DeepSeek", "icon": "/img/software/webs/deepseek.svg", "family": "DeepSeek — V4 · reasoning variants" },
       { "country": "🇨🇳", "countryCode": "CN", "company": "Moonshot", "icon": "/img/assets/gen-ai-tools/kimi.svg", "family": "Kimi — K2 · reasoning family" },
-      { "country": "🇨🇳", "countryCode": "CN", "company": "Tencent", "icon": null, "family": "Hunyuan — Hy3 · Hy4 · T1 reasoning" },
+      { "country": "🇨🇳", "countryCode": "CN", "company": "Tencent", "icon": "/img/assets/gen-ai-tools/tencent.svg", "family": "Hunyuan — Hy3 · Hy4 · T1 reasoning" },
       { "country": "🇨🇳", "countryCode": "CN", "company": "Xiaomi", "icon": "/img/assets/gen-ai-tools/xiaomi.svg", "family": "MiMo — V2.5 · V2.5 Pro · Omni" },
       { "country": "🇨🇳", "countryCode": "CN", "company": "Zhipu", "icon": "/img/assets/gen-ai-tools/zai.svg", "family": "GLM — 4.5" },
       { "country": "🇫🇷", "countryCode": "FR", "company": "Mistral AI", "icon": "/img/assets/gen-ai-tools/mistral.svg", "family": "Mistral — Large · Small · Codestral" },
