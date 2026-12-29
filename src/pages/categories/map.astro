@@ -433,24 +433,42 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
       frame = requestAnimationFrame(tick);
     };
 
-    const toMap = (e: MouseEvent) => {
+    const toMap = (e: { clientX: number; clientY: number }) => {
       const r = map.getBoundingClientRect(), v = box();
       return [v.x + ((e.clientX - r.left) / r.width) * v.w, v.y + ((e.clientY - r.top) / r.height) * v.h];
     };
 
-    let drag: { x: number; y: number } | null = null, moved = 0;
-    map.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY }; moved = 0; });
-    addEventListener('pointerup', () => (drag = null));
-    addEventListener('pointercancel', () => (drag = null));
-    addEventListener('pointermove', (e) => {
-      if (!drag || view.k === 1) return;
-      const unit = box().w / map.clientWidth;
-      view.x -= (e.clientX - drag.x) * unit;
-      view.y -= (e.clientY - drag.y) * unit;
-      moved += Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y);
-      drag = { x: e.clientX, y: e.clientY };
-      draw();
+    // One finger or the mouse drags; two fingers pinch.
+    const fingers = new Map<number, { x: number; y: number }>();
+    let moved = 0;
+    const gesture = () => {
+      const [p, q = p] = [...fingers.values()];
+      return { x: (p.x + q.x) / 2, y: (p.y + q.y) / 2, spread: Math.hypot(p.x - q.x, p.y - q.y) };
+    };
+
+    map.addEventListener('pointerdown', (e) => {
+      if (e.isPrimary) { fingers.clear(); moved = 0; }
+      cancelAnimationFrame(frame);
+      fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     });
+    const lift = (e: PointerEvent) => fingers.delete(e.pointerId);
+    addEventListener('pointerup', lift);
+    addEventListener('pointercancel', lift);
+    addEventListener('pointermove', (e) => {
+      if (!fingers.has(e.pointerId)) return;
+      const before = gesture();
+      fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const now = gesture();
+      if (fingers.size === 1 && view.k === 1) return;
+      const unit = box().w / map.clientWidth;
+      view.x -= (now.x - before.x) * unit;
+      view.y -= (now.y - before.y) * unit;
+      moved += Math.abs(now.x - before.x) + Math.abs(now.y - before.y) + Math.abs(now.spread - before.spread);
+      if (before.spread) zoomAt((view.k * now.spread) / before.spread, ...(toMap({ clientX: now.x, clientY: now.y }) as [number, number]));
+      else draw();
+    });
+    // At full view one finger still scrolls the page, but two belong to the map.
+    map.addEventListener('touchmove', (e) => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
     map.addEventListener('click', (e) => {
       if (moved > 5) return e.preventDefault();
       const land = (e.target as Element).closest<SVGElement>('.organ');
@@ -465,9 +483,12 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
       flyTo(Number(land.dataset.x) + (cover / 2) * (w3 / map.clientWidth), Number(land.dataset.y), 3);
     });
     map.addEventListener('wheel', (e) => {
-      if (!e.ctrlKey) return;
+      // Zoomed all the way out, scrolling down goes on to the rest of the page.
+      if (view.k === 1 && e.deltaY > 0 && !e.ctrlKey) return;
       e.preventDefault();
-      zoomAt(view.k * Math.exp(-e.deltaY / 300), ...(toMap(e) as [number, number]));
+      cancelAnimationFrame(frame);
+      const lines = e.deltaMode === 1 ? 33 : 1; // Firefox may report lines
+      zoomAt(view.k * Math.exp((-e.deltaY * lines) / (e.ctrlKey ? 100 : 400)), ...(toMap(e) as [number, number]));
     }, { passive: false });
     document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
       if (b.dataset.zoom === 'reset') back();
