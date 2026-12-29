@@ -286,7 +286,7 @@ const total = organs.reduce((n, o) => n + o.total, 0);
 const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communications', 'Social').replace('System Administration', 'SysAdmin');
 ---
 
-<VPLayout title="Categories map" hasSidebar={false}>
+<VPLayout title="Categories map" hasSidebar={false} hideFooter={true}>
   <CategoriesHeader view="map" total={total} />
   <div class="atlas">
     <div class="plate">
@@ -501,14 +501,19 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
     };
     document.querySelectorAll('.close').forEach((b) => b.addEventListener('click', back));
     addEventListener('keydown', (e) => e.key === 'Escape' && back());
-    addEventListener('resize', draw);
-    draw();
+    // The stage takes exactly what is left of the screen under the headers.
+    const fit = () => {
+      map.parentElement!.style.setProperty('--above', `${map.parentElement!.getBoundingClientRect().top + scrollY}px`);
+      draw();
+    };
+    addEventListener('resize', fit);
+    fit();
   </script>
 </VPLayout>
 
 <style>
   .atlas {
-    --paper: var(--vp-c-bg-alt);
+    --paper: var(--vp-c-bg);
     --ink: var(--vp-c-text-1);
     --line: color-mix(in srgb, var(--ink) 55%, transparent);
     --faint: color-mix(in srgb, var(--ink) 18%, transparent);
@@ -544,7 +549,7 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
   .node { fill: var(--ink); opacity: 0.75; }
   .label { fill: var(--ink); font-size: max(8px, calc(13px * var(--u, 1))); letter-spacing: 0.04em; text-anchor: middle; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
   .nucleus { fill: color-mix(in srgb, var(--accent) 35%, var(--paper)); stroke: var(--ink); stroke-width: 2; }
-  .stage { position: relative; isolation: isolate; height: max(480px, calc(100dvh - 165px)); overflow: hidden; }
+  .stage { position: relative; isolation: isolate; height: calc(100dvh - var(--above, 165px)); overflow: hidden; }
   .map { display: block; width: 100%; height: 100%; background: var(--paper); cursor: grab; user-select: none; }
   .zoom { position: absolute; left: 1rem; top: 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
   .zoom button, .close { width: 2.2rem; height: 2.2rem; padding: 0; line-height: 1; color: var(--ink); background: var(--vp-c-bg); border: 1px solid var(--vp-c-divider); border-radius: 4px; font: inherit; cursor: pointer; }
@@ -552,7 +557,7 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
   .legend { position: absolute; left: 1rem; bottom: 1rem; margin: 0; padding: 0; list-style: none; font-size: 0.8rem; line-height: 1.6; pointer-events: none; }
   .legend span { opacity: 0.6; }
   .stage.zoomed .legend { visibility: hidden; }
-  .detail { position: absolute; top: 0; right: 0; bottom: 0; width: min(23rem, 100%); overflow-y: auto; padding: 1rem 1.25rem; background: var(--vp-c-bg); border-left: 1px solid var(--vp-c-divider); }
+  .detail { position: absolute; top: 0; right: 0; bottom: 0; width: min(23rem, 100%); overflow-y: auto; padding: 1rem 1.25rem; background: var(--vp-c-bg); border-left: 1px solid var(--vp-c-divider); scrollbar-width: none; }
   .detail[hidden] { display: none; }
   .close { float: right; }
   .figure { width: 5rem; height: 5rem; }
@@ -565,6 +570,9 @@ const short = (n: string) => n.replace(' and ', ' & ').replace('Social & Communi
   .parts > li > a { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; }
   .parts ul { display: flex; flex-wrap: wrap; gap: 0 0.8rem; font-size: 0.82rem; }
   .parts b { font-weight: 400; opacity: 0.55; font-size: 0.8rem; }
+  @media (min-width: 48.0625rem) {
+    :global(html) { overflow: hidden; }
+  }
   @media (max-width: 48rem) {
     .stage { height: auto; overflow: visible; }
     .map { height: auto; aspect-ratio: 1; }
