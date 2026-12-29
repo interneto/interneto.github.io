@@ -2063,7 +2063,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 #### Kiwix
 - ⭐ **[Kiwix](https://kiwix.org/en/)** — lets you acces free knowledge
-- ⭐ **[Kiwix](https://youzim.it/)** — Zimit
+- ⭐ **[Kiwix](https://zimit.kiwix.org/)** — Zimit
 - [Kiwix](https://sourceforge.net/projects/kiwix/) — SourceForge
 - [kiwix/kiwix-android · GitHub](https://github.com/kiwix/kiwix-android)
 - [kiwix/kiwix-desktop · GitHub](https://github.com/kiwix/kiwix-desktop)

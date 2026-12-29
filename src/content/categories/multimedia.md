@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2357
+**Total Bookmarks:** 2356
 
 
 ## Audio & Music
@@ -330,6 +330,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Pokemon Rejuvenation](https://www.rebornevo.com/rejuvenation/) — Reborn Evolved
 - [STL Tones](https://www.stltones.com/) — Audio Plugins & Music Software
 - [Vamp Plugins](https://www.vamp-plugins.org/)
+- [VoxPaint by Yoshi Audio](https://yoshiproducer.co.uk/pages/voxpaint)
 
 #### Audio Synthesizer
 - ⭐ **[Bespoke Synth](https://www.bespokesynth.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/BespokeSynth/BespokeSynth/)
@@ -504,7 +505,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [alainm23/byte · GitHub](https://github.com/alainm23/byte)
 - [ALLPlayer](https://www.allplayer.org/en)
 - [altdesktop/playerctl · GitHub](https://github.com/altdesktop/playerctl)
-- [Amarok KDE](https://amarok.kde.org/)
 - [aTunes](http://www.atunes.org/)
 - [AudioRanger](https://www.audioranger.com/)
 - [Audirvāna](https://audirvana.com/) — Music Player
@@ -2000,8 +2000,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [anonfaded/FadCam · GitHub](https://fadcam.fadseclab.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/anonfaded/FadCam)
 - [Camera Graph](https://cameragraph.app/)
 - [CamON Live Streaming](https://play.google.com/store/apps/details?id=com.spynet.camon) — Google Play
-- [Dev47Apps](https://www.dev47apps.com/) — Droidcam
-- [DroidCam](https://droidcam.org/) — Webcam for PC
+- [DroidCam](https://www.dev47apps.com/) — Webcam for PC
 - [EpocCam](https://www.elgato.com/en/epoccam) — elgato.com
 - [FedeDP/Clight · GitHub](https://github.com/FedeDP/Clight)
 - [FineCam](https://www.fineshare.com/finecam/) — Webcam Software

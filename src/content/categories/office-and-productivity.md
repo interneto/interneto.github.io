@@ -5,7 +5,7 @@ description: Note-taking, task management, bookmarking, calculators, translators
 
 # Office & Productivity
 
-**Total Bookmarks:** 1265
+**Total Bookmarks:** 1264
 
 
 ## Academic Research Tools
@@ -775,7 +775,6 @@ description: Note-taking, task management, bookmarking, calculators, translators
 - [TextSniper](https://textsniper.app/)
 
 ### OMR
-- ⭐ **[Sheet Music Manager](https://www.sheetmusictranscriber.com/)** — Convert Music to MusicXML
 - ⭐ **[Sheet Music Scanner](https://scan-score.com/en/)** — SCANSCORE Sheet Music Scanning Software
 - [aashrafh/Mozart](https://github.com/aashrafh/Mozart) — An optical music recognition (OMR) system. Converts sheet music to a machine-readable version.
 - [Audiveris Pages](https://audiveris.github.io/audiveris/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/audiveris/audiveris)

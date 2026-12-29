@@ -36,7 +36,7 @@ description: Browsers and browser-related tools
 ## Chromium-Based
 - ⭐ **[Brave Browser](https://brave.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/brave/brave-browser)
 - ⭐ **[Chromium](https://www.chromium.org/Home/)**
-- ⭐ **[Chromium binaries](https://chromium.woolyss.com/)**
+- ⭐ **[Chromium binaries (woolyss)](https://chromium.woolyss.com/)**
 - [360 browser](https://browser.360.cn/)
 - [Basilisk browser](https://basilisk-browser.org/)
 - [Beaker](https://beakerbrowser.com/) — A peer-to-peer browser

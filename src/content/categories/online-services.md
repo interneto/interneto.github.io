@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5777
+**Total Bookmarks:** 5776
 
 
 ## Biography
@@ -1083,7 +1083,7 @@ description: Search engines, web directories, software directories, corporations
 - [XDMovies](https://new.xdmovies.wtf/) — Watch Movies & TV Series Online
 
 #### Torrent Tracker
-- ⭐ **[1337x](https://www.1377x.to/home/)**
+- ⭐ **[1337x](https://1337x.to/)**
 - ⭐ **[Academic Torrents](https://academictorrents.com/)**
 - ⭐ **[qBittorrent](https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins)** — torrent-plugins
 - ⭐ **[showRSS](https://showrss.info/)**
@@ -4907,9 +4907,9 @@ description: Search engines, web directories, software directories, corporations
 ##### Free Video Streaming
 - ⭐ **[Aether](https://aether.st/)**
 - ⭐ **[Braflix](https://www.braflix.ru/)** — Watch TV Shows Online, Watch Movies Online
-- ⭐ **[Cinecat](https://cinecat.eu/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/xp-technologies-dev/p-stream)
 - ⭐ **[Cinejoy](https://cinejoy.pk/)**
 - ⭐ **[Nunflix](https://nunflix.org/)** — Streaming World!
+- ⭐ **[P-Stream Forks](https://pee.st/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/xp-technologies-dev/p-stream)
 - ⭐ **[Rive Stream](https://www.rivestream.app/)**
 - ⭐ **[streamerflix.xyz](https://streamerflix.xyz/)**
 - [1Shows](https://www.1shows.nl/)
@@ -4920,6 +4920,7 @@ description: Search engines, web directories, software directories, corporations
 - [AniCine](https://anicine.xyz/) — Watch Free Movies, TV Shows & Anime Online HD
 - [Anixtv](https://anixtv.in/) — Watch Anime Online Free
 - [Autoembed](https://watch.autoembed.cc/) — Watch movies and series
+- [Basement](https://basementx.pro/)
 - [bCine](https://bcine.app/)
 - [BeeTV APK v4.5.6](https://beetvs.download/)
 - [Bflix](https://bflixz.com/)
@@ -5037,7 +5038,6 @@ description: Search engines, web directories, software directories, corporations
 - ⭐ **[Famelack](https://famelack.com/)** — Watch Global & Local Live TV Online for Free
 - ⭐ **[Jackal Surge](https://jackal.surge.sh/)** — live TV
 - ⭐ **[Jest One TV](https://tv.jest.one/)** — live news
-- ⭐ **[PHOTOCALL TV](https://photocall.xyz/)** — Televisión y radio online
 - ⭐ **[TDTChannels](https://play.tdtchannels.com/television/)**
 - ⭐ **[teles](https://alplox.github.io/teles/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Alplox/teles) — alplox
 - ⭐ **[TV Multiview](https://interneto.github.io/tv-multiview/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/interneto/tv-multiview) — Interneto
@@ -5062,7 +5062,6 @@ description: Search engines, web directories, software directories, corporations
 - [Worlds TV Mobile](https://worldstvmobile.com/category/sports)
 
 ##### Live Sports
-- ⭐ **[DaddyLiveHD](https://dlhd.link/)** — Live Sports Streaming Free
 - ⭐ **[FCTV33](https://www.fctv33.com/)** — Live Sports
 - [Batmanstream Stream Sports](https://www.batmanstream.org/)
 - [BINTV](https://www.bintv.fun/) — Watch Any Live Sports Online

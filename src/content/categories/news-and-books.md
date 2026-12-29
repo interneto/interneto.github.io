@@ -5,7 +5,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 
 # News & Books
 
-**Total Bookmarks:** 2561
+**Total Bookmarks:** 2560
 
 
 ## News
@@ -269,7 +269,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - ⭐ **[nikiv](https://wiki.nikiv.dev/)** — Knowledge Wiki 🌿
 - ⭐ **[Obsidian Hub](https://publish.obsidian.md/hub/00+-+Start+here)** — Obsidian Publish
 - ⭐ **[Ole notes](https://notes.ole.dev/)** — Digital Garden
-- ⭐ **[ProjectBubbleBurst](https://projectbubbleburst.com/000START+HERE)**
 - ⭐ **[TfT Hacker](https://tfthacker.com/Welcome)**
 - ⭐ **[The Threshold](https://hermitage.utsob.me/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/uroybd/topobon)
 - ⭐ **[XXIIVV wiki](https://wiki.xxiivv.com/site/home.html)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/XXIIVV/Oscean) — 100R

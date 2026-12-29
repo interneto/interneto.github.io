@@ -5,7 +5,7 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 # Social & Communications
 
-**Total Bookmarks:** 1376
+**Total Bookmarks:** 1375
 
 
 ## 2FA
@@ -1313,7 +1313,6 @@ description: Email, messaging, forums, social networks, and video conferencing
 
 #### Photo Social
 - [1x.com](https://1x.com/)
-- [Bere.al](https://bereal.com/)
 - [BeReal](https://bereal.com/) — Your Friends for Real.
 - [Clash app](https://clashapp.co/)
 - [Clos app](https://closapp.space/)

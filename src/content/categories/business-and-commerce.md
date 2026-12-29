@@ -5,7 +5,7 @@ description: Stores, marketplaces, product research, and resale
 
 # Business & Commerce
 
-**Total Bookmarks:** 5146
+**Total Bookmarks:** 5144
 
 
 ## Corporation
@@ -1243,7 +1243,6 @@ description: Stores, marketplaces, product research, and resale
 - [Grupo Boulevard 21](https://grupoboulevard21.com/es) — Restaurants Tenerife
 - [Grupo Carso](https://www.carso.com.mx/)
 - [Grupo Globo](https://grupoglobo.globo.com/)
-- [IAG](https://www.iairgroup.com/) — International Airlines Group
 - [IAG](https://www.iairgroup.com/) — International Airlines Group
 - [IFA](https://ifa-group.com/en/) — automotive supplier for drive shafts & joints
 - [IMA Group](https://ima.it/en)
@@ -3838,7 +3837,6 @@ description: Stores, marketplaces, product research, and resale
 - [Bombardier](https://bombardier.com/en)
 - [Cessna](https://cessna.txtav.com/) — Textron Aircraft
 - [Collins Aerospace](https://www.collinsaerospace.com/)
-- [EHang](https://www.ehang.com/)
 - [Embraer](https://www.embraercommercialaviation.com/)
 - [EXOS Aerospace](https://exosaero.com/)
 - [Gravity Industries](https://gravity.co/)
