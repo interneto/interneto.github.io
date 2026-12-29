@@ -1,5 +1,7 @@
 # AGENTS.md
 
+Engineering standard: follow [STANDARDS.md](https://github.com/David7ce/AgenticHub/blob/main/STANDARDS.md); the rules in this file add to it.
+
 This file provides guidance to coding agents (Claude Code, Codex, OpenCode) when working with code in this repository.
 
 ## What this is
