@@ -2628,6 +2628,7 @@ description: News, blogs, digital gardens, libraries, and magazines
 - ⭐ **[Amazon Kindle](https://read.amazon.com/landing)** — Web Reader
 - ⭐ **[Calibre](https://calibre-ebook.com/)** — E-book
 - ⭐ **[Foliate —modern eBook viewer](https://johnfactotum.github.io/foliate/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/johnfactotum/foliate)
+- ⭐ **[Kavita Reader](https://www.kavitareader.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Kareadita/Kavita)
 - ⭐ **[Koodo Reader](https://koodoreader.com/en)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/koodo-reader/koodo-reader), [![GitHub](/img/software/apps/github.svg)](https://github.com/troyeguo/koodo-reader)
 - ⭐ **[KOReader](https://koreader.rocks/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/koreader/koreader)
 - [Acclorite/book-story · GitHub](https://github.com/Acclorite/book-story)
@@ -2661,7 +2662,6 @@ description: News, blogs, digital gardens, libraries, and magazines
 - [Graphics / Arianna · GitLab](https://invent.kde.org/graphics/arianna)
 - [InkBox Project](https://inkbox.ddns.net/)
 - [janeczku/calibre-web · GitHub](https://github.com/janeczku/calibre-web)
-- [Kavita Reader](https://www.kavitareader.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Kareadita/Kavita)
 - [Lexie](https://www.omoguru.com/lexie/) — Omoguru
 - [Librera Reader](https://librera.mobi/)
 - [librumreader.com](https://librumreader.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Librum-Reader/Librum)

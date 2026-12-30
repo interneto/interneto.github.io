@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 972
+**Total Bookmarks:** 973
 
 
 ## Agents & Automation
@@ -777,6 +777,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
 - [QuillBot](https://quillbot.com/) — Your complete writing solution
 - [Revise](https://revise.io/) — AI editor for your documents
+- [Stories Written Just for Your Child](https://kidteller.com/) — KidTeller
 - [Studley AI Study Tool](https://www.studley.ai/) — Ace Your Exams & Crush Your Homework
 - [Testea](https://testea.app/) — aplicación de test para oposiciones
 - [ToolBaz](https://toolbaz.com/) — Free AI Tools

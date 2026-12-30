@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1283
+**Total Bookmarks:** 1284
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -1023,6 +1023,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [betterlockscreen/betterlockscreen · GitHub](https://github.com/betterlockscreen/betterlockscreen)
 - [ChrisAnd1998/TaskbarXI](https://github.com/ChrisAnd1998/TaskbarXI) — An application written in C++ to modify the Windows 11 Taskbar.
 - [dracula/gtk · GitHub](https://draculatheme.com/gtk) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dracula/gtk)
+- [Droppy for Mac](https://getdroppy.app/) — Dynamic Island, notch and Lock Screen
 - [hexive/sunpaper](https://github.com/hexive/sunpaper) — Dynamic wallpaper changes based on the sun
 - [jszczerbinsky/lwp · GitHub](https://github.com/jszczerbinsky/lwp)
 - [lumabar](https://lumabar.xyz/) — Smart Dock for Windows 11: a Taskbar Replacement with Live Widgets

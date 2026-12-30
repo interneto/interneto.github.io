@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2356
+**Total Bookmarks:** 2358
 
 
 ## Audio & Music
@@ -797,6 +797,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Cymascope,Cymatics, Apps, Music, Art](https://www.cymascope.com/cyma_research/cyma_app.html)
 - [Daniel Garcia Moreno / loop · GitLab](https://gitlab.gnome.org/danigm/loop)
 - [eSound Music](https://esound.app/)
+- [FretKai](https://fretkai.app/) — Guitar Chords & Tuner for any tuning and capo
 - [JoyTunes](https://www.joytunes.com/)
 - [La Touche Musicale](https://latouchemusicale.com/en/)
 - [Riff Quest](https://riff.quest/) — Free Guitar Practice App & Progress Tracker
@@ -2222,6 +2223,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Gyroflow v1.6.3 is out!](https://gyroflow.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/gyroflow/gyroflow)
 - [HitFilm Pro](https://fxhome.com/product/hitfilm-pro) — FXhome
 - [JangaFX](https://jangafx.com/) — Real-Time VFX Software
+- [KanghyuckMoon/slashfx](https://moonswork.stream/slash-lab/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/KanghyuckMoon/slashfx) — Sword slash effects from a few numbers, exported as flipbooks for Unity and Godot
 - [Media entertainment](https://www.autodesk.com/industry/media-entertainment) — Autodesk
 - [Natron](https://natrongithub.github.io/)
 - [Notch.one](https://www.notch.one/)

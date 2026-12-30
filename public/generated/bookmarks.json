@@ -17087,6 +17087,26 @@
     "createdAt": "2023-12-28T19:45:24.645Z"
   },
   {
+    "id": "1983457440",
+    "title": "Stories Written Just for Your Child | KidTeller",
+    "url": "https://kidteller.com/",
+    "description": "AI-powered software application for creating personalized children's storybooks with custom names, photos, and favorite things.",
+    "domain": "kidteller.com",
+    "cover": "https://kidteller.com/images/logo.svg",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Language Models & Hubs",
+      "AI Study & Writing"
+    ],
+    "tags": [
+      "Software: AI",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T12:55:08.321Z"
+  },
+  {
     "id": "1942936026",
     "title": "Studley AI Study Tool – Ace Your Exams & Crush Your Homework",
     "url": "https://www.studley.ai/",
@@ -142230,6 +142250,30 @@
     "createdAt": "2022-09-29T09:16:57.523Z"
   },
   {
+    "id": "1983008895",
+    "title": "LearnKit Docs",
+    "url": "https://ctrlaltwill.github.io/LearnKit/",
+    "description": "LearnKit turns your Obsidian vault into an active learning system with markdown-first flashcards, rich review modes, Companion workflows, and FSRS scheduling.",
+    "domain": "ctrlaltwill.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fctrlaltwill.github.io%2FLearnKit%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Extension",
+      "IDE Extension",
+      "Obsidian Plugin"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: Extension"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/ctrlaltwill/LearnKit"
+    ],
+    "createdAt": "2026-12-29T04:27:49.977Z"
+  },
+  {
     "id": "662051508",
     "title": "LeaVerou/inspire.js: Lean, hackable, extensible slide deck framework",
     "url": "https://inspirejs.org/",
@@ -226963,6 +227007,26 @@
     "createdAt": "2023-10-24T13:29:52.170Z"
   },
   {
+    "id": "1983457204",
+    "title": "MathIt — Math Practice & Games for Kids & Adults | iOS & Android",
+    "url": "https://mathit.app/",
+    "description": "Math practice and games app with daily grade games, kindergarten object games, logic puzzles, mental-math drills, and 2-5 player multiplayer battles. Loved by 100,000+ users.",
+    "domain": "mathit.app",
+    "cover": "https://mathit.app/og-image.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Educational"
+    ],
+    "tags": [
+      "OS Compatibility: Android",
+      "OS Compatibility: iOS"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T12:54:20.832Z"
+  },
+  {
     "id": "1883043364",
     "title": "mattvideoproductions/TornadoRedemption: A tornado mod for Red Dead Redemption 2 (story mode): a funnel that whirls up people, horses, wagons, trees and Arthur, a cinematic intro with the Van der Linde gang, a tornado gun and a jet balloon. Made with Claude.",
     "url": "https://github.com/mattvideoproductions/TornadoRedemption",
@@ -230699,6 +230763,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-25T17:59:08.684Z"
+  },
+  {
+    "id": "1983777616",
+    "title": "slvslvslv/zx-hellmoon · GitHub",
+    "url": "https://github.com/slvslvslv/zx-hellmoon",
+    "description": "Contribute to slvslvslv/zx-hellmoon development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://github.com/slvslvslv/zx-hellmoon/raw/main/screenshots/title.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Action"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T18:22:34.290Z"
   },
   {
     "id": "287108840",
@@ -263804,6 +263888,26 @@
     "createdAt": "2024-08-08T00:05:35.755Z"
   },
   {
+    "id": "1983456913",
+    "title": "FretKai: Guitar Chords & Tuner for any tuning and capo",
+    "url": "https://fretkai.app/",
+    "description": "FretKai is a chord, scale, strumming and tuner app for guitar, ukulele, bass, mandolin, banjo and 15 more instruments. Set the instrument, tuning and capo once and every chord shape, scale, strumming pattern, song and the tuner follow it. 1,000+ chords, 82 tunings, a huge collection of strumming patterns, a songbook, a chord identifier, the circle of fifths and a metronome.",
+    "domain": "fretkai.app",
+    "cover": "https://fretkai.app/media/og.jpg?v=9f1967af",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Music App",
+      "Music Tool App"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T12:53:42.300Z"
+  },
+  {
     "id": "831063336",
     "title": "FretMap - Interactive Guitar Fretboard",
     "url": "https://fretmap.app/",
@@ -269224,6 +269328,29 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-31T11:54:45.672Z"
+  },
+  {
+    "id": "1983777938",
+    "title": "KanghyuckMoon/slashfx: Sword slash effects from a few numbers, exported as flipbooks for Unity and Godot",
+    "url": "https://moonswork.stream/slash-lab/",
+    "description": "Sword slash effects from a few numbers, exported as flipbooks for Unity and Godot",
+    "domain": "moonswork.stream",
+    "cover": "https://github.com/KanghyuckMoon/slashfx/raw/main/docs/slashfx.webp",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Video & Movies",
+      "VFX Editor"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/KanghyuckMoon/slashfx"
+    ],
+    "createdAt": "2026-12-29T18:23:16.287Z"
   },
   {
     "id": "1543474195",
@@ -320527,14 +320654,15 @@
     "description": "Lighting fast with a slick design, Kavita is a rocket fueled self-hosted digital library which supports a vast array of file formats. Install to start reading and share your server with your friends. book reader, self hosted, manga, comics, free, manhwa, e readers, electronic book readers, digital book reader, cartoon",
     "domain": "www.kavitareader.com",
     "cover": "https://rdl.ink/render/https%3A%2F%2Fwww.kavitareader.com%2F",
-    "favorite": false,
+    "favorite": true,
     "category": "news-and-books",
     "subcategory": [
       "Reading",
       "eBook Reader"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "❤️"
     ],
     "sourceCodeUrls": [
       "https://github.com/Kareadita/Kavita"
@@ -486843,6 +486971,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2024-12-29T21:28:21.806Z"
+  },
+  {
+    "id": "1983413190",
+    "title": "Droppy for Mac | Dynamic Island, notch and Lock Screen",
+    "url": "https://getdroppy.app/",
+    "description": "Droppy is a modular native macOS app built in Swift and Metal: supercharged Dynamic Island & notch, Coding Agents Command Rail across 16 agents with inline approvals, macOS 27 ProLED touch and bidirectional Liquid Glass clarity, full-screen Lock Screen with motion art, Vision Clock Depth, synced lyrics, Playing Next queue and Artist Page drawer, Floating Liquid Player, Reimagined Notes, File Tray, Element Capture, Clipboard, OCR, Voice Transcribe, Thunderstorm launcher, iPhone and Android sync with Beam, and 55+ toggleable Droplets for one lifetime price.",
+    "domain": "getdroppy.app",
+    "cover": "https://getdroppy.app/assets/og/v20261216/og-home-20261216.jpg",
+    "favorite": false,
+    "category": "os-and-utilities",
+    "subcategory": [
+      "OS Components",
+      "Desktop Environment Parts",
+      "Desktop Customization"
+    ],
+    "tags": [
+      "OS Compatibility: macOS"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T12:14:00.722Z"
   },
   {
     "id": "396096395",

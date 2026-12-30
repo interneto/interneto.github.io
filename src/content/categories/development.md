@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2842
+**Total Bookmarks:** 2843
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -1539,6 +1539,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [JSON Canvas](https://jsoncanvas.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/obsidianmd/jsoncanvas)
 - [kadisonm/obsidian-reference-generator · GitHub](https://github.com/kadisonm/obsidian-reference-generator)
 - [Lapis0x0/obsidian-yolo · GitHub](https://github.com/Lapis0x0/obsidian-yolo)
+- [LearnKit Docs](https://ctrlaltwill.github.io/LearnKit/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ctrlaltwill/LearnKit)
 - [Leonezz/obsidian-tasks-calendar-wrapper · GitHub](https://obsidian-tasks.zhuwenq.cc/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Leonezz/obsidian-tasks-calendar-wrapper)
 - [longform · GitHub](https://github.com/kevboh/longform)
 - [MagicCalendar · GitHub](https://github.com/Vaccarini-Lorenzo/MagicCalendar)

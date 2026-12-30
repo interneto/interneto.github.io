@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 820
+**Total Bookmarks:** 822
 
 
 ## Games
@@ -46,6 +46,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Rust](https://rust.facepunch.com/)
 - [Sea of Thieves](https://www.seaofthieves.com/)
 - [slither.io](http://slither.com/io)
+- [slvslvslv/zx-hellmoon · GitHub](https://github.com/slvslvslv/zx-hellmoon)
 - [Soul Knight](https://play.google.com/store/apps/details?id=com.ChillyRoom.DungeonShooter)
 - [Spark198rus/black-pc](https://github.com/Spark198rus/black-pc)
 - [Strinova](https://www.strinova.com/?lang=en-US) — The Next-Gen Anime Shooter - Free to Play
@@ -262,6 +263,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Kahoot.it](https://kahoot.it/)
 - [Kern Type](https://type.method.ac/)
 - [Librerama](https://librerama.codeberg.page/play.html)
+- [MathIt](https://mathit.app/) — Math Practice & Games for Kids & Adults | iOS & Android
 - [Mental Math](https://mental-math.codeberg.page/)
 - [Play John Conway’s Game of Life](https://playgameoflife.com/)
 - [Ralex91/Rahoot](https://razzia.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Ralex91/Rahoot) — Rahoot is a self-hosted and open-source Kahoot! clone platform, designed for smaller events.
