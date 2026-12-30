@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 822
+**Total Bookmarks:** 824
 
 
 ## Games
@@ -516,6 +516,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Random-eyes · a digital eye configurator](https://random-eyes.vercel.app/)
 - [Real-Time Wave Tracing](https://quazikb.github.io/WaveEq/index.html)
 - [Reentry](https://reentrygame.com/) — A Space Flight Simulator
+- [Ride a bike through New York](https://bikenyc.netlify.app/)
 - [RimWorld](https://rimworldgame.com/)
 - [Satisfactory Game](https://www.satisfactorygame.com/)
 - [Schedule I](https://www.scheduleonegame.com/)
@@ -897,6 +898,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Simulation Games O](https://simulationgameso.com/)
 - [SisiGames](https://www.sisigames.com/)
 - [Snokido](https://www.snokido.com/)
+- [VibeGamer](https://vibegamer.io/) — Vibe Coded Games: Play AI-Made Browser Games
 - [VICE '86](https://heat.pplx.app/)
 - [Videojuegos.com](https://www.videojuegos.com/)
 - [What's a Mook? Games](https://whatsamook.games/) — Free Online Party Games

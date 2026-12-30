@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1549
+**Total Bookmarks:** 1539
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -488,38 +488,30 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [YoungFellow-le/photoshop-22-linux · GitHub](https://github.com/YoungFellow-le/photoshop-22-linux)
 
 #### Xbox Translation Layer
-- [3cvil/M1LK](https://github.com/3cvil/M1LK) — M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance.
-- [Androtim/MiniXS](https://github.com/Androtim/MiniXS) — MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows
-- [brcly/TuxBox](https://github.com/brcly/TuxBox) — TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows.
-- [californiaAlmonds/OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) — Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry
-- [Darner](https://git.gtahub.st/TrustNo1/Darner)
 - [DexNom/VIctory](https://github.com/DexNom/VIctory) — DexNom RayTime is a source-only Windows compatibility layer for Xbox Series games. It translates graphics and ray tracing to Direct3D 12 and is tested on AMD Radeon with FSR 4.1.2.
-- [edsuuu/VI-BR-PORT](https://github.com/edsuuu/VI-BR-PORT) — Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.
-- [eikkapine/jaxe](https://github.com/eikkapine/jaxe) — jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.
-- [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
-- [GitHub](https://github.com/readmet3xt-lab/foxhound) — readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub
+- [DKSus17/Suspect](https://github.com/DKSus17/Suspect) — Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu
 - [gookie-dev/g6shim](https://github.com/gookie-dev/g6shim) — Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation.
-- [Kelvaroq](https://kelvaroq.eu/) — open-source Xbox Series compatibility runtime for Windows
-- [LarpCity](https://larpcity.xyz/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/larpcity/larpcity-neo), [🔗](https://git.larpcity.xyz/larpcity/larp)
-- [LooperSalty/AnyXboxX](https://github.com/LooperSalty/AnyXboxX) — AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)
+- [larp-more-better/larp-more-better](https://github.com/larp-more-better/larp-more-better)
+- [LarpCity](https://larpcity.xyz/) / [🔗](https://git.larpcity.xyz/larpcity/larp)
+- [lewisdoesstuff/qfv](https://github.com/lewisdoesstuff/qfv) — QFV: A Vulkan-native Xbox Series Translation Layer for Windows Hosts (Nvidia)
 - [mewiof/Holy-Interoperability](https://github.com/mewiof/Holy-Interoperability) — Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation.
 - [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) — Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)
 - [pablogonz12/Scarlight](https://github.com/pablogonz12/Scarlight) — Xbox Series compatibility layer for Linux, built and tuned for Mesa (through Proton)
-- [PastiiJay/klbf-lab](https://github.com/PastiiJay/klbf-lab) — Xbox Series X|S (Scarlett) GDK compatibility layer for Windows: runs the Xbox Series build of the game natively on PC from your own files. AMD Radeon fixes, water physics, optional AMD FSR frame generation. No game files.
-- [pragyaangaur/VIctory-macOS](https://github.com/pragyaangaur/VIctory-macOS) — Attempting to run GTA VI on macOS.
-- [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) — Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.
-- [realblastex/flamingo](https://github.com/realblastex/flamingo) — VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA
 - [rpatty-dev/PercyScarlett](https://rpatty-dev.github.io/PercyScarlett/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
 - [sammwyy/xvalkyrie](https://github.com/sammwyy/xvalkyrie) — Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows
+- [sanzaru-js/Bedrock · GitHub](https://github.com/sanzaru-js/Bedrock)
 - [sh4rron/vcrr](https://github.com/sh4rron/vcrr) — VCRR (Velocity Core Render Runtime): an Xbox Series title running natively on Windows, from your own copy. Built for speed.
-- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza
-- [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) — Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.
-- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) / [🔗](https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA) — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
-- [uiliannn/VItoriaBr](https://github.com/uiliannn/VItoriaBr) — VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)
+- [TrustNo1/Darner](https://git.gtahub.st/TrustNo1/Darner) — GTAHUB
+- [tshadofr/Leila](https://github.com/tshadofr/Leila) — GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.
 - [VictoryX-dev/Revive](https://github.com/VictoryX-dev/Revive) — An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.
-- [WinDurango/WinDurango](https://windurango.github.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/WinDurango/WinDurango)
-- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) — Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
+- [vodka-continued](https://codefloe.com/ClemEsBot1/vodka-continued) — CodeFLoe
+- [WinDurango/WinDurango](https://github.com/WinDurango/WinDurango) — The world's first Xbox One compatibility layer for Windows.
 - [zortos293/XSEmu](https://github.com/zortos293/XSEmu/) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
+
+##### GTA-VI Recompilation
+- [actiVIty](https://activity.wtf/builds) — Builds
+- [GTA 6 PC recompilation hub](https://gtahub.st/) — mirrors & tracker · GTA HUB
+- [Portwatch VI](https://portwatch-vi.xyz/) — Does GTA VI run on PC yet?
 
 ### OS-Emulator
 - [Box86](https://box86.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ptitSeb/box64) — Linux Userspace x86 Emulator with a Twist

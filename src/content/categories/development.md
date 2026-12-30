@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2843
+**Total Bookmarks:** 2845
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -2778,6 +2778,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [PSPad](https://www.pspad.com/en/) — free unicode developer editor
 - [RunJS](https://runjs.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/lukehaas/RunJS)
 - [UltraEdit Text Editor + Coding Software](https://www.ultraedit.com/)
+- [Winc](https://winc.si/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DEEIX-AI/Winc) — A Fast, Native Code Editor Built in Rust
 
 #### IDE (Integrated Development Environment)
 - ⭐ **[Cursor](https://www.cursor.com/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/cursor/cursor) — The AI Code Editor
@@ -2838,6 +2839,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Visual Studio](https://visualstudio.microsoft.com/) — IDE for software developers
 - [Void](https://voideditor.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/voideditor/void)
 - [WebStorm](https://www.jetbrains.com/webstorm/) — JetBrains
+- [Wu](https://wu.dstrml.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/dstrml/wu) — the fast, native code editor and agent workspace
 - [Xcode](https://developer.apple.com/xcode/) — Apple
 - [Zasper](https://zasper.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zasper-io/zasper) — A Supercharged IDE for Data Science
 

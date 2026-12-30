@@ -5,7 +5,7 @@ description: Maps, weather, travel agencies, and flights
 
 # Travel & Location
 
-**Total Bookmarks:** 824
+**Total Bookmarks:** 825
 
 - [itinio](https://www.itinio.app/) — What to Do in Madrid & Barcelona | Best Local Routes & Food
 - [TREK](https://demo-nomad.pakulat.org/dashboard) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mauriceboe/TREK)
@@ -70,6 +70,7 @@ description: Maps, weather, travel agencies, and flights
 
 ### GPX Viewer
 - ⭐ **[GPX viewer and recorder](https://apps.microsoft.com/detail/9nblggh4w2z7?hl=en-us&gl=US)** — Free download and install on Windows | Microsoft Store
+- [Biking Network GPX editor](https://biking.network/gpx/)
 - [fit file repair tool](https://www.fitfilerepairtool.info/) — Home
 - [GPS Visualizer](https://www.gpsvisualizer.com/)
 - [GPX File Viewer & Sharer](https://www.viewgpx.com/) — The Best Free Online GPX File Viewer and Sharer

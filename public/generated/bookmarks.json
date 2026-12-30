@@ -173802,6 +173802,30 @@
     "createdAt": "2022-08-23T16:57:44.856Z"
   },
   {
+    "id": "1984796429",
+    "title": "Winc: A Fast, Native Code Editor Built in Rust",
+    "url": "https://winc.si/",
+    "description": "A native code editor built in Rust. Launches in 0.1 s, holds 100,000 lines in 52 MB, with diffs, Git, and a terminal built in. For macOS, Linux, and Windows.",
+    "domain": "winc.si",
+    "cover": "https://winc.si/og-en.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "Code Editor"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/DEEIX-AI/Winc"
+    ],
+    "createdAt": "2026-12-30T13:59:42.861Z"
+  },
+  {
     "id": "1142474817",
     "title": "Windi CSS",
     "url": "https://windicss.org/",
@@ -174493,6 +174517,30 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-06-15T17:17:49.587Z"
+  },
+  {
+    "id": "1984796570",
+    "title": "Wu: the fast, native code editor and agent workspace",
+    "url": "https://wu.dstrml.org/",
+    "description": "Wu is the fast, native code editor, written in Rust. Batteries included, with coding agents built in. No account, no telemetry.",
+    "domain": "wu.dstrml.org",
+    "cover": "https://wu.dstrml.org/wu-preview.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Text Editing",
+      "Code Editor & IDE",
+      "IDE (Integrated Development Environment)"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/dstrml/wu"
+    ],
+    "createdAt": "2026-12-30T14:00:07.291Z"
   },
   {
     "id": "287101180",
@@ -229943,6 +229991,25 @@
     "createdAt": "2020-03-21T18:11:39.000Z"
   },
   {
+    "id": "1984073768",
+    "title": "Ride a bike through New York",
+    "url": "https://bikenyc.netlify.app/",
+    "description": "Fly over Manhattan, land on a bike and ride anywhere, right in your browser.",
+    "domain": "bikenyc.netlify.app",
+    "cover": "https://bikenyc.netlify.app/files/ui__share-6bcde4f5d9.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Simulation"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T23:54:53.378Z"
+  },
+  {
     "id": "388731661",
     "title": "RimWorld",
     "url": "https://rimworldgame.com/",
@@ -233068,6 +233135,24 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-23T13:00:42.517Z"
+  },
+  {
+    "id": "1984067717",
+    "title": "VibeGamer – Vibe Coded Games: Play AI-Made Browser Games",
+    "url": "https://vibegamer.io/",
+    "description": "Discover and play free browser games built with AI coding tools like Claude, Cursor and Codex. New vibe-coded games every week.",
+    "domain": "vibegamer.io",
+    "cover": "https://vibegamer.io/en/opengraph-image?8c7dce7f3285673a",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Minigames"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-29T23:48:26.299Z"
   },
   {
     "id": "1933207596",
@@ -387291,6 +387376,25 @@
     "createdAt": "2022-08-01T20:03:43.970Z"
   },
   {
+    "id": "1984850188",
+    "title": "CodeFloe | Git hosting in Europe - for everyone",
+    "url": "https://codefloe.com/",
+    "description": "A public Git service running Arbinel, our Forgejo fork, with a generous free tier, no feature behind a paywall, and infrastructure you can read.",
+    "domain": "codefloe.com",
+    "cover": "https://codefloe.com/og-image.jpg",
+    "favorite": false,
+    "category": "online-services",
+    "subcategory": [
+      "Online Platform",
+      "Text Platform",
+      "Coding Platform",
+      "Source-Code Hosting"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T15:02:24.310Z"
+  },
+  {
     "id": "651008881",
     "title": "Codegen.eu",
     "url": "https://codegen.eu/",
@@ -540894,28 +540998,6 @@
     "createdAt": "2023-11-03T13:48:06.973Z"
   },
   {
-    "id": "1946080074",
-    "title": "3cvil/M1LK: M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance.",
-    "url": "https://github.com/3cvil/M1LK",
-    "description": "M1LK: Xbox Series compatibility runtime for Windows, aiming to make it playable on low-end NVIDIA PCs (8 GB VRAM, limited RAM): 30-60 fps and settings that really change performance",
-    "domain": "github.com",
-    "cover": "https://repository-images.githubusercontent.com/1473506628/ee559a3b-a5e0-407c-85f7-b914b4d24515",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "Web: Discontinued"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.675Z"
-  },
-  {
     "id": "760914653",
     "title": "3CX - Business Communication Solutions & Software",
     "url": "https://www.3cx.com/",
@@ -541180,6 +541262,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-03-04T19:49:45.962Z"
+  },
+  {
+    "id": "1967274780",
+    "title": "actiVIty - Builds",
+    "url": "https://activity.wtf/builds",
+    "description": "Every community GTA VI PC build, ranked by a published score, with benchmarks and repo activity.",
+    "domain": "activity.wtf",
+    "cover": "https://activity.wtf/og/og-builds.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer",
+      "GTA-VI Recompilation"
+    ],
+    "tags": [
+      "Content: List"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-15T03:07:21.160Z"
   },
   {
     "id": "568906410",
@@ -542271,28 +542374,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-05-27T19:32:09.717Z"
-  },
-  {
-    "id": "1964881217",
-    "title": "Androtim/MiniXS: MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows",
-    "url": "https://github.com/Androtim/MiniXS",
-    "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later)",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/38e205ed9182574654d96b461e584fb77af40dd13252b77d7861aa8e69b24024/Androtim/MiniXS",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "Web: Discontinued"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-12T19:07:12.223Z"
   },
   {
     "id": "691076664",
@@ -544555,27 +544636,6 @@
     "createdAt": "2022-05-27T22:29:28.899Z"
   },
   {
-    "id": "1946080092",
-    "title": "brcly/TuxBox: TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows.",
-    "url": "https://github.com/brcly/TuxBox",
-    "description": "TuxBox is a new, native-first compatibility layer for running unpacked, decrypted Xbox Series X|S games on x86-64 Linux and Windows",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/9e451255175751e966253add7b93fb194a557f7740f675024c1dfcb815de4930/brcly/TuxBox",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.676Z"
-  },
-  {
     "id": "565437708",
     "title": "BrinkerVII / Grapejuice · GitLab",
     "url": "https://gitlab.com/brinkervii/grapejuice",
@@ -544931,27 +544991,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-03T17:32:11.346Z"
-  },
-  {
-    "id": "1946080091",
-    "title": "californiaAlmonds/OpenScarlett: Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
-    "url": "https://github.com/californiaAlmonds/OpenScarlett",
-    "description": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/bdd515365032fac5da2fdec6db35641fc0a2064c0cb24d469726b8c8cac94897/californiaAlmonds/OpenScarlett",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.676Z"
   },
   {
     "id": "1435117209",
@@ -546801,27 +546840,6 @@
     "createdAt": "2022-03-16T16:17:45.272Z"
   },
   {
-    "id": "1956230507",
-    "title": "Darner",
-    "url": "https://git.gtahub.st/TrustNo1/Darner",
-    "description": "Darner is an emulator for Xbox Series X|S games on Windows PCs.",
-    "domain": "git.gtahub.st",
-    "cover": "https://git.gtahub.st/TrustNo1/Darner/-/summary-card",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitLab",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-05T05:01:36.413Z"
-  },
-  {
     "id": "287100664",
     "title": "DarQ · GitHub",
     "url": "https://github.com/KieronQuinn/DarQ",
@@ -547433,6 +547451,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2023-03-20T06:24:30.497Z"
+  },
+  {
+    "id": "1984843609",
+    "title": "DKSus17/Suspect: Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
+    "url": "https://github.com/DKSus17/Suspect",
+    "description": "Free, open source launcher for Windows x64 with two engines that run your own copy of the game: Suspect Classic for NVIDIA cards and the new Suspect Native. Version 3.0.0. Community: https://fluxer.gg/yH120KAu",
+    "domain": "github.com",
+    "cover": "https://github.com/DKSus17/Suspect/raw/main/docs/media/banner.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T14:53:46.762Z"
   },
   {
     "id": "402706724",
@@ -548268,49 +548307,6 @@
       "https://git.eden-emu.dev/Takoroka/eden-nx2"
     ],
     "createdAt": "2026-11-02T00:43:27.448Z"
-  },
-  {
-    "id": "1946080056",
-    "title": "edsuuu/VI-BR-PORT: Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.",
-    "url": "https://github.com/edsuuu/VI-BR-PORT",
-    "description": "Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/504df468357eb21989e59f18ddbd33ea95601c08c386ca9dc2af8e7f77886741/edsuuu/VI-BR-PORT",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.674Z"
-  },
-  {
-    "id": "1954954882",
-    "title": "eikkapine/jaxe: jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-    "url": "https://github.com/eikkapine/jaxe",
-    "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0. - eikkapine/jaxe",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/4fb344e0f28f3c2b8e6888fc04ae8c0273f65836f30e3c7bbac794423ccffd2b/eikkapine/jaxe",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "Web: Discontinued"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-04T04:04:15.849Z"
   },
   {
     "id": "1045093808",
@@ -549618,27 +549614,6 @@
     "createdAt": "2021-05-15T20:46:34.000Z"
   },
   {
-    "id": "1946080107",
-    "title": "fxceless/victory-fork: Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-    "url": "https://github.com/fxceless/victory-fork",
-    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/cc1c979d603a0cf8eec256a4d775f2dbe293edf224fe5556f37671509fe35e84/fxceless/victory-fork",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.677Z"
-  },
-  {
     "id": "456690916",
     "title": "G Suite.Tools",
     "url": "https://gsuite.tools/",
@@ -550096,27 +550071,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-06-06T12:50:07.538Z"
-  },
-  {
-    "id": "1952197753",
-    "title": "GitHub - readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. · GitHub",
-    "url": "https://github.com/readmet3xt-lab/foxhound",
-    "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/780bbb148ea3149cb74181f9a2b96da24657a76f4751d8c7a1c3b12780dfbdfb/readmet3xt-lab/foxhound",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-01T23:30:40.381Z"
   },
   {
     "id": "704256842",
@@ -550856,6 +550810,27 @@
       "https://github.com/gerardog/gsudo"
     ],
     "createdAt": "2024-04-17T21:50:21.547Z"
+  },
+  {
+    "id": "1946070356",
+    "title": "GTA 6 PC recompilation hub: mirrors & tracker · GTA HUB",
+    "url": "https://gtahub.st/",
+    "description": "Every public GTA 6 (GTA VI) PC recompilation, emulation and port effort, mirrored and kept in sync. Fork the code, build on it and see how close each one is.",
+    "domain": "gtahub.st",
+    "cover": "https://gtahub.st/og-image.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer",
+      "GTA-VI Recompilation"
+    ],
+    "tags": [
+      "Content: List"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T00:58:12.292Z"
   },
   {
     "id": "405825586",
@@ -553492,24 +553467,6 @@
     "createdAt": "2024-07-15T19:37:14.919Z"
   },
   {
-    "id": "1967275151",
-    "title": "Kelvaroq: open-source Xbox Series compatibility runtime for Windows",
-    "url": "https://kelvaroq.eu/",
-    "description": "Kelvaroq is an experimental, open-source compatibility runtime for running Xbox Series games you legally own on Windows PCs. Written in Rust on Direct3D 12.",
-    "domain": "kelvaroq.eu",
-    "cover": "https://kelvaroq.eu/og/kelvaroq-en.png",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-15T03:09:01.797Z"
-  },
-  {
     "id": "720544481",
     "title": "Kener - Open-Source and Modern-looking Node.js Status Page",
     "url": "https://kener.ing/",
@@ -554373,6 +554330,27 @@
     "createdAt": "2026-10-30T22:09:58.955Z"
   },
   {
+    "id": "1984852496",
+    "title": "larp-more-better/larp-more-better",
+    "url": "https://github.com/larp-more-better/larp-more-better",
+    "description": "Contribute to larp-more-better/larp-more-better development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/36c61280a5bf9309ee8cf2356ea2ba9140e71f491fb88c07d02628c1f173c516/larp-more-better/larp-more-better",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T15:03:14.778Z"
+  },
+  {
     "id": "1964884279",
     "title": "LarpCity",
     "url": "https://larpcity.xyz/",
@@ -554391,7 +554369,6 @@
       "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
-      "https://github.com/larpcity/larpcity-neo",
       "https://git.larpcity.xyz/larpcity/larp"
     ],
     "createdAt": "2026-12-12T19:16:05.802Z"
@@ -554490,6 +554467,27 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2023-02-20T20:43:52.653Z"
+  },
+  {
+    "id": "1984859020",
+    "title": "lewisdoesstuff/qfv: QFV: A Vulkan-native Xbox Series Translation Layer for Windows Hosts (Nvidia)",
+    "url": "https://github.com/lewisdoesstuff/qfv",
+    "description": "QFV: A Vulkan-native Xbox Series Translation Layer for Windows Hosts (Nvidia)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/f538d8ba9bb9acff901e967fa912f01a95cdab2842f5bafe5f2ec98facc45149/lewisdoesstuff/qfv",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T15:04:06.942Z"
   },
   {
     "id": "287100655",
@@ -555195,27 +555193,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-05-29T18:47:21.000Z"
-  },
-  {
-    "id": "1946080111",
-    "title": "LooperSalty/AnyXboxX: AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)",
-    "url": "https://github.com/LooperSalty/AnyXboxX",
-    "description": "AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/4ff10440592b824f855048954e3285da27faa34c3503b074451abb2513ed2f2f/LooperSalty/AnyXboxX",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.678Z"
   },
   {
     "id": "287101550",
@@ -559726,27 +559703,6 @@
     "createdAt": "2025-11-13T14:16:40.133Z"
   },
   {
-    "id": "1946080048",
-    "title": "PastiiJay/klbf-lab: Xbox Series X|S (Scarlett) GDK compatibility layer for Windows: runs the Xbox Series build of the game natively on PC from your own files. AMD Radeon fixes, water physics, optional AMD FSR frame generation. No game files.",
-    "url": "https://github.com/PastiiJay/klbf-lab",
-    "description": "Xbox Series X|S (Scarlett) GDK compatibility layer for Windows: runs the Xbox Series build of the game natively on PC from your own files. AMD Radeon fixes, water physics, optional AMD FSR frame generation. No game files",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/1d01f7861fe0d4b4fcd2d8eeba342f7b17d9e687b209eca9247505b11618f53e/PastiiJay/klbf-lab",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.673Z"
-  },
-  {
     "id": "907899686",
     "title": "Patch My PC - Home Updater",
     "url": "https://patchmypc.com/home-updater",
@@ -560611,6 +560567,28 @@
     "createdAt": "2022-03-16T16:38:36.253Z"
   },
   {
+    "id": "1946070476",
+    "title": "Portwatch VI - Does GTA VI run on PC yet?",
+    "url": "https://portwatch-vi.xyz/",
+    "description": "Every serious recompilation and emulation effort, scored on one ladder. Updated every 3 hours.",
+    "domain": "portwatch-vi.xyz",
+    "cover": "https://portwatch-vi.xyz/assets/img/social-miami.jpg",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer",
+      "GTA-VI Recompilation"
+    ],
+    "tags": [
+      "Content: List",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-11-28T00:58:37.569Z"
+  },
+  {
     "id": "287112904",
     "title": "Postman",
     "url": "https://www.postman.com/",
@@ -560650,27 +560628,6 @@
       "https://github.com/hrydgard/ppsspp"
     ],
     "createdAt": "2021-01-04T17:15:36.000Z"
-  },
-  {
-    "id": "1946080102",
-    "title": "pragyaangaur/VIctory-macOS: Attempting to run GTA VI on macOS.",
-    "url": "https://github.com/pragyaangaur/VIctory-macOS",
-    "description": "Running VIctory, the GTA VI compatibility layer, on Apple Silicon Macs with Wine and Metal",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/0eae1b68c93e0d993d224bf3fefdefba18a5205967098279146d99290d9ab555/pragyaangaur/VIctory-macOS",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.677Z"
   },
   {
     "id": "475539996",
@@ -561644,27 +561601,6 @@
     "createdAt": "2026-03-27T08:20:03.632Z"
   },
   {
-    "id": "1946080089",
-    "title": "R0Y00/Xbox2Windows: Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
-    "url": "https://github.com/R0Y00/Xbox2Windows",
-    "description": "Static recompilation research for Xbox Series X|S (Scarlett) on x64 Windows, including shader translation, BC7 textures, script-state replay and D3D12/PE checks",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/03667fb78d5d56113a6e26bdaeec7d5d9b144ed48b9e8dc7e7e3cf5df133046f/R0Y00/Xbox2Windows",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.676Z"
-  },
-  {
     "id": "1705947157",
     "title": "raboof/nethogs: Linux 'net top' tool",
     "url": "https://github.com/raboof/nethogs",
@@ -561867,27 +561803,6 @@
       "https://github.com/mvanrijnen/RDCManagerX"
     ],
     "createdAt": "2026-11-30T20:37:23.327Z"
-  },
-  {
-    "id": "1946080070",
-    "title": "realblastex/flamingo: VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA",
-    "url": "https://github.com/realblastex/flamingo",
-    "description": "VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12. Tuned for NVIDIA",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/7f24cc9c156a9e2b1b5e004f1ecb54c90de7fc1d2695f8d06b1d7c1be6e020ff/realblastex/flamingo",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.675Z"
   },
   {
     "id": "1444061121",
@@ -563349,6 +563264,27 @@
     "createdAt": "2024-07-15T19:20:14.519Z"
   },
   {
+    "id": "1984846565",
+    "title": "sanzaru-js/Bedrock · GitHub",
+    "url": "https://github.com/sanzaru-js/Bedrock",
+    "description": "Contribute to sanzaru-js/Bedrock development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/bc0abc5c0ac83883967f5dd64af8da8b09df68607b0d0657d48adeb323be833e/sanzaru-js/Bedrock",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T14:59:03.492Z"
+  },
+  {
     "id": "736095825",
     "title": "SasNet Projects - Windows Lite",
     "url": "https://sasnet.ovh/",
@@ -564344,27 +564280,6 @@
     "createdAt": "2023-07-11T13:10:17.513Z"
   },
   {
-    "id": "1962591331",
-    "title": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
-    "url": "https://github.com/skuza-oss/vodka",
-    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/a3cc2096b69cdb8d65df4bac25a622333e57039077c28ba9f2b0a8bff9922ae8/skuza-oss/vodka",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-12-11T02:04:29.065Z"
-  },
-  {
     "id": "1979384866",
     "title": "Skydive - Real-time network analyzer",
     "url": "https://skydive.network/",
@@ -565267,27 +565182,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-04-14T07:57:47.558Z"
-  },
-  {
-    "id": "1946080112",
-    "title": "stellarr-studio/kelvaroq: Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
-    "url": "https://github.com/stellarr-studio/kelvaroq",
-    "description": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/328c24d360b69017ed59098f8c8e8c44726cc720e36d7647dddc1437d4503984/stellarr-studio/kelvaroq",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.678Z"
   },
   {
     "id": "373153874",
@@ -567059,12 +566953,33 @@
     "createdAt": "2025-07-08T19:39:42.434Z"
   },
   {
-    "id": "1946080068",
-    "title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included",
+    "id": "1956230507",
+    "title": "TrustNo1/Darner - GTAHUB",
+    "url": "https://git.gtahub.st/TrustNo1/Darner",
+    "description": "Darner is an emulator for Xbox Series X|S games on Windows PCs.",
+    "domain": "git.gtahub.st",
+    "cover": "https://git.gtahub.st/TrustNo1/Darner/-/summary-card",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Source Code: GitLab",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-05T05:01:36.413Z"
+  },
+  {
+    "id": "1954975043",
+    "title": "tshadofr/Leila: GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+    "url": "https://github.com/tshadofr/Leila",
+    "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher. - tshadofr/Leila",
     "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/a2bbf532fbc63d359990dbc5d68e2179219315596705a83a568332d5c66a44a9/trustno1-coder/VIctory-NVIDIA",
+    "cover": "https://opengraph.githubassets.com/bad18afa2978e5c823072a14d146b6f0c50fd511f6c995da9a8140025ab2cf0e/tshadofr/Leila",
     "favorite": false,
     "category": "system-administration",
     "subcategory": [
@@ -567076,10 +566991,8 @@
       "Source Code: GitHub",
       "Type: Open-Source"
     ],
-    "sourceCodeUrls": [
-      "https://v17.next.forgejo.org/TrustNo1/VIctory-NVIDIA"
-    ],
-    "createdAt": "2026-11-28T01:30:08.675Z"
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-04T04:23:49.504Z"
   },
   {
     "id": "1419033410",
@@ -567441,28 +567354,6 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-04-06T16:05:19.000Z"
-  },
-  {
-    "id": "1946080063",
-    "title": "uiliannn/VItoriaBr: VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)",
-    "url": "https://github.com/uiliannn/VItoriaBr",
-    "description": "VItoriaBr - Native Windows Xbox Series X|S runtime & D3D12/DXIL shader translator (PT-BR / EN)",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/e34c52cf233fe8f2b1febecf20b74e3ba5543ff6d3b5a4422e67eec8b65b558e/uiliannn/VItoriaBr",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source",
-      "Web: Discontinued"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.674Z"
   },
   {
     "id": "287100732",
@@ -568866,6 +568757,26 @@
     "createdAt": "2023-10-17T18:13:16.273Z"
   },
   {
+    "id": "1984850546",
+    "title": "vodka-continued - CodeFLoe",
+    "url": "https://codefloe.com/ClemEsBot1/vodka-continued",
+    "description": "Vodka Continued: a maintained version of VODKA by skuza, with lower memory use and a new launcher.",
+    "domain": "codefloe.com",
+    "cover": "https://codefloe.com/ClemEsBot1/vodka-continued/-/summary-card",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T15:02:37.634Z"
+  },
+  {
     "id": "287100364",
     "title": "VoiceMeeter - VB-Audio",
     "url": "https://vb-audio.com/Voicemeeter/index.htm",
@@ -569756,12 +569667,12 @@
     "createdAt": "2022-03-08T19:21:46.609Z"
   },
   {
-    "id": "1937261308",
-    "title": "WinDurango/WinDurango",
-    "url": "https://windurango.github.io/",
+    "id": "1984885450",
+    "title": "WinDurango/WinDurango: The world's first Xbox One compatibility layer for Windows.",
+    "url": "https://github.com/WinDurango/WinDurango",
     "description": "The world's first Xbox One compatibility layer for Windows",
-    "domain": "windurango.github.io",
-    "cover": "https://opengraph.githubassets.com/80e57ace783750deb66faaee365a029c69be288fbc2420206a1b2f6faac4b32d/WinDurango/WinDurango",
+    "domain": "github.com",
+    "cover": "https://github.com/WinDurango/WinDurango/raw/main/assets/screenshots/minecraft.png",
     "favorite": false,
     "category": "system-administration",
     "subcategory": [
@@ -569771,13 +569682,10 @@
     ],
     "tags": [
       "Type: Open-Source",
-      "Page: GitHub",
       "Source Code: GitHub"
     ],
-    "sourceCodeUrls": [
-      "https://github.com/WinDurango/WinDurango"
-    ],
-    "createdAt": "2026-11-20T15:27:58.720Z"
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T15:05:55.855Z"
   },
   {
     "id": "717176117",
@@ -570370,27 +570278,6 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-10-06T21:01:46.198Z"
-  },
-  {
-    "id": "1946080101",
-    "title": "xcl-dev/xcl: Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-    "url": "https://github.com/xcl-dev/xcl",
-    "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/60531f4ff845454a1445466ed575d3c3ae41c8f9b52f1e63b830f55a6fc1409a/xcl-dev/xcl",
-    "favorite": false,
-    "category": "system-administration",
-    "subcategory": [
-      "Emulation & Virtualization",
-      "OS Translation Layer",
-      "Xbox Translation Layer"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2026-11-28T01:30:08.677Z"
   },
   {
     "id": "424100531",
@@ -572703,6 +572590,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2021-03-10T12:03:16.000Z"
+  },
+  {
+    "id": "1985022130",
+    "title": "Biking Network GPX editor",
+    "url": "https://biking.network/gpx/",
+    "description": "Free online GPX editor and bike route planner. Maps of bike paths, surface and where cyclists ride. Trim, merge, split, reverse. GPX, TCX, FIT. No account.",
+    "domain": "biking.network",
+    "cover": "https://biking.network/og/page/gpx/e42ibdho5j.jpg",
+    "favorite": false,
+    "category": "travel-and-location",
+    "subcategory": [
+      "GPS",
+      "GPX Viewer"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-30T18:06:59.543Z"
   },
   {
     "id": "1887605812",

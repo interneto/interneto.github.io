@@ -5,7 +5,7 @@ description: Search engines, web directories, software directories, corporations
 
 # Online Services
 
-**Total Bookmarks:** 5776
+**Total Bookmarks:** 5777
 
 
 ## Biography
@@ -4444,6 +4444,7 @@ description: Search engines, web directories, software directories, corporations
 - [Codeanywhere](https://codeanywhere.com/) — Online code editor
 - [Codebase HQ](https://www.codebasehq.com/)
 - [Codeberg.org](https://codeberg.org/)
+- [CodeFloe](https://codefloe.com/) — Git hosting in Europe - for everyone
 - [CodeMonkey](https://codemonkey.link/)
 - [Coder](https://coder.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/coder/coder) — Your Self-Hosted Remote Development Platform
 - [DarcsHub](https://hub.darcs.net/)
