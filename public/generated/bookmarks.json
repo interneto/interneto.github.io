@@ -7078,17 +7078,17 @@
     "description": "The fastest path from prompt to production with Gemini",
     "domain": "aistudio.google.com",
     "cover": "https://ai.google.dev/static/site-assets/images/share-ais-03.png",
-    "favorite": false,
+    "favorite": true,
     "category": "ai-tools-and-services",
     "subcategory": [
-      "Language Models & Hubs",
-      "AI Chat Platforms"
+      "Generative Media",
+      "AI Creative Suite"
     ],
     "tags": [
       "Company: Alphabet (Google)",
       "OS Compatibility: web app",
       "Software: AI",
-      "Software: LLM"
+      "❤️"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-02-28T00:40:04.476Z"
@@ -258321,7 +258321,8 @@
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
-      "Audio Player"
+      "Audio Player",
+      "Music Player"
     ],
     "tags": [
       "Type: Open-Source"
@@ -259474,26 +259475,6 @@
     "createdAt": "2021-06-16T01:41:35.000Z"
   },
   {
-    "id": "537289238",
-    "title": "digimezzo/dopamine · GitHub",
-    "url": "https://github.com/digimezzo/dopamine",
-    "description": "The audio player that keeps it simple. Contribute to digimezzo/dopamine development by creating an account on GitHub.",
-    "domain": "github.com",
-    "cover": "https://opengraph.githubassets.com/874316830ea9c37d2338685d900c33241c4975d4dde6473781adf0fa4c71f734/digimezzo/dopamine",
-    "favorite": false,
-    "category": "multimedia",
-    "subcategory": [
-      "Audio & Music",
-      "Audio Player"
-    ],
-    "tags": [
-      "Source Code: GitHub",
-      "Type: Open-Source"
-    ],
-    "sourceCodeUrls": [],
-    "createdAt": "2023-03-17T14:30:38.183Z"
-  },
-  {
     "id": "1805690096",
     "title": "diktafon · GitHub",
     "url": "https://github.com/jaromiru/diktafon",
@@ -259802,6 +259783,29 @@
       "https://github.com/shaongitbd/doory"
     ],
     "createdAt": "2026-10-13T19:18:39.718Z"
+  },
+  {
+    "id": "537289238",
+    "title": "Dopamine - The audio player that keeps it simple",
+    "url": "https://github.com/digimezzo/dopamine",
+    "description": "The audio player that keeps it simple. Contribute to digimezzo/dopamine development by creating an account on GitHub.",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/874316830ea9c37d2338685d900c33241c4975d4dde6473781adf0fa4c71f734/digimezzo/dopamine",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Player",
+      "Music Player"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/digimezzo/dopamine"
+    ],
+    "createdAt": "2023-03-17T14:30:38.183Z"
   },
   {
     "id": "411670786",
@@ -284176,7 +284180,8 @@
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
-      "Audio Player"
+      "Audio Player",
+      "Music Player"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -289714,7 +289719,8 @@
       "Music Player"
     ],
     "tags": [
-      "Type: Open-Source"
+      "Type: Open-Source",
+      "Source Code: GitHub"
     ],
     "sourceCodeUrls": [
       "https://github.com/strawberrymusicplayer/strawberry"
@@ -290004,7 +290010,8 @@
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
-      "Audio Player"
+      "Audio Player",
+      "Music Player"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -290858,7 +290865,8 @@
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
-      "Audio Player"
+      "Audio Player",
+      "Music Player"
     ],
     "tags": [
       "Source Code: GitHub",
@@ -294741,7 +294749,8 @@
     "category": "multimedia",
     "subcategory": [
       "Audio & Music",
-      "Audio Player"
+      "Audio Player",
+      "Music Player"
     ],
     "tags": [
       "Source Code: GitHub",

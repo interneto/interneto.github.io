@@ -362,6 +362,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 ### AI Creative Suite
 - ⭐ **[Civitai](https://civitai.com/)** — Stable Diffusion models, embeddings, hypernetworks and more
 - ⭐ **[Comfy](https://www.comfy.org/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/Comfy-Org) — Professional Control of Visual AI
+- ⭐ **[Google AI Studio](https://aistudio.google.com/)**
 - ⭐ **[Ideogram](https://ideogram.ai/t/explore)** — Helping people become more creative
 - ⭐ **[Leonardo.ai](https://leonardo.ai/)** — AI art generator
 - ⭐ **[Magnific](https://www.magnific.com/app/tools/image)** — Create and edit images using AI (Freepik)
@@ -686,7 +687,6 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [Forefront](https://www.forefront.ai/) — Powerful Language Models A Click Away
 - [G0DM0DƎ](https://godmod3.ai/)
 - [Gen.new](https://gen.new/) — AI Image Generator, AI Video Generator & AI Chat
-- [Google AI Studio](https://aistudio.google.com/)
 - [Grok](https://grok.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/xai-org/grok-build)
 - [Haloon](https://haloon.ai/) — All your AI in one place
 - [huggingchat/chat-ui at main](https://huggingface.co/spaces/huggingchat/chat-ui/tree/main)

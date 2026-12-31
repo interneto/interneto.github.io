@@ -428,12 +428,6 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Stazed/rakarrack-plus](https://github.com/stazed/rakarrack-plus) — Rakarrack plus LV2s
 
 ### Audio Player
-- [Cozy](https://cozy.sh/)
-- [digimezzo/dopamine · GitHub](https://github.com/digimezzo/dopamine)
-- [ravachol/kew](https://kewplayer.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ravachol/kew) — A terminal music player.
-- [Sublime music](https://sublimemusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sublime-music/sublime-music)
-- [talwat/lowfi](https://github.com/talwat/lowfi) — An extremely simple lofi player.
-- [vixalien/decibels · GitHub](https://github.com/vixalien/decibels)
 
 #### Audio Visualization
 - [Astrofox](https://astrofox.io/)
@@ -515,11 +509,13 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Clementine Player](https://www.clementine-player.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/clementine-player/Clementine)
 - [CMUS player](https://cmus.github.io/)
 - [Colibri](https://colibri-lossless.com/) — Mac Lossless Audio Player
+- [Cozy](https://cozy.sh/)
 - [Crates](https://crates.app/) — one app, all your music
 - [Current](https://current.us/)
 - [DAB Music Player](https://dabplayer.vercel.app/) — High-Resolution Audio
 - [DD3Boh/OuterTune](https://github.com/DD3Boh/OuterTune) — A Material 3 Music Player with YouTube Music support for Android. Forked from InnerTune
 - [DeaDBeeF](https://deadbeef.sourceforge.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DeaDBeeF-Player/deadbeef) — SourceForge
+- [Dopamine](https://github.com/digimezzo/dopamine) / [![GitHub](/img/software/apps/github.svg)](https://github.com/digimezzo/dopamine) — The audio player that keeps it simple
 - [Echo Music 🎵](https://echomusic.fun/) — Ad-free Music Streaming with YouTube Music & Spotify
 - [enricocid/Music-Player-GO · GitHub](https://github.com/enricocid/Music-Player-GO)
 - [enteraname74/SoulSearching · GitHub](https://soulsearching.enteraname.fr/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/enteraname74/SoulSearching)
@@ -590,6 +586,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Qt-based Multimedia Player](https://qmmp.ylsoftware.com/)
 - [Quod Libet](https://quodlibet.readthedocs.io/en/latest/index.html) / [![GitHub](/img/software/apps/github.svg)](https://github.com/quodlibet/quodlibet/)
 - [RadioDroid](https://github.com/segler-alex/RadioDroid)
+- [ravachol/kew](https://kewplayer.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/ravachol/kew) — A terminal music player.
 - [Retro Music Player](https://retromusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/RetroMusicPlayer/RetroMusicPlayer)
 - [Roon](https://roon.app/en/)
 - [Roon Labs](https://roonlabs.com/)
@@ -602,14 +599,17 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Soundbound](https://soundbound.app/) — Music and so much more...
 - [Stellio Player](https://stellio.ru/en)
 - [Strawberry Music Player](https://www.strawberrymusicplayer.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/strawberrymusicplayer/strawberry)
+- [Sublime music](https://sublimemusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/sublime-music/sublime-music)
 - [Swing Music](https://swingmx.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/swingmx/swingmusic)
 - [Symphony](https://zyrouge.github.io/symphony/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/zyrouge/symphony)
 - [taghycardia](https://taghycardia.info/)
+- [talwat/lowfi](https://github.com/talwat/lowfi) — An extremely simple lofi player.
 - [Tauon Music Box](https://tauonmusicbox.rocks/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Taiko2k/Tauon)
 - [Un4seen Developments](https://www.un4seen.com/)
 - [vanilla-music/vanilla · GitHub](https://github.com/vanilla-music/vanilla)
 - [VinylMusicPlayer/VinylMusicPlayer · GitHub](https://github.com/VinylMusicPlayer/VinylMusicPlayer)
 - [vitunes](http://vitunes.org/)
+- [vixalien/decibels · GitHub](https://github.com/vixalien/decibels)
 - [VOX Music Player](https://vox.rocks/)
 - [VVAVE Music Player](https://vvave.kde.org/)
 - [WACUP (WinAmp Community Update Project)](https://getwacup.com/)
