@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1539
+**Total Bookmarks:** 1540
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -706,6 +706,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [Google Home](https://home.google.com/welcome/) — Best Smart Home Devices, Gadgets & Products
 - [Homebridge](https://homebridge.io/)
 - [openHAB](https://www.openhab.org/)
+- [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) — Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €4.99 once on Google Play, free on F-Droid and GitHub. Part of Life Dashboard.
 
 ## Networking
 - [NetExec](https://www.netexec.wiki/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Pennyw0rth/NetExec)

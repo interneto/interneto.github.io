@@ -5,7 +5,7 @@ description: Workouts, wellness, and health tracking
 
 # Health & Fitness
 
-**Total Bookmarks:** 386
+**Total Bookmarks:** 387
 
 - [Alma](https://www.alma.food/) — Your Nutrition Companion | Track, Learn & Discover Food
 - [Barbell Medicine](https://www.barbellmedicine.com/) — Science-Based Coaching & Nutrition
@@ -316,6 +316,7 @@ description: Workouts, wellness, and health tracking
 - [MadMuscles](https://madmuscles.com/) — Personalized workout program
 - [MapMyRun](https://www.mapmyrun.com/)
 - [MKFit App](https://mkfit.co/)
+- [MoveKit](https://movekit.com/) — Exercise Animations for Fitness Apps
 - [Mr Fitness Science](https://mrfitnesscience.com/)
 - [Muscle Charge](https://www.musclecharge.app/) — Fitness & Weight Loss Plans for Men Over 40
 - [MySports App](https://www.mysports.com/business/de/?utm_source=duckduckgo&utm_medium=referral) — MySports Member Platform

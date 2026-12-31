@@ -5,7 +5,7 @@ description: Password managers, cybersecurity, and web privacy
 
 # Security & Privacy
 
-**Total Bookmarks:** 346
+**Total Bookmarks:** 347
 
 - [Fight Chat Control](https://fightchatcontrol.eu/) — Protect Digital Privacy in the EU
 - [PrivacySpy](https://privacyspy.org/) — We track online privacy
@@ -34,6 +34,7 @@ description: Password managers, cybersecurity, and web privacy
 - [McAfee](https://www.mcafee.com/en-us/index.html)
 - [Norton](https://us.norton.com/)
 - [Panda Security](https://www.pandasecurity.com/en)
+- [phsycologicalFudge/AvarionX-Android-Antivirus](https://github.com/phsycologicalFudge/AvarionX-Android-Antivirus) — A powerful antivirus for android
 - [SentinelOne](https://es.sentinelone.com/)
 - [Sophos](https://www.sophos.com/es-es)
 - [Spybot Anti-Malware and Antivirus](https://www.safer-networking.org/)

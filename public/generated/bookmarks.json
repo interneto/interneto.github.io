@@ -230526,6 +230526,23 @@
     "createdAt": "2025-06-17T01:21:11.595Z"
   },
   {
+    "id": "1986053275",
+    "title": "SeeMeta - Game Tier Lists Meta Builds and Comps Updated Daily",
+    "url": "https://seemeta.com/en",
+    "description": "Tier lists, decks and builds for TFT, LoL, Wild Rift, WoW, Brawl Stars, Deadlock, Overwatch, Anime Vanguards, Clash Royale, Merge Tactics and WoW Forever.",
+    "domain": "seemeta.com",
+    "cover": "https://68ff20304762-classic-cedric.s3.ru1.storage.beget.cloud/seemeta/banner/brand/og-seemeta.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Gaming Utilities",
+      "Game Statistics"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-31T14:47:22.528Z"
+  },
+  {
     "id": "287108757",
     "title": "SEGA Online Emulator",
     "url": "https://megadrive-emulator.com/",
@@ -238349,6 +238366,23 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-01-11T03:28:44.202Z"
+  },
+  {
+    "id": "1986000572",
+    "title": "MoveKit - Exercise Animations for Fitness Apps",
+    "url": "https://movekit.com/",
+    "description": "Premium 3D exercise animations and workout animations with clean commercial licensing.",
+    "domain": "movekit.com",
+    "cover": "https://movekit.com/blog/exercise-animations-hero-1600.webp",
+    "favorite": false,
+    "category": "health-and-fitness",
+    "subcategory": [
+      "Physical Activity",
+      "Fitness App"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-31T13:24:05.435Z"
   },
   {
     "id": "287110274",
@@ -512748,6 +512782,25 @@
     "createdAt": "2022-07-23T00:21:33.874Z"
   },
   {
+    "id": "1985651449",
+    "title": "phsycologicalFudge/AvarionX-Android-Antivirus: A powerful antivirus for android",
+    "url": "https://github.com/phsycologicalFudge/AvarionX-Android-Antivirus",
+    "description": "A powerful antivirus for android",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/454b26560ffac2b60b4e5692bada0a7eea64815d5adb89629a943eabde63ba78/phsycologicalFudge/AvarionX-Android-Antivirus",
+    "favorite": false,
+    "category": "security-and-privacy",
+    "subcategory": [
+      "Antimalware"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "OS Compatibility: Android"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-31T03:59:05.241Z"
+  },
+  {
     "id": "287105149",
     "title": "Pi-hole - Network wide Ad-blocking",
     "url": "https://pi-hole.net/",
@@ -559264,6 +559317,27 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-07-28T21:51:00.109Z"
+  },
+  {
+    "id": "1985651302",
+    "title": "owen282000/life-dashboard-companion-app: Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €4.99 once on Google Play, free on F-Droid and GitHub. Part of Life Dashboard.",
+    "url": "https://github.com/owen282000/life-dashboard-companion-app",
+    "description": "Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €4.99 once on Google Play, free on F-Droid and GitHub. Part of Life Dashboard",
+    "domain": "github.com",
+    "cover": "https://repository-images.githubusercontent.com/1150932114/0d05a1b4-b4e5-4638-ab46-185756e1cf5a",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "IoT Automation",
+      "Home Assistant"
+    ],
+    "tags": [
+      "Source Code: GitHub",
+      "Type: Open-Source",
+      "OS Compatibility: Android"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2026-12-31T03:58:24.783Z"
   },
   {
     "id": "775607356",

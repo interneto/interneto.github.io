@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 824
+**Total Bookmarks:** 825
 
 
 ## Games
@@ -766,6 +766,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [op.gg](https://euw.op.gg/)
 - [OP.GG](https://www.op.gg/)
 - [Porofessor.gg](https://porofessor.gg/)
+- [SeeMeta](https://seemeta.com/en) — Game Tier Lists Meta Builds and Comps Updated Daily
 - [Speedrun](https://www.speedrun.com/)
 - [StatsRoyale.com](https://statsroyale.com/)
 - [Streams](https://www.invenglobal.com/datalab/stream) — Datalab
