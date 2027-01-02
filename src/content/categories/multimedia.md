@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2360
+**Total Bookmarks:** 2361
 
 
 ## Audio & Music
@@ -84,6 +84,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Speech to Note](https://speechtonote.com/) — Voice to Text, Note Speech & Speak Writer Solution
 - [Super Voice Mode](https://voicemode.io/) — AI Voice Assistant and Dictation App for Mac
 - [superwhisper](https://superwhisper.com/)
+- [TelegramMessenger/TinyASR · Hugging Face](https://huggingface.co/TelegramMessenger/TinyASR)
 - [Thoth](https://thoth-app.com/) — Private Meeting Recorder for Mac
 - [TranscribeX](https://www.transcribex.io/) — Fast Local AI Transcription for macOS
 - [‎Transcriptor](https://apps.apple.com/us/app/transcriptor/id6738774291)

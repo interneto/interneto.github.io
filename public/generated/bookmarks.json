@@ -233900,6 +233900,25 @@
     "createdAt": "2025-06-17T01:56:45.013Z"
   },
   {
+    "id": "1987677148",
+    "title": "WordJump - Daily Word Ladder Game",
+    "url": "https://wordjump.fun/",
+    "description": null,
+    "domain": "wordjump.fun",
+    "cover": null,
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Word"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-02T02:16:15.675Z"
+  },
+  {
     "id": "371636887",
     "title": "Wordle Game",
     "url": "https://wordlegame.org/",
@@ -291283,6 +291302,28 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2022-09-12T01:18:02.487Z"
+  },
+  {
+    "id": "1987668878",
+    "title": "TelegramMessenger/TinyASR · Hugging Face",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "description": "Automatic Speech Recognition model. Download, explore files and run it on Hugging Face.",
+    "domain": "huggingface.co",
+    "cover": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Computing",
+      "Speech Recognition"
+    ],
+    "tags": [
+      "Software: AI",
+      "Type: Open-Source",
+      "Source Code: Hugging Face"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-02T02:08:26.610Z"
   },
   {
     "id": "412934174",

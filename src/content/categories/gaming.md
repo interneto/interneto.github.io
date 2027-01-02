@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 828
+**Total Bookmarks:** 829
 
 
 ## Games
@@ -623,6 +623,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [Manussakis/react-pokemon-hangman-game · GitHub](https://github.com/Manussakis/react-pokemon-hangman-game)
 - [matatk/agrip · GitHub](http://agrip.org.uk/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/matatk/agrip)
 - [Three Letters Game](https://threelettersgame.com/)
+- [WordJump](https://wordjump.fun/) — Daily Word Ladder Game
 - [Wordle Game](https://wordlegame.org/)
 - [Wordle Play](https://wordleplay.com/)
 - [Wordle.today](https://wordle.today/)
