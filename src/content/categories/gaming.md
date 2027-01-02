@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 829
+**Total Bookmarks:** 830
 
 
 ## Games
@@ -554,6 +554,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 ### Sports Games
 - [Andreas Redmer / lato · GitLab](https://gitlab.com/ar-/lato)
+- [Bucketle](https://bucketle.com/) — Daily NBA Puzzle Games
 - [Comunio World Cup](https://www.comunio.com/welcome)
 - [Rocket League ®](https://www.rocketleague.com/en)
 - [UFL](https://www.uflgame.com/en-en)

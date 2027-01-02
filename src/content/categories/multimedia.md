@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2361
+**Total Bookmarks:** 2365
 
 
 ## Audio & Music
@@ -445,6 +445,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Aeri](https://aerimusic.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/grapedjuice/ytm-rs) — YouTube Music, without the browser
 - [AudioTube](https://apps.kde.org/audiotube/)
 - [BitChord](https://bitchord.kushagrasingh.in/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/kushagrasinghx/BitChord) — Aesthetic Music Streaming
+- [BitChord Desktop](https://bitchord-desktop.my.id/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/efzynx/BitChord-Desktop) — Music Playback Built for Linux & Windows
 - [Cider](https://cider.sh/) — FOSS Apple Music client
 - [Davidonchik/rustify · GitHub](https://github.com/Davidonchik/rustify)
 - [deep5050/radio-active](https://dpnkrpl.github.io/radio-active/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/deep5050/radio-active)
@@ -1548,6 +1549,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Bimlyte](https://app.bimlyte.com/) — Smart Tools for Everyday BIM Tasks
 - [Brik AI](https://brik.space/) — Turn Creative Vision into Living Design Tools
 - [Capacity](https://capacity.so/) — Turn that idea you had in mind into a website
+- [Crystal](https://crystal.design/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/crystal-inc/crystal) — the open-source AI design tool
 - [Doory](https://doory.art/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shaongitbd/doory) — Design anything. Free.
 - [Dynamo BIM](https://dynamobim.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/DynamoDS)
 - [EasternGraphics](https://www.easterngraphics.com/)
@@ -2130,6 +2132,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [phw/peek](https://github.com/phw/peek) — Simple animated GIF screen recorder with an easy to use interface
 - [PlayOn](https://www.playon.tv/)
 - [QPrompt App](https://qprompt.app/)
+- [rammcodes/rust-studio](https://github.com/rammcodes/rust-studio#how-to-install) — A Rust-based alternative to Screen Studio for polished and smooth screen recordings
 - [RecordMyDesktop](http://recordmydesktop.sourceforge.net/about.php)
 - [recordMyDesktop](https://enselic.github.io/recordmydesktop/)
 - [Reframed](https://www.reframed.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/jkuri/Reframed) — Screen Recording & Video Editor for macOS
@@ -2366,6 +2369,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Metrolist](https://metrolist.meowery.eu/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/MetrolistGroup/Metrolist) — YouTube Music Client
 - [NewPipe](https://newpipe.net/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/TeamNewPipe/NewPipe/) — a free YouTube client
 - [nonbili/NouTube](https://oss.nonbili.jp/noutube/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nonbili/NouTube) — YouTube and YouTube Music in a single app. No ads, plays in the background.
+- [OpenTubeX](https://opentubex.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/OpenTubeX/OpenTubeX) — Privacy-first YouTube client for power users
 - [PipePipe](https://pipepipe.dev/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/InfinityLoop1308/PipePipe) — An open-source Android app to let you browse YouTube, NicoNico and BiliBili freely
 - [PlasmaTube](https://apps.kde.org/plasmatube/) / [🔗](https://invent.kde.org/multimedia/plasmatube)
 - [Purehi/wetube_flutter](https://github.com/Purehi/wetube_flutter) — The lightweight YouTube experience client

@@ -5,7 +5,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 
 # OS & Utilities
 
-**Total Bookmarks:** 1284
+**Total Bookmarks:** 1285
 
 - [Comparison of OS](https://en.wikipedia.org/wiki/Comparison_of_operating_systems) — Wikipedia
 - [Comparison of real-time operating systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems) — Wikipedia
@@ -600,6 +600,7 @@ description: Operating systems, OS components, WMs, system tools, hardware utili
 - [Fedora Spins](https://spins.fedoraproject.org/)
 - [GeckoLinux](https://geckolinux.github.io/)
 - [gloriouseggroll/nobara](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/nobara/packages/) — fedora copr
+- [Luma](https://simplyluma.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/SimplyLuma/luma) — Free, open-source Linux OS for PC, phone, tablet and TV
 - [Mageia 8](https://www.mageia.org/en/8/)
 - [Origami Linux](https://origami.wf/) — Fold Your System
 - [PikaOS Linux](https://wiki.pika-os.com/en/home) / [🔗](https://git.pika-os.com/explore/repos)
