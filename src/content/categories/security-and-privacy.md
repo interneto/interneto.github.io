@@ -5,7 +5,7 @@ description: Password managers, cybersecurity, and web privacy
 
 # Security & Privacy
 
-**Total Bookmarks:** 347
+**Total Bookmarks:** 348
 
 - [Fight Chat Control](https://fightchatcontrol.eu/) — Protect Digital Privacy in the EU
 - [PrivacySpy](https://privacyspy.org/) — We track online privacy
@@ -210,6 +210,7 @@ description: Password managers, cybersecurity, and web privacy
 - [0din](https://0din.ai/) — The GenAI Bug Bounty Program
 - [C2Matrix](https://docs.google.com/spreadsheets/d/1b4mUxa6cDQuTV2BPC6aA-GR4zGZi0ooPYtBe4IgPsSc/edit?pli=1&gid=0#gid=0)
 - [cilock](https://cilock.aflock.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/aflock-ai/rookery) — Build provenance, signed scan evidence, continuous compliance
+- [DraugrTector](https://github.com/afernandesvigo/draugrtector) — Honeypot that detects the ARTEX agentic attack framework
 - [Firejail](https://firejail.wordpress.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/netblue30/firejail)
 - [OATH Toolkit](https://oath-toolkit.codeberg.page/)
 - [Proton](https://proton.me/business/pass/breach-observatory) — Data Breach Observatory

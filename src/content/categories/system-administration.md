@@ -5,7 +5,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 
 # System Administration
 
-**Total Bookmarks:** 1540
+**Total Bookmarks:** 1542
 
 - [osquery](https://osquery.io/)
 - [PIVPN](https://pivpn.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/pivpn/pivpn) — Simplest way to setup a VPN
@@ -497,6 +497,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [mewiof/Holy-Interoperability](https://github.com/mewiof/Holy-Interoperability) — Compatibility layer that runs x64 Xbox title packages as native Windows processes, with no emulation: clean-room reimplementations of the console's system libraries. Early bring-up. For interoperability, research and preservation.
 - [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) — Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)
 - [pablogonz12/Scarlight](https://github.com/pablogonz12/Scarlight) — Xbox Series compatibility layer for Linux, built and tuned for Mesa (through Proton)
+- [PengVIn · Radicle](https://radicle.network/nodes/oak.radicle.garden/rad%3Az2K8fticzSEZb5PF9YDFk2GHY3V3b)
 - [rpatty-dev/PercyScarlett](https://rpatty-dev.github.io/PercyScarlett/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/rpatty-dev/PercyScarlett) — Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett
 - [sammwyy/xvalkyrie](https://github.com/sammwyy/xvalkyrie) — Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows
 - [sanzaru-js/Bedrock · GitHub](https://github.com/sanzaru-js/Bedrock)
@@ -709,6 +710,7 @@ description: Servers, networking, terminals, virtualization, and remote desktop
 - [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) — Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €4.99 once on Google Play, free on F-Droid and GitHub. Part of Life Dashboard.
 
 ## Networking
+- [net-merge](https://net-merge.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/net-merge/net-merge) — Combine Wi-Fi, Ethernet and mobile data
 - [NetExec](https://www.netexec.wiki/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/Pennyw0rth/NetExec)
 - [shell-dot/tuoni · GitHub](https://docs.tuoni.io/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/shell-dot/tuoni)
 

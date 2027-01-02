@@ -5,7 +5,7 @@ description: Games, launchers, emulators, and gaming utilities
 
 # Gaming
 
-**Total Bookmarks:** 825
+**Total Bookmarks:** 828
 
 
 ## Games
@@ -396,6 +396,8 @@ description: Games, launchers, emulators, and gaming utilities
 - [iRacing](https://www.iracing.com/) — Join Our Online eSports Sim Racing Leagues Today
 - [Lunakepio/Mario-Kart-3.js · GitHub](https://github.com/Lunakepio/Mario-Kart-3.js)
 - [Mario Kart PC](https://mkpc.malahieude.net/)
+- [Rallybench Hafren](https://wavedash.com/games/rallybench-hafren) — Free rally simulation game on Wavedash
+- [RallyRun](https://rallyrun.io/) — Free daily rally racing game in your browser
 - [Speed Dreams](https://www.speed-dreams.net/en/)
 - [Wave Racer](https://wave-racer.vercel.app/) — INK TIDE
 - [Wreckfest](https://wreckfest.thqnordic.com/) — Official Game Site
@@ -902,6 +904,7 @@ description: Games, launchers, emulators, and gaming utilities
 - [VibeGamer](https://vibegamer.io/) — Vibe Coded Games: Play AI-Made Browser Games
 - [VICE '86](https://heat.pplx.app/)
 - [Videojuegos.com](https://www.videojuegos.com/)
+- [Wavedash](https://wavedash.com/)
 - [What's a Mook? Games](https://whatsamook.games/) — Free Online Party Games
 - [Y8 Games](https://www.y8.com/)
 - [YIV.COM](https://www.yiv.com/) — Free Online Games for PC, Mobile and Tablet

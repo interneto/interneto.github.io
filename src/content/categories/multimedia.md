@@ -5,7 +5,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 
 # Multimedia
 
-**Total Bookmarks:** 2358
+**Total Bookmarks:** 2360
 
 
 ## Audio & Music
@@ -412,6 +412,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [PlayDeck](http://theplaydeck.com/)
 - [RaveDJ](https://rave.dj/)
 - [Serato DJ](https://serato.com/dj) — The world's best DJ software
+- [Solco](https://getsolco.com/) — Stop Preparing Your Tracks
 - [Transitions DJ](https://www.apollovibes.com/)
 - [VirtualDJ](https://www.virtualdj.com/) — The #1 Most Popular DJ Software
 - [you.dj](https://you.dj/free-dj-software)
@@ -1539,6 +1540,7 @@ description: Audio & Music, Photos & Graphics, and Video & Movies
 - [Sip Color for Mac](https://sipapp.io/)
 
 ### Design Software
+- ⭐ **[Bleed](https://bleed.build/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/anomalyco/bleed) — Design, photos, shaders and code on one canvas
 - ⭐ **[Napkin AI](https://www.napkin.ai/)** — The visual AI for business storytelling
 - ⭐ **[pen.dev](https://www.pen.dev/)** — An agentic canvas for building bold software
 - ⭐ **[Penpot](https://penpot.app/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/penpot/penpot) — Design Freedom for Teams

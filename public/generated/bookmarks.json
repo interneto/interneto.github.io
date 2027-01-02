@@ -1270,6 +1270,26 @@
     "createdAt": "2021-06-25T01:14:12.000Z"
   },
   {
+    "id": "1987553859",
+    "title": "anomalyco/baku: Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+    "url": "https://github.com/anomalyco/baku",
+    "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/e986026e78057182b7b7a725ac4783cccc3b01db4a90e258aca08c043a77dec7/anomalyco/baku",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "MCP Servers"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T23:45:34.406Z"
+  },
+  {
     "id": "1760872486",
     "title": "anthropics/claude-plugins-official · GitHub",
     "url": "https://github.com/anthropics/claude-plugins-official",
@@ -2902,6 +2922,26 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2021-06-18T16:32:25.000Z"
+  },
+  {
+    "id": "1987610083",
+    "title": "Chat with Work - AI Bots That Work for You",
+    "url": "https://chatwithwork.com/",
+    "description": "AI bots that start on an event or a time, work across your tools, and bring what needs you to one inbox. In Europe on every plan, or self-hosted.",
+    "domain": "chatwithwork.com",
+    "cover": "https://chatwithwork.com/social-banners/og-default.png?v=b882da45824e",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Agents & Automation",
+      "Workflow Automation"
+    ],
+    "tags": [
+      "Software: AI",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-02T01:02:38.215Z"
   },
   {
     "id": "1792660184",
@@ -8411,7 +8451,7 @@
     "description": "Build local voice agents with open-source models. Contribute to huggingface/speech-to-speech development by creating an account on GitHub.",
     "domain": "github.com",
     "cover": "https://opengraph.githubassets.com/99edd8f01ad7af00a06cea86b078151b0841d543970e61ba6f3e26aaaafaa332/huggingface/speech-to-speech",
-    "favorite": false,
+    "favorite": true,
     "category": "ai-tools-and-services",
     "subcategory": [
       "Generative Media",
@@ -8420,7 +8460,8 @@
     "tags": [
       "Source Code: GitHub",
       "Type: Open-Source",
-      "Software: AI"
+      "Software: AI",
+      "❤️"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-02T01:39:36.812Z"
@@ -14212,6 +14253,30 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-11-14T23:46:48.246Z"
+  },
+  {
+    "id": "1986724176",
+    "title": "OpenShorts - Free open-source AI clip maker",
+    "url": "https://www.openshorts.app/",
+    "description": "Free open source clip generator that turns your long-form videos into viral TikTok, Instagram Reels & YouTube Shorts automatically with AI-powered viral moment detection, smart cropping, and a free AI YouTube thumbnail studio.",
+    "domain": "www.openshorts.app",
+    "cover": "https://openshorts.app/og-image.png",
+    "favorite": false,
+    "category": "ai-tools-and-services",
+    "subcategory": [
+      "Generative Media",
+      "AI Video"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "Software: AI",
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/mutonby/openshorts"
+    ],
+    "createdAt": "2027-01-01T02:47:23.306Z"
   },
   {
     "id": "1955032178",
@@ -25373,6 +25438,27 @@
     "createdAt": "2021-03-31T19:44:09.000Z"
   },
   {
+    "id": "1987579137",
+    "title": "Anomaly",
+    "url": "https://anoma.ly/",
+    "description": "Anomaly Innovations is a software company that builds open-source developer tools.",
+    "domain": "anoma.ly",
+    "cover": "https://anoma.ly/og-image.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "Software Development Company"
+    ],
+    "tags": [
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-02T00:13:15.692Z"
+  },
+  {
     "id": "287105043",
     "title": "Anonym cloud",
     "url": "https://anonym.cloud/en",
@@ -27118,6 +27204,29 @@
     "createdAt": "2023-11-14T09:01:10.561Z"
   },
   {
+    "id": "1987511635",
+    "title": "Asimov, the open-source humanoid robot",
+    "url": "https://asimov.inc/",
+    "description": "Asimov is an open humanoid you can build, train, and customize, with published hardware, research, and docs.",
+    "domain": "asimov.inc",
+    "cover": "https://asimov.inc/images/og/asimov-og-letters-head.png",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Hardware Company",
+      "Robotics Company"
+    ],
+    "tags": [
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/asimovinc"
+    ],
+    "createdAt": "2027-01-01T22:48:59.878Z"
+  },
+  {
     "id": "287106026",
     "title": "ASISA",
     "url": "https://www.asisa.es/seguros-de-salud",
@@ -28377,6 +28486,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2025-01-07T18:30:22.793Z"
+  },
+  {
+    "id": "1987326437",
+    "title": "Autohero - Coches de segunda mano con garantía",
+    "url": "https://www.autohero.com/es/",
+    "description": "Compra tu coche de segunda mano y ocasión con nosotros y elige entre +3500 vehículos ✓ 100% revisados ✓ 1 año de garantía ✓ Garantía de devolución de 21 días.",
+    "domain": "www.autohero.com",
+    "cover": "https://content.autohero.com/static/car_images/autohero-logo.jpg",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Commerce Company",
+      "Vehicles & Property",
+      "Vehicle Store"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T18:05:07.609Z"
   },
   {
     "id": "287107067",
@@ -71632,6 +71760,25 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2022-03-26T17:13:28.445Z"
+  },
+  {
+    "id": "1987069455",
+    "title": "LisbonCodeLab - Custom Software and IT Services for Businesses",
+    "url": "https://lisboncodelab.com/",
+    "description": "Tell us what you need built, automated or looked after. We reply within 24 hours on business days, arrange a short call and send you a proposal.",
+    "domain": "lisboncodelab.com",
+    "cover": "https://lisboncodelab.com/assets/og/contact.jpg",
+    "favorite": false,
+    "category": "business-and-commerce",
+    "subcategory": [
+      "Enterprises",
+      "Technology Company",
+      "Software Company",
+      "Software Development Company"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T13:05:31.873Z"
   },
   {
     "id": "287107754",
@@ -147207,6 +147354,27 @@
     "createdAt": "2020-10-18T12:24:36.000Z"
   },
   {
+    "id": "1987583047",
+    "title": "MoonBit | The Language and Toolchain for Agents",
+    "url": "https://www.moonbitlang.com/",
+    "description": "Fast builds and readable code. Target WebAssembly, JavaScript, and native platforms with one toolchain.",
+    "domain": "www.moonbitlang.com",
+    "cover": "https://www.moonbitlang.com/img/moonbit-share.png",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Computing Language",
+      "Programming Language"
+    ],
+    "tags": [
+      "Type: Open-Source"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/moonbitlang/moonbit-docs"
+    ],
+    "createdAt": "2027-01-02T00:26:24.801Z"
+  },
+  {
     "id": "1477451279",
     "title": "moov-io/fed: Fuzzy FedACH and FedWire ABA Routing Number and Bank Name Lookup.",
     "url": "https://moov-io.github.io/fed/",
@@ -164035,6 +164203,29 @@
       "https://github.com/slint-ui/slint"
     ],
     "createdAt": "2025-03-10T08:44:11.962Z"
+  },
+  {
+    "id": "1987068472",
+    "title": "SLOTHY - Assembly-level superoptimizer",
+    "url": "https://slothy-optimizer.github.io/slothy/",
+    "description": null,
+    "domain": "slothy-optimizer.github.io",
+    "cover": "https://rdl.ink/render/https%3A%2F%2Fslothy-optimizer.github.io%2Fslothy%2F",
+    "favorite": false,
+    "category": "development",
+    "subcategory": [
+      "Computing Language",
+      "Compiler"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/slothy-optimizer/slothy"
+    ],
+    "createdAt": "2027-01-01T13:02:14.581Z"
   },
   {
     "id": "423805955",
@@ -229795,6 +229986,44 @@
     "createdAt": "2026-02-25T18:51:53.833Z"
   },
   {
+    "id": "1987487754",
+    "title": "Rallybench Hafren - Free rally simulation game on Wavedash",
+    "url": "https://wavedash.com/games/rallybench-hafren",
+    "description": "Built for pure driving immersion, every stage drops you into treacherous, mist-covered asphalt where standing water, blind crests, and narrow tree-lined corridors demand total precision. From the visceral first-person cockpit view—complete with rain-lashed windshields, working wipers, and a live telemetry dash—to the roar of high-revving rally engines, every run feels like you're fighting the road in real time. Key Features: Authentic Rally Cars & Liveries: Drive top-spec rally machines modeled down to the internal roll cage, suspension geometry, and drivetrain. Dynamic Wet-Weather Driving: Battle hydroplaning, heavy tire spray, and low visibility across slick forest stages. Brutal Crash Physics: One mistimed entry sends you into the trees with full soft-body deformation—shredding bodywork, shattering glass, and mangling the front end on impact. Multiple Camera Angles: Switch between an immersive driver's cockpit and a high-speed chase cam. One mistake ends the stage. Keep it",
+    "domain": "wavedash.com",
+    "cover": "https://uploads.wavedash.com/cdn-cgi/image/dpr=1,width=1200,format=webp/jd78aa4p22nk3ssd37ek3jjfwd8gq8v7/j979vr0px7zsscjyzkmj9ta9z58mxpqr/assets/wideCover-1798397618475-95bb6b7f.webp",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Racing"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T22:22:21.544Z"
+  },
+  {
+    "id": "1987487653",
+    "title": "RallyRun - Free daily rally racing game in your browser",
+    "url": "https://rallyrun.io/",
+    "description": "A free rally racing game you play in your browser. A new dirt stage every day: set one lap time, climb the daily leaderboard, race friends and bots online, unlock cars and crates.",
+    "domain": "rallyrun.io",
+    "cover": "https://rallyrun.io/assets/icon-rr3-512.png",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Games",
+      "Racing"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T22:21:59.673Z"
+  },
+  {
     "id": "1922254028",
     "title": "Ram-Altman: emails Sam Altman about your unused RAM",
     "url": "https://ram-altman.lol/",
@@ -233437,6 +233666,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2026-08-04T09:10:46.541Z"
+  },
+  {
+    "id": "1987510443",
+    "title": "Wavedash",
+    "url": "https://wavedash.com/",
+    "description": "Play incredible games right in your browser. No downloads, no installs. Wavedash delivers native performance with zero input lag.",
+    "domain": "wavedash.com",
+    "cover": "https://static.wavedash.com/cdn-cgi/image/dpr=1/images/og.jpg",
+    "favorite": false,
+    "category": "gaming",
+    "subcategory": [
+      "Minigames"
+    ],
+    "tags": [
+      "OS Compatibility: web app"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T22:47:43.289Z"
   },
   {
     "id": "1173284396",
@@ -255546,6 +255793,31 @@
     ],
     "sourceCodeUrls": [],
     "createdAt": "2025-03-13T15:26:34.989Z"
+  },
+  {
+    "id": "1987070998",
+    "title": "Bleed - Design, photos, shaders and code on one canvas",
+    "url": "https://bleed.build/",
+    "description": "A free design tool that runs in your browser. Layout, photo editing, live shaders, and code on one fast canvas, for you and your agents. No account.",
+    "domain": "bleed.build",
+    "cover": "https://bleed.build/og.png",
+    "favorite": true,
+    "category": "multimedia",
+    "subcategory": [
+      "Photos & Graphics",
+      "Design Software"
+    ],
+    "tags": [
+      "OS Compatibility: web app",
+      "OS Compatibility: Cross-platform",
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "❤️"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/anomalyco/bleed"
+    ],
+    "createdAt": "2027-01-01T13:11:05.355Z"
   },
   {
     "id": "373387661",
@@ -288207,6 +288479,26 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2024-04-15T20:11:06.560Z"
+  },
+  {
+    "id": "1987606347",
+    "title": "Solco - Stop Preparing Your Tracks",
+    "url": "https://getsolco.com/",
+    "description": "Find the right tracks in your own collection. Build playlists, review your prep and export for your next set. Join the free private beta.",
+    "domain": "getsolco.com",
+    "cover": "https://getsolco.com/og.png?v=10",
+    "favorite": false,
+    "category": "multimedia",
+    "subcategory": [
+      "Audio & Music",
+      "Audio Editor",
+      "DJ Editor"
+    ],
+    "tags": [
+      "Device: Desktop"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-02T01:02:16.038Z"
   },
   {
     "id": "371280582",
@@ -509890,6 +510182,24 @@
     "createdAt": "2020-06-22T14:18:25.000Z"
   },
   {
+    "id": "1987070457",
+    "title": "DraugrTector - Honeypot that detects the ARTEX agentic attack framework",
+    "url": "https://github.com/afernandesvigo/draugrtector",
+    "description": "Honeypot that identifies the ARTEX agentic attack framework from your own server and recovers the real IP of the host running it, even behind a proxy · Trampa que detecta ARTEX desde tu servidor y saca la IP real de su host",
+    "domain": "github.com",
+    "cover": "https://opengraph.githubassets.com/cf64f6655c0b70e402c7452b237a202d115f01e7ad332519e5a81b8994f8f064/afernandesvigo/draugrtector",
+    "favorite": false,
+    "category": "security-and-privacy",
+    "subcategory": [
+      "Security & Testing"
+    ],
+    "tags": [
+      "Source Code: GitHub"
+    ],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-01T13:09:10.249Z"
+  },
+  {
     "id": "422834758",
     "title": "Duck DNS",
     "url": "https://www.duckdns.org/",
@@ -512796,7 +513106,8 @@
     ],
     "tags": [
       "Source Code: GitHub",
-      "OS Compatibility: Android"
+      "OS Compatibility: Android",
+      "Type: Open-Source"
     ],
     "sourceCodeUrls": [],
     "createdAt": "2026-12-31T03:59:05.241Z"
@@ -557336,6 +557647,28 @@
     "createdAt": "2024-02-05T09:39:10.039Z"
   },
   {
+    "id": "1986745403",
+    "title": "net-merge - Combine Wi-Fi, Ethernet and mobile data",
+    "url": "https://net-merge.org/",
+    "description": "Uses Wi-Fi, Ethernet and phone hotspots at the same time, so apps that open many connections get the speed of all of them.",
+    "domain": "net-merge.org",
+    "cover": "https://net-merge.org/icon.png",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Networking"
+    ],
+    "tags": [
+      "Type: Open-Source",
+      "Source Code: GitHub",
+      "OS Compatibility: Cross-platform"
+    ],
+    "sourceCodeUrls": [
+      "https://github.com/net-merge/net-merge"
+    ],
+    "createdAt": "2027-01-01T03:20:33.630Z"
+  },
+  {
     "id": "287771110",
     "title": "NetApp Cloud",
     "url": "https://cloud.netapp.com/",
@@ -559935,6 +560268,24 @@
     "tags": [],
     "sourceCodeUrls": [],
     "createdAt": "2020-01-04T16:51:12.000Z"
+  },
+  {
+    "id": "1987581204",
+    "title": "PengVIn · Radicle",
+    "url": "https://radicle.network/nodes/oak.radicle.garden/rad%3Az2K8fticzSEZb5PF9YDFk2GHY3V3b",
+    "description": "Explore the Radicle network",
+    "domain": "radicle.network",
+    "cover": "https://open-graph.radicle.network/cards/nodes/oak.radicle.garden/rad%3Az2K8fticzSEZb5PF9YDFk2GHY3V3b",
+    "favorite": false,
+    "category": "system-administration",
+    "subcategory": [
+      "Emulation & Virtualization",
+      "OS Translation Layer",
+      "Xbox Translation Layer"
+    ],
+    "tags": [],
+    "sourceCodeUrls": [],
+    "createdAt": "2027-01-02T00:20:14.198Z"
   },
   {
     "id": "1560501342",

@@ -5,7 +5,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 
 # AI Tools & Services
 
-**Total Bookmarks:** 973
+**Total Bookmarks:** 976
 
 
 ## Agents & Automation
@@ -207,6 +207,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [AbletonMCP](https://abletonmcp.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/wstierhout/ableton-live-mcp) — Connect AI to Ableton Live with MCP
 - [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) — MCP server for Suno AI music generation, lyrics, and cover workflows via Ace Data Cloud
 - [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp) — 🎵 Control Ableton Live with Claude AI — create tracks, arrange clips & compose music via MCP
+- [anomalyco/baku](https://github.com/anomalyco/baku) — Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)
 - [artokun/comfyui-mcp](https://comfyui-mcp.artokun.io/docs) / [![GitHub](/img/software/apps/github.svg)](https://github.com/artokun/comfyui-mcp) — Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 178 tools, 36 AI skills, 55 installer packs. Local, LAN, VPS, or Comfy Cloud
 - [BANANASJIM/bitwig-agent](https://bananasjim.github.io/bitwig-agent/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/BANANASJIM/bitwig-agent) — Bitwig control toolkit with a thin MCP bridge, domain controls, and real-host verification
 - [Blender MCP](https://blendermcp.org/) — AI-Powered 3D Modeling Agent for Blender
@@ -343,6 +344,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 ### Workflow Automation
 - ⭐ **[n8n.io](https://n8n.io/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/n8n-io/n8n) — a powerful workflow automation tool
 - [Bardeen](https://www.bardeen.ai/) — Find and reach leads no one else can
+- [Chat with Work](https://chatwithwork.com/) — AI Bots That Work for You
 - [Clarilo AI](https://www.clarilo-ai.com/) — AI Executive Assistant | 900+ Integrations, Zero Setup
 - [Dify](https://dify.ai/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/langgenius/dify/) — Leading Agentic Workflow Builder
 - [FlowHunt](https://www.flowhunt.io/)
@@ -556,12 +558,12 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 ### AI Speech & Voice
 - ⭐ **[Eleven Labs](https://elevenlabs.io/music)** — AI Music Generator
 - ⭐ **[Fish Audio](https://fish.audio/)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/fishaudio) — Free Generative AI Text To Speech & Voice Cloning
+- ⭐ **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** — Build local voice agents with open-source models
 - ⭐ **[Supertonic 3 (TTS)](https://huggingface.co/spaces/Supertone/supertonic-3)** / [![GitHub](/img/software/apps/github.svg)](https://github.com/supertone-oss-archive/supertonic) — a Hugging Face Space by Supertone
 - [11.ai](https://11.ai/app/) — Personal AI Voice Assistants
 - [Amazon Alexa Voice AI](https://developer.amazon.com/en-US/alexa)
 - [cbh123/narrator · GitHub](https://github.com/cbh123/narrator)
 - [Google Assistant](https://assistant.google.com/)
-- [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) — Build local voice agents with open-source models
 - [Inworld AI](https://inworld.ai/) — Realtime AI for consumer-facing applications
 - [jasonppy/VoiceCraft · GitHub](https://github.com/jasonppy/VoiceCraft)
 - [Norwood Systems](https://norwoodsystems.com/)
@@ -637,6 +639,7 @@ description: Chatbots, GenAI, model platforms, and AI rankings
 - [OpenAI](https://sora.com/) — Sora
 - [OpenHiggsfield](https://openhiggsfield.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/thehiggsfieldai/OpenHiggsfield) — Open-source Story Studio
 - [Openmagic](https://omagic.ai/)
+- [OpenShorts](https://www.openshorts.app/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/mutonby/openshorts) — Free open-source AI clip maker
 - [OpusClip](https://www.opus.pro/) — #1 AI video clipping tool to create viral shorts
 - [Phenaki](https://phenaki.video/)
 - [Photorealistic Video Generation with Diffusion Models](https://walt-video-diffusion.github.io/)

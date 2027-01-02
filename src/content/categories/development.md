@@ -5,7 +5,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 
 # Development
 
-**Total Bookmarks:** 2845
+**Total Bookmarks:** 2847
 
 - [Adobe Open Source](https://opensource.adobe.com/)
 - [Asterisk](https://www.asterisk.org/)
@@ -92,6 +92,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Marked.js.org](https://marked.js.org/)
 - [MinGW](https://sourceforge.net/projects/mingw/) — Minimalist GNU for Windows
 - [openai/triton · GitHub](https://triton-lang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/openai/triton)
+- [SLOTHY](https://slothy-optimizer.github.io/slothy/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/slothy-optimizer/slothy) — Assembly-level superoptimizer
 - [WebAssembly](https://webassembly.org/)
 
 ### Markup Language
@@ -181,6 +182,7 @@ description: Code editors, IDEs, hosting, frameworks, CMS, docs, and converters
 - [Material Design](https://material.io/)
 - [modularml/mojo](https://github.com/modularml/mojo) — The Mojo Programming Language
 - [Mojo](https://mojolang.org/)
+- [MoonBit](https://www.moonbitlang.com/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/moonbitlang/moonbit-docs) — The Language and Toolchain for Agents
 - [NASM](https://www.nasm.us/) — x86 assembler
 - [Nim Programming Language](https://nim-lang.org/) / [![GitHub](/img/software/apps/github.svg)](https://github.com/nim-lang/Nim)
 - [OCaml](https://ocaml.org/)
